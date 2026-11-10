@@ -144,7 +144,7 @@
 
   "==================================================": "GLOBAL / GENERAL CONFIGURATIONS",
   "option.caraca_customs.global_hoe_fortune_chance": "Berry Yield per Fortune Level Bonus Chance",
-  "tooltip.caraca_customs.global_hoe_fortune_chance": "Decimal value. Ex: 0.57 = 57% chance per enchantment level",
+  "tooltip.caraca_customs.global_hoe_fortune_chance": "Decimal value. Chance per enchantment level of 2 extra berries. Ex: 0.57 = Fortune III tries three times, at 57% each, to add 2 berries",
 
   "option.caraca_customs.regular_default.default_rate": "Default Catch Rate",
   "tooltip.caraca_customs.regular_default.default_rate": "Overrides every Regular Ball with a 'Default Catch Rate' value of 0",

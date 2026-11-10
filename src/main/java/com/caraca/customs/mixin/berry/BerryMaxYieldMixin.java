@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * {@code BerryYieldCalculationEvent}.
  * <p>
  * The event rejects any yield above {@code Berry.maxYield()}, so the native value is raised to at least
- * {@link DynamicConfig#MAX_YIELD_CAP}, the highest yield this mod can assign (Rich Mulch included).
+ * {@link DynamicConfig#MAX_RICH_MULCH_YIELD}, the highest yield this mod can assign (Rich Mulch included).
  *
  * @author hadouz01
  * @since 1.0.0
@@ -32,6 +32,6 @@ public abstract class BerryMaxYieldMixin {
             return;
         }
 
-        cir.setReturnValue(Math.max(cir.getReturnValue(), DynamicConfig.MAX_YIELD_CAP));
+        cir.setReturnValue(Math.max(cir.getReturnValue(), DynamicConfig.MAX_RICH_MULCH_YIELD));
     }
 }

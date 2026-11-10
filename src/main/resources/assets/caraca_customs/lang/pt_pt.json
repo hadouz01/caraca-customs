@@ -151,7 +151,7 @@
 
   "==================================================": "GLOBAL / GENERAL CONFIGURATIONS",
   "option.caraca_customs.global_hoe_fortune_chance": "Chance Bônus de Rendimento de Fruta por Nível de Fortuna",
-  "tooltip.caraca_customs.global_hoe_fortune_chance": "Valor decimal. Ex: 0.57 = 57% de chance por nível de encantamento",
+  "tooltip.caraca_customs.global_hoe_fortune_chance": "Valor decimal. Chance por nível de encantamento de 2 bagas a mais. Ex: 0.57 = Fortuna III tenta três vezes, com 57% cada, adicionar 2 bagas",
 
   "option.caraca_customs.regular_default.default_rate": "Taxa Global de Captura Base",
   "tooltip.caraca_customs.regular_default.default_rate": "Sobrepõe todas as Pokébolas Regulares cujo valor de 'Taxa de Captura Base' está 0",

@@ -206,9 +206,19 @@ data class ConfigData(
 object DynamicConfig {
 
     /**
-     * Highest berry yield the mod assigns to a tree, Rich Mulch boost included.
+     * Highest berry yield a tree can be configured with, without Rich Mulch.
      */
     const val MAX_YIELD_CAP = 6
+
+    /**
+     * Lowest yield of a tree with Rich Mulch.
+     */
+    const val MIN_RICH_MULCH_YIELD = 3
+
+    /**
+     * Highest yield of a tree with Rich Mulch, the configured yield doubled.
+     */
+    const val MAX_RICH_MULCH_YIELD = MAX_YIELD_CAP * 2
 
     private const val GLOBAL_MIN_YIELD_BOUND = 1
     private const val GLOBAL_MIN_GROWTH_BOUND = 1
