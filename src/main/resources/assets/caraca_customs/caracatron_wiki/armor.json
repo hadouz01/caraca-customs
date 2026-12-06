@@ -1,0 +1,96 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "armor",
+  "order": 19,
+  "title": {
+    "en_us": "Armor",
+    "pt_br": "Armaduras"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Armor comes in four pieces, each crafted on its own: helmet, chestplate, leggings and boots. Leather, iron, gold and diamond can be crafted; chainmail can't, and diamond pieces can become netherite. Better materials block more damage and last longer. Armor added by mods shows up in their recipe guides too.",
+        "pt_br": "A armadura tem quatro peças, cada uma criada sozinha: capacete, peitoral, calça e botas. Couro, ferro, ouro e diamante podem ser criados; cota de malha não, e as peças de diamante podem virar netherite. Materiais melhores protegem mais e duram mais. Armaduras de mods também aparecem nos guias de receita."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:head_armor"
+      ],
+      "title": {
+        "en_us": "Helmet",
+        "pt_br": "Capacete"
+      },
+      "text": {
+        "en_us": "Worn on the head. The turtle shell lets you breathe a bit longer under water.",
+        "pt_br": "Vai na cabeça. O casco de tartaruga deixa você respirar um pouco mais debaixo d'água."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:chest_armor"
+      ],
+      "title": {
+        "en_us": "Chestplate",
+        "pt_br": "Peitoral"
+      },
+      "text": {
+        "en_us": "The piece that protects the most, and takes the most material.",
+        "pt_br": "A peça que mais protege, e a que mais gasta material."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:leg_armor"
+      ],
+      "title": {
+        "en_us": "Leggings",
+        "pt_br": "Calças"
+      },
+      "text": {
+        "en_us": "Second best protection, right after the chestplate.",
+        "pt_br": "A segunda que mais protege, logo depois do peitoral."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:foot_armor"
+      ],
+      "title": {
+        "en_us": "Boots",
+        "pt_br": "Botas"
+      },
+      "text": {
+        "en_us": "The only piece that can take Feather Falling, which cuts fall damage.",
+        "pt_br": "A única peça que aceita Peso-Pena, que diminui o dano de queda."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        [
+          "minecraft:shield",
+          "#c:tools/shield"
+        ]
+      ],
+      "title": {
+        "en_us": "Shield",
+        "pt_br": "Escudo"
+      },
+      "text": {
+        "en_us": "Held in a hand. Hold the use button to block attacks and arrows from the front; an axe hit disables it for a moment.",
+        "pt_br": "Fica na mão. Segure o botão de usar para bloquear ataques e flechas pela frente; um golpe de machado desativa ele por um tempo."
+      }
+    }
+  ]
+}

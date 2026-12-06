@@ -1,0 +1,18 @@
+{
+  "temperaments": [
+    "trickster",
+    "proud",
+    "aura",
+    "nocturnal",
+    "mischievous",
+    "fierce"
+  ],
+  "sounds": [
+    "Zo",
+    "Zoo",
+    "Roark"
+  ],
+  "bodies": [
+    "canine"
+  ]
+}

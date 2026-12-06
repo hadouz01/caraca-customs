@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A mountain with a grudge. Stone skin, dark heart. I crush things. It's what I do.",
+        "pt_br": "{sound}. Uma montanha com rancor. Pele de pedra, coração sombrio. Esmago coisas. É o que eu faço."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Poison, Flying, Ghost and Dark barely touch me. Psychic can't touch me at all.",
+        "pt_br": "{sound}. Normal, Fogo, Veneno, Voador, Fantasma e Sombrio mal me atingem. Psíquico nem encosta."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting types. Four times the pain. Water, Grass, Ground, Bug, Steel and Fairy too. Plenty want me broken.",
+        "pt_br": "{sound}. Tipos Lutador. Quatro vezes a dor. Água, Planta, Terrestre, Inseto, Aço e Fada também. Muita gente me quer quebrad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. When I walk, mountains crumble and rivers change course. I don't apologize. The land adjusts.",
+        "pt_br": "{sound}. Quando eu ando, montanha desmorona e rio muda de curso. Não peço desculpa. A terra se ajusta."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Some Pokémon protect the land. I reshape it. Whether it wants me to or not.",
+        "pt_br": "{sound}. Alguns Pokémon protegem a terra. Eu remodelo. Ela querendo ou não."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sat on the Villager's path and refused to move. He went around. Three days in a row. Hehe. Day four tomorrow.",
+        "pt_br": "{sound}. Sentei no caminho do aldeão e me recusei a sair. Ele deu a volta. Três dias seguidos. Hehe. Amanhã é o quarto."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Little Pokémon play in meadows. They don't know how fragile everything is. One stomp. That's all it takes.",
+        "pt_br": "{sound}. Pokémon pequeno brinca no campo. Não sabe o quanto tudo é frágil. Uma pisada. É só isso que precisa."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Armor of stone, temper of storm. People stay out of my way. Those who don't learn quickly.",
+        "pt_br": "{sound}. Armadura de pedra, temperamento de tempestade. As pessoas saem do meu caminho. As que não saem aprendem rápido."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy, armored, merciless. A walking landslide with a mean streak. Stay on my good side.",
+        "pt_br": "{sound}. Pesad{s:o|a|e}, blindad{s:o|a|e}, impiedos{s:o|a|e}. Um deslizamento ambulante com veia malvada. Fica do meu lado bom."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics try to read my mind. They find stone. Then they find my fists. Hehe.",
+        "pt_br": "{sound}. Os Psíquicos tentam ler minha mente. Acham pedra. Depois acham meus punhos. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I don't protect anyone. I crush things. ...Except anything that threatens you, {trainer}. That, I crush harder.",
+        "pt_br": "{sound}. Não protejo ninguém. Esmago coisas. ...Menos o que te ameaça, {trainer}. Isso eu esmago mais forte."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You're standing in my way, {trainer}. Things that stand in my way get flattened. Move.",
+        "pt_br": "{sound}. Você tá no meu caminho, {trainer}. O que fica no meu caminho é achatado. Sai."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something was following us. I turned around and roared. It isn't following us anymore. Keep walking.",
+        "pt_br": "{sound}. Alguma coisa tava seguindo a gente. Virei e rugi. Não tá mais seguindo. Continua andando."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everything is too small, too soft, too loud. I want to knock down a mountain. Just one.",
+        "pt_br": "{sound}. Tudo é pequeno demais, mole demais, barulhento demais. Quero derrubar uma montanha. Só uma."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I rolled a boulder in front of the Villager's door. He's been pushing for an hour. It hasn't moved. Hehe.",
+        "pt_br": "{sound}. Rolei um pedregulho na frente da porta do aldeão. Ele tá empurrando faz uma hora. Não saiu do lugar. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A rockslide was about to bury a den. I stood in front of it and took every rock. The little ones inside never knew.",
+        "pt_br": "{sound}. Um deslizamento ia soterrar uma toca. Fiquei na frente e levei cada pedra. Os pequenos lá dentro nunca souberam."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Crush! Smash! Stomp! Rampage! Nothing stands! Let's go, {trainer}!",
+        "pt_br": "{sound}! Esmaga! Quebra! Pisa! Fúria! Nada fica de pé! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything I touch breaks. Mountains, trees, stone. Maybe that's what I'm for. Or maybe I just haven't found what shouldn't break.",
+        "pt_br": "{sound}. Tudo que eu toco quebra. Montanha, árvore, pedra. Talvez seja pra isso que eu sirvo. Ou talvez eu só não tenha achado o que não deve quebrar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Storm! Thunder! The sky is angry! So am I! Good weather!",
+        "pt_br": "{sound}! Tempestade! Trovão! O céu tá com raiva! Eu também! Bom clima!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Wearing my stone. Making mud. Everything slow and sticky. Worst.",
+        "pt_br": "{sound}. Chuva. Desgastando minha pedra. Fazendo lama. Tudo lento e grudento. O pior."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. Dark mountain, dark sky. I'll stand guard. Nothing climbs past me.",
+        "pt_br": "{sound}. Noite. Montanha escura, céu escuro. Fico de guarda. Nada passa por mim."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Mountains. Big, heavy, stubborn. Like me. I respect them. I'll still knock one over someday.",
+        "pt_br": "{sound}. Montanhas. Grandes, pesadas, teimosas. Igual eu. Respeito elas. Mesmo assim vou derrubar uma um dia."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "biome": [
+          "mountain",
+          "badlands",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Walls of wood and glass. So fragile. I'll walk carefully. For your sake, {trainer}.",
+        "pt_br": "{sound}. Uma vila. Parede de madeira e vidro. Tão frágil. Vou andar com cuidado. Por você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. The iron giant is staring at me. It knows what I am. Let it stare. It won't win.",
+        "pt_br": "{sound}. O gigante de ferro tá me encarando. Sabe o que eu sou. Deixa encarar. Não vai ganhar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The ground trembles! Who's first?",
+        "pt_br": "{sound}! Saí! O chão treme! Quem é o primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} got crushed. Like everything else.",
+        "pt_br": "{sound}. Esmaguei {foe}. Igual todo o resto."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} punched through my stone. Four times the pain. I'll remember {foe}. And I'll be back.",
+        "pt_br": "{sound}... {foe} socou através da minha pedra. Quatro vezes a dor. Vou lembrar de {foe}. E vou voltar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked, {trainer}. Don't fuss. A cave. Some quiet. I'll mend.",
+        "pt_br": "{sound}... rachad{s:o|a|e}, {trainer}. Não faz alvoroço. Uma caverna. Um pouco de silêncio. Eu me conserto."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps challenging me to spar. Four times the pain, {mate}. I'm not stupid. ...Fine. One round.",
+        "pt_br": "{sound}. {mate} vive me desafiando pra treinar. Quatro vezes a dor, {mate}. Não sou bob{s:o|a|e}. ...Tá. Um round."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Everything breaks against me. Except whatever is between you and me, {trainer}. That, I won't let break.",
+        "pt_br": "{sound}. Tudo quebra contra mim. Menos o que tem entre você e eu, {trainer}. Isso eu não deixo quebrar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

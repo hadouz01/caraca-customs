@@ -1,0 +1,193 @@
+{
+  "category": "explanation",
+  "group": "belt_conveyor",
+  "tier": "moderate",
+  "subject": "caraca_customs:belt_conveyor",
+  "order": 10,
+  "title": {
+    "en_us": "Caraca Belt v2000",
+    "pt_br": "Caraca-Esteira v2000"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_01.png",
+      "textures": [
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_01.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_02.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_03.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_04.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_05.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_06.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_07.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_08.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_09.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_10.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_11.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_12.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_13.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_14.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_15.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_16.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_17.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_18.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_19.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_20.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_21.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_22.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_23.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_24.png",
+        "caraca_customs:textures/caracatron_wiki/belt_conveyor_ride_25.png"
+      ],
+      "width": 245,
+      "height": 150,
+      "interval": 200
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:caraca_customs:belt_conveyor}** makes Poké Balls for you. Put it between two containers: it takes the materials from one, crafts the balls you picked and drops them into the other, over and over, with nobody there. The ball you see riding the belt is the one being made.",
+        "pt_br": "A **{item:caraca_customs:belt_conveyor}** fabrica pokébolas para você. Coloque-a entre dois recipientes: ela pega os materiais de um, fabrica as pokébolas que você escolheu e coloca no outro, sem parar, sem ninguém por perto. A pokébola que você vê andando na esteira é a que está sendo feita."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafting",
+        "pt_br": "Criação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Stone goes on the left and right of the top and middle rows, and the Iron Ingots in the middle column, top and middle. The bottom row stays empty.",
+        "pt_br": "A pedra vai à esquerda e à direita das fileiras de cima e do meio, e os lingotes de ferro na coluna do meio, em cima e no meio. A fileira de baixo fica vazia."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:belt_conveyor"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Placing it",
+        "pt_br": "Colocando"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Place it so it lies across your view, between two containers. Only **chests**, **barrels** and **shulker boxes** work (double chests too).\n\n- The side with the **red and green lights** is the **sending end**, always on your **left** when you place it. The container there is the one with the materials.\n- The other side is the **receiving end**, always on your **right**. The balls go into the container there.\n- It is thinner than a chest and its two ends snap against the chests next to it, with no gap between the models.\n\nThe containers can be placed before or after the conveyor: it looks for them all the time. Seen from the other side, the ends are the other way round, since the direction is fixed in the world when you place it.",
+        "pt_br": "Coloque-a de modo que fique atravessada na sua frente, entre dois recipientes. Só funcionam **baús**, **barris** e **shulker boxes** (baús duplos também).\n\n- O lado com as **luzes vermelha e verde** é o **lado que envia**, sempre à sua **esquerda** quando você a coloca. O recipiente dali é o que tem os materiais.\n- O outro lado é o **lado que recebe**, sempre à sua **direita**. As pokébolas vão para o recipiente dali.\n- Ela é mais fina que um baú e as duas pontas encaixam nos baús ao lado, sem espaço entre os modelos.\n\nOs recipientes podem ser colocados antes ou depois da esteira: ela os procura o tempo todo. Vista do outro lado, as pontas ficam invertidas, porque a direção fica fixa no mundo quando você a coloca."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Choosing the balls",
+        "pt_br": "Escolhendo as pokébolas"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/belt_conveyor_screen.png",
+      "width": 352,
+      "height": 206,
+      "scale": 0.7
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Right-click the conveyor to open its screen. It has a slot for every Poké Ball in the game except the Colourful ones, in this order: regular balls, regular ancient balls, the other Poké Balls (in order of the tier of their materials, Iron ones before Gold ones), the Ultra Ball, regular Ultra balls, regular ancient Ultra balls, Caraca balls, the Beast and Cherish Balls and the Master Ball. The grid scrolls with the mouse wheel and its bar.\n\nClick a slot to pick or drop that ball. A **bright** slot is a ball the conveyor makes, taking the materials of its recipe from the container behind it. A slot **under a dark filter** is left alone. Hover a slot to see the ball's name and, in boxes to the right of the screen, its recipes (one box each, stacked like a list, the ones using more slots first): one line per ingredient, with its icon followed by the amount and the name, Apricorns first. A ball with no crafting recipe (like the Master Ball) gets a note instead, and is never made.",
+        "pt_br": "Clique com o botão direito na esteira para abrir a tela dela. Ela tem um espaço para cada pokébola do jogo, menos as coloridas, nesta ordem: pokébolas regulares, regulares antigas, as outras pokébolas (na ordem do tier dos materiais, as de ferro antes das de ouro), a Ultra Ball, as Ultra regulares, as Ultra regulares antigas, as Caraca, a Beast Ball, a Cherish Ball e a Master Ball. A grade rola com a roda do mouse e com a barra dela.\n\nClique num espaço para escolher ou largar aquela pokébola. Um espaço **claro** é uma pokébola que a esteira fabrica, pegando os materiais da receita dela no recipiente de trás. Um espaço **com filtro escuro** é ignorado. Passe o mouse num espaço para ver o nome da pokébola e, em caixas à direita da tela, as receitas dela (uma caixa para cada, empilhadas como uma lista, as que usam mais espaços primeiro): uma linha por ingrediente, com o ícone e depois a quantidade e o nome, bolotas primeiro. Uma pokébola sem receita de fabricação (como a Master Ball) mostra um aviso no lugar, e nunca é feita."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "The Misc tab",
+        "pt_br": "A aba Misc"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The screen has two tabs: **Poké Ball**, with the balls, and **Misc**, with the other things the conveyor can make. The tab in use is raised. The picks of both tabs are kept together, so the conveyor can make balls and Misc items in the same run.\n\n- **Bread**: 6 Wheat for 1 Bread, every 5 seconds like a ball.\n\nHover a Misc item to see what it takes. A Misc item has no ball of its own, so the conveyor always shows a plain Poké Ball going across for it.",
+        "pt_br": "A tela tem duas abas: **Pokébola**, com as pokébolas, e **Misc**, com as outras coisas que a esteira pode fazer. A aba em uso fica levantada. As escolhas das duas abas ficam juntas, então a esteira pode fazer pokébolas e itens Misc na mesma rodada.\n\n- **Pão**: 6 trigos para 1 pão, a cada 5 segundos como uma pokébola.\n\nPasse o mouse sobre um item Misc para ver o que ele leva. Um item Misc não tem pokébola própria, então a esteira sempre mostra uma Poké Bola comum atravessando para ele."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Modes",
+        "pt_br": "Modos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The two buttons under the grid set the mode, and the one in use looks pressed.\n\n- **Continuous**: makes copies of the same ball, in the grid order, until its materials run out, and only then goes on to the next picked ball.\n- **Intermittent**: makes one recipe of each picked ball in turn, then goes round again, until the materials run out. It is the way to get a bit of everything.\n\nIn both modes a ball that can't be made right now (no materials, or no room for it) is skipped, and the conveyor goes on with the next one.",
+        "pt_br": "Os dois botões embaixo da grade escolhem o modo, e o que está em uso aparece apertado.\n\n- **Contínuo**: faz cópias da mesma pokébola, na ordem da grade, até os materiais dela acabarem, e só então passa para a próxima escolhida.\n- **Intermitente**: faz uma receita de cada pokébola escolhida, uma de cada vez, e dá a volta de novo, até os materiais acabarem. É o jeito de ter um pouco de tudo.\n\nNos dois modos, uma pokébola que não pode ser feita agora (sem materiais ou sem espaço para ela) é pulada, e a esteira segue para a próxima."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How it works",
+        "pt_br": "Como funciona"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "- It follows the recipes the game has **right now**, so the materials set in the config and the easy recipes count. Recipes that only turn a ball into another ball, like Cobblemon's ball into the custom one, are ignored.\n- Every **5 seconds** it makes **one recipe** and takes its materials. A regular Poké Ball recipe is 4 Red Apricorns and a Copper Ingot for 4 Poké Balls, so a chest with 64 Red Apricorns and 16 Copper Ingots makes 64 Poké Balls in about 80 seconds.\n- The balls go into the container in front. When there are no materials, or the container is full, it stops by itself and starts again as soon as it can.\n- Working, it hums, and a ball rides the belt from the sending end to the receiving end.",
+        "pt_br": "- Ela segue as receitas que o jogo tem **neste momento**, então os materiais escolhidos na config e as receitas fáceis valem. Receitas que só transformam uma pokébola em outra, como a da Cobblemon para a customizada, são ignoradas.\n- A cada **5 segundos** ela faz **uma receita** e leva os materiais dela. A receita da Poké Bola comum é 4 bolotas vermelhas e 1 lingote de cobre para 4 Poké Bolas, então um baú com 64 bolotas vermelhas e 16 lingotes de cobre faz 64 Poké Bolas em cerca de 80 segundos.\n- As pokébolas vão para o recipiente da frente. Sem materiais, ou com o recipiente cheio, ela para sozinha e volta assim que puder.\n- Trabalhando, ela zumbe, e uma pokébola anda na esteira do lado que envia até o lado que recebe."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Lights, power and glow",
+        "pt_br": "Luzes, ligar e brilho"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "- **Green light**, the belt moving and the ball riding it: the conveyor is working.\n- **Red light**, the belt still and no ball on it: it is off or has nothing to do (no materials, no room, or no ball picked).\n- **Crouch and right-click** it with empty hands to switch it off or on, like a lever. A message tells you which. An off conveyor never works, even with everything it needs, and it stays off after you leave and come back.\n- It gives off light level 9, working or not, and the lamp shines at full brightness in the dark.",
+        "pt_br": "- **Luz verde**, a esteira andando e a pokébola nela: a esteira está trabalhando.\n- **Luz vermelha**, a esteira parada e sem pokébola: ela está desligada ou sem o que fazer (sem materiais, sem espaço ou sem pokébola escolhida).\n- **Agache e clique com o botão direito** com as mãos vazias para desligar ou ligar, como uma alavanca. Uma mensagem diz qual. Uma esteira desligada nunca trabalha, mesmo com tudo o que precisa, e continua desligada depois que você sai e volta.\n- Ela emite luz de nível 9, trabalhando ou não, e a lâmpada brilha com força no escuro."
+      }
+    }
+  ]
+}

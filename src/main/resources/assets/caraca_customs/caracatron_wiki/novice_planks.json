@@ -1,0 +1,40 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "#minecraft:planks",
+    "minecraft:oak_planks"
+  ],
+  "order": 5,
+  "title": {
+    "en_us": "Making Planks",
+    "pt_br": "Fazendo Tábuas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Open your inventory (**E**) and put a log in the small crafting grid. **1 log makes 4 planks** of the same wood.",
+        "pt_br": "Abra o inventário (**E**) e coloque um tronco na gradinha de criação. **1 tronco faz 4 tábuas** da mesma madeira."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": "#minecraft:planks"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Planks are used for almost everything early on: the **{item:minecraft:crafting_table}**, sticks, chests, wooden tools and beds. Woods can be mixed in most recipes.",
+        "pt_br": "Tábuas servem para quase tudo no começo: a **{item:minecraft:crafting_table}**, gravetos, baús, ferramentas de madeira e camas. Dá para misturar madeiras na maioria das receitas."
+      }
+    }
+  ]
+}

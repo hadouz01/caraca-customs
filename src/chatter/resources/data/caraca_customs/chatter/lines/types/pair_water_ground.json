@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Mud is my favorite thing. Water and earth, mixed just right. Like me.",
+        "pt_br": "{sound}. Lama é minha coisa favorita. Água e terra, misturadas na medida certa. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing to me. Fire, Poison, Rock and Steel barely touch me. I'm tough mud.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada comigo. Fogo, Veneno, Pedra e Aço mal me atingem. Sou lama resistente."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass types. Four times the pain. Roots drink me and dirt soaks me up. Terrible.",
+        "pt_br": "{sound}. Tipos Planta. Quatro vezes a dor. As raízes me bebem e a terra me suga. Terrível."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Riverbanks are my home. Half in the water, half in the mud. Perfect.",
+        "pt_br": "{sound}. Margem de rio é minha casa. Metade na água, metade na lama. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I rolled in the mud and now I'm the same color as the riverbank. Can you find me, {trainer}?",
+        "pt_br": "{sound}~ Rolei na lama e agora tô da mesma cor da margem. Consegue me achar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Slow, wide, sturdy. I don't rush. Rivers don't rush either. They just get there.",
+        "pt_br": "{sound}. Lent{s:o|a|e}, larg{s:o|a|e}, firme. Não tenho pressa. Rio também não tem. Só chega."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! A mud puddle! The biggest one! I'm jumping in! Stand back, {trainer}! SPLAT!",
+        "pt_br": "{sound}! Uma poça de lama! A maior! Vou pular! Fica pra trás, {trainer}! SPLAT!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I can feel the ground shake through the water. Something big walked by. Upstream.",
+        "pt_br": "{sound}. Sinto o chão tremer através da água. Alguma coisa grande passou. Rio acima."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Simple Pokémon. I like mud, rivers and naps. Not much else. And that's fine.",
+        "pt_br": "{sound}. Pokémon simples. Gosto de lama, rio e soneca. Não muito mais. E tá tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}~ I smiled at a Villager and he smiled back. He doesn't know I'm smiling at nothing. I'm always smiling.",
+        "pt_br": "{sound}~ Sorri pra um aldeão e ele sorriu de volta. Ele não sabe que eu sorrio pra nada. Eu tô sempre sorrindo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're the riverbank and I'm the river, {trainer}. I always come back to you.",
+        "pt_br": "{sound}~ Você é a margem e eu sou o rio, {trainer}. Eu sempre volto pra você."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You keep complaining about the mud. The mud is me, {trainer}. Think about that.",
+        "pt_br": "{sound}. Você vive reclamando da lama. A lama sou eu, {trainer}. Pensa nisso."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I made you a mud pie! It's not for eating. It's for looking at. It's art, {trainer}!",
+        "pt_br": "{sound}~ Fiz uma torta de lama pra você! Não é de comer. É de olhar. É arte, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Dry. Everything here is dry. My skin is cracking. I'm not talking to anyone until I find mud.",
+        "pt_br": "{sound}. Seco. Tudo aqui tá seco. Minha pele tá rachando. Não falo com ninguém até achar lama."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I splashed mud on the Villager's clean robe. He just stood there. Blinking. Hehe!",
+        "pt_br": "{sound}! Espirrei lama na roupa limpinha do aldeão. Ele ficou parado. Piscando. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Frogs lay eggs in my mud puddles. I don't move until they hatch. It takes a while. That's okay.",
+        "pt_br": "{sound}. Os sapos botam ovos nas minhas poças de lama. Não saio do lugar até eles chocarem. Demora. Tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slide down the riverbank! Splash! Climb back up! Slide again! Mud forever!",
+        "pt_br": "{sound}! Escorrega pela margem! Tchibum! Sobe de novo! Escorrega de novo! Lama pra sempre!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Rivers shape the land. The land shapes rivers. I'm both. I wonder who's shaping who.",
+        "pt_br": "{sound}. Rios moldam a terra. A terra molda os rios. Eu sou os dois. Me pergunto quem tá moldando quem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Everything is turning to mud! This is the best day ever!",
+        "pt_br": "{sound}! Chuva! Tudo tá virando lama! Esse é o melhor dia de todos!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too dry. My skin is cracking. Find me a river, {trainer}. Or a puddle. A damp rock. Anything.",
+        "pt_br": "{sound}... seco demais. Minha pele tá rachando. Me acha um rio, {trainer}. Ou uma poça. Uma pedra úmida. Qualquer coisa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night I sink into the mud and sleep with my eyes above water. Very comfy. Goodnight, {trainer}.",
+        "pt_br": "{sound}. À noite eu afundo na lama e durmo com os olhos fora d'água. Muito confortável. Boa noite, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Mud and water everywhere! This is my kind of place! Let's stay forever! Or an hour!",
+        "pt_br": "{sound}! Lama e água pra todo lado! Esse é meu tipo de lugar! Vamos ficar pra sempre! Ou uma hora!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "river"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Mud blocks! Clay! The good stuff! Let me roll in it, {trainer}!",
+        "pt_br": "{sound}! Bloco de lama! Argila! Coisa boa! Me deixa rolar nisso, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That pink animal also likes mud. We understand each other. Mud friends.",
+        "pt_br": "{sound}. Aquele bicho rosa também gosta de lama. A gente se entende. Amigos de lama."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "near": "pig"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Any mud around? No? I'll make some.",
+        "pt_br": "{sound}~ Saí. Tem lama por aqui? Não? Eu faço."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} slipped in my mud and lost! Hehe! Mud power!",
+        "pt_br": "{sound}! {foe} escorregou na minha lama e perdeu! Hehe! Poder da lama!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used grass on me. Roots everywhere. They drank me half dry.",
+        "pt_br": "{sound}... {foe} usou planta em mim. Raiz pra todo lado. Me beberam até a metade."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... let me sink into some mud, {trainer}. Cool, soft mud. That's all I need.",
+        "pt_br": "{sound}... me deixa afundar numa lama, {trainer}. Lama fresquinha e macia. É tudo que eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is nice. {mate}'s roots are also very thirsty. I stay out of reach.",
+        "pt_br": "{sound}. {mate} é legal. As raízes de {mate} também têm muita sede. Fico fora do alcance."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ],
+        "mate_type": "grass"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Mud, water, a slow smile. Life doesn't need to be more than that, {trainer}.",
+        "pt_br": "{sound}. Lama, água, um sorriso lento. A vida não precisa ser mais que isso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

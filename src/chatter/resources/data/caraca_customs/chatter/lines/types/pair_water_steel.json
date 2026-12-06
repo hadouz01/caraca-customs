@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Armor that doesn't rust. Royal blood. Sea and steel. Bow, or at least nod.",
+        "pt_br": "{sound}. Armadura que não enferruja. Sangue nobre. Mar e aço. Se curva, ou pelo menos acena."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Steel, Ice, Water, Normal, Flying, Psychic, Bug, Rock, Dragon and Fairy. They barely scratch me. Poison does nothing.",
+        "pt_br": "{sound}. Aço, Gelo, Água, Normal, Voador, Psíquico, Inseto, Pedra, Dragão e Fada. Mal me arranham. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Fighting and Ground types. The only three that dare to challenge me. They'll regret it. Usually.",
+        "pt_br": "{sound}. Tipos Elétrico, Lutador e Terrestre. Os únicos três que ousam me desafiar. Se arrependem. Geralmente."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My armor is polished by the sea every day. That's why it shines. Natural polish.",
+        "pt_br": "{sound}. Minha armadura é polida pelo mar todo dia. Por isso brilha. Polimento natural."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Salt water ruins most metal. Not mine. My steel was made to live in the waves.",
+        "pt_br": "{sound}. Água salgada estraga quase todo metal. O meu não. Meu aço foi feito pra viver nas ondas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Some Pokémon are born to rule. I am one of them. I'm also very humble about it. Mostly.",
+        "pt_br": "{sound}. Alguns Pokémon nascem pra reinar. Eu sou um deles. Também sou muito humilde sobre isso. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I made a little wave with my blade-wing and cut the top off a sandcastle. Precise! Hehe.",
+        "pt_br": "{sound}~ Fiz uma ondinha com minha asa-lâmina e cortei o topo de um castelo de areia. Precisão! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Shipwrecks are full of old iron. Rusted, broken. I swim through them and feel sorry for that metal.",
+        "pt_br": "{sound}. Naufrágios são cheios de ferro velho. Enferrujado, quebrado. Nado por eles e sinto pena daquele metal."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy body, steady swim. I don't float like the others. I glide through the deep like a ship's keel.",
+        "pt_br": "{sound}. Corpo pesado, nado firme. Não boio como os outros. Deslizo pelo fundo como a quilha de um navio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! My blades cut through water and enemies alike! Stand behind me, {trainer}!",
+        "pt_br": "{sound}! Minhas lâminas cortam água e inimigos do mesmo jeito! Fica atrás de mim, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. An emperor protects their people. You're my people now, {trainer}. All of them. Just you.",
+        "pt_br": "{sound}. Um imperador protege seu povo. Você é meu povo agora, {trainer}. O povo todo. Só você."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Royalty deserves respect, {trainer}. Show some. Then we'll talk.",
+        "pt_br": "{sound}. A realeza merece respeito, {trainer}. Mostra um pouco. Aí a gente conversa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Cold water? Stand behind my wing. It's steel. Wind and spray won't reach you. That's an order. A kind one.",
+        "pt_br": "{sound}. Água gelada? Fica atrás da minha asa. É aço. Vento e respingo não chegam em você. É uma ordem. Uma gentil."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Peasants splashing in my water. No dignity. No grace. No respect.",
+        "pt_br": "{sound}. Plebeus chapinhando na minha água. Sem dignidade. Sem elegância. Sem respeito."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sliced the Villager's fishing line clean through. He thinks a giant fish did it! Hehe!",
+        "pt_br": "{sound}! Cortei a linha de pesca do aldeão de uma vez. Ele acha que foi um peixe gigante! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little fish shelter in the shade of my armor. A ruler should protect even the smallest subjects.",
+        "pt_br": "{sound}. Peixinhos se abrigam na sombra da minha armadura. Um governante deve proteger até os súditos menores."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slice through the waves! Charge the enemy! For the sea and for {trainer}!",
+        "pt_br": "{sound}! Corta as ondas! Avança no inimigo! Pelo mar e por {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Even steel bends in deep water. Pressure everywhere. Kings feel it too. I just don't show it.",
+        "pt_br": "{sound}. Até o aço verga em água funda. Pressão por todo lado. Reis sentem também. Eu só não mostro."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. My armor doesn't rust, so I don't mind. Others run. I walk. With dignity.",
+        "pt_br": "{sound}~ Chuva. Minha armadura não enferruja, então não ligo. Os outros correm. Eu ando. Com dignidade."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Lightning. Water and steel. The one weather I take seriously. Under a roof, {trainer}.",
+        "pt_br": "{sound}. Raio. Água e aço. O único clima que eu levo a sério. Debaixo de um teto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold sea, cold steel. I'm comfortable. The ice can't touch me.",
+        "pt_br": "{sound}. Mar gelado, aço gelado. Tô confortável. O gelo não me atinge."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Cold open sea. My kingdom. Every wave bows to me. Or crashes into me. Same thing.",
+        "pt_br": "{sound}. Mar aberto e gelado. Meu reino. Toda onda se curva pra mim. Ou bate em mim. Dá no mesmo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "biome": [
+          "ocean",
+          "frozen_ocean",
+          "cold_ocean"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Swimming. My armor gleams under the surface. A royal sight. Look, {trainer}.",
+        "pt_br": "{sound}~ Nadando. Minha armadura reluz debaixo d'água. Uma visão real. Olha, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron soldier. It guards a village. I guard an ocean. We understand each other.",
+        "pt_br": "{sound}. Um soldado de ferro. Ele guarda uma vila. Eu guardo um oceano. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Steel polished, blades ready! Make way for royalty!",
+        "pt_br": "{sound}! Saí! Aço polido, lâminas prontas! Abram caminho pra realeza!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} challenged the crown and lost. As expected.",
+        "pt_br": "{sound}! {foe} desafiou a coroa e perdeu. Como esperado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} dented my armor. Unforgivable. I'll remember this, {foe}. Kings never forget.",
+        "pt_br": "{sound}... {foe} amassou minha armadura. Imperdoável. Vou lembrar disso, {foe}. Reis nunca esquecem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... armor scratched, body tired, {trainer}. Even royalty needs rest. Don't tell anyone.",
+        "pt_br": "{sound}... armadura arranhada, corpo cansado, {trainer}. Até a realeza precisa descansar. Não conta pra ninguém."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} swims well. For a commoner. I'll allow {mate} to swim by my side.",
+        "pt_br": "{sound}. {mate} nada bem. Pra alguém do povo. Vou permitir que {mate} nade do meu lado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Noble, armored, unbending. And loyal, {trainer}. A ruler's loyalty is forever.",
+        "pt_br": "{sound}. Nobre, blindad{s:o|a|e}, inflexível. E leal, {trainer}. A lealdade de um governante é pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

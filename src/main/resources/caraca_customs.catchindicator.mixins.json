@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"package": "com.caraca.customs.mixin.catchindicator",
+	"plugin": "com.caraca.customs.mixin.plugin.CatchIndicatorMixinPlugin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"CatchIndicatorDecorateMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

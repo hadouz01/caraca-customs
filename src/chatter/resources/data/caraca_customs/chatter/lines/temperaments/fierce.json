@@ -1,0 +1,172 @@
+{
+  "lines": [
+    {
+      "id": "fie_1",
+      "text": {
+        "en_us": "Something nearby smells like a challenge. Let me at it. {sound}!",
+        "pt_br": "Algo por perto tem cheiro de desafio. Me deixa ir. {sound}!"
+      },
+      "when": {
+        "temperament": "fierce"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fie_2",
+      "text": {
+        "en_us": "I don't back down. Ever. {sound_long}!",
+        "pt_br": "Eu não recuo. Nunca. {sound_long}!"
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "fie_3",
+      "text": {
+        "en_us": "Grrr... sorry, that was just my stomach. {trainer}, or was it? {sound}.",
+        "pt_br": "Grrr... desculpa, foi só minha barriga. {trainer}, ou não? {sound}."
+      },
+      "when": {
+        "temperament": "fierce"
+      },
+      "tone": [
+        "grumpy",
+        "sad"
+      ]
+    },
+    {
+      "id": "fie_4",
+      "text": {
+        "en_us": "Run, {foe}! That's what happens when you face me! {sound_twice}!!",
+        "pt_br": "Corre, {foe}! É isso que acontece quando me enfrentam! {sound_twice}!!"
+      },
+      "when": {
+        "temperament": "fierce",
+        "event": "just_won"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fie_5",
+      "text": {
+        "en_us": "{sound}, I look scary, I know. But I'd never hurt someone who didn't deserve it.",
+        "pt_br": "{sound}, eu pareço assustador{s:|a|}, eu sei. Mas nunca machucaria quem não merece."
+      },
+      "when": {
+        "temperament": "fierce",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}! I could take on this whole forest!",
+        "pt_br": "{sound_long}! Eu encarava essa floresta inteira!"
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "My claws are sharp and my teeth are sharper. {sound}. Remember that.",
+        "pt_br": "Minhas garras são afiadas e meus dentes mais ainda. {sound}. Lembra disso."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "Something out there thinks it's tougher than me. A Ravager, maybe. It's wrong. {sound}.",
+        "pt_br": "Tem algo lá fora achando que é mais forte que eu. Um Devastador, talvez. Tá enganado. {sound}."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I don't growl to scare. I growl to warn. {sound}.",
+        "pt_br": "Eu não rosno pra assustar. Rosno pra avisar. {sound}."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Hunt, battle, rest, repeat. That's the wild way.",
+        "pt_br": "{sound}. Caçar, batalhar, descansar, repetir. Esse é o jeito selvagem."
+      },
+      "when": {
+        "temperament": "fierce"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Point me at an enemy, {trainer}. I'll do the rest. {sound_twice}!",
+        "pt_br": "Me aponta um inimigo, {trainer}. Eu faço o resto. {sound_twice}!"
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Soft is for pillows. I'm built for battle.",
+        "pt_br": "{sound}. Macio é pra travesseiro. Eu fui feit{s:o|a|e} pra batalha."
+      },
+      "when": {
+        "temperament": "fierce"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "The wild Pokémon keep their distance. Smart of them. {sound}.",
+        "pt_br": "Os Pokémon selvagens mantêm distância. Espertos. {sound}."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! My roar shook the leaves off that tree! Did you see, {trainer}?",
+        "pt_br": "{sound}! Meu rugido derrubou as folhas daquela árvore! Viu, {trainer}?"
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Fierce to enemies. Loyal to you, {trainer}. That's who I am. {sound}.",
+        "pt_br": "Feroz com os inimigos. Leal a você, {trainer}. Esse sou eu. {sound}."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    }
+  ]
+}

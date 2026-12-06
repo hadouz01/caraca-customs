@@ -1,0 +1,57 @@
+{
+  "category": "explanation",
+  "group": "healing_machine",
+  "tier": "basic",
+  "subject": "cobblemon:healing_machine",
+  "order": 10,
+  "title": {
+    "en_us": "Healing Machine",
+    "pt_br": "Máquina de Cura"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:cobblemon:healing_machine}** heals your whole party at once: HP, status and PP, fainted Pokémon included. **Use** it and your Poké Balls go into the machine for a few seconds, then come back with everyone ready to fight.",
+        "pt_br": "A **{item:cobblemon:healing_machine}** cura a equipe inteira de uma vez: PS, estado e PP, inclusive os Pokémon desmaiados. **Use** a máquina e as suas Pokébolas entram nela por alguns segundos, depois voltam com todos prontos para lutar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:healing_machine"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "With the **Easy Healing Machine** option on (Mechanics tab of the config), it's made with eight Copper Ingots around a Medicinal Leek. The recipe above is always the one your world uses.",
+        "pt_br": "Com a opção **Máquina de Cura Facilitada** ligada (aba Mecânicas da configuração), ela é feita com oito Barras de Cobre em volta de um Alho-poró Medicinal. A receita acima é sempre a que o seu mundo usa."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Charge",
+        "pt_br": "Carga"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The machine has a charge, enough to fully heal **6** Pokémon, and it only spends what the healing needs. It fills back up on its own, from empty to full in **15 minutes**. The lights on the block show how charged it is, and a comparator reads it too.",
+        "pt_br": "A máquina tem uma carga, suficiente para curar **6** Pokémon por completo, e só gasta o que a cura precisa. Ela se recarrega sozinha, de vazia a cheia em **15 minutos**. As luzes do bloco mostram quanta carga ela tem, e um comparador também lê isso."
+      }
+    }
+  ]
+}

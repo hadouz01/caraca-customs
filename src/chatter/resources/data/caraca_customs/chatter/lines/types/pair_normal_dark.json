@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I look like any other Pokémon on the route. That's the point. Nobody watches the ordinary ones.",
+        "pt_br": "{sound}. Eu pareço qualquer outro Pokémon da rota. Essa é a ideia. Ninguém vigia os comuns."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting types and Bug types. They don't care how plain I look. Rude.",
+        "pt_br": "{sound}. Tipos Lutador e Inseto. Não ligam pro quanto eu pareço simples. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ghost moves can't touch me and Psychics can't read me. I'm very good at not being found.",
+        "pt_br": "{sound}. Golpes Fantasma não me atingem e os Psíquico não conseguem me ler. Sou muito bo{s:m|a|m} em não ser encontrad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Alleys, back roads, under the bridge. The world has a lot of shadows if you know where to look.",
+        "pt_br": "{sound}. Becos, estradas de trás, debaixo da ponte. O mundo tem muita sombra se você souber onde olhar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Nobody remembers a plain face. That makes me free. Free from what? Everything.",
+        "pt_br": "{sound}. Ninguém lembra de uma cara comum. Isso me faz livre. Livre do quê? De tudo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ A Villager dropped an emerald. It's mine now. Finders keepers. Don't look at me like that.",
+        "pt_br": "{sound}~ Um aldeão deixou cair uma esmeralda. Agora é minha. Achado não é roubado. Não me olha assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Trust is a coin that people spend too fast. I keep mine in my pocket. Mostly.",
+        "pt_br": "{sound}. Confiança é uma moeda que as pessoas gastam rápido demais. Eu guardo a minha. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I watch the road at night. Not because I'm scared. Because things happen there. I like knowing.",
+        "pt_br": "{sound}. Vigio a estrada à noite. Não por medo. Porque coisas acontecem lá. Gosto de saber."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Everyone thinks they're the main character. Most of them are just extras. So am I. At least I know it.",
+        "pt_br": "{sound}. Todo mundo acha que é o protagonista. A maioria é só figurante. Eu também. Pelo menos eu sei."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Cheerful Pokémon everywhere. Shining, smiling. I'll stay over here in the corner. Where it's real.",
+        "pt_br": "{sound}. Pokémon alegres pra todo lado. Brilhando, sorrindo. Vou ficar aqui no canto. Onde é de verdade."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I don't say nice things. I just stay. Every night. Every road. Draw your own conclusions, {trainer}.",
+        "pt_br": "{sound}. Eu não falo coisas bonitas. Só fico. Toda noite. Toda estrada. Tira suas próprias conclusões, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You keep checking your pockets when I'm near. Smart. Not enough, but smart.",
+        "pt_br": "{sound}. Você vive conferindo os bolsos quando eu tô perto. Esperto. Não o bastante, mas esperto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I sleep facing the dark so you can sleep facing the fire. I never mentioned it. Don't mention it either.",
+        "pt_br": "{sound}. Durmo de frente pro escuro pra você dormir de frente pra fogueira. Nunca comentei. Não comenta também."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't smile at me. I don't trust smiles. Not even yours. Especially not yours.",
+        "pt_br": "{sound}. Não sorri pra mim. Não confio em sorriso. Nem no seu. Principalmente no seu."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I swapped the Villager's bread for a rock. He bit it. Took him a while to figure it out. Hehe.",
+        "pt_br": "{sound}. Troquei o pão do aldeão por uma pedra. Ele mordeu. Demorou um tempo pra entender. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon got lost in the alley. I walked it out. It thought I was scary. I didn't correct it.",
+        "pt_br": "{sound}. Um Pokémon pequeno se perdeu no beco. Levei ele pra fora. Ele achou que eu metia medo. Não corrigi."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Let's sneak into that village at night! Not to steal! Just to see if we can! ...Mostly not to steal.",
+        "pt_br": "{sound}! Vamos entrar escondido naquela vila à noite! Não pra roubar! Só pra ver se dá! ...Quase não pra roubar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Ordinary on the outside, dark on the inside. Maybe everyone is. I'm just the one who admits it.",
+        "pt_br": "{sound}. Comum por fora, sombrio por dentro. Talvez todo mundo seja. Eu só sou quem admite."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The streets are mine again. Stay close, {trainer}. I know which corners to avoid.",
+        "pt_br": "{sound}~ Noite. As ruas são minhas de novo. Fica perto, {trainer}. Eu sei quais esquinas evitar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright day. Everyone can see me. I hate that. Let's walk under the trees.",
+        "pt_br": "{sound}. Dia claro. Todo mundo consegue me ver. Odeio isso. Vamos andar debaixo das árvores."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. The darkest kind of night. Perfect for disappearing. I won't, though. Not from you.",
+        "pt_br": "{sound}. Sem lua. O tipo mais escuro de noite. Perfeito pra sumir. Mas eu não vou. Não de você."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. A village. Unlocked doors, unwatched chests, distracted traders. I'm just noticing, {trainer}.",
+        "pt_br": "{sound}. Uma vila. Portas destrancadas, baús sem vigia, comerciantes distraídos. Tô só reparando, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. That iron giant watches me like it knows something. It doesn't. ...Probably doesn't.",
+        "pt_br": "{sound}. Aquele gigante de ferro me olha como se soubesse de algo. Não sabe. ...Provavelmente não sabe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A chest with nobody near it. I'm not saying anything. I'm just very interested.",
+        "pt_br": "{sound}. Um baú sem ninguém por perto. Não tô dizendo nada. Só tô muito interessad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "block": "chest"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Exits counted. Threats counted. Let's go.",
+        "pt_br": "{sound}. Saí. Saídas contadas. Ameaças contadas. Vamos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} underestimated the ordinary one. They always do.",
+        "pt_br": "{sound}. {foe} subestimou o comum. Sempre subestimam."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} saw my tricks coming. Doesn't happen often. Won't happen again.",
+        "pt_br": "{sound}... {foe} viu meus truques chegando. Não acontece muito. Não vai acontecer de novo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... hurt. Don't make a scene, {trainer}. Just stand between me and them while I rest.",
+        "pt_br": "{sound}... ferid{s:o|a|e}. Não faz cena, {trainer}. Só fica entre mim e eles enquanto eu descanso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps sparkling at me. I keep not sparkling back. It's working for both of us.",
+        "pt_br": "{sound}. {mate} fica brilhando pra mim. Eu continuo sem brilhar de volta. Tá funcionando pros dois."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A plain shadow in a plain world. Nobody notices. And that's exactly how I like it.",
+        "pt_br": "{sound}. Uma sombra simples num mundo simples. Ninguém repara. E é exatamente assim que eu gosto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

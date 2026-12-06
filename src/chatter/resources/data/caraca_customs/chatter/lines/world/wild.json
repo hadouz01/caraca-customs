@@ -1,0 +1,931 @@
+{
+  "lines": [
+    {
+      "id": "seen_1",
+      "text": {
+        "en_us": "{sound}! Look, {trainer}, a wild {wild}! Over there! Should we say hi? Or catch it? Both?",
+        "pt_br": "{sound}! Olha, {trainer}, um {wild} selvagem! Ali! A gente dá oi? Ou captura? Os dois?"
+      },
+      "when": {
+        "wild_owned": false
+      }
+    },
+    {
+      "id": "seen_2",
+      "text": {
+        "en_us": "{sound}~ That {wild} looks happy just walking around. Let's not scare it.",
+        "pt_br": "{sound}~ Aquele {wild} parece feliz só andando por aí. Não vamos assustar."
+      },
+      "when": {
+        "wild_moves": "walk",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "seen_3",
+      "text": {
+        "en_us": "{sound}. A {wild}. Staring at us. I don't like being stared at. Tell it to stop.",
+        "pt_br": "{sound}. Um {wild}. Encarando a gente. Não gosto que me encarem. Fala pra ele parar."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "seen_4",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! Can we battle it? Please? I'll be quick! I'm always quick!",
+        "pt_br": "{sound}! Um {wild} selvagem! A gente pode batalhar? Por favor? Vou ser rápid{s:o|a|o}! Eu sempre sou!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "seen_5",
+      "text": {
+        "en_us": "{sound}! A {wild}! Hi, {wild}! Wanna be friends? It didn't answer. Maybe it's shy like me. (・o・)",
+        "pt_br": "{sound}! Um {wild}! Oi, {wild}! Quer ser meu amigo? Não respondeu. Vai ver é tímido que nem eu. (・o・)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "seen_6",
+      "text": {
+        "en_us": "{sound_long}. A wild {wild}. I've seen many of its kind in my years. Each one a little different.",
+        "pt_br": "{sound_long}. Um {wild} selvagem. Já vi muitos da espécie dele nos meus anos. Cada um um pouco diferente."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "seen_7",
+      "text": {
+        "en_us": "{sound}! That {wild} hasn't noticed us. I could sneak up and... no? Just a little boo? No. Fine.",
+        "pt_br": "{sound}! Aquele {wild} não percebeu a gente. Eu podia chegar de fininho e... não? Só um bu pequenininho? Não. Tá bom."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "seen_8",
+      "text": {
+        "en_us": "{sound}... I wonder what that {wild} is thinking about. Probably berries. Maybe the meaning of berries.",
+        "pt_br": "{sound}... fico imaginando no que aquele {wild} tá pensando. Provavelmente em frutas. Talvez no sentido das frutas."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "seen_9",
+      "text": {
+        "en_us": "{sound}! That {wild} is eating something! What is it? Is there more? Where did it find it?",
+        "pt_br": "{sound}! Aquele {wild} tá comendo alguma coisa! O que é? Tem mais? Onde ele achou?"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "seen_10",
+      "text": {
+        "en_us": "{sound}... there's a {wild} over there... can we wait for it to leave? I don't know what to say to it.",
+        "pt_br": "{sound}... tem um {wild} ali... a gente pode esperar ele ir embora? Não sei o que falar pra ele."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "seen_11",
+      "text": {
+        "en_us": "{sound}! A {wild}! I've never seen one this close! Look at how it moves! Take notes, {trainer}!",
+        "pt_br": "{sound}! Um {wild}! Nunca vi um tão de perto! Olha como ele se mexe! Anota, {trainer}!"
+      },
+      "when": {
+        "wild_owned": false,
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "seen_12",
+      "text": {
+        "en_us": "{sound}... you're not going to catch that {wild} and forget about me, right, {trainer}? Right?",
+        "pt_br": "{sound}... você não vai capturar aquele {wild} e esquecer de mim, né, {trainer}? Né?"
+      },
+      "when": {
+        "wild_owned": false,
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "seen_13",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Stay behind me until we know if it's friendly.",
+        "pt_br": "{sound}. Um {wild} selvagem. Fica atrás de mim até a gente saber se ele é amigável."
+      },
+      "when": {
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "seen_14",
+      "text": {
+        "en_us": "{sound}! That {wild} is looking at me like it wants a fight. I'm ready when you are, {trainer}!",
+        "pt_br": "{sound}! Aquele {wild} tá me olhando como quem quer briga. Tô pront{s:o|a|o} quando você quiser, {trainer}!"
+      },
+      "when": {
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "seen_15",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Cute, in a wild sort of way. Not as polished as me, naturally.",
+        "pt_br": "{sound}. Um {wild} selvagem. Fofo, de um jeito selvagem. Não tão refinado quanto eu, naturalmente."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "seen_16",
+      "text": {
+        "en_us": "{sound}... a {wild} out at night. I can only see its eyes shining. Spooky, but kind of pretty.",
+        "pt_br": "{sound}... um {wild} na rua de noite. Só dá pra ver os olhos dele brilhando. Assustador, mas meio bonito."
+      },
+      "when": {
+        "time": "night"
+      }
+    },
+    {
+      "id": "seen_17",
+      "text": {
+        "en_us": "{sound}. Even that {wild} is out in the rain. It looks as soaked as I feel.",
+        "pt_br": "{sound}. Até aquele {wild} tá na chuva. Parece tão encharcado quanto eu me sinto."
+      },
+      "when": {
+        "weather": [
+          "rain",
+          "thunder"
+        ],
+        "sky": "open"
+      }
+    },
+    {
+      "id": "seen_18",
+      "text": {
+        "en_us": "{sound}~ That {wild} has no trainer. I feel a little sorry for it. Everyone should have someone like you, {trainer}.",
+        "pt_br": "{sound}~ Aquele {wild} não tem treinador. Fico com um pouco de pena. Todo mundo devia ter alguém que nem você, {trainer}."
+      },
+      "when": {
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "big_1",
+      "text": {
+        "en_us": "{sound}! That {wild} is HUGE! Look how tall it is! I'd need to climb a tree to look it in the eye!",
+        "pt_br": "{sound}! Aquele {wild} é ENORME! Olha o tamanho dele! Eu ia ter que subir numa árvore pra olhar no olho dele!"
+      },
+      "when": {
+        "wild_vs": "bigger"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "big_2",
+      "text": {
+        "en_us": "{sound_long}... that {wild} is so big... it could step on me by accident... let's go around it. Far around it.",
+        "pt_br": "{sound_long}... aquele {wild} é tão grande... ele podia pisar em mim sem querer... vamos dar a volta. Uma volta bem longe."
+      },
+      "when": {
+        "wild_vs": "bigger",
+        "wild_moves": "walk",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "big_3",
+      "text": {
+        "en_us": "{sound}. Big {wild}. Takes up the whole view. Some of us were enjoying that view.",
+        "pt_br": "{sound}. {wild} grandão. Ocupa a vista toda. Tinha gente aproveitando essa vista."
+      },
+      "when": {
+        "wild_vs": "bigger",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "big_4",
+      "text": {
+        "en_us": "{sound}! The bigger they are, the harder they fall! Let me show that {wild} how it works!",
+        "pt_br": "{sound}! Quanto maior, maior o tombo! Deixa eu mostrar pra aquele {wild} como funciona!"
+      },
+      "when": {
+        "wild_vs": "bigger",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      }
+    },
+    {
+      "id": "big_5",
+      "text": {
+        "en_us": "{sound}~ That big {wild} is moving so carefully around the flowers. Gentle giants are the best kind.",
+        "pt_br": "{sound}~ Aquele {wild} grandão tá andando com tanto cuidado em volta das flores. Gigante gentil é o melhor tipo."
+      },
+      "when": {
+        "wild_vs": "bigger",
+        "wild_moves": "walk",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm",
+        "proud"
+      ]
+    },
+    {
+      "id": "big_6",
+      "text": {
+        "en_us": "{sound}! Next to that {wild}, I'm like a pebble next to a mountain. A brave pebble, though!",
+        "pt_br": "{sound}! Do lado daquele {wild}, eu sou que nem uma pedrinha do lado de uma montanha. Uma pedrinha corajosa, pelo menos!"
+      },
+      "when": {
+        "wild_vs": "bigger",
+        "size": "small"
+      }
+    },
+    {
+      "id": "small_1",
+      "text": {
+        "en_us": "{sound}~ Look at that tiny {wild}! It's so small! It fits right between your boots, {trainer}!",
+        "pt_br": "{sound}~ Olha aquele {wild} pequenininho! É tão miudinho! Cabe bem entre as suas botas, {trainer}!"
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "wild_moves": "walk"
+      }
+    },
+    {
+      "id": "small_2",
+      "text": {
+        "en_us": "{sound}~ That little {wild} is all alone. I hope it has a family somewhere nearby.",
+        "pt_br": "{sound}~ Aquele {wild} pequenininho tá sozinho. Espero que ele tenha uma família aqui por perto."
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "small_3",
+      "text": {
+        "en_us": "{sound}. A small {wild}, out here with all these Zombies at night. Someone should keep an eye on it. I'll do it.",
+        "pt_br": "{sound}. Um {wild} pequeno, aqui fora com esses Zumbis de noite. Alguém devia ficar de olho nele. Eu fico."
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "small_4",
+      "text": {
+        "en_us": "{sound}. I almost didn't see that {wild} down there. I'll watch my step. Big Pokémon have to be careful.",
+        "pt_br": "{sound}. Quase não vi aquele {wild} ali embaixo. Vou olhar onde piso. Pokémon grande tem que tomar cuidado."
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "moves": "walk",
+        "size": "tall"
+      }
+    },
+    {
+      "id": "small_5",
+      "text": {
+        "en_us": "{sound}! That {wild} is even smaller than me! I'm the big one for once! Hi, little one! I'm big!",
+        "pt_br": "{sound}! Aquele {wild} é ainda menor que eu! Pela primeira vez eu sou o grandão! Oi, pequeno! Eu sou grande!"
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "small_6",
+      "text": {
+        "en_us": "{sound}! A tiny {wild}! I'm going to hide behind it. ...Okay, it doesn't work when it's that small.",
+        "pt_br": "{sound}! Um {wild} minúsculo! Vou me esconder atrás dele. ...Tá, não funciona quando ele é tão pequeno."
+      },
+      "when": {
+        "wild_vs": "smaller",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "strong_1",
+      "text": {
+        "en_us": "{sound}... that {wild} looks strong. Really strong. Let's not make it angry, {trainer}.",
+        "pt_br": "{sound}... aquele {wild} parece forte. Forte mesmo. Não vamos deixar ele bravo, {trainer}."
+      },
+      "when": {
+        "wild_vs": "stronger"
+      }
+    },
+    {
+      "id": "strong_2",
+      "text": {
+        "en_us": "{sound}! That {wild} is stronger than me. Good. I don't learn anything from easy fights. Let's battle it!",
+        "pt_br": "{sound}! Aquele {wild} é mais forte que eu. Ótimo. Não aprendo nada com briga fácil. Vamos batalhar com ele!"
+      },
+      "when": {
+        "wild_vs": "stronger",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "strong_3",
+      "text": {
+        "en_us": "{sound_long}... that {wild} is scary strong... I can feel it from here... hide me! (°ロ°)",
+        "pt_br": "{sound_long}... aquele {wild} é forte de dar medo... sinto daqui... me esconde! (°ロ°)"
+      },
+      "when": {
+        "wild_vs": "stronger",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "strong_4",
+      "text": {
+        "en_us": "{sound_long}. That {wild} is in its prime. Strong, sure of itself. Respect it, and it will likely leave us be.",
+        "pt_br": "{sound_long}. Aquele {wild} tá no auge. Forte, seguro de si. Respeite ele, e ele provavelmente deixa a gente em paz."
+      },
+      "when": {
+        "wild_vs": "stronger",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "strong_5",
+      "text": {
+        "en_us": "{sound}. That {wild} thinks it's stronger than me. It might be. For now. Let me train a little longer.",
+        "pt_br": "{sound}. Aquele {wild} se acha mais forte que eu. Pode até ser. Por enquanto. Me deixa treinar mais um pouco."
+      },
+      "when": {
+        "wild_vs": "stronger",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "strong_6",
+      "text": {
+        "en_us": "{sound}. A strong {wild}. I'll remember how it carries itself. There's always something to learn.",
+        "pt_br": "{sound}. Um {wild} forte. Vou lembrar do jeito que ele se porta. Sempre tem algo pra aprender."
+      },
+      "when": {
+        "wild_vs": "stronger",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "weak_1",
+      "text": {
+        "en_us": "{sound}. That {wild} is no match for me. I'll let it go about its day.",
+        "pt_br": "{sound}. Aquele {wild} não é páreo pra mim. Vou deixar ele seguir o dia dele."
+      },
+      "when": {
+        "wild_vs": "weaker"
+      }
+    },
+    {
+      "id": "weak_2",
+      "text": {
+        "en_us": "{sound}~ That {wild} is weak and a bit scared of me. I'll stay still so it knows I'm friendly.",
+        "pt_br": "{sound}~ Aquele {wild} é fraquinho e tá com um pouco de medo de mim. Vou ficar paradinh{s:o|a|o} pra ele ver que sou amigável."
+      },
+      "when": {
+        "wild_vs": "weaker",
+        "nature": "gentle"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "weak_3",
+      "text": {
+        "en_us": "{sound}. That {wild} saw me and froze. As it should. I have that effect on others.",
+        "pt_br": "{sound}. Aquele {wild} me viu e congelou. Como deve ser. Eu causo esse efeito nos outros."
+      },
+      "when": {
+        "wild_vs": "weaker",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "weak_4",
+      "text": {
+        "en_us": "{sound}. That {wild} wouldn't last one turn against me. Not worth the trouble. Let's find a real challenge.",
+        "pt_br": "{sound}. Aquele {wild} não aguentava um turno contra mim. Não vale a pena. Vamos achar um desafio de verdade."
+      },
+      "when": {
+        "wild_vs": "weaker",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "weak_5",
+      "text": {
+        "en_us": "{sound_long}. That young {wild} reminds me of how I was long ago. Small steps, {trainer}. Everyone starts somewhere.",
+        "pt_br": "{sound_long}. Aquele {wild} jovem me lembra de como eu era há muito tempo. Passos pequenos, {trainer}. Todo mundo começa de algum lugar."
+      },
+      "when": {
+        "wild_vs": "weaker",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "weak_6",
+      "text": {
+        "en_us": "{sound}. That {wild} is too weak to be out here alone with Skeletons around. I'll walk a little closer to it.",
+        "pt_br": "{sound}. Aquele {wild} é fraco demais pra ficar aqui sozinho com Esqueletos por perto. Vou andar um pouco mais perto dele."
+      },
+      "when": {
+        "wild_vs": "weaker",
+        "moves": "walk",
+        "temperament": "protective"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fast_1",
+      "text": {
+        "en_us": "{sound}! Did you see that {wild} run? It was there, then it was over there! So fast!",
+        "pt_br": "{sound}! Viu aquele {wild} correndo? Tava ali, depois tava lá! Muito rápido!"
+      },
+      "when": {
+        "wild_vs": "more_speed",
+        "wild_moves": "walk"
+      }
+    },
+    {
+      "id": "fast_2",
+      "text": {
+        "en_us": "{sound}! That {wild} thinks it's fast. I think I'm faster. Let's race! Ready, set...!",
+        "pt_br": "{sound}! Aquele {wild} se acha rápido. Eu acho que sou mais. Vamos apostar corrida! Preparar...!"
+      },
+      "when": {
+        "wild_vs": "more_speed",
+        "moves": "walk",
+        "wild_moves": "walk",
+        "speed": "high"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fast_3",
+      "text": {
+        "en_us": "{sound}... that {wild} zipped right past me. I'm not slow. I just enjoy the scenery more.",
+        "pt_br": "{sound}... aquele {wild} passou voando por mim. Não sou lent{s:o|a|o}. Só aproveito mais a paisagem."
+      },
+      "when": {
+        "wild_vs": "more_speed",
+        "speed": "low"
+      }
+    },
+    {
+      "id": "fast_4",
+      "text": {
+        "en_us": "{sound_long}... how does that {wild} have so much energy? Just watching it makes me tired.",
+        "pt_br": "{sound_long}... como aquele {wild} tem tanta energia? Só de olhar eu já canso."
+      },
+      "when": {
+        "wild_vs": "more_speed",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "slow_1",
+      "text": {
+        "en_us": "{sound}~ Look at that {wild}, taking its time. No rush at all. Must be nice.",
+        "pt_br": "{sound}~ Olha aquele {wild}, no tempo dele. Sem pressa nenhuma. Deve ser bom."
+      },
+      "when": {
+        "wild_vs": "less_speed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "slow_2",
+      "text": {
+        "en_us": "{sound}! That {wild} is so slow! I could run around it ten times before it takes one step! Can I?",
+        "pt_br": "{sound}! Aquele {wild} é tão devagar! Eu dava dez voltas nele antes dele dar um passo! Posso?"
+      },
+      "when": {
+        "wild_vs": "less_speed",
+        "wild_moves": "walk",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "slow_3",
+      "text": {
+        "en_us": "{sound}. That {wild} moves slowly, but every step is sure. There's wisdom in that.",
+        "pt_br": "{sound}. Aquele {wild} se move devagar, mas cada passo é firme. Tem sabedoria nisso."
+      },
+      "when": {
+        "wild_vs": "less_speed",
+        "wild_moves": "walk",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "level_up_1",
+      "text": {
+        "en_us": "{sound}. That {wild} has been around longer than me. You can tell by how calm it is.",
+        "pt_br": "{sound}. Aquele {wild} tá por aí faz mais tempo que eu. Dá pra ver pela calma dele."
+      },
+      "when": {
+        "wild_vs": "higher_level"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "level_up_2",
+      "text": {
+        "en_us": "{sound}! That {wild} must be really experienced! One day I'll be like that! Right, {trainer}?",
+        "pt_br": "{sound}! Aquele {wild} deve ser super experiente! Um dia eu vou ser assim! Né, {trainer}?"
+      },
+      "when": {
+        "wild_vs": "higher_level",
+        "level": "low"
+      }
+    },
+    {
+      "id": "level_down_1",
+      "text": {
+        "en_us": "{sound}. That {wild} is just starting out. I remember those days. Lots of bumping into things, not much else.",
+        "pt_br": "{sound}. Aquele {wild} tá só começando. Lembro dessa época. Muito tropeção e pouca coisa a mais."
+      },
+      "when": {
+        "wild_vs": "lower_level"
+      }
+    },
+    {
+      "id": "level_down_2",
+      "text": {
+        "en_us": "{sound_long}. A young {wild}. Maybe one day it'll find a trainer and grow strong, like I did with you, {trainer}.",
+        "pt_br": "{sound_long}. Um {wild} jovem. Quem sabe um dia ele acha um treinador e fica forte, que nem eu fiquei com você, {trainer}."
+      },
+      "when": {
+        "wild_vs": "lower_level",
+        "level": [
+          "high",
+          "top"
+        ]
+      }
+    },
+    {
+      "id": "stage_up_1",
+      "text": {
+        "en_us": "{sound}. That {wild} is all grown up. Fully evolved, I bet. I wonder what I'll look like when I'm grown.",
+        "pt_br": "{sound}. Aquele {wild} já é crescido. Totalmente evoluído, aposto. Fico imaginando como eu vou ser quando crescer."
+      },
+      "when": {
+        "wild_vs": "higher_stage",
+        "wild_not_line": "same_line"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "stage_up_2",
+      "text": {
+        "en_us": "{sound}! That {wild} is a grown-up Pokémon! It's so serious! Do I have to be serious when I grow up? I don't want to!",
+        "pt_br": "{sound}! Aquele {wild} é um Pokémon adulto! Ele é tão sério! Vou ter que ser sério quando crescer? Não quero!"
+      },
+      "when": {
+        "wild_vs": "higher_stage",
+        "wild_not_line": "same_line",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "stage_down_1",
+      "text": {
+        "en_us": "{sound}~ Aww, a little {wild}. It hasn't evolved yet. Everyone starts small.",
+        "pt_br": "{sound}~ Own, um {wild} pequeno. Ainda não evoluiu. Todo mundo começa pequeno."
+      },
+      "when": {
+        "wild_vs": "lower_stage",
+        "wild_not_line": "same_line"
+      }
+    },
+    {
+      "id": "stage_down_2",
+      "text": {
+        "en_us": "{sound_long}. That young {wild} has its whole journey ahead. Evolution is a long road. A good one.",
+        "pt_br": "{sound_long}. Aquele {wild} jovem tem a jornada toda pela frente. Evoluir é um caminho longo. Um caminho bom."
+      },
+      "when": {
+        "wild_vs": "lower_stage",
+        "wild_not_line": "same_line",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "type_fire_1",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! Fire type! Don't worry, {trainer}, I've got this one covered. Literally.",
+        "pt_br": "{sound}! Um {wild} selvagem! Tipo Fogo! Pode deixar, {trainer}, esse é comigo. Eu apago ele."
+      },
+      "when": {
+        "wild_type": "fire",
+        "type": "water"
+      }
+    },
+    {
+      "id": "type_fire_2",
+      "text": {
+        "en_us": "{sound}... that {wild} is a Fire type. I'm going to stand over here. Way over here. Far from the fire.",
+        "pt_br": "{sound}... aquele {wild} é tipo Fogo. Vou ficar aqui. Bem aqui. Longe do fogo."
+      },
+      "when": {
+        "wild_type": "fire",
+        "type": [
+          "grass",
+          "bug",
+          "ice"
+        ],
+        "not_type": [
+          "water",
+          "rock",
+          "fire",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "type_water_1",
+      "text": {
+        "en_us": "{sound}... that {wild} could splash me with one sneeze. Let's not bother it, please.",
+        "pt_br": "{sound}... aquele {wild} me molhava com um espirro. Não vamos incomodar ele, por favor."
+      },
+      "when": {
+        "wild_type": "water",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "grumpy",
+        "playful"
+      ]
+    },
+    {
+      "id": "type_water_2",
+      "text": {
+        "en_us": "{sound}! A Water type {wild}! Oh, I'd love a battle against that one. It's practically a gift.",
+        "pt_br": "{sound}! Um {wild} tipo Água! Ah, eu adoraria batalhar contra esse. É praticamente um presente."
+      },
+      "when": {
+        "wild_type": "water",
+        "type": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "type_grass_1",
+      "text": {
+        "en_us": "{sound}! That {wild} is a Grass type! If it wants a battle, I won't say no!",
+        "pt_br": "{sound}! Aquele {wild} é tipo Planta! Se ele quiser batalha, eu não vou recusar!"
+      },
+      "when": {
+        "wild_type": "grass",
+        "type": [
+          "fire",
+          "flying",
+          "bug",
+          "ice"
+        ],
+        "not_type": "grass"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "type_grass_2",
+      "text": {
+        "en_us": "{sound}~ Another Grass type! Hi, {wild}! Do you like sunlight too, {trainer}? Of course you do.",
+        "pt_br": "{sound}~ Mais um tipo Planta! Oi, {wild}! Você também gosta de sol, {trainer}? Claro que gosta."
+      },
+      "when": {
+        "wild_type": "grass",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "type_ghost_1",
+      "text": {
+        "en_us": "{sound_long}... that {wild} is a ghost! A real ghost! It went through the tree! Hold me! (°ロ°)",
+        "pt_br": "{sound_long}... aquele {wild} é um fantasma! Fantasma de verdade! Ele atravessou a árvore! Me segura! (°ロ°)"
+      },
+      "when": {
+        "wild_type": "ghost",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "type_ghost_2",
+      "text": {
+        "en_us": "{sound_twice}~ A fellow ghost! Hello, {wild}! Floating around here often?",
+        "pt_br": "{sound_twice}~ Um colega fantasma! Oi, {wild}! Sempre flutua por aqui?"
+      },
+      "when": {
+        "wild_type": "ghost",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "type_dragon_1",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! A dragon! I've only heard about those in stories!",
+        "pt_br": "{sound}! Um {wild} selvagem! Um dragão! Eu só tinha ouvido falar deles em histórias!"
+      },
+      "when": {
+        "wild_type": "dragon",
+        "not_type": "dragon",
+        "not_age": "elder"
+      }
+    },
+    {
+      "id": "type_dragon_2",
+      "text": {
+        "en_us": "{sound}. Another dragon. We nod at each other. That's how dragons say hello.",
+        "pt_br": "{sound}. Outro dragão. A gente se cumprimenta com a cabeça. É assim que dragão diz oi."
+      },
+      "when": {
+        "wild_type": "dragon",
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "type_bug_1",
+      "text": {
+        "en_us": "{sound}... that {wild} looks tasty. ...I mean friendly! Friendly is what I meant.",
+        "pt_br": "{sound}... aquele {wild} parece apetitoso. ...Quer dizer, simpático! Era simpático que eu quis dizer."
+      },
+      "when": {
+        "wild_type": "bug",
+        "type": "flying",
+        "not_type": "bug"
+      }
+    },
+    {
+      "id": "type_bug_2",
+      "text": {
+        "en_us": "{sound}! Another Bug type! Hi, {wild}! Nice antennae!",
+        "pt_br": "{sound}! Mais um tipo Inseto! Oi, {wild}! Antenas bonitas!"
+      },
+      "when": {
+        "wild_type": "bug",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "legend_1",
+      "text": {
+        "en_us": "{sound_long}... {trainer}... that's {wild}. A legend. Right there. Don't move. Don't breathe.",
+        "pt_br": "{sound_long}... {trainer}... aquele é {wild}. Uma lenda. Bem ali. Não se mexe. Não respira."
+      },
+      "when": {
+        "wild_legendary": true,
+        "legendary": false
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "legend_2",
+      "text": {
+        "en_us": "{sound}! That one is glowing! It's so big and shiny! Is that a god? Is it a god, {trainer}?!",
+        "pt_br": "{sound}! Aquele tá brilhando! É tão grande e reluzente! É um deus? É um deus, {trainer}?!"
+      },
+      "when": {
+        "wild_legendary": true,
+        "legendary": false,
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    }
+  ]
+}

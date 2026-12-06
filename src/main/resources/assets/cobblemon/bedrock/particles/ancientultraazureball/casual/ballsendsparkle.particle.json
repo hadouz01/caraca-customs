@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultraazureball/casual/ballsendsparkle",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultraazureball/ballsendsparkle"
+                "texture": "caraca_customs:textures/particles/balls/ultraazureball/ballsendsparkle"
             }
         },
         "components": {

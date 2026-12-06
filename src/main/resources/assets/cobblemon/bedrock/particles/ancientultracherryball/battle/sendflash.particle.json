@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultracherryball/battle/sendflash",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultracherryball/battle/sendflash"
+                "texture": "caraca_customs:textures/particles/balls/ultracherryball/battle/sendflash"
             }
         },
         "components": {

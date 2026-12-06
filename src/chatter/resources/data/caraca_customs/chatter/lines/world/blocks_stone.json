@@ -1,0 +1,336 @@
+{
+  "lines": [
+    {
+      "id": "ore_1",
+      "text": {
+        "en_us": "{sound}! Ore in the wall, right there! I can smell it! Grab your pickaxe, {trainer}!",
+        "pt_br": "{sound}! Minério na parede, bem ali! Sinto o cheiro! Prepara a picareta, {trainer}!"
+      },
+      "when": {
+        "block": "ore",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "ore_2",
+      "text": {
+        "en_us": "{sound}~ Metal in the stone. It hums, did you know, {trainer}? Only Steel types can hear it.",
+        "pt_br": "{sound}~ Metal na pedra, {trainer}. Ele zumbe, sabia? Só tipo Aço consegue ouvir."
+      },
+      "when": {
+        "block": "ore",
+        "type": "steel"
+      }
+    },
+    {
+      "id": "ore_3",
+      "text": {
+        "en_us": "{sound}! Shiny dots in the rock! What is it? Coal? Iron? Something better? Let's dig and see, {trainer}!",
+        "pt_br": "{sound}! Pontinhos brilhando na pedra! O que é? Carvão? Ferro? Alguma coisa melhor? Vamos cavar e ver, {trainer}!"
+      },
+      "when": {
+        "block": "ore",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "ore_4",
+      "text": {
+        "en_us": "{sound}! I'll {move:dig} us right to that ore! Point me at it!",
+        "pt_br": "{sound}! Eu uso {move:dig} até aquele minério! Me aponta onde!"
+      },
+      "when": {
+        "block": "ore",
+        "type": "ground",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "gem_1",
+      "text": {
+        "en_us": "{sound}! Diamonds! Emeralds! Every dragon wants a hoard, {trainer}. This could be the start of ours.",
+        "pt_br": "{sound}! Diamantes! Esmeraldas! Todo dragão quer um tesouro, {trainer}. Pode ser o começo do nosso."
+      },
+      "when": {
+        "block": "gems",
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "gem_2",
+      "text": {
+        "en_us": "{sound}~ A gem in the stone. Like a heart. Rocks have hearts too, you know, {trainer}.",
+        "pt_br": "{sound}~ Uma pedra preciosa na rocha, {trainer}. Tipo um coração. Pedras também têm coração, sabia?"
+      },
+      "when": {
+        "block": "gems",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "gem_3",
+      "text": {
+        "en_us": "{sound}! I saw something sparkle over there! Diamonds! ...Or a very shiny Geodude. Either way, let's look, {trainer}!",
+        "pt_br": "{sound}! Vi alguma coisa brilhar ali! Diamante! ...Ou um Geodude muito brilhoso. {trainer}, tanto faz, vamos olhar!"
+      },
+      "when": {
+        "block": "gems",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "gold_1",
+      "text": {
+        "en_us": "{sound}. Gold. It suits me, don't you think, {trainer}? Gold and me. A perfect pair.",
+        "pt_br": "{sound}. Ouro. Combina comigo, não acha, {trainer}? Ouro e eu. Par perfeito."
+      },
+      "when": {
+        "block": "gold",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "gold_2",
+      "text": {
+        "en_us": "{sound}. Gold, close by. My claws are itching. Let's take it before someone else does, {trainer}.",
+        "pt_br": "{sound}. Ouro, aqui perto. Minhas garras tão coçando. Vamos levar antes que outro leve, {trainer}."
+      },
+      "when": {
+        "block": "gold",
+        "type": [
+          "dragon",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "copper_1",
+      "text": {
+        "en_us": "{sound}! Copper! It carries sparks so well! I could light up this whole cave through it!",
+        "pt_br": "{sound}! Cobre! Ele conduz faísca tão bem! Eu iluminava a caverna toda com ele!"
+      },
+      "when": {
+        "block": "copper",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "copper_2",
+      "text": {
+        "en_us": "{sound}! Why does copper turn green when it's old, {trainer}? Will I turn green when I'm old?",
+        "pt_br": "{sound}! Por que o cobre fica verde quando envelhece, {trainer}? Eu vou ficar verde quando ficar velh{s:o|a|o}?"
+      },
+      "when": {
+        "block": "copper",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "metal_1",
+      "text": {
+        "en_us": "{sound}. Iron nearby. I feel at home. Like visiting family made of the same stuff as me.",
+        "pt_br": "{sound}. Ferro por perto. Me sinto em casa. Tipo visitar parentes feitos do mesmo material que eu."
+      },
+      "when": {
+        "block": "metal",
+        "type": "steel"
+      }
+    },
+    {
+      "id": "metal_2",
+      "text": {
+        "en_us": "{sound}! Metal! It makes my sparks jump around! Zap! ...Sorry. That one was an accident.",
+        "pt_br": "{sound}! Metal! Faz minhas faíscas pularem! Zap! ...Desculpa. Essa foi sem querer."
+      },
+      "when": {
+        "block": "metal",
+        "type": "electric",
+        "not_type": "steel"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "metal_3",
+      "text": {
+        "en_us": "{sound}~ An anvil and iron. Fire shapes metal. I feel like a blacksmith's best friend.",
+        "pt_br": "{sound}~ Bigorna e ferro. O fogo dá forma ao metal. Me sinto o melhor amigo de um ferreiro."
+      },
+      "when": {
+        "block": "metal",
+        "type": "fire",
+        "not_type": "steel"
+      }
+    },
+    {
+      "id": "ame_1",
+      "text": {
+        "en_us": "{sound}. Amethyst. It rings when I think near it. Listen. ...Did you hear, {trainer}? No? Only me, then.",
+        "pt_br": "{sound}. Ametista. Ela soa quando eu penso perto dela. Escuta. ...Ouviu, {trainer}? Não? Só eu, então."
+      },
+      "when": {
+        "block": "amethyst",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "ame_2",
+      "text": {
+        "en_us": "{sound_long}~ Purple crystals! They sparkle just like me! We're best friends now, {trainer}.",
+        "pt_br": "{sound_long}~ Cristais roxos! Brilham que nem eu! {trainer}, agora a gente é melhor amigo."
+      },
+      "when": {
+        "block": "amethyst",
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "ame_3",
+      "text": {
+        "en_us": "{sound}! Crystals growing out of the stone! Rocks can grow! I knew it!",
+        "pt_br": "{sound}! Cristais crescendo da pedra! Pedra cresce! Eu sabia!"
+      },
+      "when": {
+        "block": "amethyst",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "ame_4",
+      "text": {
+        "en_us": "{sound}! The purple stones jingle when you walk past, {trainer}! Jingle jingle! (≧▽≦)",
+        "pt_br": "{sound}! As pedras roxas fazem tilim quando você passa, {trainer}! Tilim tilim! (≧▽≦)"
+      },
+      "when": {
+        "block": "amethyst",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "psychic",
+          "fairy",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "drip_1",
+      "text": {
+        "en_us": "{sound}. Dripstone. Takes thousands of years to grow. Patience made of stone. I admire it.",
+        "pt_br": "{sound}. Espeleotema. Leva milhares de anos pra crescer. Paciência feita de pedra. Eu admiro."
+      },
+      "when": {
+        "block": "dripstone",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm",
+        "proud"
+      ]
+    },
+    {
+      "id": "drip_2",
+      "text": {
+        "en_us": "{sound}! Pointy stones above us! Walk softly, {trainer}. I'll keep an eye up there.",
+        "pt_br": "{sound}! Pedras pontudas em cima da gente! Anda devagar, {trainer}. Eu fico de olho lá em cima."
+      },
+      "when": {
+        "block": "dripstone",
+        "not_type": [
+          "rock",
+          "steel",
+          "ground"
+        ],
+        "temperament": "protective"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "obs_1",
+      "text": {
+        "en_us": "{sound}. Obsidian. The hardest stone there is. Made of fire and water together. Strong stuff.",
+        "pt_br": "{sound}. Obsidiana. A pedra mais resistente que existe. Feita de fogo e água juntos. Coisa forte."
+      },
+      "when": {
+        "block": "obsidian",
+        "type": "rock"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "obs_2",
+      "text": {
+        "en_us": "{sound}~ Black, shiny, unbreakable. Obsidian has style. I like it.",
+        "pt_br": "{sound}~ Preta, brilhante, inquebrável. Obsidiana tem estilo. Gostei."
+      },
+      "when": {
+        "block": "obsidian",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "portal_1",
+      "text": {
+        "en_us": "{sound}... that purple swirl hums. It's a door to somewhere hot. I can feel it from here.",
+        "pt_br": "{sound}... aquele redemoinho roxo zumbe. É uma porta pra um lugar quente. Sinto daqui."
+      },
+      "when": {
+        "block": "portal"
+      }
+    },
+    {
+      "id": "portal_2",
+      "text": {
+        "en_us": "{sound}. The portal bends space around it. My head buzzes when I look at it too long.",
+        "pt_br": "{sound}. O portal entorta o espaço em volta. Minha cabeça zumbe quando olho pra ele por muito tempo."
+      },
+      "when": {
+        "block": "portal",
+        "type": [
+          "psychic",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "portal_3",
+      "text": {
+        "en_us": "{sound}! The purple door is wobbling! {trainer}, are we going in? I'm scared! Are we going in? I want to go in!",
+        "pt_br": "{sound}! A porta roxa tá tremendo! {trainer}, a gente vai entrar? Tô com medo! A gente vai entrar? Quero entrar!"
+      },
+      "when": {
+        "block": "portal",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "portal_4",
+      "text": {
+        "en_us": "{sound}! A Nether portal! Can we go, {trainer}? Please? It's like going to the beach, but for Fire types!",
+        "pt_br": "{sound}! Um portal do Nether! A gente pode ir, {trainer}? Por favor? É tipo ir pra praia, só que pros tipo Fogo!"
+      },
+      "when": {
+        "block": "portal",
+        "type": "fire"
+      }
+    }
+  ]
+}

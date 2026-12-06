@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A steel mind. Cold, precise, calculating. Every thought perfectly ordered.",
+        "pt_br": "{sound}. Uma mente de aço. Fria, precisa, calculista. Cada pensamento perfeitamente organizado."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Flying, Rock, Dragon, Steel, Ice and Psychic barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Voador, Pedra, Dragão, Aço, Gelo e Psíquico mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ground, Ghost and Dark. Things that melt me, shake me or cloud my calculations. I plan around them.",
+        "pt_br": "{sound}. Fogo, Terrestre, Fantasma e Sombrio. Coisas que me derretem, me sacodem ou atrapalham meus cálculos. Planejo em volta delas."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My brain works like a machine. Faster than any redstone circuit. I've calculated everything. Almost.",
+        "pt_br": "{sound}. Meu cérebro funciona feito máquina. Mais rápido que qualquer circuito de redstone. Calculei tudo. Quase."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I float using magnetism and willpower. Mostly willpower. Magnetism is just for show.",
+        "pt_br": "{sound}. Flutuo usando magnetismo e força de vontade. Mais força de vontade. O magnetismo é só pra aparecer."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I calculated exactly where the Villager would step. Then I put a pressure plate there. Ding! Hehe!",
+        "pt_br": "{sound}~ Calculei exatamente onde o aldeão ia pisar. Aí coloquei uma placa de pressão lá. Ding! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Redstone circuits are fascinating. Simple logic. Perfect outcomes. If only minds were that clean.",
+        "pt_br": "{sound}. Circuito de redstone é fascinante. Lógica simples. Resultado perfeito. Se ao menos as mentes fossem limpas assim."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Bronze and steel. Old as ancient temples. People prayed to things like me. I listened. I didn't answer.",
+        "pt_br": "{sound}. Bronze e aço. Antig{s:o|a|e} como templos antigos. As pessoas rezavam pra coisas como eu. Eu escutava. Não respondia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold metal, sharp mind. Emotion is a variable. I account for it. Including yours, {trainer}.",
+        "pt_br": "{sound}. Metal frio, mente afiada. Emoção é uma variável. Levo em conta. Inclusive a sua, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dark types are unpredictable. Their minds don't compute. I hate things that don't compute.",
+        "pt_br": "{sound}. Tipos Sombrio são imprevisíveis. A mente deles não calcula. Odeio coisa que não calcula."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've run every calculation, {trainer}. The variable that improves my life the most is you. That's not a guess.",
+        "pt_br": "{sound}. Fiz todos os cálculos, {trainer}. A variável que mais melhora minha vida é você. Isso não é chute."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Probability of me following your next order, {trainer}: low. Improve your approach.",
+        "pt_br": "{sound}. Probabilidade de eu seguir sua próxima ordem, {trainer}: baixa. Melhora sua abordagem."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I calculated the safest route for tomorrow. Fewer cliffs, fewer monsters, more shade. You're welcome, {trainer}.",
+        "pt_br": "{sound}. Calculei a rota mais segura pra amanhã. Menos penhasco, menos monstro, mais sombra. De nada, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Illogical decisions everywhere. Everyone guessing instead of thinking. It's exhausting to watch.",
+        "pt_br": "{sound}. Decisão ilógica pra todo lado. Todo mundo chutando em vez de pensar. É exaustivo de assistir."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I rearranged the Villager's chests in perfect alphabetical order! He can't find anything! It's very logical! Hehe!",
+        "pt_br": "{sound}! Reorganizei os baús do aldeão em ordem alfabética perfeita! Ele não acha nada! É muito lógico! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was panicking. I gave it a simple pattern to focus on. One, two, three. Breathe. It calmed down.",
+        "pt_br": "{sound}. Um Pokémon tava em pânico. Dei um padrão simples pra ele focar. Um, dois, três. Respira. Ele se acalmou."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Calculating! Spinning! Floating! Processing! Maximum efficiency! Wheee!",
+        "pt_br": "{sound}! Calculando! Girando! Flutuando! Processando! Eficiência máxima! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If my mind is a machine, are my feelings just outputs? If they are, why does this one feel so real? I can't calculate it.",
+        "pt_br": "{sound}. Se minha mente é uma máquina, meus sentimentos são só resultados? Se forem, por que esse parece tão real? Não consigo calcular."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Clear sky. Low humidity. Optimal conditions. A good day.",
+        "pt_br": "{sound}~ Céu limpo. Baixa umidade. Condições ideais. Bom dia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Humidity: high. Rust risk: high. Mood: low. Shelter, {trainer}.",
+        "pt_br": "{sound}. Chuva. Umidade: alta. Risco de ferrugem: alto. Humor: baixo. Abrigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. Lower noise. Fewer thoughts. I process better in the dark. Sleep, {trainer}. I'll keep watch.",
+        "pt_br": "{sound}. Noite. Menos barulho. Menos pensamento. Processo melhor no escuro. Dorme, {trainer}. Fico de vigia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Redstone! Logic gates! Beautiful! Let me look at them closer, {trainer}!",
+        "pt_br": "{sound}! Redstone! Porta lógica! Lindo! Me deixa ver mais de perto, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "block": "redstone"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Books. Stored data. Inefficient format. Still, I'll read them all. Eventually.",
+        "pt_br": "{sound}. Livros. Dados armazenados. Formato ineficiente. Mesmo assim, vou ler todos. Um dia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron construct. No mind. Pure function. I envy its simplicity. A little.",
+        "pt_br": "{sound}. Uma construção de ferro. Sem mente. Pura função. Invejo a simplicidade dela. Um pouco."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Systems online. Calculating victory.",
+        "pt_br": "{sound}. Saí. Sistemas online. Calculando a vitória."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. Victory over {foe}. Exactly as calculated.",
+        "pt_br": "{sound}. Vitória sobre {foe}. Exatamente como calculado."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} did something illogical. I didn't account for it. Recalculating.",
+        "pt_br": "{sound}... {foe} fez algo ilógico. Não considerei. Recalculando."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... damage: high. Efficiency: low. Repair needed, {trainer}. Quietly, please.",
+        "pt_br": "{sound}... dano: alto. Eficiência: baixa. Precisa de reparo, {trainer}. Em silêncio, por favor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind doesn't compute. Every move unpredictable. I can't plan around {mate}. Annoying. Fascinating.",
+        "pt_br": "{sound}. A mente de {mate} não calcula. Cada movimento imprevisível. Não consigo planejar em volta de {mate}. Irritante. Fascinante."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I've calculated millions of outcomes, {trainer}. In every one I like, you're there. That's the only answer I need.",
+        "pt_br": "{sound}. Calculei milhões de resultados, {trainer}. Em todos que eu gosto, você tá lá. É a única resposta que eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

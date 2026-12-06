@@ -1,0 +1,50 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "minecraft:knowledge_book",
+  "order": 3,
+  "title": {
+    "en_us": "Showing Only What You Can Craft",
+    "pt_br": "Mostrando Só o Que Dá Para Criar"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The green book next to the crafting grid (in your inventory or on the {item:minecraft:crafting_table}) opens the **recipe book**, with every recipe you've unlocked, sorted in tabs on its left side.",
+        "pt_br": "O livro verde ao lado da grade de criação (no inventário ou na {item:minecraft:crafting_table}) abre o **livro de receitas**, com todas as receitas que você já desbloqueou, separadas em abas do lado esquerdo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The button at the top right corner of the book switches between **Showing All** and **Showing Craftable**. With Showing Craftable, the book only lists what you can make right now with the items in your inventory.",
+        "pt_br": "O botão no canto de cima à direita do livro alterna entre **Mostrando Tudo** e **Mostrando Criáveis**. Com Mostrando Criáveis, o livro só lista o que dá para fazer agora com os itens do seu inventário."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Click a recipe to place its items on the grid, or shift-click it to place as many as you can. While showing everything, recipes you're missing items for have a red background.",
+        "pt_br": "Clique numa receita para colocar os itens dela na grade, ou clique com Shift para colocar o máximo possível. Mostrando tudo, as receitas para as quais falta item ficam com o fundo vermelho."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The search bar at the top of the book finds recipes by name.",
+        "pt_br": "A barra de pesquisa no topo do livro encontra receitas pelo nome."
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import com.mojang.math.Axis
 import net.minecraft.Util
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphics
+import kotlin.math.ceil
 
 /**
  * Page navigation at the top of the Caracatron: the previous page on the left and the next one on the right
@@ -14,7 +15,7 @@ import net.minecraft.client.gui.GuiGraphics
  * @param onNavigate Called with the page picked by a click or the mouse wheel.
  *
  * @author hadouz01
- * @since 1.25.0
+ * @since 1.7.4
  */
 class CaracatronNavigation(private val page: CaracatronPage, private val onNavigate: (CaracatronPage) -> Unit) {
 
@@ -24,8 +25,9 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
      * @property target Page the option opens.
      * @property direction `-1` for the left option, `1` for the right one.
      * @property areaX Left edge of the option's click area, which holds its arrow and name with room for the sway.
+     * @property areaWidth Width of the click area, wider than [AREA_WIDTH] when the name needs it.
      */
-    private class Option(val target: CaracatronPage, val direction: Int, val areaX: Int) {
+    private class Option(val target: CaracatronPage, val direction: Int, val areaX: Int, val areaWidth: Int) {
         var hoverStart: Long? = null
     }
 
@@ -40,7 +42,7 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
         private const val LEFT_AREA_X = 104
         private const val RIGHT_ARROW_CENTER_X = 236.5f
         private const val RIGHT_TEXT_RIGHT = 233
-        private const val RIGHT_AREA_X = 204
+        private const val RIGHT_AREA_RIGHT = 241
         private const val ARROW_CENTER_Y = 20.5f
 
         private const val ARROW_WIDTH = 12
@@ -57,10 +59,21 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
         private const val HOVER_OUTLINE_ALPHA = 0x70
     }
 
-    private val options = listOf(
-        Option(page.previous, -1, LEFT_AREA_X),
-        Option(page.next, 1, RIGHT_AREA_X)
-    )
+    private val options = listOf(option(page.previous, -1), option(page.next, 1)).filter { it.target != page }
+
+    /**
+     * Builds an option with a click area that fits its arrow, its name and the sway. The left one grows to the right and
+     * the right one to the left, so long names like "Itens/Blocos" stay inside their box.
+     *
+     * @param target Page the option opens.
+     * @param direction `-1` for the left option, `1` for the right one.
+     */
+    private fun option(target: CaracatronPage, direction: Int): Option {
+        val nameWidth = ceil(Minecraft.getInstance().font.width(target.label()) * SCALE).toInt()
+        val margin = if (direction < 0) LEFT_TEXT_X - LEFT_AREA_X else RIGHT_AREA_RIGHT - RIGHT_TEXT_RIGHT
+        val width = maxOf(AREA_WIDTH, margin + nameWidth + SWAY.max() + 1)
+        return Option(target, direction, if (direction < 0) LEFT_AREA_X else RIGHT_AREA_RIGHT - width, width)
+    }
 
     /**
      * Draws both options.
@@ -79,7 +92,7 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
             option.hoverStart = start
             val offset = if (start == null) 0 else SWAY[((now - start) / SWAY_STEP_MILLIS % SWAY.size).toInt()] * option.direction
 
-            if (start != null) hoverBox(context, originX + option.areaX, originY + AREA_TOP)
+            if (start != null) hoverBox(context, originX + option.areaX, originY + AREA_TOP, option.areaWidth)
 
             val label = option.target.label().copy()
             val textX = if (option.direction < 0) LEFT_TEXT_X.toDouble() else RIGHT_TEXT_RIGHT - font.width(label) * SCALE.toDouble()
@@ -103,14 +116,8 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
     }
 
     /**
-     * Checks if the mouse is over one of the options.
-     *
-     * @param mouseX Mouse x relative to the Caracatron.
-     * @param mouseY Mouse y relative to the Caracatron.
-     */
-    /**
      * Goes to the page before or after the current one when the wheel turns over either option: up for the previous page,
-     * down for the next one.
+     * down for the next one. Does nothing while the wheel shortcuts are off ([CaracatronState.wheelLocked]).
      *
      * @param mouseX Mouse x relative to the Caracatron.
      * @param mouseY Mouse y relative to the Caracatron.
@@ -119,14 +126,20 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
      */
     fun mouseScrolled(mouseX: Double, mouseY: Double, amount: Double): Boolean {
         if (amount == 0.0 || !isOver(mouseX, mouseY)) return false
-        onNavigate(if (amount > 0) page.previous else page.next)
+        if (!CaracatronState.wheelLocked) onNavigate(if (amount > 0) page.previous else page.next)
         return true
     }
 
+    /**
+     * Checks if the mouse is over one of the options.
+     *
+     * @param mouseX Mouse x relative to the Caracatron.
+     * @param mouseY Mouse y relative to the Caracatron.
+     */
     fun isOver(mouseX: Double, mouseY: Double): Boolean = options.any { isOver(it, mouseX, mouseY) }
 
     private fun isOver(option: Option, mouseX: Double, mouseY: Double): Boolean {
-        return mouseX >= option.areaX && mouseX < option.areaX + AREA_WIDTH && mouseY >= AREA_TOP && mouseY < AREA_TOP + AREA_HEIGHT
+        return mouseX >= option.areaX && mouseX < option.areaX + option.areaWidth && mouseY >= AREA_TOP && mouseY < AREA_TOP + AREA_HEIGHT
     }
 
     /**
@@ -135,11 +148,12 @@ class CaracatronNavigation(private val page: CaracatronPage, private val onNavig
      *
      * @param x Left edge of the click area on screen.
      * @param y Top edge of the click area on screen.
+     * @param width Width of the click area.
      */
-    private fun hoverBox(context: GuiGraphics, x: Int, y: Int) {
+    private fun hoverBox(context: GuiGraphics, x: Int, y: Int, width: Int) {
         val rgb = CaracatronTextColors.LIGHT
-        context.fill(x, y, x + AREA_WIDTH, y + AREA_HEIGHT, (HOVER_FILL_ALPHA shl 24) or rgb)
-        context.renderOutline(x, y, AREA_WIDTH, AREA_HEIGHT, (HOVER_OUTLINE_ALPHA shl 24) or rgb)
+        context.fill(x, y, x + width, y + AREA_HEIGHT, (HOVER_FILL_ALPHA shl 24) or rgb)
+        context.renderOutline(x, y, width, AREA_HEIGHT, (HOVER_OUTLINE_ALPHA shl 24) or rgb)
     }
 
     /**

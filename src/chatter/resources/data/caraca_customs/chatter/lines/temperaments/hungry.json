@@ -1,0 +1,173 @@
+{
+  "lines": [
+    {
+      "id": "food_1",
+      "text": {
+        "en_us": "Is that... baked potato I smell, {trainer}? Or berries? Where? WHERE? {sound}!",
+        "pt_br": "Isso é... cheiro de batata assada, {trainer}? Ou de fruta? Onde? ONDE? {sound}!"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "food_2",
+      "text": {
+        "en_us": "I'm hungry. I was hungry an hour ago too. I'll be hungry later. {sound_long}~",
+        "pt_br": "Tô com fome. Tava com fome uma hora atrás também. Vou estar com fome depois. {sound_long}~"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "food_3",
+      "text": {
+        "en_us": "{sound_twice}... {trainer}, your bag smells like berries. Can I check? Just a peek.",
+        "pt_br": "{sound_twice}... {trainer}, sua mochila tá com cheiro de fruta. Posso olhar? Só uma espiadinha."
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "food_4",
+      "text": {
+        "en_us": "{sound}! Breakfast, second breakfast, lunch, snack, dinner, midnight snack. That's my plan.",
+        "pt_br": "{sound}! Café da manhã, segundo café, almoço, lanche, jantar e lanchinho da meia-noite. Esse é meu plano."
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "food_5",
+      "text": {
+        "en_us": "Midnight snack time, {trainer}? Please say yes. {sound}~",
+        "pt_br": "Hora do lanchinho da meia-noite, {trainer}? Diz que sim, vai. {sound}~"
+      },
+      "when": {
+        "temperament": "hungry",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I smell a berry bush! Three bushes! FOUR!",
+        "pt_br": "{sound}! Sinto cheiro de moita de fruta! Três moitas! QUATRO!"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "My stomach just growled at a Pidgey. It got scared. {sound}. Sorry, Pidgey.",
+        "pt_br": "Minha barriga rosnou pra um Pidgey. Ele se assustou. {sound}. Desculpa, Pidgey."
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "Food is love. So feed me lots of love. Berries count. Cake counts double. {sound}~",
+        "pt_br": "Comida é amor. Então me dá muito amor. Fruta conta. Bolo conta em dobro. {sound}~"
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Is that rock edible? No? Are you sure, {trainer}? {sound}...",
+        "pt_br": "Essa pedra é comestível, {trainer}? Não? Tem certeza? {sound}..."
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}! I just ate, but I'm hungry again. How does that work, {trainer}?!",
+        "pt_br": "{sound_long}! Acabei de comer, mas já tô com fome de novo. Como pode, {trainer}?!"
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Let's have a picnic after the next battle, {trainer}. A big one. {sound}!",
+        "pt_br": "{trainer}, vamos fazer um piquenique depois da próxima batalha. Um grandão. {sound}!"
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I'll fight better with a snack. Science.",
+        "pt_br": "{sound}. Eu luto melhor com um lanchinho. Ciência."
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Your bag rustled, {trainer}. Was that food? Please say it was food. {sound}~",
+        "pt_br": "Sua mochila fez barulho, {trainer}. Era comida? Diz que era comida. {sound}~"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}! Berry pie, berry jam, berry juice, just berries! I love berries!",
+        "pt_br": "{sound_twice}! Torta de fruta, geleia de fruta, suco de fruta, só fruta! Eu amo fruta!"
+      },
+      "when": {
+        "temperament": "hungry"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "If you share your food, I'll share my heart, {trainer}. And maybe my food. Maybe. {sound}.",
+        "pt_br": "Se você dividir sua comida, eu divido meu coração, {trainer}. E talvez minha comida. Talvez. {sound}."
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    }
+  ]
+}

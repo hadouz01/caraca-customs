@@ -1,0 +1,823 @@
+{
+  "lines": [
+    {
+      "id": "mn_01",
+      "text": {
+        "en_us": "{sound}... the middle of the night. Even the crickets went quiet.",
+        "pt_br": "{sound}... meio da noite. Até os grilos ficaram quietos."
+      },
+      "when": {
+        "period": "midnight"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mn_02",
+      "text": {
+        "en_us": "{sound}... it's the darkest part of the night... I don't like the darkest part... (・_・;)",
+        "pt_br": "{sound}... é a parte mais escura da noite... não gosto da parte mais escura... (・_・;)"
+      },
+      "when": {
+        "period": "midnight",
+        "not_likes": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mn_03",
+      "text": {
+        "en_us": "{sound}! Midnight! My favorite hour! Everyone's asleep and the world is all ours!",
+        "pt_br": "{sound}! Meia-noite! Minha hora favorita! Todo mundo dormindo e o mundo é todo nosso!"
+      },
+      "when": {
+        "period": "midnight",
+        "temperament": "nocturnal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mn_04",
+      "text": {
+        "en_us": "{sound_twice}~ Midnight. The hour when ghosts like me are at our best. Boo.",
+        "pt_br": "{sound_twice}~ Meia-noite. A hora em que fantasmas como eu ficam no auge. Bu."
+      },
+      "when": {
+        "period": "midnight",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mn_05",
+      "text": {
+        "en_us": "{sound_long}. Midnight. The day is gone, the next not yet born. A quiet hour for old thoughts.",
+        "pt_br": "{sound_long}. Meia-noite. O dia já foi, o próximo ainda não nasceu. Hora quieta pra pensamentos antigos."
+      },
+      "when": {
+        "period": "midnight",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_01",
+      "text": {
+        "en_us": "{sound_long}... it's so late... why are we still awake, {trainer}? My eyes are closing by themselves...",
+        "pt_br": "{sound_long}... tá tão tarde... por que a gente ainda tá acordado, {trainer}? Meus olhos tão fechando sozinhos..."
+      },
+      "when": {
+        "period": "late_night",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "ln_02",
+      "text": {
+        "en_us": "{sound}. It's the middle of the night, {trainer}. Normal creatures are sleeping. I want to be a normal creature.",
+        "pt_br": "{sound}. É madrugada, {trainer}. Bicho normal tá dormindo. Eu quero ser bicho normal."
+      },
+      "when": {
+        "period": "late_night",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ln_03",
+      "text": {
+        "en_us": "{sound}. Late night. Every sound carries far. I can hear a fox three hills away.",
+        "pt_br": "{sound}. Madrugada. Todo som vai longe. Dá pra ouvir uma raposa três morros pra lá."
+      },
+      "when": {
+        "period": "late_night",
+        "body": "canine"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_04",
+      "text": {
+        "en_us": "{sound}. The deep night is when shadows are thickest. I feel right at home.",
+        "pt_br": "{sound}. A madrugada é quando as sombras ficam mais densas. Me sinto em casa."
+      },
+      "when": {
+        "period": "late_night",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_05",
+      "text": {
+        "en_us": "{sound}... it's so late... promise we'll find a bed soon, {trainer}?",
+        "pt_br": "{sound}... tá tão tarde... promete que a gente acha uma cama logo, {trainer}?"
+      },
+      "when": {
+        "period": "late_night",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pd_01",
+      "text": {
+        "en_us": "{sound}~ The sky is starting to get lighter at the edge. Morning is on its way.",
+        "pt_br": "{sound}~ O céu tá começando a clarear na beirada. A manhã tá chegando."
+      },
+      "when": {
+        "period": "predawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pd_02",
+      "text": {
+        "en_us": "{sound}! The air smells like morning! I have to warm up my voice!",
+        "pt_br": "{sound}! O ar tá com cheiro de manhã! Tenho que aquecer a voz!"
+      },
+      "when": {
+        "period": "predawn",
+        "body": "bird"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pd_03",
+      "text": {
+        "en_us": "{sound_long}. The hour before dawn is the coldest. I always wake for it. Old habit.",
+        "pt_br": "{sound_long}. A hora antes do amanhecer é a mais fria. Sempre acordo pra ela. Costume antigo."
+      },
+      "when": {
+        "period": "predawn",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sr_01",
+      "text": {
+        "en_us": "{sound}! Look at the sky, {trainer}! Orange, pink, gold! The sun is coming up!",
+        "pt_br": "{sound}! Olha o céu, {trainer}! Laranja, rosa, dourado! O sol tá nascendo!"
+      },
+      "when": {
+        "period": "sunrise",
+        "sky": "open"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sr_02",
+      "text": {
+        "en_us": "{sound_long}~ First light! My leaves are waking up one by one. Good morning, sun!",
+        "pt_br": "{sound_long}~ Primeira luz! Minhas folhas tão acordando uma por uma. Bom dia, sol!"
+      },
+      "when": {
+        "period": "sunrise",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sr_03",
+      "text": {
+        "en_us": "{sound}. The sun rises, and so does my flame. We're old friends, {trainer}.",
+        "pt_br": "{sound}. O sol nasce, e minha chama também. Somos velhos amigos, {trainer}."
+      },
+      "when": {
+        "period": "sunrise",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sr_04",
+      "text": {
+        "en_us": "{sound}~ The sunrise is painting the sea gold. Look how it sparkles, {trainer}.",
+        "pt_br": "{sound}~ O nascer do sol tá pintando o mar de dourado. Olha como brilha, {trainer}."
+      },
+      "when": {
+        "period": "sunrise",
+        "not_dislikes": "wet",
+        "biome": [
+          "ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sr_05",
+      "text": {
+        "en_us": "{sound_long}... the sun is up. Which means I should be up. Which means... five more minutes.",
+        "pt_br": "{sound_long}... o sol levantou. Então eu devia levantar. Então... mais cinco minutinhos."
+      },
+      "when": {
+        "period": "sunrise",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "sr_06",
+      "text": {
+        "en_us": "{sound}. The sun is rising. My favorite part of the night is over.",
+        "pt_br": "{sound}. O sol tá nascendo. Acabou minha parte favorita da noite."
+      },
+      "when": {
+        "period": "sunrise",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mo_01",
+      "text": {
+        "en_us": "{sound}! Morning! Fresh air, wet grass, and a whole day ahead!",
+        "pt_br": "{sound}! Manhã! Ar fresquinho, grama com orvalho e um dia inteiro pela frente!"
+      },
+      "when": {
+        "period": "morning"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mo_02",
+      "text": {
+        "en_us": "{sound}! Breakfast time! It's always breakfast time in the morning! That's the rule!",
+        "pt_br": "{sound}! Hora do café da manhã! De manhã é sempre hora do café! É a regra!"
+      },
+      "when": {
+        "period": "morning",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "mo_03",
+      "text": {
+        "en_us": "{sound}. The morning sun is warming that rock. I'll be on it if you need me, {trainer}.",
+        "pt_br": "{sound}. O sol da manhã tá esquentando aquela pedra. Se precisar, eu tô em cima dela, {trainer}."
+      },
+      "when": {
+        "period": "morning",
+        "body": "feline"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mo_04",
+      "text": {
+        "en_us": "{sound}. The Villagers are all going to work. The farmer to the field, the librarian to the books. Busy mornings.",
+        "pt_br": "{sound}. Os Aldeões tão indo trabalhar. O fazendeiro pra plantação, o bibliotecário pros livros. Manhãs agitadas."
+      },
+      "when": {
+        "period": "morning",
+        "near": "villager"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mo_05",
+      "text": {
+        "en_us": "{sound}. A clear morning. A good time to cover ground. Let's move, {trainer}.",
+        "pt_br": "{sound}. Manhã clara. Boa hora pra andar bastante. {trainer}, vamos."
+      },
+      "when": {
+        "period": "morning",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "no_01",
+      "text": {
+        "en_us": "{sound}. The sun is right above us. My shadow is hiding under my feet.",
+        "pt_br": "{sound}. O sol tá bem em cima da gente. Minha sombra tá escondida embaixo de mim."
+      },
+      "when": {
+        "period": "noon",
+        "sky": "open",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "no_02",
+      "text": {
+        "en_us": "{sound}... noon sun. The worst sun. Find me some shade, please.",
+        "pt_br": "{sound}... sol do meio-dia. O pior sol. Me acha uma sombra, por favor."
+      },
+      "when": {
+        "period": "noon",
+        "type": "ice",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "no_03",
+      "text": {
+        "en_us": "{sound_long}... after lunch comes the nap. That's how the day works.",
+        "pt_br": "{sound_long}... depois do almoço vem o cochilo. É assim que o dia funciona."
+      },
+      "when": {
+        "period": "noon",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "no_04",
+      "text": {
+        "en_us": "{sound}! Midday sun! I'm soaking up every ray! I'm practically glowing!",
+        "pt_br": "{sound}! Sol do meio-dia! Tô absorvendo cada raio! Tô praticamente brilhando!"
+      },
+      "when": {
+        "period": "noon",
+        "type": "grass",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "af_01",
+      "text": {
+        "en_us": "{sound}~ The afternoon is long and slow. Good for walking without a plan.",
+        "pt_br": "{sound}~ A tarde é longa e devagar. Boa pra andar sem rumo."
+      },
+      "when": {
+        "period": "afternoon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "af_02",
+      "text": {
+        "en_us": "{sound}! Still lots of daylight left! Let's go somewhere new before the sun goes down, {trainer}!",
+        "pt_br": "{sound}! Ainda tem bastante luz! {trainer}, vamos pra algum lugar novo antes do sol se pôr!"
+      },
+      "when": {
+        "period": "afternoon",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "af_03",
+      "text": {
+        "en_us": "{sound}. Look how the waves sparkle in the afternoon light, {trainer}. The sea looks warmer now.",
+        "pt_br": "{sound}. Olha como as ondas brilham com a luz da tarde, {trainer}. O mar parece mais quentinho agora."
+      },
+      "when": {
+        "period": "afternoon",
+        "not_dislikes": "wet",
+        "biome": [
+          "ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "af_04",
+      "text": {
+        "en_us": "{sound}. The bees are busiest in the afternoon. Flower, flower, hive, flower.",
+        "pt_br": "{sound}. As abelhas ficam mais ocupadas à tarde. Flor, flor, colmeia, flor."
+      },
+      "when": {
+        "period": "afternoon",
+        "near": "bee"
+      }
+    },
+    {
+      "id": "ev_01",
+      "text": {
+        "en_us": "{sound}~ The light is going golden. The shadows are getting long. Evening's here.",
+        "pt_br": "{sound}~ A luz tá ficando dourada. As sombras tão compridas. Chegou o fim da tarde."
+      },
+      "when": {
+        "period": "evening"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ev_02",
+      "text": {
+        "en_us": "{sound}. The Villagers are walking home. They always know when it's time.",
+        "pt_br": "{sound}. Os Aldeões tão voltando pra casa. Eles sempre sabem a hora."
+      },
+      "when": {
+        "period": "evening",
+        "near": "villager"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ev_03",
+      "text": {
+        "en_us": "{sound}. The sun will set soon. We should find shelter before the monsters wake up, {trainer}.",
+        "pt_br": "{sound}. O sol vai se pôr logo. A gente devia achar abrigo antes dos monstros acordarem, {trainer}."
+      },
+      "when": {
+        "period": "evening",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ev_04",
+      "text": {
+        "en_us": "{sound}! Dinner time is coming! I can feel it in my tummy!",
+        "pt_br": "{sound}! A hora da janta tá chegando! Sinto na barriga!"
+      },
+      "when": {
+        "period": "evening",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "ss_01",
+      "text": {
+        "en_us": "{sound_long}~ Look, {trainer}. The sky is turning red and purple. The sun is saying goodbye.",
+        "pt_br": "{sound_long}~ Olha, {trainer}. O céu tá ficando vermelho e roxo. O sol tá se despedindo."
+      },
+      "when": {
+        "period": "sunset",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ss_02",
+      "text": {
+        "en_us": "{sound}~ The sun is sinking into the sea. It looks like it's melting into the water.",
+        "pt_br": "{sound}~ O sol tá afundando no mar. Parece que tá derretendo na água."
+      },
+      "when": {
+        "period": "sunset",
+        "not_dislikes": "wet",
+        "biome": [
+          "ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ss_03",
+      "text": {
+        "en_us": "{sound}... the sun is going away... will it come back tomorrow, {trainer}? Promise?",
+        "pt_br": "{sound}... o sol tá indo embora... ele volta amanhã, {trainer}? Promete?"
+      },
+      "when": {
+        "period": "sunset",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ss_04",
+      "text": {
+        "en_us": "{sound}! The sun is setting! My time is coming! I'm waking up now!",
+        "pt_br": "{sound}! O sol tá se pondo! Minha hora tá chegando! Tô acordando agora!"
+      },
+      "when": {
+        "period": "sunset",
+        "temperament": "nocturnal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ss_05",
+      "text": {
+        "en_us": "{sound_long}. Every sunset is a little different. I have seen thousands. I still watch each one.",
+        "pt_br": "{sound_long}. Cada pôr do sol é um pouco diferente. Já vi milhares. Ainda assisto todos."
+      },
+      "when": {
+        "period": "sunset",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ss_06",
+      "text": {
+        "en_us": "{sound}. The sky is the color of my flame right now. It's copying me.",
+        "pt_br": "{sound}. O céu tá da cor da minha chama agora. Tá me imitando."
+      },
+      "when": {
+        "period": "sunset",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ni_01",
+      "text": {
+        "en_us": "{sound}~ The stars are coming out one by one. That one was first. I saw it.",
+        "pt_br": "{sound}~ As estrelas tão aparecendo uma por uma. Aquela foi a primeira. Eu vi."
+      },
+      "when": {
+        "period": "night",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ni_02",
+      "text": {
+        "en_us": "{sound}. Night has started. The monsters are already out. Stay close, {trainer}.",
+        "pt_br": "{sound}. A noite começou. Os monstros já saíram. Fica pertinho, {trainer}."
+      },
+      "when": {
+        "period": "night",
+        "near": [
+          "zombie",
+          "skeleton",
+          "spider",
+          "creeper"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ni_03",
+      "text": {
+        "en_us": "{sound}! It's dark now. My eyes see everything. Time to prowl.",
+        "pt_br": "{sound}! Escureceu. Meus olhos enxergam tudo. Hora de rondar."
+      },
+      "when": {
+        "period": "night",
+        "body": "feline"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ni_04",
+      "text": {
+        "en_us": "{sound}~ The sea is so dark at night. You can only hear it breathing against the sand, {trainer}.",
+        "pt_br": "{sound}~ O mar fica tão escuro de noite, {trainer}. Só dá pra ouvir ele respirando na areia."
+      },
+      "when": {
+        "period": "night",
+        "not_dislikes": "wet",
+        "biome": [
+          "ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ni_05",
+      "text": {
+        "en_us": "{sound}! It's dark! I'll light the way! ...Just a little spark. Bzzt.",
+        "pt_br": "{sound}! Tá escuro! Eu ilumino o caminho! ...Só uma faisquinha. Bzzt."
+      },
+      "when": {
+        "period": "night",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "h12_01",
+      "text": {
+        "en_us": "{sound}. Sun at the very top of the sky. Exactly noon. My belly knows it too.",
+        "pt_br": "{sound}. Sol bem no topo do céu. Meio-dia em ponto. Minha barriga também sabe."
+      },
+      "when": {
+        "hour": "12",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "h12_02",
+      "text": {
+        "en_us": "{sound}! The sun is right on top! That means lunch! Lunch, lunch, lunch!",
+        "pt_br": "{sound}! O sol tá bem no alto! Isso quer dizer almoço! Almoço, almoço, almoço!"
+      },
+      "when": {
+        "hour": "12",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "h12_03",
+      "text": {
+        "en_us": "{sound}. Noon.",
+        "pt_br": "{sound}. Meio-dia."
+      },
+      "when": {
+        "hour": "12",
+        "nature": "quiet"
+      }
+    },
+    {
+      "id": "h12_04",
+      "text": {
+        "en_us": "{sound_long}. The sun at its peak, the day at its middle. Half done, half ahead.",
+        "pt_br": "{sound_long}. O sol no alto, o dia no meio. Metade feita, metade pela frente."
+      },
+      "when": {
+        "hour": "12",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "h6_01",
+      "text": {
+        "en_us": "{sound}~ The sun just cleared the horizon. Day one of something new. Again.",
+        "pt_br": "{sound}~ O sol acabou de passar do horizonte. Primeiro dia de algo novo. De novo."
+      },
+      "when": {
+        "hour": "6",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "h6_02",
+      "text": {
+        "en_us": "{sound}! The sun's up! Everybody sing! {sound_twice}!",
+        "pt_br": "{sound}! O sol nasceu! Todo mundo cantando! {sound_twice}!"
+      },
+      "when": {
+        "hour": "6",
+        "body": "bird"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "h6_03",
+      "text": {
+        "en_us": "{sound_long}... six in the morning. Too early. Way too early.",
+        "pt_br": "{sound_long}... seis da manhã. Cedo demais. Muito cedo."
+      },
+      "when": {
+        "hour": "6",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "h6_04",
+      "text": {
+        "en_us": "{sound}. Dawn. We start now.",
+        "pt_br": "{sound}. Amanheceu. A gente começa agora."
+      },
+      "when": {
+        "hour": "6",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "h18_01",
+      "text": {
+        "en_us": "{sound}. The sun is touching the horizon. One moment more and it's gone.",
+        "pt_br": "{sound}. O sol tá encostando no horizonte. Mais um instante e some."
+      },
+      "when": {
+        "hour": "18",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "h18_02",
+      "text": {
+        "en_us": "{sound}. The sun is going down. The monsters will be up soon. Shelter. Now.",
+        "pt_br": "{sound}. O sol tá descendo. Os monstros acordam logo. Abrigo. Agora."
+      },
+      "when": {
+        "hour": "18",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "h18_03",
+      "text": {
+        "en_us": "{sound}! Sundown! My day is just starting!",
+        "pt_br": "{sound}! Pôr do sol! Meu dia tá só começando!"
+      },
+      "when": {
+        "hour": "18",
+        "temperament": "nocturnal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "h18_04",
+      "text": {
+        "en_us": "{sound}~ Another day with you, ending. A good one. Thank you, {trainer}.",
+        "pt_br": "{sound}~ Mais um dia com você, terminando. Um bom dia. Obrigad{s:o|a|o}, {trainer}."
+      },
+      "when": {
+        "hour": "18",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

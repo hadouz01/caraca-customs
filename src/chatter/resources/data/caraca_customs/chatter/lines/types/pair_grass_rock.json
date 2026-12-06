@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound_long}. Moss grows on old stones. I'm both the stone and the moss. Very old. Very patient.",
+        "pt_br": "{sound_long}. Musgo cresce em pedra velha. Eu sou a pedra e o musgo. Muito antig{s:o|a|e}. Muita paciência."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Electric barely touch me. Stone keeps me standing, roots keep me fed.",
+        "pt_br": "{sound}. Normal e Elétrico mal me atingem. A pedra me mantém de pé, a raiz me alimenta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice, Fighting, Bug and Steel. Four ways to crack a mossy rock. I've felt all of them.",
+        "pt_br": "{sound}. Gelo, Lutador, Inseto e Aço. Quatro jeitos de rachar uma pedra com musgo. Já senti todos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fossils of my ancestors still have leaves pressed in the stone. We were here before the forests.",
+        "pt_br": "{sound}. Os fósseis dos meus antepassados ainda têm folhas marcadas na pedra. A gente tava aqui antes das florestas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. I don't move much. Moss doesn't move much. Rocks don't move at all. I'm in the middle.",
+        "pt_br": "{sound_long}. Não me mexo muito. Musgo não se mexe muito. Pedra não se mexe nada. Eu fico no meio."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Little flowers grow in my cracks. I didn't plant them. They just found me. I let them stay.",
+        "pt_br": "{sound}. Florzinhas crescem nas minhas rachaduras. Não plantei. Elas só me acharam. Deixo ficar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ A Villager tried to sit on me, thinking I was a mossy boulder. I let him. Then I yawned. He ran! Hehe.",
+        "pt_br": "{sound}~ Um aldeão tentou sentar em mim achando que eu era uma pedra com musgo. Deixei. Aí eu bocejei. Ele correu! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Rain wears stone away and feeds the plants. I lose a little and grow a little. It evens out.",
+        "pt_br": "{sound}. A chuva desgasta a pedra e alimenta as plantas. Perco um pouco e cresço um pouco. Fica elas por elas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Ancient and green. Tough and gentle. I'm a contradiction on four legs.",
+        "pt_br": "{sound}. Antig{s:o|a|e} e verde. Resistente e gentil. Sou uma contradição de quatro patas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water types bounce off me. Electric too. Most Pokémon expect me to be weak to water. Surprise.",
+        "pt_br": "{sound}. Os tipos Água ricocheteiam em mim. Elétrico também. A maioria dos Pokémon acha que eu sou frac{s:o|a|e} contra água. Surpresa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've sat in one place for centuries before. I'd rather walk with you, {trainer}. That says a lot.",
+        "pt_br": "{sound}. Já fiquei num lugar só por séculos. Prefiro andar com você, {trainer}. Isso diz muita coisa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Stone is patient. Moss is patient. My patience with you, {trainer}? Less patient.",
+        "pt_br": "{sound}. Pedra é paciente. Musgo é paciente. Minha paciência com você, {trainer}? Menos paciente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Sit against me tonight, {trainer}. Warm stone, soft moss. Best pillow there is.",
+        "pt_br": "{sound}~ Encosta em mim hoje, {trainer}. Pedra morna, musgo macio. Melhor travesseiro que existe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop scraping moss off me. It took decades to grow. Decades, {trainer}.",
+        "pt_br": "{sound}. Para de raspar o musgo de mim. Levou décadas pra crescer. Décadas, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sat in the Villager's garden pretending to be a decorative rock. He watered me! Twice! Hehe!",
+        "pt_br": "{sound}! Sentei no jardim do aldeão fingindo ser uma pedra decorativa. Ele me regou! Duas vezes! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon sleep in my mossy shade. I don't move until they wake. I'm used to waiting.",
+        "pt_br": "{sound}. Pokémon pequenos dormem na minha sombra de musgo. Não me mexo até acordarem. Tô acostumad{s:o|a|e} a esperar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm moving! Fast! Well, fast for a rock! ...Okay, still slow! But I'm trying!",
+        "pt_br": "{sound}! Tô andando! Rápido! Bom, rápido pra uma pedra! ...Tá, ainda devagar! Mas tô tentando!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Stone remembers the past. Plants reach for the future. I'm both, standing still in between.",
+        "pt_br": "{sound_long}. A pedra lembra do passado. A planta busca o futuro. Eu sou os dois, parad{s:o|a|e} no meio."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. The moss drinks, the stone shines. I look my best when it rains, {trainer}.",
+        "pt_br": "{sound}~ Chuva. O musgo bebe, a pedra brilha. Fico no meu melhor quando chove, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... cold. My moss freezes and my stone cracks. Find me a warm cave, {trainer}.",
+        "pt_br": "{sound}... frio. Meu musgo congela e minha pedra racha. Me acha uma caverna quentinha, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "climate": "cold",
+        "weather": "snow"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night I'm just another mossy rock in the dark. Nobody notices me. Perfect for keeping watch.",
+        "pt_br": "{sound}. À noite sou só mais uma pedra com musgo no escuro. Ninguém me nota. Perfeito pra vigiar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Old stone, old trees, damp moss. This place feels ancient. Like me.",
+        "pt_br": "{sound}~ Pedra velha, árvore velha, musgo úmido. Esse lugar parece antigo. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "biome": [
+          "lush_caves",
+          "old_growth_pine_taiga",
+          "old_growth_spruce_taiga",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Moss everywhere. Relatives. Distant ones. They don't talk much. Neither do I. We get along.",
+        "pt_br": "{sound}~ Musgo pra todo lado. Parentes. Distantes. Não falam muito. Eu também não. A gente se dá bem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "biome": "lush_caves"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fossils in the walls. Leaves pressed into stone. My ancestors. Hello.",
+        "pt_br": "{sound}. Fósseis nas paredes. Folhas marcadas na pedra. Meus antepassados. Oi."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Moss intact. Stone solid. Ready. Slowly.",
+        "pt_br": "{sound}. Saí. Musgo intacto. Pedra firme. Pront{s:o|a|e}. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} tried to wash me away. Moss just grew. Stone just stood.",
+        "pt_br": "{sound}. {foe} tentou me lavar. O musgo só cresceu. A pedra só ficou."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} chipped my stone and scraped my moss. Years of growth. Gone. Rude.",
+        "pt_br": "{sound}... {foe} lascou minha pedra e raspou meu musgo. Anos de crescimento. Foram embora. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked and scraped, {trainer}. Put me somewhere damp and quiet. I'll heal. Slowly.",
+        "pt_br": "{sound}... rachad{s:o|a|e} e raspad{s:o|a|e}, {trainer}. Me põe num lugar úmido e quieto. Eu saro. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is all stone. I'm stone and moss. {mate} says I'm fancy. I'm not. Just greener.",
+        "pt_br": "{sound}. {mate} é só pedra. Eu sou pedra e musgo. {mate} diz que eu sou chique. Não sou. Só mais verde."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound_long}. Older than the forest, softer than the mountain. Patient with you, {trainer}. Always.",
+        "pt_br": "{sound_long}. Mais antig{s:o|a|e} que a floresta, mais maci{s:o|a|e} que a montanha. Paciência com você, {trainer}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

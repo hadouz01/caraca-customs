@@ -1,0 +1,207 @@
+{
+  "category": "explanation",
+  "group": "regular_balls",
+  "tier": "basic",
+  "subject": "regular_balls",
+  "order": 10,
+  "title": {
+    "en_us": "Regular Poké Ball Multipliers",
+    "pt_br": "Multiplicadores das Pokébolas Regulares"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Regular Poké Balls catch at **{regular_rate}**. Against a Pokémon of one of the Poké Ball's types, or with a status tied to them ({status}Burn{/status} for Fire, {status}Paralysis{/status} for Electric, {status}Poison{/status} for Poison, {status}Freeze{/status} for Ice), the rate goes up to **{regular_boosted}**.",
+        "pt_br": "As Pokébolas Regulares capturam com **{regular_rate}**. Contra um Pokémon de um dos tipos da Pokébola, ou com um status ligado a eles ({status}Queimadura{/status} para Fogo, {status}Paralisia{/status} para Elétrico, {status}Veneno{/status} para Veneno, {status}Congelamento{/status} para Gelo), a taxa sobe para **{regular_boosted}**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Each Regular Poké Ball shows up next to its Ancient version: both get the bonus for the same types.",
+        "pt_br": "Cada Pokébola Regular aparece ao lado da sua versão Antiga: as duas recebem o bônus para os mesmos tipos."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Bonus for",
+        "pt_br": "Bônus para"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:poke_ball",
+        "caraca_customs:ancient_poke_ball"
+      ],
+      "text": {
+        "en_us": "{type:normal} and {type:fighting}",
+        "pt_br": "{type:normal} e {type:fighting}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:premier_ball",
+        "caraca_customs:ancient_ivory_ball"
+      ],
+      "text": {
+        "en_us": "{type:normal} and {type:fighting}",
+        "pt_br": "{type:normal} e {type:fighting}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:azure_ball",
+        "caraca_customs:ancient_azure_ball"
+      ],
+      "text": {
+        "en_us": "{type:water} and {type:dragon}",
+        "pt_br": "{type:water} e {type:dragon}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:citrine_ball",
+        "caraca_customs:ancient_citrine_ball"
+      ],
+      "text": {
+        "en_us": "{type:electric}, and {status}paralyzed{/status} Pokémon",
+        "pt_br": "{type:electric}, e Pokémon {status}paralisados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:roseate_ball",
+        "caraca_customs:ancient_roseate_ball"
+      ],
+      "text": {
+        "en_us": "{type:fairy}",
+        "pt_br": "{type:fairy}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:slate_ball",
+        "caraca_customs:ancient_slate_ball"
+      ],
+      "text": {
+        "en_us": "{type:dark}",
+        "pt_br": "{type:dark}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:verdant_ball",
+        "caraca_customs:ancient_verdant_ball"
+      ],
+      "text": {
+        "en_us": "{type:grass}",
+        "pt_br": "{type:grass}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:aquamarine_ball",
+        "caraca_customs:ancient_aquamarine_ball"
+      ],
+      "text": {
+        "en_us": "{type:flying} and {type:ice}, and {status}frozen{/status} Pokémon",
+        "pt_br": "{type:flying} e {type:ice}, e Pokémon {status}congelados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:cherry_ball",
+        "caraca_customs:ancient_cherry_ball"
+      ],
+      "text": {
+        "en_us": "{type:psychic}",
+        "pt_br": "{type:psychic}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:cinnamon_ball",
+        "caraca_customs:ancient_cinnamon_ball"
+      ],
+      "text": {
+        "en_us": "{type:rock} and {type:ground}",
+        "pt_br": "{type:rock} e {type:ground}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:lavender_ball",
+        "caraca_customs:ancient_lavender_ball"
+      ],
+      "text": {
+        "en_us": "{type:poison} and {type:ghost}, and {status}poisoned{/status} Pokémon",
+        "pt_br": "{type:poison} e {type:ghost}, e Pokémon {status}envenenados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:lime_ball",
+        "caraca_customs:ancient_lime_ball"
+      ],
+      "text": {
+        "en_us": "{type:bug}",
+        "pt_br": "{type:bug}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:saffron_ball",
+        "caraca_customs:ancient_saffron_ball"
+      ],
+      "text": {
+        "en_us": "{type:fire}, and {status}burned{/status} Pokémon",
+        "pt_br": "{type:fire}, e Pokémon {status}queimados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:smoked_ball",
+        "caraca_customs:ancient_smoked_ball"
+      ],
+      "text": {
+        "en_us": "{type:steel}",
+        "pt_br": "{type:steel}"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "These are the default rates: each Poké Ball can have its own in the mod's settings, under Specific Poké Balls.",
+        "pt_br": "Essas são as taxas padrão: cada Pokébola pode ter a sua nas configurações do mod, em Pokébolas Específicas."
+      }
+    }
+  ]
+}

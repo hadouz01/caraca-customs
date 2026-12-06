@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Body and mind, trained as one. I see the punch before it lands. Then I counter.",
+        "pt_br": "{sound}. Corpo e mente, treinados como um só. Vejo o soco antes de chegar. Aí eu contra-ataco."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Rock and Psychic barely touch me. A focused mind makes a solid guard.",
+        "pt_br": "{sound}. Lutador, Pedra e Psíquico mal me atingem. Mente focada faz guarda firme."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Flying, Ghost and Fairy. Things that fly over me, phase through me or charm my focus away. Hmph.",
+        "pt_br": "{sound}. Voador, Fantasma e Fada. Coisas que voam por cima, atravessam ou tiram meu foco. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I meditate for hours every morning. Then I train for hours. Then I meditate again. Balance.",
+        "pt_br": "{sound}. Medito por horas toda manhã. Depois treino por horas. Depois medito de novo. Equilíbrio."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. The strongest punch comes from a calm mind. Anger is fast but blind. Focus sees everything.",
+        "pt_br": "{sound}. O soco mais forte vem de uma mente calma. Raiva é rápida mas cega. Foco vê tudo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I meditated so long a bird landed on my head. I didn't notice for an hour. Hehe. Good focus!",
+        "pt_br": "{sound}~ Meditei tanto que um passarinho pousou na minha cabeça. Não percebi por uma hora. Hehe. Bom foco!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Opponents think before they move. Tiny thoughts. \"Left.\" \"Kick.\" I hear them. That's not cheating. That's listening.",
+        "pt_br": "{sound}. Oponentes pensam antes de se mexer. Pensamentinho. \"Esquerda.\" \"Chute.\" Eu ouço. Isso não é trapaça. É escutar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I can stand on one foot for a whole day. Mind still, body still. Try it, {trainer}. ...Ha. Ten seconds.",
+        "pt_br": "{sound}. Consigo ficar num pé só o dia inteiro. Mente parada, corpo parado. Tenta, {trainer}. ...Ha. Dez segundos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Calm eyes, quick fists. The monks taught me: never fight angry. Fight clear.",
+        "pt_br": "{sound}. Olhos calmos, punhos rápidos. Os monges me ensinaram: nunca luta com raiva. Luta com clareza."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ghost types are hard. My fists go through them and my mind can't hold them. I need more training.",
+        "pt_br": "{sound}. Tipos Fantasma são difíceis. Meus punhos atravessam e minha mente não segura. Preciso de mais treino."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My mind is calm most days. When you're near, {trainer}, it's calm every day. Thank you.",
+        "pt_br": "{sound}. Minha mente fica calma na maioria dos dias. Quando você tá perto, {trainer}, fica calma todo dia. Obrigad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Your thoughts are restless and loud, {trainer}. It breaks my focus. Quiet them, please.",
+        "pt_br": "{sound}. Seus pensamentos tão inquietos e altos, {trainer}. Quebra meu foco. Acalma eles, por favor."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You're stressed. Sit with me. Breathe in. Hold. Breathe out. Again. Better, {trainer}?",
+        "pt_br": "{sound}. Você tá estressad{t:o|a|e}. Senta comigo. Inspira. Segura. Expira. De novo. Melhor, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. I'm trying to meditate. You're thinking about snacks. Loudly. Stop.",
+        "pt_br": "{sound}. Tô tentando meditar. Você tá pensando em lanche. Alto. Para."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager think he was meditating! He sat cross-legged in the field for an hour! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão achar que tava meditando! Ele sentou de pernas cruzadas no campo por uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young fighter was angry and wild. I taught it to breathe before it punched. It's much stronger now.",
+        "pt_br": "{sound}. Um lutador novinho tava com raiva e descontrolado. Ensinei a respirar antes de socar. Tá muito mais forte agora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Kick! Focus! Punch! Focus! Mind and body, both at full power! Hyah!",
+        "pt_br": "{sound}! Chuta! Foca! Soca! Foca! Mente e corpo, os dois com força total! Rá!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I master my body and my mind, what's left to master? Maybe the heart. That's the hardest one.",
+        "pt_br": "{sound}. Se eu dominar o corpo e a mente, o que sobra pra dominar? Talvez o coração. Esse é o mais difícil."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Dawn. The quietest minds in the world are still asleep. Perfect time to meditate.",
+        "pt_br": "{sound}~ Amanhecer. As mentes mais quietas do mundo ainda dormem. Hora perfeita pra meditar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Storm. Noise outside, calm inside. This is the real test of focus. I'm holding.",
+        "pt_br": "{sound}. Tempestade. Barulho lá fora, calma por dentro. Esse é o verdadeiro teste de foco. Tô segurando."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Clear day! Clear mind! Let's train hard, {trainer}!",
+        "pt_br": "{sound}! Dia limpo! Mente limpa! Vamos treinar pesado, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Quiet mountain. Thin air. Falling petals. This is where masters train. I'll stay a while.",
+        "pt_br": "{sound}~ Montanha quieta. Ar rarefeito. Pétala caindo. É aqui que os mestres treinam. Vou ficar um pouco."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "biome": [
+          "mountain",
+          "peak",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. So many loud thoughts. My focus is slipping. Let's pass quickly.",
+        "pt_br": "{sound}. Uma vila. Tanto pensamento alto. Meu foco tá escapando. Vamos passar rápido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. Old techniques, old wisdom. Can you read one to me, {trainer}? I'll listen while I stretch.",
+        "pt_br": "{sound}. Livros. Técnicas antigas, sabedoria antiga. Lê um pra mim, {trainer}? Escuto enquanto me alongo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Mind clear. Fists ready. Begin.",
+        "pt_br": "{sound}. Saí. Mente clara. Punhos prontos. Começa."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. I saw {foe}'s every move. Countered every one. Focus wins.",
+        "pt_br": "{sound}. Vi cada movimento de {foe}. Contra-ataquei cada um. O foco vence."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} broke my focus. My mistake. I'll meditate longer tomorrow.",
+        "pt_br": "{sound}... {foe} quebrou meu foco. Erro meu. Vou meditar mais tempo amanhã."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... body tired, mind still clear, {trainer}. Let me sit and breathe. I'll recover.",
+        "pt_br": "{sound}... corpo cansado, mente ainda clara, {trainer}. Me deixa sentar e respirar. Eu me recupero."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} fights with passion. I fight with focus. Together, we'd be unbeatable. I keep telling {mate}.",
+        "pt_br": "{sound}. {mate} luta com paixão. Eu luto com foco. Lado a lado, a gente seria imbatível. Vivo dizendo isso pra {mate}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A calm mind, a strong body, and a trainer worth fighting for. I have everything I need.",
+        "pt_br": "{sound}. Uma mente calma, um corpo forte e {t:um treinador|uma treinadora|alguém} que vale a luta. Tenho tudo que eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

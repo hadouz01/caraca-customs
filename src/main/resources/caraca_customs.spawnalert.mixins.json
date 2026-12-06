@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.spawnalert",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"SpawnAlertMixin",
+		"SpawnBucketMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,175 @@
+{
+  "category": "explanation",
+  "group": "painting",
+  "tier": "basic",
+  "subject": [
+    "caraca_customs:poke_ball_painter",
+    "caraca_customs:colourful_ball",
+    "caraca_customs:ancient_colourful_ball"
+  ],
+  "order": 10,
+  "title": {
+    "en_us": "Poké Ball Painter",
+    "pt_br": "Pintor de Poké Bolas"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/poke_ball_painter.png",
+      "width": 115,
+      "height": 132
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:caraca_customs:poke_ball_painter}** paints regular Poké Balls your way, with Apricorns as paint: the Poké Ball, the Premier Ball and the twelve colored ones, plain or ancient. Ultra Balls, Caraca Balls and special balls like the Great Ball can't be painted. What comes out is a **{item:caraca_customs:colourful_ball}**: it catches like a plain 1× ball, it's made to show off.",
+        "pt_br": "O **{item:caraca_customs:poke_ball_painter}** pinta as pokébolas regulares do seu jeito, usando bolotas como tinta: a Poké Bola, a Bola Prêmio e as doze coloridas, comuns ou antigas. Bolas Ultra, Caraca Bolas e pokébolas especiais como a Bola Grande não podem ser pintadas. O que sai é uma **{item:caraca_customs:colourful_ball}**: ela captura como uma pokébola comum de 1×, é feita para exibir."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:poke_ball_painter"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Painting",
+        "pt_br": "Pintando"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/poke_ball_painter_screen.png",
+      "width": 176,
+      "height": 96
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Put the Poké Ball in the top slot. Each row of two Apricorn slots paints one part: the **top row** paints the top lid, the **middle row** the band and the **bottom row** the bottom lid. A row left empty keeps the color the ball already had, and you need at least one Apricorn to paint, or a new sparkle picked: with no Apricorns at all, the ball keeps its colors and only gets the new sparkle, becoming a Colourful Ball.",
+        "pt_br": "Coloque a pokébola no espaço de cima. Cada fileira de dois espaços de bolota pinta uma parte: a **fileira de cima** pinta a tampa de cima, a **do meio** a faixa e a **de baixo** a tampa de baixo. Uma fileira vazia mantém a cor que a pokébola já tinha, e é preciso pelo menos uma bolota para pintar, ou um brilho novo escolhido: sem nenhuma bolota, a pokébola mantém as cores e só ganha o brilho novo, virando uma Pokébola Colorida."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:red_apricorn",
+        "cobblemon:yellow_apricorn",
+        "cobblemon:blue_apricorn",
+        "cobblemon:green_apricorn",
+        "cobblemon:pink_apricorn",
+        "cobblemon:black_apricorn",
+        "cobblemon:white_apricorn"
+      ],
+      "title": {
+        "en_us": "One Apricorn",
+        "pt_br": "Uma bolota"
+      },
+      "text": {
+        "en_us": "Gives its own color, or mixes with the color the part already has when the two mix: a gray lid and a Blue Apricorn make Iris.",
+        "pt_br": "Dá a própria cor, ou mistura com a cor que a parte já tem quando as duas se misturam: uma tampa cinza e uma bolota azul fazem Iris."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:blue_apricorn",
+        "cobblemon:yellow_apricorn",
+        "cobblemon:black_apricorn"
+      ],
+      "title": {
+        "en_us": "Two Apricorns",
+        "pt_br": "Duas bolotas"
+      },
+      "text": {
+        "en_us": "They mix. Two of the same color paint that color over anything. Two that don't mix are marked with a red ✘ and stop the painting.",
+        "pt_br": "Elas se misturam. Duas da mesma cor pintam essa cor por cima de qualquer coisa. Duas que não se misturam ganham um ✘ vermelho e impedem a pintura."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Mixes",
+        "pt_br": "Misturas"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• Black + White = **Gray**\n• Blue + Red = **Purple**\n• Yellow + Red = **Orange**\n• Green + Blue = **Teal**\n• Red + Green = **Brown**\n• Red + Pink = **Hot Pink**\n• Yellow + Green = **Lime**\n• White + Yellow = **Cream**\n• Gray + Blue = **Iris**\n• Teal + Black = **Navy**",
+        "pt_br": "• Preto + Branco = **Cinza**\n• Azul + Vermelho = **Roxo**\n• Amarelo + Vermelho = **Laranja**\n• Verde + Azul = **Verde-água**\n• Vermelho + Verde = **Marrom**\n• Vermelho + Rosa = **Pink**\n• Amarelo + Verde = **Amarelo-limão**\n• Branco + Amarelo = **Creme**\n• Cinza + Azul = **Iris**\n• Verde-água + Preto = **Navy**"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Iris and Navy can only be made one Apricorn at a time over a part that's already Gray or Teal.",
+        "pt_br": "Iris e Navy só saem com uma bolota de cada vez sobre uma parte que já é Cinza ou Verde-água."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Sparkle and result",
+        "pt_br": "Brilho e resultado"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The square on the right shows the 3D ball being made, and **↻ 360°** makes it turn. The **star** button opens the list of sparkles: pick the one your Pokémon will come out with, from the {item:caraca_customs:azure_ball}'s to the {item:cobblemon:master_ball}'s. Without picking, the ball keeps its sparkle.",
+        "pt_br": "O quadrado da direita mostra a pokébola em 3D sendo feita, e o **↻ 360°** faz ela girar. O botão de **estrela** abre a lista de brilhos: escolha com qual seus Pokémon vão sair, do da {item:caraca_customs:azure_ball} ao da {item:cobblemon:master_ball}. Sem escolher, a pokébola mantém o brilho que tinha."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **check** paints. Put more of everything in to paint many at once: you get as many as the smallest stack allows, straight into your inventory.",
+        "pt_br": "O **check** pinta. Coloque mais de tudo para pintar várias de uma vez: você recebe quantas a menor pilha permitir, direto no inventário."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ancient_colourful_ball"
+      ],
+      "text": {
+        "en_us": "Painting an ancient regular ball gives an **{item:caraca_customs:ancient_colourful_ball}**, with the ancient shape and its metal clasp in the same colors.",
+        "pt_br": "Pintar uma pokébola antiga regular dá uma **{item:caraca_customs:ancient_colourful_ball}**, com o formato antigo e o fecho de metal nas mesmas cores."
+      }
+    }
+  ]
+}

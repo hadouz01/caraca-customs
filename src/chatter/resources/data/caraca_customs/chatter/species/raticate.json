@@ -1,0 +1,12 @@
+{
+  "temperaments": [
+    "hungry",
+    "nocturnal"
+  ],
+  "bodies": [
+    "rodent"
+  ],
+  "groups": [
+    "common_rodent"
+  ]
+}

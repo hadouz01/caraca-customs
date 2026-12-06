@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A stench in the night. A bite in the dark. Venom and shadow. I'm everything people warn their children about.",
+        "pt_br": "{sound}. Um fedor na noite. Uma mordida no escuro. Veneno e sombra. Sou tudo aquilo que os pais avisam os filhos pra evitar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Poison, Grass, Ghost and Dark barely touch me. Psychics can't touch me at all.",
+        "pt_br": "{sound}. Veneno, Planta, Fantasma e Sombrio mal me atingem. Os Psíquicos nem encostam."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. My only weakness. One. Just one. Very hard to bring me down.",
+        "pt_br": "{sound}. Tipos Terrestre. Minha única fraqueza. Uma. Só uma. Muito difícil me derrubar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Garbage, sewers, alleys. Places nobody wants to go. That's where I'm strongest. Nobody bothers me there.",
+        "pt_br": "{sound}. Lixo, esgoto, beco. Lugares onde ninguém quer ir. É lá que eu sou mais forte. Ninguém me incomoda lá."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. People call me filth. They're right. Filth survives everything. Nobody calls the survivors pretty.",
+        "pt_br": "{sound}. As pessoas me chamam de imund{s:o|a|e}. Tão certas. Imundície sobrevive a tudo. Ninguém chama sobrevivente de bonito."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sprayed the Villager's door. He had to move to the barn. Hehe. It'll fade. In a month.",
+        "pt_br": "{sound}. Borrifei a porta do aldeão. Ele teve que se mudar pro celeiro. Hehe. Vai passar. Em um mês."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Pretty Pokémon get treats. Toxic, dark ones get thrown out. The world is simple like that. Simple and rotten.",
+        "pt_br": "{sound}. Pokémon bonito ganha petisco. Os tóxicos e sombrios são expulsos. O mundo é simples assim. Simples e podre."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I don't need to fight. I just need to be near. The smell does the rest.",
+        "pt_br": "{sound}. Não preciso lutar. Só preciso tá perto. O cheiro faz o resto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Toxic, filthy, unwanted. And still standing after everyone who tried to get rid of me.",
+        "pt_br": "{sound}. Tóxic{s:o|a|e}, imund{s:o|a|e}, indesejad{s:o|a|e}. E ainda de pé depois de todo mundo que tentou se livrar de mim."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics try to read me and get a headache. Fairies try to sparkle and start coughing. I'm a bad matchup for everyone.",
+        "pt_br": "{sound}. Os Psíquicos tentam me ler e ganham dor de cabeça. As Fadas tentam brilhar e começam a tossir. Sou um adversário ruim pra todo mundo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Everyone holds their nose around me. You don't, {trainer}. You never have. I'll never forget that.",
+        "pt_br": "{sound}. Todo mundo tapa o nariz perto de mim. Você não, {trainer}. Nunca tapou. Nunca vou esquecer disso."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I've been thrown away before, {trainer}. Go ahead. Do it too. I'll survive. I always do.",
+        "pt_br": "{sound}. Já fui jogad{s:o|a|e} fora antes, {trainer}. Vai. Faz também. Eu sobrevivo. Sempre sobrevivo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I won't hug you. I won't get close. But if anything ever hurts you, {trainer}, it'll wish it never existed. That's how I love.",
+        "pt_br": "{sound}... não vou te abraçar. Não vou chegar perto. Mas se alguma coisa te machucar, {trainer}, vai desejar nunca ter existido. É assim que eu amo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Clean air. Fresh flowers. Happy people. Disgusting. Take me back to the swamp.",
+        "pt_br": "{sound}. Ar limpo. Flor fresca. Gente feliz. Nojento. Me leva de volta pro pântano."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hid in the Villager's compost bin. When he opened it, I smiled. Just smiled. He hasn't been back. Hehe.",
+        "pt_br": "{sound}. Me escondi na composteira do aldeão. Quando ele abriu, eu sorri. Só sorri. Ele não voltou mais. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A stray Pokémon was starving in the alley. I showed it where the scraps are. Then I left. Nobody needs to know.",
+        "pt_br": "{sound}. Um Pokémon de rua tava passando fome no beco. Mostrei onde fica a comida que sobra. Depois fui embora. Ninguém precisa saber."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Spray! Hide! Spray! Hide! The whole village is holding its nose! Hehe!",
+        "pt_br": "{sound}! Borrifa! Esconde! Borrifa! Esconde! A vila inteira tá tapando o nariz! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything rots in the end. Kings, flowers, cities. I'm just ahead of the schedule. Rot is honest.",
+        "pt_br": "{sound}. Tudo apodrece no fim. Reis, flores, cidades. Eu só tô adiantad{s:o|a|e}. Podridão é sincera."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Night. Dark alleys. Nobody watching. My hours. Stay close, {trainer}. Or don't. Your nose, your choice.",
+        "pt_br": "{sound}. Noite. Beco escuro. Ninguém olhando. Minhas horas. Fica perto, {trainer}. Ou não. Seu nariz, sua escolha."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun. Fresh breeze. Everyone happy. Everything I hate in one afternoon.",
+        "pt_br": "{sound}. Sol forte. Brisa fresca. Todo mundo feliz. Tudo que eu odeio numa tarde só."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Rain. Everything gets damp and smells. Finally, the world smells a little like me.",
+        "pt_br": "{sound}. Chuva. Tudo fica úmido e com cheiro. Finalmente, o mundo cheira um pouco como eu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Rotting logs, black water, no sun. This is the most beautiful place in the world. Don't argue.",
+        "pt_br": "{sound}~ Tronco apodrecendo, água preta, sem sol. Esse é o lugar mais bonito do mundo. Não discute."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Clean streets, fresh bread, flower boxes. They won't stay that way long. Hehe. Kidding. Mostly.",
+        "pt_br": "{sound}. Uma vila. Rua limpa, pão fresco, floreira. Não vão ficar assim por muito tempo. Hehe. Brincadeira. Quase."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A composter. Rotting scraps. It smells like home. Can I sit by it, {trainer}?",
+        "pt_br": "{sound}. Uma composteira. Resto apodrecendo. Tem cheiro de casa. Posso sentar do lado, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "block": [
+          "composter",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Hold your noses. All of you.",
+        "pt_br": "{sound}. Saí. Tapem o nariz. Todos vocês."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} couldn't breathe and couldn't see. Over before {foe} understood.",
+        "pt_br": "{sound}. {foe} não conseguia respirar nem enxergar. Acabou antes de {foe} entender."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought the earth. My one weakness. Of course. I'll be back. I always am.",
+        "pt_br": "{sound}... {foe} trouxe a terra. Minha única fraqueza. Claro. Volto. Sempre volto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I've survived worse, {trainer}. Throw me something from there. I'll crawl somewhere dark and heal.",
+        "pt_br": "{sound}... já sobrevivi a pior, {trainer}. Me joga alguma coisa daí. Vou me arrastar pra um lugar escuro e me curar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps leaving flowers near my corner. They wilt in minutes. {mate} keeps leaving them anyway. Stubborn.",
+        "pt_br": "{sound}. {mate} vive deixando flores perto do meu canto. Murcham em minutos. {mate} continua deixando mesmo assim. Teimos{m:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. The world threw me away. You picked me up, {trainer}. If everything rots, I'll be the last thing standing beside you.",
+        "pt_br": "{sound}. O mundo me jogou fora. Você me acolheu, {trainer}. Se tudo apodrecer, eu vou ser a última coisa de pé do seu lado."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

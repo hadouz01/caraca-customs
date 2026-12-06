@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A storm dragon. Thunder is my voice and lightning is my breath.",
+        "pt_br": "{sound}. Um dragão da tempestade. O trovão é minha voz e o raio é meu sopro."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Flying, Steel and Electric barely touch me. Storm scales are tough.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Voador, Aço e Elétrico mal me atingem. Escama de tempestade é resistente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice, Ground, Dragon and Fairy. Four things that cut through a storm. I watch all of them.",
+        "pt_br": "{sound}. Gelo, Terrestre, Dragão e Fada. Quatro coisas que atravessam uma tempestade. Vigio todas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. When I'm angry, the sky gets darker. When I roar, thunder answers. Don't make me angry, {trainer}.",
+        "pt_br": "{sound}. Quando eu fico com raiva, o céu escurece. Quando eu rujo, o trovão responde. Não me irrita, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. The old legends say a dragon made the first lightning. I like to think I'm related.",
+        "pt_br": "{sound_long}. As lendas antigas dizem que um dragão criou o primeiro raio. Gosto de pensar que sou parente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! Storm clouds! My scales are tingling! Let me roar at them, {trainer}! They'll roar back!",
+        "pt_br": "{sound}! Nuvens de tempestade! Minhas escamas tão formigando! Me deixa rugir pra elas, {trainer}! Elas vão rugir de volta!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! A dragon's power and a storm's fury! Nobody stands in front of me for long!",
+        "pt_br": "{sound}! O poder de um dragão e a fúria de uma tempestade! Ninguém fica na minha frente por muito tempo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I sneezed and lit up the whole sky. The Villagers thought it was a storm. It was just me. Hehe.",
+        "pt_br": "{sound}~ Espirrei e iluminei o céu inteiro. Os aldeões acharam que era tempestade. Era só eu. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Dragon scales hold lightning like a battery. I'm always charged. Always ready.",
+        "pt_br": "{sound}. Escama de dragão guarda raio feito bateria. Tô sempre carregad{s:o|a|e}. Sempre pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. A storm doesn't hurry. It gathers, waits, then strikes. I fight the same way.",
+        "pt_br": "{sound}. Tempestade não tem pressa. Junta, espera, depois cai. Eu luto do mesmo jeito."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons choose who they follow. Storms follow no one. And yet here I am, following you, {trainer}.",
+        "pt_br": "{sound}. Dragões escolhem quem seguem. Tempestades não seguem ninguém. E mesmo assim aqui tô eu, te seguindo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A storm dragon doesn't take orders. It takes requests. Polite ones. Try again, {trainer}.",
+        "pt_br": "{sound}. Dragão da tempestade não aceita ordem. Aceita pedido. Educado. Tenta de novo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Storm coming. Stand under my wing. Lightning hits me first. Always. That's my job.",
+        "pt_br": "{sound}. Tempestade vindo. Fica debaixo da minha asa. O raio me acerta primeiro. Sempre. Esse é meu trabalho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Clear skies. No storm. No thunder. Boring. I'm in a terrible mood.",
+        "pt_br": "{sound}. Céu limpo. Sem tempestade. Sem trovão. Chato. Tô num humor terrível."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made thunder boom right over the Villager's house at noon! Clear sky! He's so confused! Hehe!",
+        "pt_br": "{sound}! Fiz um trovão estourar bem em cima da casa do aldeão ao meio-dia! Céu limpo! Ele tá tão confuso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I pulled the lightning away from the village during the storm. One strike at a time. Nobody knew. That's fine.",
+        "pt_br": "{sound}. Puxei os raios pra longe da vila durante a tempestade. Um de cada vez. Ninguém soube. Tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Let me fly into the storm and become it! Roar! Thunder! Lightning! Everything!",
+        "pt_br": "{sound}! Me deixa voar pra dentro da tempestade e virar ela! Rugido! Trovão! Raio! Tudo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Storms pass. Dragons remain. I've seen a thousand storms. I'm still here. They're not.",
+        "pt_br": "{sound_long}. Tempestades passam. Dragões ficam. Já vi mil tempestades. Ainda tô aqui. Elas não."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Thunderstorm! The sky is singing my song! I'm at full power!",
+        "pt_br": "{sound}! Tempestade! O céu tá cantando minha música! Tô com poder total!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. My scales stiffen and my sparks slow. Find me a warm storm, {trainer}.",
+        "pt_br": "{sound}. Frio. Minhas escamas travam e minhas faíscas ficam lentas. Me acha uma tempestade quente, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my scales glow with stored lightning. Nothing approaches. Sleep safely, {trainer}.",
+        "pt_br": "{sound}. À noite minhas escamas brilham com raio guardado. Nada se aproxima. Dorme tranquil{t:o|a|e}, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. High peaks where storms are born. Dragons like me were born here too. Maybe in the same storm.",
+        "pt_br": "{sound}. Picos altos onde nascem as tempestades. Dragões como eu nasceram aqui também. Talvez na mesma tempestade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "biome": [
+          "mountain",
+          "peak",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ A lightning rod. Cute. As if it could hold my lightning. Hehe.",
+        "pt_br": "{sound}~ Um para-raios. Que fofo. Como se aguentasse meu raio. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "block": "lightning_rod"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. I can feel it. Let's see whose storm is louder.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Sinto ele. Vamos ver qual tempestade é mais barulhenta."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The sky darkens! The storm dragon is here!",
+        "pt_br": "{sound}! Saí! O céu escurece! O dragão da tempestade chegou!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} stood in the storm and fell! Thunder wins!",
+        "pt_br": "{sound}! {foe} ficou na tempestade e caiu! O trovão vence!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} beat a storm dragon. Storms come back, {foe}. Bigger.",
+        "pt_br": "{sound}... {foe} venceu um dragão da tempestade. Tempestades voltam, {foe}. Maiores."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... the storm is quiet, {trainer}. Not over. Just resting. Like me.",
+        "pt_br": "{sound}... a tempestade tá quieta, {trainer}. Não acabou. Só descansando. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon too. But {mate} doesn't have a storm inside. I'll share a little thunder, {mate}.",
+        "pt_br": "{sound}. {mate} também é dragão. Mas {mate} não tem uma tempestade dentro. Vou dividir um pouco de trovão, {mate}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Thunder in my chest, lightning in my scales, loyalty in my heart. All for you, {trainer}.",
+        "pt_br": "{sound}. Trovão no peito, raio nas escamas, lealdade no coração. Tudo por você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

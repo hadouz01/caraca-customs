@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Steel and sparkles! I'm a little jewel box with big jaws! Pretty and strong! ✧",
+        "pt_br": "{sound}~ Aço e brilho! Sou uma caixinha de joia com mandíbula grande! Bonit{s:o|a|e} e forte! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Dragon and Poison can't touch me at all. Normal, Grass, Flying, Psychic, Bug, Rock, Steel, Ice and Dark barely do.",
+        "pt_br": "{sound}. Dragão e Veneno nem encostam em mim. Normal, Planta, Voador, Psíquico, Inseto, Pedra, Aço, Gelo e Sombrio mal atingem."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire and Ground. My only weaknesses. Melt me or bury me. Neither is nice.",
+        "pt_br": "{sound}. Fogo e Terrestre. Minhas únicas fraquezas. Me derrete ou me enterra. Nenhum é legal."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My cute face distracts you. My steel jaws do the rest. Teamwork!",
+        "pt_br": "{sound}. Minha cara fofinha te distrai. Minha mandíbula de aço faz o resto. Trabalho em equipe!"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Fairies used to fear iron. I'm a fairy made of steel. I fixed that problem.",
+        "pt_br": "{sound}. Fada tinha medo de ferro. Sou uma fada feita de aço. Resolvi esse problema."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I smiled at the Villager! He reached to pat me! Then he saw the jaws! He ran so fast! Hehe~",
+        "pt_br": "{sound}~ Sorri pro aldeão! Ele foi me fazer carinho! Aí viu a mandíbula! Correu tão rápido! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! I polished my steel until it sparkled like fairy dust! Look, {trainer}! I'm a disco ball! ✧",
+        "pt_br": "{sound}! Poli meu aço até brilhar feito pó de fada! Olha, {trainer}! Sou um globo espelhado! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Dragons fear me twice. Fairy magic AND steel. They don't even try anymore. I'm a little sad about it.",
+        "pt_br": "{sound}. Dragão me teme duas vezes. Magia de fada E aço. Nem tentam mais. Fico meio triste com isso."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Shiny steel, gentle magic, a pretty face. A knight from a fairy tale. The sparkly kind.",
+        "pt_br": "{sound}. Aço brilhante, magia gentil, rosto bonito. Um cavaleiro de conto de fada. Do tipo brilhante."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fire melts my steel and burns my sparkle. Ground buries both. Keep them away, {trainer}. Please.",
+        "pt_br": "{sound}. Fogo derrete meu aço e queima meu brilho. Terrestre enterra os dois. Mantém longe, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ My steel protects you and my magic makes you smile, {trainer}! I'm the perfect partner! Don't you think? ✧",
+        "pt_br": "{sound}~ Meu aço te protege e minha magia te faz sorrir, {trainer}! Sou a dupla perfeita! Não acha? ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm still smiling, {trainer}. The jaws are not. Take a hint.",
+        "pt_br": "{sound}. Ainda tô sorrindo, {trainer}. A mandíbula não. Entende o recado."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Bad things coming? Stand behind me! Steel shield, fairy sparkle! Nothing gets through! (◕‿◕✿)",
+        "pt_br": "{sound}~ Coisa ruim vindo? Fica atrás de mim! Escudo de aço, brilho de fada! Nada passa! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone either wants to hug me or run from me. Nobody just wants to talk. Make up your minds.",
+        "pt_br": "{sound}. Todo mundo ou quer me abraçar ou fugir de mim. Ninguém só quer conversar. Decidam."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I hid in the Villager's jewelry box! When he opened it, I sparkled and snapped! He dropped the whole box! Hehe~",
+        "pt_br": "{sound}~ Me escondi na caixinha de joia do aldeão! Quando ele abriu, brilhei e dei um nhac! Ele derrubou a caixa inteira! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon's toy broke. I fixed it with a bit of my steel and a sprinkle of magic. It sparkles now. Better than new.",
+        "pt_br": "{sound}. O brinquedo de um Pokémon pequeno quebrou. Consertei com um pouco do meu aço e uma pitada de magia. Agora brilha. Melhor que novo."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Sparkle! Snap! Shine! Clang! The shiniest knight in the land! ✧",
+        "pt_br": "{sound}! Brilha! Nhac! Reluz! Clang! O cavaleiro mais brilhante do reino! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Steel lasts. Magic fades. Or is it the other way around? I'd like to be the kind of thing that lasts AND sparkles.",
+        "pt_br": "{sound}. Aço resiste. Magia some. Ou é o contrário? Queria ser o tipo de coisa que permanece E brilha."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunshine on steel! I'm sparkling twice as bright! Rainbows! ✧",
+        "pt_br": "{sound}! Sol no aço! Tô brilhando duas vezes mais! Arco-íris! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust. My sparkle goes dull. Shelter, {trainer}. And a cloth.",
+        "pt_br": "{sound}. Chuva. Ferrugem. Meu brilho fica opaco. Abrigo, {trainer}. E um pano."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon! Moonlight on polished steel! I look like a little silver star!",
+        "pt_br": "{sound}~ Lua cheia! Luz da lua no aço polido! Pareço uma estrelinha prateada!"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Flowers! I'll sparkle between them like a little jewel in a garden! ✧",
+        "pt_br": "{sound}~ Flores! Vou brilhar no meio delas feito uma joinha num jardim! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A forge. Steel is born here. Fairy steel? Not here. That needs a little magic. And me.",
+        "pt_br": "{sound}. Uma forja. Aço nasce aqui. Aço de fada? Aqui não. Isso precisa de um pouco de magia. E de mim."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Melts steel, burns sparkle. Nope. Not going near it.",
+        "pt_br": "{sound}. Fogo. Derrete aço, queima brilho. Não. Não chego perto."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Shiny and ready! Smile and snap! ✧",
+        "pt_br": "{sound}~ Saí! Brilhante e pront{s:o|a|e}! Sorriso e nhac! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got distracted by my sparkle! Then bitten! Hehe~",
+        "pt_br": "{sound}~ {foe} se distraiu com meu brilho! Depois levou uma mordida! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used fire. My one big weakness. My sparkle is all sooty now.",
+        "pt_br": "{sound}... {foe} usou fogo. Minha grande fraqueza. Meu brilho tá todo cheio de fuligem agora."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... dented and dull, {trainer}. A polish and something sweet, please. I'll sparkle again.",
+        "pt_br": "{sound}... amassad{s:o|a|e} e opac{s:o|a|e}, {trainer}. Um polimento e alguma coisa doce, por favor. Vou brilhar de novo."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is a dragon! I'm double scary to {mate}! But I'm nice! See, {mate}? Big smile! ...Without the jaws!",
+        "pt_br": "{sound}~ {mate} é dragão! Dou medo em dobro pra {mate}! Mas sou legal! Viu, {mate}? Sorrisão! ...Sem a mandíbula!"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Steel to protect you, magic to make you smile, and all my heart for you, {trainer}! ✧",
+        "pt_br": "{sound}~ Aço pra te proteger, magia pra te fazer sorrir e meu coração inteiro pra você, {trainer}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

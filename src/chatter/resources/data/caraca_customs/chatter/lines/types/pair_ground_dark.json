@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I lurk in the sand with only my eyes showing. Waiting. Watching. Hungry.",
+        "pt_br": "{sound}. Fico à espreita na areia com só os olhos pra fora. Esperando. Olhando. Com fome."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric and Psychic can't touch me. Poison, Rock, Ghost and Dark barely do.",
+        "pt_br": "{sound}. Elétrico e Psíquico nem encostam em mim. Veneno, Pedra, Fantasma e Sombrio mal atingem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice, Fighting, Bug and Fairy. Many things hunt the hunter. I stay buried.",
+        "pt_br": "{sound}. Água, Planta, Gelo, Lutador, Inseto e Fada. Muita coisa caça o caçador. Fico enterrad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. The desert is cruel. Survival means striking first. I've never been the one who didn't.",
+        "pt_br": "{sound}. O deserto é cruel. Sobreviver é atacar primeiro. Nunca fui quem não atacou."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Things that wander the desert alone don't come back. I'm usually why.",
+        "pt_br": "{sound}. Quem anda sozinho no deserto não volta. Geralmente eu sou o motivo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I buried myself next to the Villager's path and blinked at him. Just blinked. He hasn't walked that way since. Hehe.",
+        "pt_br": "{sound}. Me enterrei do lado do caminho do aldeão e pisquei pra ele. Só pisquei. Ele não passa mais por lá. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Cute desert Pokémon, running in the sun. They don't know what's under the sand. Under them. Me.",
+        "pt_br": "{sound}. Pokémon fofinho do deserto, correndo no sol. Não sabem o que tem debaixo da areia. Debaixo deles. Eu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Heat waves blur the horizon. Shapes move that aren't there. Some are. Some are me.",
+        "pt_br": "{sound}. Onda de calor borra o horizonte. Formas se mexem que não existem. Algumas existem. Algumas sou eu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sand-colored skin, dark rings around my eyes. A desert hunter. Ruthless and patient.",
+        "pt_br": "{sound}. Pele cor de areia, anéis escuros nos olhos. {s:Caçador|Caçadora|Caçador} do deserto. Implacável e paciente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics try to read me and find only sand. Electric types zap me and nothing happens. Fun.",
+        "pt_br": "{sound}. Os Psíquicos tentam me ler e só acham areia. Os Elétrico me dão choque e nada acontece. Divertido."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. In the desert, you trust no one. I trust you, {trainer}. That's the most dangerous thing I've ever done.",
+        "pt_br": "{sound}. No deserto, você não confia em ninguém. Eu confio em você, {trainer}. É a coisa mais perigosa que eu já fiz."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep this up, {trainer}, and you'll find out what it's like to walk on sand that watches you.",
+        "pt_br": "{sound}. Continua assim, {trainer}, e você vai descobrir como é andar numa areia que te observa."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I buried myself around your camp last night. Eyes open. Anything that got near met my teeth. Don't thank me.",
+        "pt_br": "{sound}. Me enterrei em volta do seu acampamento ontem à noite. Olhos abertos. O que chegou perto conheceu meus dentes. Não agradece."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Grass. Rain. Mud. Nowhere to hide. Everyone sees me. I hate it here.",
+        "pt_br": "{sound}. Grama. Chuva. Lama. Nenhum lugar pra me esconder. Todo mundo me vê. Odeio aqui."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I moved the Villager's path markers in the night. He walked in circles for an hour. Hehe. The desert does that. With help.",
+        "pt_br": "{sound}. Mudei as marcações do caminho do aldeão durante a noite. Ele andou em círculo por uma hora. Hehe. O deserto faz isso. Com ajuda."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost little one was crossing the dunes. I scared off the other hunters. It never knew I was there. Better that way.",
+        "pt_br": "{sound}. Um pequeno perdido tava atravessando as dunas. Espantei os outros caçadores. Ele nunca soube que eu tava lá. Melhor assim."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Hunt! Dig! Ambush! The desert is my hunting ground!",
+        "pt_br": "{sound}! Caça! Cava! Emboscada! O deserto é meu território de caça!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The desert takes everything. Water, life, names. In the end it'll take me too. I'll make it work for it.",
+        "pt_br": "{sound}. O deserto leva tudo. Água, vida, nome. No fim vai me levar também. Vou fazer ele suar pra isso."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Burning sun. Hot sand. Prey gets slow and careless. My hours.",
+        "pt_br": "{sound}~ Sol queimando. Areia quente. A presa fica lenta e descuidada. Minhas horas."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Sand turns to mud. Can't hide. Can't hunt. Worthless day.",
+        "pt_br": "{sound}. Chuva. Areia vira lama. Não dá pra esconder. Não dá pra caçar. Dia inútil."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Desert night. Cold sand, black sky. My eyes are the only thing that shines.",
+        "pt_br": "{sound}. Noite no deserto. Areia fria, céu preto. Meus olhos são a única coisa que brilha."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The desert. Endless, cruel, honest. It doesn't pretend to be kind. Neither do I.",
+        "pt_br": "{sound}. O deserto. Sem fim, cruel, sincero. Não finge ser gentil. Nem eu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village on the edge of the desert. They put up walls. Walls don't go underground. Hehe. Kidding. Mostly.",
+        "pt_br": "{sound}. Uma vila na beira do deserto. Levantaram muros. Muro não vai pra debaixo da terra. Hehe. Brincadeira. Quase."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Sand. Let me sink in. Only my eyes. Watch, {trainer}. You can't see me. ...Right?",
+        "pt_br": "{sound}. Areia. Me deixa afundar. Só os olhos. Olha, {trainer}. Você não me vê. ...Né?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "biome": [
+          "desert",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Teeth sharp. Eyes open. Let's hunt.",
+        "pt_br": "{sound}. Saí. Dentes afiados. Olhos abertos. Vamos caçar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} walked over the wrong patch of sand.",
+        "pt_br": "{sound}. {foe} pisou no pedaço errado de areia."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} flooded my hiding spot. Fine. The desert is wide. I'll find {foe} again.",
+        "pt_br": "{sound}... {foe} inundou meu esconderijo. Tá bom. O deserto é grande. Vou achar {foe} de novo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wounded, {trainer}. Don't fuss. Just hot sand and silence. I'll heal.",
+        "pt_br": "{sound}... ferid{s:o|a|e}, {trainer}. Não faz alvoroço. Só areia quente e silêncio. Eu me curo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps splashing near my sand. On purpose. One day {mate} will step on the wrong patch. Hehe.",
+        "pt_br": "{sound}. {mate} vive espirrando água perto da minha areia. De propósito. Um dia {mate} vai pisar no pedaço errado. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. The desert taught me to trust no one. You taught me otherwise, {trainer}. I'll guard you from under every dune.",
+        "pt_br": "{sound}. O deserto me ensinou a não confiar em ninguém. Você me ensinou o contrário, {trainer}. Vou te proteger debaixo de cada duna."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

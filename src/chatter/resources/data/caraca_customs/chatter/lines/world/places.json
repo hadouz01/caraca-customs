@@ -1,0 +1,332 @@
+{
+  "lines": [
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "{sound}, brrr! It's freezing out here. Stay warm, {trainer}.",
+        "pt_br": "{sound}, brrr! Tá congelando aqui fora. Se esquenta, {trainer}."
+      },
+      "when": {
+        "climate": "cold",
+        "not_likes": "cold"
+      }
+    },
+    {
+      "id": "cold_2",
+      "text": {
+        "en_us": "{trainer}, look, my breath is making little clouds! {sound}~",
+        "pt_br": "{trainer}, olha, meu bafo tá fazendo nuvenzinhas! {sound}~"
+      },
+      "when": {
+        "climate": "cold",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "hot_1",
+      "text": {
+        "en_us": "So hot... is there any shade around here, {trainer}? Even a cactus would do. No, wait, not a cactus. {sound}...",
+        "pt_br": "Que calor... tem alguma sombra por aqui, {trainer}? Até um cacto serve. Não, pera, cacto não. {sound}..."
+      },
+      "when": {
+        "climate": "hot",
+        "not_likes": "heat"
+      }
+    },
+    {
+      "id": "hot_2",
+      "text": {
+        "en_us": "If it gets any hotter, I'm going back in my ball. {sound}.",
+        "pt_br": "Se esquentar mais um pouco, eu volto pra pokébola. {sound}."
+      },
+      "when": {
+        "climate": "hot",
+        "nature": "grumpy",
+        "not_likes": "heat"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "{sound}! This place feels dangerous. {trainer}, stay close to me.",
+        "pt_br": "{sound}! Esse lugar parece perigoso. {trainer}, fica perto de mim."
+      },
+      "when": {
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "nether_2",
+      "text": {
+        "en_us": "It's so hot and red here... I want to go home. {sound}...",
+        "pt_br": "Aqui é tão quente e vermelho... quero ir pra casa. {sound}..."
+      },
+      "when": {
+        "dimension": "nether",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_likes": "nether"
+      }
+    },
+    {
+      "id": "end_1",
+      "text": {
+        "en_us": "This place is so quiet... purple trees, floating islands, tall shadows... where are we, {trainer}? {sound_long}~",
+        "pt_br": "Esse lugar é tão quieto... árvores roxas, ilhas flutuando, sombras altas... onde a gente tá, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "dimension": "end"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "end_2",
+      "text": {
+        "en_us": "{sound}, those tall creatures are staring... Don't look back at them, {trainer}!",
+        "pt_br": "{sound}, aquelas criaturas altas tão encarando... {trainer}, não olha pra elas!"
+      },
+      "when": {
+        "dimension": "end"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}... brrr... my nose is frozen... (>_<)",
+        "pt_br": "{sound}... brrr... meu nariz congelou... (>_<)"
+      },
+      "when": {
+        "climate": "cold",
+        "age": "baby",
+        "not_likes": "cold"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_twice}~ Home sweet frozen home!",
+        "pt_br": "{sound_twice}~ Lar, doce lar congelado!"
+      },
+      "when": {
+        "climate": "cold",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. The cold sharpens the mind. I welcome it.",
+        "pt_br": "{sound}. O frio afia a mente. Eu o recebo bem."
+      },
+      "when": {
+        "climate": "cold",
+        "nature": "stoic",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_long}... the cold finds every old ache. Still, the view is splendid.",
+        "pt_br": "{sound_long}... o frio acha cada dorzinha antiga. Ainda assim, a vista é esplêndida."
+      },
+      "when": {
+        "climate": "cold",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}... my leaves are curling. Let's move somewhere warmer, please, {trainer}.",
+        "pt_br": "{sound}... minhas folhas tão enrolando. Vamos pra um lugar mais quente, por favor, {trainer}."
+      },
+      "when": {
+        "climate": "cold",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}... so hot... I'm melting like ice cream... (×_×)",
+        "pt_br": "{sound}... que calor... tô derretendo igual sorvete... (×_×)"
+      },
+      "when": {
+        "climate": "hot",
+        "age": "baby",
+        "not_likes": "heat"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! This heat feels amazing! My flame loves it here!",
+        "pt_br": "{sound}! Esse calor é incrível! Minha chama adora aqui!"
+      },
+      "when": {
+        "climate": "hot",
+        "type": "fire"
+      },
+      "tone": [
+        "sweet",
+        "excited"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... I need a lake. A pond. A puddle. Anything.",
+        "pt_br": "{sound}... preciso de um lago. Uma lagoa. Uma poça. Qualquer coisa."
+      },
+      "when": {
+        "climate": "hot",
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}. The desert teaches patience. Water teaches gratitude.",
+        "pt_br": "{sound_long}. O deserto ensina paciência. A água ensina gratidão."
+      },
+      "when": {
+        "climate": "hot",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}~ Warm sand is the best bed. I could nap here forever.",
+        "pt_br": "{sound}~ Areia quente é a melhor cama. Eu cochilava aqui pra sempre."
+      },
+      "when": {
+        "climate": "hot",
+        "type": "ground"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ Not too hot, not too cold. Just right. The Oddish around here agree.",
+        "pt_br": "{sound}~ Nem quente, nem frio. Na medida. Os Oddish daqui concordam."
+      },
+      "when": {
+        "climate": "mild"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}. This meadow feels kind. Let's rest a while, before the sun sets, {trainer}.",
+        "pt_br": "{sound}. Esse campo parece acolhedor. Vamos descansar um pouco, antes do sol se pôr, {trainer}."
+      },
+      "when": {
+        "climate": "mild",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_twice}! Lava rivers! Fire everywhere! I'm on vacation!",
+        "pt_br": "{sound_twice}! Rios de lava! Fogo pra todo lado! Tô de férias!"
+      },
+      "when": {
+        "dimension": "nether",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}~ Lost souls everywhere here. They're so dramatic.",
+        "pt_br": "{sound}~ Almas perdidas pra todo lado aqui. São tão dramáticas."
+      },
+      "when": {
+        "dimension": "nether",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}. I have heard tales of this realm. They did not exaggerate.",
+        "pt_br": "{sound_long}. Ouvi histórias deste reino. Não exageraram."
+      },
+      "when": {
+        "dimension": "nether",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}. Hostile ground. {trainer}, stay sharp.",
+        "pt_br": "{sound}. Terreno hostil. {trainer}, fica atent{t:o|a|e}."
+      },
+      "when": {
+        "dimension": "nether",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}... it's so dark and empty... I want to go home... (｡•́︿•̀｡)",
+        "pt_br": "{sound}... é tão escuro e vazio... quero ir pra casa... (｡•́︿•̀｡)"
+      },
+      "when": {
+        "dimension": "end",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound}... is this the end of the world, or just its edge, {trainer}?",
+        "pt_br": "{sound}... isso aqui é o fim do mundo, ou só a borda dele, {trainer}?"
+      },
+      "when": {
+        "dimension": "end",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. The minds here are strange. Silent, but watching.",
+        "pt_br": "{sound}. As mentes daqui são estranhas. Silenciosas, mas observando."
+      },
+      "when": {
+        "dimension": "end",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound_long}. A place outside of time. Even I feel young here.",
+        "pt_br": "{sound_long}. Um lugar fora do tempo. Até eu me sinto jovem aqui."
+      },
+      "when": {
+        "dimension": "end",
+        "age": "elder"
+      }
+    }
+  ]
+}

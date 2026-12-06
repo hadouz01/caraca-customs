@@ -1,0 +1,40 @@
+{
+  "category": "crafting",
+  "group": "storage",
+  "tier": "novice",
+  "subject": [
+    "#c:barrels/wooden",
+    "minecraft:barrel"
+  ],
+  "order": 52,
+  "title": {
+    "en_us": "Crafting Barrels",
+    "pt_br": "Criando Barris"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "6 planks and 2 wooden slabs make a **{item:minecraft:barrel}**. Mods with barrels for each wood show theirs here too.",
+        "pt_br": "6 tábuas e 2 lajes de madeira fazem um **{item:minecraft:barrel}**. Mods com barris para cada madeira mostram os deles aqui também."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

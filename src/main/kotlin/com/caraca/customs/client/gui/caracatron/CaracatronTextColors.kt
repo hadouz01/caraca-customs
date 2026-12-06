@@ -9,11 +9,9 @@ import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
 
 /**
- * Text colors of a screen color, measured from the color's own textures so resource pack colors work too. Text on the
- * screen is white on dark screens and `#191919` on light ones, and info panel text is `#A1A1A1` on dark panels (Noir)
- * and the Pokédex's gray (`#5F6A6D`) on light ones. Panel titles have a color of their own per screen color
- * ([TITLE_COLORS]). The header and the filter bar are always white ([drawHeaderText]). Screen
- * text always has a 1 px shadow, dark under white text and white under dark text.
+ * Text colors of a screen color, worked out from the color's own textures, so resource pack colors get readable text
+ * too: light text on dark parts, dark text on light ones. Panel titles have their own color per screen color
+ * ([TITLE_COLORS]), and the header and filter bar are always white ([drawHeaderText]).
  *
  * @property screen RGB color of the text on the screen itself, like the search bar.
  * @property panel RGB color of the text on the info panel, the species' name and number included.
@@ -21,7 +19,7 @@ import net.minecraft.resources.ResourceLocation
  * @property darkPanel Whether the info panel is dark.
  *
  * @author hadouz01
- * @since 1.25.3
+ * @since 1.7.4
  */
 data class CaracatronTextColors(val screen: Int, val panel: Int, val title: Int, val darkPanel: Boolean) {
 
@@ -91,7 +89,11 @@ data class CaracatronTextColors(val screen: Int, val panel: Int, val title: Int,
             "cerulean" to 0x004F60,
             "pink" to 0x5D005E,
             "lime" to 0x28472A,
-            "canary" to 0x4C4200
+            "canary" to 0x4C4200,
+            "rouge" to 0x540400,
+            "lavender" to 0x361159,
+            "navy" to 0x111247,
+            "saffron" to 0x59360F
         )
 
         /**
@@ -209,7 +211,7 @@ data class CaracatronTextColors(val screen: Int, val panel: Int, val title: Int,
          *
          * @param font Font of the text, Minecraft's default when `null`.
          */
-        private fun shadowOffset(font: ResourceLocation?): Float {
+        internal fun shadowOffset(font: ResourceLocation?): Float {
             return if (font == CobblemonResources.DEFAULT_LARGE) UNIFORM_SHADOW_OFFSET else 1.0f
         }
 

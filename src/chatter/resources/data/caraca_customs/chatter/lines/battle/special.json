@@ -1,0 +1,130 @@
+{
+  "lines": [
+    {
+      "id": "mind_won_1",
+      "text": {
+        "en_us": "That {foe}'s special attacks were scary... my head is still buzzing. {sound}.",
+        "pt_br": "Os ataques especiais daquele {foe} davam medo... minha cabeça ainda tá zumbindo. {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_sp_attack"
+      }
+    },
+    {
+      "id": "mind_won_2",
+      "text": {
+        "en_us": "{foe} tried its best. Its special attacks barely scratched me. I'm built for this! {sound}!",
+        "pt_br": "{foe} deu o seu melhor. Os ataques especiais dele mal me arranharam. Eu nasci pra isso! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_sp_attack",
+        "stat_high": "sp_defense"
+      }
+    },
+    {
+      "id": "mind_won_3",
+      "text": {
+        "en_us": "{sound}, that {foe} had a strong mind. But mine is stronger.",
+        "pt_br": "{sound}, aquele {foe} tinha uma mente forte. Mas a minha é mais."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_sp_attack",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "mind_rem_1",
+      "text": {
+        "en_us": "{sound_long}... Remember the lights and blasts that {foe} threw? I dodged most of them. Most.",
+        "pt_br": "{sound_long}... Lembra das luzes e rajadas que aquele {foe} jogava? Desviei da maioria. Da maioria."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_sp_attack"
+      }
+    },
+    {
+      "id": "mind_lost_1",
+      "text": {
+        "en_us": "That {foe}'s energy blasts were too much. I need to get tougher inside. {sound_long}~",
+        "pt_br": "As rajadas de energia daquele {foe} foram demais. Preciso ficar mais resistente por dentro. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_sp_attack"
+      }
+    },
+    {
+      "id": "mind_lost_2",
+      "text": {
+        "en_us": "{foe} beat me with power I can't even see. Now it walks with us. Life is strange. {sound}~",
+        "pt_br": "{foe} me venceu com um poder que eu nem consigo ver. Agora anda com a gente. A vida é estranha. {sound}~"
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "more_sp_attack",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "mindweak_won_1",
+      "text": {
+        "en_us": "My special attacks are on another level compared to that {foe}. {sound}.",
+        "pt_br": "{sound}, meus ataques especiais tão em outro nível comparado com aquele {foe}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_sp_attack",
+        "stat_high": "sp_attack"
+      }
+    },
+    {
+      "id": "ward_won_1",
+      "text": {
+        "en_us": "My special moves just bounced off that {foe}! Rude! {sound}!",
+        "pt_br": "Meus golpes especiais simplesmente quicavam naquele {foe}! Que falta de educação! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_sp_defense"
+      }
+    },
+    {
+      "id": "ward_won_2",
+      "text": {
+        "en_us": "{foe} shrugged off my special moves. {sound}, special moves didn't work, so I just hit it. Problem solved.",
+        "pt_br": "{foe} nem ligou pros meus golpes especiais. {sound}, golpe especial não funcionou, então eu só bati nele. Problema resolvido."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_sp_defense",
+        "stat_high": "attack"
+      }
+    },
+    {
+      "id": "ward_lost_1",
+      "text": {
+        "en_us": "{sound}! My best moves did nothing to that {foe}. I need to learn something new, {trainer}.",
+        "pt_br": "{sound}! Meus melhores golpes não fizeram nada naquele {foe}. Preciso aprender algo novo, {trainer}."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_sp_defense"
+      }
+    },
+    {
+      "id": "wardweak_won_1",
+      "text": {
+        "en_us": "That {foe} couldn't handle my special moves at all. {sound}!",
+        "pt_br": "Aquele {foe} não aguentava nada dos meus golpes especiais. {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_sp_defense"
+      }
+    }
+  ]
+}

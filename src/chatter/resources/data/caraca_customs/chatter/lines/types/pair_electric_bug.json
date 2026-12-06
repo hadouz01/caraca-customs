@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! A bug that buzzes for real! Bzzzt! My wings spark when I fly!",
+        "pt_br": "{sound}! Um inseto que zumbe de verdade! Bzzzt! Minhas asas soltam faísca quando eu voo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric, Grass, Fighting, Ground and Steel barely touch me. Small and shocking.",
+        "pt_br": "{sound}. Elétrico, Planta, Lutador, Terrestre e Aço mal me atingem. Pequen{s:o|a|e} e chocante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire and Rock types. One burns my wings, the other squashes me. I hate them both.",
+        "pt_br": "{sound}. Tipos Fogo e Pedra. Um queima minhas asas, o outro me esmaga. Odeio os dois."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I spin webs that carry a current. Anything that touches them gets a surprise. Zap!",
+        "pt_br": "{sound}. Faço teias que carregam corrente. O que encostar nelas leva uma surpresa. Zap!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I drink tiny bits of electricity from the air. Like nectar, but buzzy. Tastes like a storm.",
+        "pt_br": "{sound}. Bebo pedacinhos de eletricidade do ar. Tipo néctar, mas zumbidor. Tem gosto de tempestade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I spun a sparky web across the Villager's door! He walked into it and his hair went POOF! Hehe!",
+        "pt_br": "{sound}~ Fiz uma teia faiscante na porta do aldeão! Ele passou e o cabelo dele fez PUF! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. At night I glow like a firefly. A firefly that can shock you. Look, don't touch.",
+        "pt_br": "{sound}. À noite eu brilho feito vaga-lume. Um vaga-lume que dá choque. Olha, não toca."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I found a redstone lamp! It's like a giant firefly! I'm going to sit on it! Bzzt!",
+        "pt_br": "{sound}! Achei uma lâmpada de redstone! É tipo um vaga-lume gigante! Vou sentar nela! Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small bugs get eaten. Small bugs that shock don't. That's my whole survival plan.",
+        "pt_br": "{sound}. Inseto pequeno é comido. Inseto pequeno que dá choque não. Esse é todo o meu plano de sobrevivência."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... a bird is circling. I'm charging up just in case. Stay still, {trainer}. If it dives, it gets zapped.",
+        "pt_br": "{sound}... um pássaro tá rondando. Tô carregando por garantia. Fica parad{t:o|a|e}, {trainer}. Se ele mergulhar, leva choque."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I glow brighter when I'm near you, {trainer}! Watch! ...See? Even my wings are happy!",
+        "pt_br": "{sound}~ Eu brilho mais forte quando tô perto de você, {trainer}! Olha! ...Viu? Até minhas asas tão felizes!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Swat me one more time and you'll find out how much a small bug can sting. With electricity.",
+        "pt_br": "{sound}. Me dá mais um tapa e você vai descobrir o quanto um inseto pequeno arde. Com eletricidade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll fly around you all night and glow so you're never in the dark, {trainer}! Little lamp at your service!",
+        "pt_br": "{sound}~ Vou voar em volta de você a noite toda e brilhar pra você nunca ficar no escuro, {trainer}! Lampadinha ao seu dispor!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone calls me cute. I'm a bug that shocks. Show some respect. Bzzt.",
+        "pt_br": "{sound}. Todo mundo me chama de fof{s:o|a|e}. Sou um inseto que dá choque. Mostra respeito. Bzzt."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I hid inside the Villager's lamp. When he lit it, I zapped! He thinks his lamp is haunted! Hehe!",
+        "pt_br": "{sound}! Me escondi dentro da lamparina do aldeão. Quando ele acendeu, eu dei choque! Ele acha que a lamparina é assombrada! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A smaller bug got stuck in my web. I cut it loose. Gently. My webs are for defense, not for little ones.",
+        "pt_br": "{sound}. Um inseto menor ficou preso na minha teia. Soltei. Com cuidado. Minhas teias são pra defesa, não pros pequenos."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Zip! Zap! Buzz! I'm the fastest, sparkiest bug in the whole forest! Chase me!",
+        "pt_br": "{sound}! Zum! Zap! Bzz! Sou o inseto mais rápido e faiscante da floresta inteira! Corre atrás de mim!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fireflies glow to find each other. I glow too. Maybe I'm looking for someone. Maybe I found them, {trainer}.",
+        "pt_br": "{sound}. Vaga-lumes brilham pra se encontrar. Eu também brilho. Talvez eu esteja procurando alguém. Talvez já tenha encontrado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Lightning! The sky is full of power! I'm drinking it all up! Bzzzt!",
+        "pt_br": "{sound}! Raio! O céu tá cheio de energia! Tô bebendo tudo! Bzzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! Big drops AND short circuits! Hide me, {trainer}!",
+        "pt_br": "{sound}! Chuva! Gota grande E curto-circuito! Me esconde, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. Time to glow. Follow my little light, {trainer}. I'll keep it on all the way.",
+        "pt_br": "{sound}~ Noite. Hora de brilhar. Segue minha luzinha, {trainer}. Vou deixar acesa o caminho todo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Humid forest! Bugs everywhere! And none of them glow like me! Hehe!",
+        "pt_br": "{sound}! Floresta úmida! Inseto pra todo lado! E nenhum brilha igual eu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "biome": [
+          "jungle",
+          "forest",
+          "swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! A light! I have to go look! Bugs can't help it! Even sparky ones!",
+        "pt_br": "{sound}! Uma luz! Tenho que ir olhar! Inseto não consegue evitar! Nem os faiscantes!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "block": [
+          "redstone",
+          "lantern",
+          "torch"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Flowers! Nectar! I'll be careful not to zap them! ...Mostly!",
+        "pt_br": "{sound}! Flores! Néctar! Vou tomar cuidado pra não dar choque nelas! ...Quase sempre!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Bzzt! Wings charged! Ready!",
+        "pt_br": "{sound}! Saí! Bzzt! Asas carregadas! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got tangled in my web and zapped! Hehe! Small but shocking!",
+        "pt_br": "{sound}! {foe} se enroscou na minha teia e levou choque! Hehe! Pequeno mas chocante!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw rocks at a little bug. That's mean. I'll be back. Glowing brighter.",
+        "pt_br": "{sound}... {foe} jogou pedra num insetinho. Isso é maldade. Volto. Brilhando mais forte."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my glow is so dim, {trainer}. Let me rest on a leaf. In the sun, please.",
+        "pt_br": "{sound}... meu brilho tá tão fraquinho, {trainer}. Me deixa descansar numa folha. No sol, por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}! Night flight together! I'll glow, you follow! Hehe!",
+        "pt_br": "{sound}~ {mate}! Voo noturno junto! Eu brilho, você segue! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ],
+        "mate_type": "bug"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ A little bug with a big spark. That's me! Small, bright and always buzzing near you, {trainer}!",
+        "pt_br": "{sound}~ Um insetinho com uma faísca grande. Esse sou eu! Pequen{s:o|a|e}, brilhante e sempre zumbindo perto de você, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

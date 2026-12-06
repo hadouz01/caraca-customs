@@ -33,8 +33,19 @@
 		"caraca_customs.pokeball.mixins.json",
 		"caraca_customs.progression.mixins.json",
 		"caraca_customs.caracatron.mixins.json",
+		"caraca_customs.pasture.mixins.json",
+		"caraca_customs.armor.mixins.json",
+		"caraca_customs.furnace.mixins.json",
+		"caraca_customs.griefing.mixins.json",
+		"caraca_customs.battle.mixins.json",
+		"caraca_customs.spawnalert.mixins.json",
+		"caraca_customs.crafting.mixins.json",
 		"caraca_customs.client.mixins.json",
-		"caraca_customs.catchrate.mixins.json"
+		"caraca_customs.catchrate.mixins.json",
+		"caraca_customs.mobmon.mixins.json",
+		"caraca_customs.battleextras.mixins.json",
+		"caraca_customs.catchindicator.mixins.json",
+		"caraca_customs.xaero.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",

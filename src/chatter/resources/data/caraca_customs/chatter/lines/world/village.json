@@ -1,0 +1,141 @@
+{
+  "lines": [
+    {
+      "id": "v_01",
+      "text": {
+        "en_us": "{sound}~ A village! Bells, crops, little houses... it smells like bread and hay.",
+        "pt_br": "{sound}~ Uma vila! Sino, plantação, casinhas... tem cheiro de pão e feno."
+      },
+      "when": {
+        "near": "village"
+      }
+    },
+    {
+      "id": "v_02",
+      "text": {
+        "en_us": "So many houses! Which one is ours? {trainer}, can we live in the one with the flowers? {sound}! (◕‿◕)",
+        "pt_br": "Quanta casa! Qual é a nossa? {trainer}, a gente pode morar naquela das flores? {sound}! (◕‿◕)"
+      },
+      "when": {
+        "near": "village",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "v_03",
+      "text": {
+        "en_us": "{sound}. Villages. Bells, Villagers, Chickens. All noise, no peace.",
+        "pt_br": "{sound}. Vila. Sino, Aldeão, Galinha. Só barulho, nenhuma paz."
+      },
+      "when": {
+        "near": "village",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "v_04",
+      "text": {
+        "en_us": "{sound}! The farmers here grow carrots, potatoes AND wheat! This is paradise!",
+        "pt_br": "{sound}! Os fazendeiros daqui plantam cenoura, batata E trigo! Isso é o paraíso!"
+      },
+      "when": {
+        "near": "village",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "v_05",
+      "text": {
+        "en_us": "{sound_long}. A village is a promise its people keep to one another every day. Tread gently here.",
+        "pt_br": "{sound_long}. Uma vila é uma promessa que seu povo cumpre uns com os outros todo dia. Caminhe com gentileza aqui."
+      },
+      "when": {
+        "near": "village",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "v_06",
+      "text": {
+        "en_us": "Hehe, I rang the village bell and everyone ran inside. Oops. {sound_twice}.",
+        "pt_br": "Hehe, toquei o sino da vila e todo mundo correu pra dentro de casa. Ops. {sound_twice}."
+      },
+      "when": {
+        "near": "village",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "v_07",
+      "text": {
+        "en_us": "{sound}. I'll walk the edges of the village tonight. If raiders come, they'll meet me first.",
+        "pt_br": "{sound}. Vou rondar a vila hoje à noite. Se vierem saqueadores, vão me encontrar primeiro."
+      },
+      "when": {
+        "near": "village",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "v_08",
+      "text": {
+        "en_us": "{sound}... the Villagers all ran home when the sun went down. {trainer}, they know something we should know too.",
+        "pt_br": "{sound}... os Aldeões correram todos pra casa quando o sol se pôs. {trainer}, eles sabem algo que a gente também devia saber."
+      },
+      "when": {
+        "near": "village",
+        "time": "night"
+      }
+    },
+    {
+      "id": "v_09",
+      "text": {
+        "en_us": "{sound}~ Can we build our own house here, {trainer}? Next to the Villagers? We'd be great neighbors!",
+        "pt_br": "{sound}~ A gente pode construir nossa casa aqui, {trainer}? Do lado dos Aldeões? A gente ia ser ótimos vizinhos!"
+      },
+      "when": {
+        "near": "village",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "v_10",
+      "text": {
+        "en_us": "{sound}. So many hay bales and wooden houses here... I'll keep my flame small. Promise, {trainer}.",
+        "pt_br": "{sound}. Quanto fardo de feno e casa de madeira aqui... vou manter minha chama pequena. Prometo, {trainer}."
+      },
+      "when": {
+        "near": "village",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "v_11",
+      "text": {
+        "en_us": "{sound}~ The village crops look so happy! I gave the wheat a little boost. Don't tell the farmer, {trainer}.",
+        "pt_br": "{sound}~ A plantação da vila tá tão feliz! Dei uma forcinha pro trigo. {trainer}, não conta pro fazendeiro."
+      },
+      "when": {
+        "near": "village",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "v_12",
+      "text": {
+        "en_us": "{sound}! A whole village to explore! The blacksmith! The library! The bell! Where first, {trainer}?!",
+        "pt_br": "{sound}! Uma vila inteira pra explorar! O ferreiro! A biblioteca! O sino! Por onde a gente começa, {trainer}?!"
+      },
+      "when": {
+        "near": "village",
+        "nature": "energetic"
+      }
+    }
+  ]
+}

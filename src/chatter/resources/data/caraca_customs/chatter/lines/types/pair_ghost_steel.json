@@ -1,0 +1,501 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A blade with a soul in it. Sometimes the soul is mine. Sometimes it's whoever held me last.",
+        "pt_br": "{sound}. Uma lâmina com uma alma dentro. Às vezes a alma é minha. Às vezes é de quem me segurou por último."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fighting and Poison can't touch me. Grass, Flying, Bug, Psychic, Rock, Dragon, Steel, Ice and Fairy barely do.",
+        "pt_br": "{sound}. Normal, Lutador e Veneno nem encostam em mim. Planta, Voador, Inseto, Psíquico, Pedra, Dragão, Aço, Gelo e Fada mal atingem."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ground, Ghost and Dark. Melt the blade, bury it, or break the spirit. Few ways. All of them painful.",
+        "pt_br": "{sound}. Fogo, Terrestre, Fantasma e Sombrio. Derrete a lâmina, enterra ou quebra o espírito. Poucas maneiras. Todas doloridas."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Old swords say that whoever grabs my hilt falls under my control. Don't touch the handle, {trainer}. Seriously.",
+        "pt_br": "{sound}. Espadas antigas dizem que quem segura meu cabo fica sob meu controle. Não encosta no cabo, {trainer}. Sério."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ancient kings carried blades like me. They won wars. Then they lost their minds. Cause and effect.",
+        "pt_br": "{sound}. Reis antigos carregavam lâminas como eu. Venciam guerras. Depois perdiam o juízo. Causa e efeito."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I floated next to the Villager's weapon rack and pretended to be a sword. He reached for me. I moved. Hehe.",
+        "pt_br": "{sound}. Flutuei do lado das armas do aldeão fingindo ser espada. Ele foi me alcançar. Eu me mexi. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Swords remember every battle. Every swing, every clash. I remember a thousand. None of them were mine.",
+        "pt_br": "{sound}. Espada lembra de cada batalha. Cada golpe, cada choque. Lembro de mil. Nenhuma foi minha."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Shield up, I'm a wall. Blade out, I'm a storm. Choose wisely which one you want to face.",
+        "pt_br": "{sound}. Escudo pra cima, sou muralha. Lâmina pra fora, sou tempestade. Escolhe bem qual você quer enfrentar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold steel, haunted soul, a blade that chooses its wielder. I chose you, {trainer}. Be worthy.",
+        "pt_br": "{sound}. Aço frio, alma assombrada, uma lâmina que escolhe quem empunha. Escolhi você, {trainer}. Seja digno."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... the warriors who carried me before are all gone. Their names are rust on my blade. I polish them. I remember.",
+        "pt_br": "{sound}... os guerreiros que me carregaram antes se foram. Os nomes deles são ferrugem na minha lâmina. Eu lustro. Eu lembro."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Kings tried to wield me. I broke them. You don't wield me, {trainer}. You walk beside me. That's different.",
+        "pt_br": "{sound}. Reis tentaram me empunhar. Quebrei eles. Você não me empunha, {trainer}. Você anda do meu lado. É diferente."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My hilt is right here, {trainer}. Go ahead. Grab it. See who controls whom.",
+        "pt_br": "{sound}. Meu cabo tá bem aqui, {trainer}. Vai. Segura. Vê quem controla quem."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something crept toward you in your sleep. I stood between you and it. Shield up all night. You're safe.",
+        "pt_br": "{sound}. Algo veio atrás de você enquanto você dormia. Fiquei entre você e a coisa. Escudo erguido a noite toda. Você tá segur{t:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rust spots again. A legendary blade with rust. The ghosts inside are laughing at me. Shut up.",
+        "pt_br": "{sound}. Ferrugem de novo. Uma lâmina lendária enferrujada. Os fantasmas aqui dentro tão rindo de mim. Calados."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I made the Villager's sword rattle in its sheath all night. He thinks it's possessed. It isn't. I am. Hehe.",
+        "pt_br": "{sound}. Fiz a espada do aldeão chacoalhar na bainha a noite toda. Ele acha que tá possuída. Não tá. Eu tô. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A broken sword was lying in old ruins. A spirit was still in it, crying. I sat with it until it could let go.",
+        "pt_br": "{sound}. Uma espada quebrada tava numa ruína antiga. Um espírito ainda tava nela, chorando. Fiquei com ele até conseguir partir."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slash! Shield! Slash! Spin! The blade dances! Who wants to dance?",
+        "pt_br": "{sound}! Corte! Escudo! Corte! Gira! A lâmina dança! Quem quer dançar?"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A sword is made for one thing. I was made for that thing. And yet here I am, protecting instead. Maybe purpose can change.",
+        "pt_br": "{sound}. Espada é feita pra uma coisa só. Fui feit{s:o|a|e} pra isso. Mesmo assim, aqui tô eu, protegendo em vez disso. Talvez o propósito possa mudar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My blade glows faintly with old spirits. They're quiet tonight. So am I.",
+        "pt_br": "{sound}~ Noite. Minha lâmina brilha fraquinho com espíritos antigos. Tão quietos hoje. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust. On a legendary blade. Shelter, {trainer}. And oil. Please.",
+        "pt_br": "{sound}. Chuva. Ferrugem. Numa lâmina lendária. Abrigo, {trainer}. E óleo. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Lightning strikes blades! Let it come! I'll cut the bolt in half! ...Maybe stand back, {trainer}.",
+        "pt_br": "{sound}! Raio cai em lâmina! Deixa vir! Corto o raio no meio! ...Melhor ficar longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old ruins. Old battles. I can hear the swords that fell here. They still want to fight.",
+        "pt_br": "{sound}. Ruína antiga. Batalha antiga. Ouço as espadas que caíram aqui. Ainda querem lutar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "structure": "ruins"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A forge. Where blades are born. I don't remember being born. Only waking.",
+        "pt_br": "{sound}. Uma forja. Onde as lâminas nascem. Não lembro de nascer. Só de acordar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron guardian. No soul. Only duty. I used to be like that. Then I started remembering.",
+        "pt_br": "{sound}. Um guardião de ferro. Sem alma. Só dever. Eu era assim. Aí comecei a lembrar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Blade drawn! Shield ready!",
+        "pt_br": "{sound}! Saí! Lâmina desembainhada! Escudo pronto!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} faced a blade with a thousand battles in it. Today was a thousand and one.",
+        "pt_br": "{sound}. {foe} enfrentou uma lâmina com mil batalhas dentro. Hoje foi a mil e uma."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} broke through my shield. I'll remember {foe}. Blades don't forget.",
+        "pt_br": "{sound}... {foe} atravessou meu escudo. Vou lembrar de {foe}. Lâmina não esquece."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... blade chipped, spirit tired, {trainer}. A whetstone. Some quiet. I'll be sharp again.",
+        "pt_br": "{sound}... lâmina lascada, espírito cansado, {trainer}. Uma pedra de amolar. Um pouco de silêncio. Vou ficar afiad{s:o|a|e} de novo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} fights with fists. Honest, simple. My blade passes through {mate}'s punches. Still, I respect the spirit.",
+        "pt_br": "{sound}. {mate} luta com os punhos. Honestidade, simplicidade. Os socos de {mate} me atravessam. Mesmo assim, respeito o espírito."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A thousand warriors carried me. Only you, {trainer}, I chose to walk beside. Don't make me regret it. You won't.",
+        "pt_br": "{sound}. Mil guerreiros me carregaram. Só você, {trainer}, eu escolhi pra andar do lado. Não me faz me arrepender. Você não vai."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

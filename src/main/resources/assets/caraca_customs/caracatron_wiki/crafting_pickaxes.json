@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:pickaxes",
+  "order": 9,
+  "title": {
+    "en_us": "Pickaxe",
+    "pt_br": "Picareta"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "3 of the material on the top row and 2 sticks down the middle.",
+        "pt_br": "3 do material na linha de cima e 2 gravetos no meio, para baixo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every pickaxe the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de picareta que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

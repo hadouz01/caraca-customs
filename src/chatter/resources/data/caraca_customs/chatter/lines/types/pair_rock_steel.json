@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Iron and stone. Walls that walk. I'm the hardest thing in any room.",
+        "pt_br": "{sound}. Ferro e pedra. Muralha que anda. Sou a coisa mais resistente de qualquer lugar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Flying, Rock, Bug, Psychic, Dragon and Fairy barely touch me. Poison does nothing. Hard to scratch.",
+        "pt_br": "{sound}. Normal, Voador, Pedra, Inseto, Psíquico, Dragão e Fada mal me atingem. Veneno não faz nada. Difícil de arranhar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting and Ground. Four times the pain each. Water too. They're the only ones who make me worry.",
+        "pt_br": "{sound}. Lutador e Terrestre. Quatro vezes a dor cada. Água também. São os únicos que me preocupam."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I eat iron ore straight from the mountain. Then I use it to build my armor. Very efficient.",
+        "pt_br": "{sound}. Como minério de ferro direto da montanha. Depois uso pra fazer minha armadura. Muito eficiente."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. A mountain is my territory. I guard it. I eat from it. I fight for it. Nothing takes it from me.",
+        "pt_br": "{sound}. Uma montanha é meu território. Guardo. Como dela. Luto por ela. Nada tira de mim."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I headbutted the Villager's iron door to say hello! It has a dent shaped like me now! Hehe!",
+        "pt_br": "{sound}~ Dei uma cabeçada na porta de ferro do aldeão pra dar oi! Agora tem um amassado com meu formato! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Each scratch on my armor is a battle. I remember every one. This one? A very stubborn Onix.",
+        "pt_br": "{sound}. Cada arranhão na minha armadura é uma batalha. Lembro de cada uma. Esse aqui? Um Onix muito teimoso."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A mountain full of iron! It's like a buffet! Can I eat a little, {trainer}? Just a little!",
+        "pt_br": "{sound}! Uma montanha cheia de ferro! É tipo um bufê! Posso comer um pouco, {trainer}? Só um pouquinho!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Iron armor, stone body, mountain heart. I don't move unless I want to. And I rarely want to.",
+        "pt_br": "{sound}. Armadura de ferro, corpo de pedra, coração de montanha. Não saio do lugar se não quiser. E raramente quero."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fighting types punch my armor and it actually hurts. Four times. I hate that. Respect it, though.",
+        "pt_br": "{sound}. Lutador soca minha armadura e dói de verdade. Quatro vezes. Odeio isso. Respeito, porém."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My armor protects my mountain. You're part of my mountain now, {trainer}. Nothing touches you.",
+        "pt_br": "{sound}. Minha armadura protege minha montanha. Você faz parte da minha montanha agora, {trainer}. Nada encosta em você."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a wall of iron and stone in a bad mood, {trainer}. Don't walk into me today.",
+        "pt_br": "{sound}. Sou uma muralha de ferro e pedra de mau humor, {trainer}. Não tromba em mim hoje."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Storm coming. Stand behind me. I'm a wall. Nothing gets past a wall.",
+        "pt_br": "{sound}. Tempestade vindo. Fica atrás de mim. Sou uma muralha. Nada passa por uma muralha."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Miners keep digging into my mountain. Every pickaxe swing is a personal insult. I'm going to have a word with them.",
+        "pt_br": "{sound}. Mineradores vivem cavando minha montanha. Cada picaretada é um insulto pessoal. Vou ter uma conversa com eles."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood in the Villager's mine shaft and pretended to be iron ore! He swung his pickaxe! It bounced! Hehe!",
+        "pt_br": "{sound}! Fiquei no poço da mina do aldeão fingindo ser minério! Ele bateu a picareta! Quicou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A cave-in trapped some Pokémon. I pushed the rocks away with my armor. Slowly. Everyone got out.",
+        "pt_br": "{sound}. Um desabamento prendeu uns Pokémon. Empurrei as pedras com minha armadura. Devagar. Todo mundo saiu."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Charge! Headbutt! Clang! Crash! Unstoppable force! Immovable object! I'm both!",
+        "pt_br": "{sound}! Avança! Cabeçada! Clang! Bum! Força imparável! Objeto imóvel! Sou os dois!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Mountains outlast everything. I'm part mountain. Will I outlast everyone I love? That's the only thing that worries me.",
+        "pt_br": "{sound_long}. Montanhas duram mais que tudo. Sou parte montanha. Vou durar mais que todo mundo que eu amo? É a única coisa que me preocupa."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sun on iron! I'm shining like a mountain peak! Look, {trainer}!",
+        "pt_br": "{sound}! Sol no ferro! Tô brilhando feito pico de montanha! Olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust on my armor. Erosion on my stone. Double damage. Shelter. Now.",
+        "pt_br": "{sound}. Chuva. Ferrugem na armadura. Erosão na pedra. Dano dobrado. Abrigo. Agora."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Underground! Iron ore everywhere! I can taste it in the air! Home!",
+        "pt_br": "{sound}! Debaixo da terra! Minério de ferro pra todo lado! Sinto o gosto no ar! Casa!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Mountains. My territory. Every peak, every cave, every vein of ore. Mine.",
+        "pt_br": "{sound}. Montanhas. Meu território. Cada pico, cada caverna, cada veio de minério. Meu."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "biome": [
+          "mountain",
+          "stony_peaks",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Iron! Snack! Armor material! Both! Can I, {trainer}?",
+        "pt_br": "{sound}! Ferro! Lanche! Material de armadura! Os dois! Posso, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "block": [
+          "ore",
+          "metal"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Water. Rust and erosion in liquid form. I'm staying right here. Far from it.",
+        "pt_br": "{sound}. Água. Ferrugem e erosão em forma líquida. Vou ficar bem aqui. Longe dela."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Iron and stone! Unbreakable!",
+        "pt_br": "{sound}! Saí! Ferro e pedra! Inquebrável!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit a wall of iron! The wall won!",
+        "pt_br": "{sound}! {foe} bateu numa muralha de ferro! A muralha venceu!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} punched through my armor. Four times the pain. I'll eat some iron and rebuild. Thicker.",
+        "pt_br": "{sound}... {foe} socou através da minha armadura. Quatro vezes a dor. Vou comer ferro e reconstruir. Mais reforçada."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... armor dented, {trainer}. Some iron ore and rest, please. I'll rebuild.",
+        "pt_br": "{sound}... armadura amassada, {trainer}. Um pouco de minério de ferro e descanso, por favor. Eu reconstruo."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps wanting to spar. Four times the pain, {mate}. ...Fine. One round. Gently.",
+        "pt_br": "{sound}. {mate} vive querendo treinar. Quatro vezes a dor, {mate}. ...Tá. Um round. Com calma."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Iron armor, stone heart, a mountain's loyalty. Nothing moves me from your side, {trainer}. Nothing.",
+        "pt_br": "{sound}. Armadura de ferro, coração de pedra, lealdade de montanha. Nada me tira do seu lado, {trainer}. Nada."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

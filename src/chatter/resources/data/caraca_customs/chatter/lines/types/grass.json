@@ -1,0 +1,276 @@
+{
+  "lines": [
+    {
+      "id": "sun_1",
+      "text": {
+        "en_us": "This sun is giving me so much energy, I feel stronger than ever! {sound_long}~!!",
+        "pt_br": "Esse sol tá me deixando com muita energia, me sinto mais forte do que nunca! {sound_long}~!!"
+      },
+      "when": {
+        "type": "grass",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sun_2",
+      "text": {
+        "en_us": "Photosynthesis time! Ahhh. {sound}~",
+        "pt_br": "Hora da fotossíntese! Ahhh. {sound}~"
+      },
+      "when": {
+        "type": "grass",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "A little rain is nice. My leaves are drinking it all up. {sound}.",
+        "pt_br": "Uma chuvinha é bom. Minhas folhas tão bebendo tudinho. {sound}."
+      },
+      "when": {
+        "type": "grass",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "flower_1",
+      "text": {
+        "en_us": "Smell that, {trainer}? Flowers nearby. I love it here. {sound}~",
+        "pt_br": "Sentiu esse cheiro, {trainer}? Tem flores por perto. Adoro aqui. {sound}~"
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "Brr... plants don't like frost, {trainer}. {sound}...",
+        "pt_br": "Brr... planta não gosta de geada, {trainer}. {sound}..."
+      },
+      "when": {
+        "type": "grass",
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_1",
+      "text": {
+        "en_us": "No sunlight... I'm running low on energy. {sound}...",
+        "pt_br": "Sem luz do sol... minha energia tá acabando. {sound}..."
+      },
+      "when": {
+        "type": "grass",
+        "time": "night"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "Nothing can grow here. It makes me sad. {sound}...",
+        "pt_br": "Nada consegue crescer aqui. Isso me deixa triste. {sound}..."
+      },
+      "when": {
+        "type": "grass",
+        "dimension": "nether"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "The trees here are old and kind. They're whispering. {sound}.",
+        "pt_br": "{sound_long}... As árvores daqui são velhas e gentis. Elas tão sussurrando."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Some berries would help me grow. Just saying. {sound}~",
+        "pt_br": "Umas frutinhas me ajudariam a crescer. Só dizendo. {sound}~"
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ My leaves are rustling. That means I'm happy!",
+        "pt_br": "{sound}~ Minhas folhas tão farfalhando. Quer dizer que eu tô feliz!"
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Bug types nibble on me. Fire types roast me. Flying types peck me. {sound}. Life is hard.",
+        "pt_br": "Tipo Inseto me mordisca. Tipo Fogo me assa. Tipo Voador me bica. {sound}. A vida é dura."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. I can feel the roots of every tree around here. They're all connected.",
+        "pt_br": "{sound}. Sinto as raízes de todas as árvores daqui. Elas tão todas ligadas."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "A little water and a lot of sun. That's my recipe for a great day. {sound}~",
+        "pt_br": "Um pouco de água e muito sol. Essa é minha receita pra um ótimo dia. {sound}~"
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! I grew a new leaf today! Look, look, {trainer}!",
+        "pt_br": "{sound}! Nasceu uma folha nova em mim hoje! Olha, olha, {trainer}!"
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Water and ground types don't stand a chance against me. {sound}. Hehe.",
+        "pt_br": "Tipo Água e Terra não têm chance contra mim. {sound}. Hehe."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}~ Flowers bloom wherever I nap. It's a gift.",
+        "pt_br": "{sound_long}~ Nascem flores onde eu tiro soneca. É um dom."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Please don't step on the sprouts, {trainer}. They're just babies. {sound}.",
+        "pt_br": "Por favor, não pisa nos brotinhos, {trainer}. Eles são bebês. {sound}."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. I smell rain coming. The plants are excited. Me too.",
+        "pt_br": "{sound}. Sinto cheiro de chuva vindo. As plantas tão animadas. Eu também."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{move:solarbeam} takes time to charge. Good things take time. {sound}.",
+        "pt_br": "{move:solarbeam} demora pra carregar. Coisas boas levam tempo. {sound}."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ I could make this whole field bloom if I wanted. Should I, {trainer}?",
+        "pt_br": "{sound}~ Eu podia fazer esse campo inteiro florescer se quisesse. Faço, {trainer}?"
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "The berry bushes here are healthy. Someone takes good care of them. {sound}.",
+        "pt_br": "As moitas de fruta daqui tão saudáveis. Alguém cuida bem delas. {sound}."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}! {move:leechseed} is my favorite move. Sharing is caring! Hehe.",
+        "pt_br": "{sound}! {move:leechseed} é meu golpe favorito. Dividir é cuidar! Hehe."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Old forests are like grandparents. Quiet, wise, a little creaky. {sound}.",
+        "pt_br": "Florestas antigas são como avós. Quietas, sábias, meio rangentes. {sound}."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ Let's plant a berry tree together someday, {trainer}. A tree for us.",
+        "pt_br": "{sound}~ Vamos plantar uma árvore de fruta juntos um dia, {trainer}. Uma árvore nossa."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

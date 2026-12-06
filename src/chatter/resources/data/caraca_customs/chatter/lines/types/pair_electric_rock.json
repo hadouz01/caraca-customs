@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A boulder with lightning inside. Touch me and find out what that means.",
+        "pt_br": "{sound}. Um pedregulho com raio dentro. Encosta em mim e descobre o que isso quer dizer."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Flying, Electric and Poison barely touch me. A charged rock is a hard thing to break.",
+        "pt_br": "{sound}. Normal, Fogo, Voador, Elétrico e Veneno mal me atingem. Pedra carregada é difícil de quebrar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. They crumble my rock AND eat my sparks. Worst enemy.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. Esfarelam minha pedra E comem minhas faíscas. Pior inimigo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Magnetic rocks pull iron toward them. I pull iron AND trouble. Nails, minecarts, angry Villagers.",
+        "pt_br": "{sound}. Pedras magnéticas puxam ferro. Eu puxo ferro E encrenca. Prego, carrinho de mina, aldeão irritado."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Lightning strikes stone and leaves a mark forever. I'm that mark. Walking around.",
+        "pt_br": "{sound}. O raio cai na pedra e deixa uma marca pra sempre. Eu sou essa marca. Andando por aí."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I rolled downhill and sparked the whole way down! Like a falling star! Bzzt-rumble!",
+        "pt_br": "{sound}~ Rolei morro abaixo faiscando o caminho todo! Tipo uma estrela cadente! Bzzt-brum!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Some stones remember lightning. You can feel it if you hold them long enough. I am one of those stones.",
+        "pt_br": "{sound}. Algumas pedras lembram do raio. Dá pra sentir se você segurar elas por tempo suficiente. Eu sou uma dessas pedras."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! When I'm charged, I glow through my cracks! Look! I'm a lantern made of rock!",
+        "pt_br": "{sound}! Quando eu tô carregad{s:o|a|e}, brilho pelas rachaduras! Olha! Sou uma lanterna de pedra!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Slow and sturdy, with a hidden spark. Like a thunderstorm sleeping inside a mountain.",
+        "pt_br": "{sound}. Lent{s:o|a|e} e resistente, com uma faísca escondida. Tipo uma tempestade dormindo dentro de uma montanha."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water and Grass types think I'm easy. One splash, one vine. Then they meet my sparks.",
+        "pt_br": "{sound}. Os tipos Água e Planta acham que eu sou fácil. Um respingo, um cipó. Aí conhecem minhas faíscas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Stone is steady. Lightning is fast. My loyalty to you, {trainer}, is both. Steady and quick to act.",
+        "pt_br": "{sound}. Pedra é firme. Raio é rápido. Minha lealdade a você, {trainer}, é as duas coisas. Firme e rápida pra agir."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a charged rock in a bad mood. Don't kick me today, {trainer}. You'll regret it twice.",
+        "pt_br": "{sound}. Sou uma pedra carregada de mau humor. Não me chuta hoje, {trainer}. Você vai se arrepender duas vezes."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I'll sit by the door all night and glow through my cracks. Nobody gets in. You sleep, {trainer}.",
+        "pt_br": "{sound}. Vou ficar na porta a noite toda brilhando pelas rachaduras. Ninguém entra. Você dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everything metal keeps sticking to me. Nails, buckets, a minecart. Leave me alone, metal.",
+        "pt_br": "{sound}. Tudo de metal fica grudando em mim. Prego, balde, carrinho de mina. Me deixa em paz, metal."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sat next to the Villager's iron door and magnetized it shut! He's been pulling for ten minutes! Hehe!",
+        "pt_br": "{sound}! Sentei do lado da porta de ferro do aldeão e magnetizei ela fechada! Ele tá puxando faz dez minutos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon hide behind me when storms come. I take the lightning so they don't have to.",
+        "pt_br": "{sound}. Pokémon pequenos se escondem atrás de mim quando vem tempestade. Eu levo os raios pra eles não precisarem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Rumble! Zap! Rumble! Zap! I'm a landslide with lightning! Out of the way!",
+        "pt_br": "{sound}! Brum! Zap! Brum! Zap! Sou um deslizamento com raio! Sai da frente!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Lightning lives for a heartbeat. Stone lives for ages. Inside me, a heartbeat that lasts forever. Strange gift.",
+        "pt_br": "{sound_long}. O raio vive uma batida de coração. A pedra vive eras. Dentro de mim, uma batida que dura pra sempre. Presente estranho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Thunderstorm! Lightning hits the rocks and I soak it all up! Fully charged!",
+        "pt_br": "{sound}! Tempestade! O raio bate nas pedras e eu absorvo tudo! Carga total!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain seeping into my cracks. Sparks fizzling. Not a good day for a charged rock.",
+        "pt_br": "{sound}. Chuva entrando nas rachaduras. Faísca chiando. Não é um bom dia pra uma pedra carregada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Underground. Iron in the walls. It hums with my current. I feel very at home.",
+        "pt_br": "{sound}. Debaixo da terra. Ferro nas paredes. Zumbe com minha corrente. Me sinto muito em casa."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Rocky peaks. Lightning strikes here often. This is where I was born. Probably.",
+        "pt_br": "{sound}. Picos de pedra. O raio cai aqui com frequência. Foi aqui que eu nasci. Provavelmente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "biome": [
+          "mountain",
+          "badlands",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Metal block. It's pulling at me. Or I'm pulling at it. Hard to say who started it.",
+        "pt_br": "{sound}. Bloco de metal. Tá me puxando. Ou eu tô puxando ele. Difícil dizer quem começou."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "block": [
+          "lightning_rod",
+          "metal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Ore nearby. My magnetism is tingling. Want me to find it, {trainer}? I'm a walking compass.",
+        "pt_br": "{sound}. Minério aqui perto. Meu magnetismo tá formigando. Quer que eu ache, {trainer}? Sou uma bússola que anda."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "block": [
+          "ore",
+          "metal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Rock solid! Fully charged!",
+        "pt_br": "{sound}! Saí! Firme como pedra! Carga total!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit a charged rock and got zapped for the trouble! Hehe!",
+        "pt_br": "{sound}! {foe} bateu numa pedra carregada e levou choque pelo esforço! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought dirt. Crumbled my rock and grounded my spark. Hate it.",
+        "pt_br": "{sound}... {foe} trouxe terra. Esfarelou minha pedra e aterrou minha faísca. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked and drained, {trainer}. Somewhere dry. Maybe near a lightning rod. Please.",
+        "pt_br": "{sound}... rachad{s:o|a|e} e descarregad{s:o|a|e}, {trainer}. Um lugar seco. Talvez perto de um para-raios. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} keeps sticking to me. Magnetism. Not affection. ...Okay, maybe a little affection.",
+        "pt_br": "{sound}~ {mate} vive grudando em mim. Magnetismo. Não carinho. ...Tá, talvez um pouco de carinho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A mountain's patience with a storm's heart. That's me, {trainer}. Slow to anger. Fast to strike.",
+        "pt_br": "{sound}. A paciência de uma montanha com o coração de uma tempestade. Esse sou eu, {trainer}. Lent{s:o|a|e} pra me irritar. Rápid{s:o|a|e} pra atacar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

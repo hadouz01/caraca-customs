@@ -1,0 +1,150 @@
+{
+  "lines": [
+    {
+      "id": "xt_noon_1",
+      "text": {
+        "en_us": "{sound}. Noon. Even the wild Pokémon are resting in the shade.",
+        "pt_br": "{sound}. Meio-dia. Até os Pokémon selvagens tão descansando na sombra."
+      },
+      "when": {
+        "period": "noon"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xt_night_1",
+      "text": {
+        "en_us": "{sound}. Glowing eyes in the bushes. Probably a Pokémon. Probably.",
+        "pt_br": "{sound}. Olho brilhando na moita. Provavelmente um Pokémon. Provavelmente."
+      },
+      "when": {
+        "period": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xt_sunrise_1",
+      "text": {
+        "en_us": "{sound}~ Good morning, {trainer}. Another day together.",
+        "pt_br": "{sound}~ Bom dia, {trainer}. Mais um dia com você."
+      },
+      "when": {
+        "period": "sunrise"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xt_late_1",
+      "text": {
+        "en_us": "{sound}~ Just the two of us awake, {trainer}. I don't mind.",
+        "pt_br": "{sound}~ Só eu e você acordados, {trainer}. Não me importo."
+      },
+      "when": {
+        "period": "late_night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xt_sunset_1",
+      "text": {
+        "en_us": "{sound}... I always feel a little sad when the sun goes down. It's okay, though. It'll be back.",
+        "pt_br": "{sound}... sempre fico um pouco triste quando o sol se põe. Mas tudo bem. Ele volta."
+      },
+      "when": {
+        "period": "sunset"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "xt_h12_1",
+      "text": {
+        "en_us": "{sound}. The sun at the very top. The day is cut in half.",
+        "pt_br": "{sound}. O sol bem no topo. O dia cortado ao meio."
+      },
+      "when": {
+        "hour": "12",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xt_h12_2",
+      "text": {
+        "en_us": "{sound}. Midday already, {trainer}? The morning went by fast.",
+        "pt_br": "{sound}. {trainer}, já é meio-dia? A manhã passou rápido."
+      },
+      "when": {
+        "hour": "12"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xt_h6_1",
+      "text": {
+        "en_us": "{sound}~ The sun just woke up. Hello, sun.",
+        "pt_br": "{sound}~ O sol acabou de acordar. Oi, sol."
+      },
+      "when": {
+        "hour": "6",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xt_h6_2",
+      "text": {
+        "en_us": "{sound}. Early. The air is still cold from the night.",
+        "pt_br": "{sound}. Cedo. O ar ainda tá frio da noite."
+      },
+      "when": {
+        "hour": "6"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xt_h18_1",
+      "text": {
+        "en_us": "{sound}. The sun is going down behind the hills.",
+        "pt_br": "{sound}. O sol tá descendo atrás dos morros."
+      },
+      "when": {
+        "hour": "18",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xt_h18_2",
+      "text": {
+        "en_us": "{sound}. Time to think about where we sleep tonight.",
+        "pt_br": "{sound}. Hora de pensar onde a gente dorme hoje."
+      },
+      "when": {
+        "hour": "18"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

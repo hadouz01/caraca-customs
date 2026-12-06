@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * {@link CaracatronScanner#speedUp} before each render update.
  *
  * @author hadouz01
- * @since 1.20.0
+ * @since 1.7.4
  */
 @Mixin(value = PokedexUsageContext.class, remap = false)
 public abstract class PokedexUsageContextMixin {

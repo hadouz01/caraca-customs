@@ -1,0 +1,67 @@
+{
+  "category": "explanation",
+  "group": "pasture",
+  "tier": "basic",
+  "subject": "cobblemon:pasture",
+  "order": 10,
+  "title": {
+    "en_us": "Pasture",
+    "pt_br": "Pasto"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:cobblemon:pasture}** lets your Pokémon out of the PC to live in the world around it. They walk, rest and play near the block, up to 32 blocks away, and you can visit them whenever you like.",
+        "pt_br": "O **{item:cobblemon:pasture}** deixa os seus Pokémon saírem do PC para viver no mundo em volta dele. Eles andam, descansam e brincam perto do bloco, a até 32 blocos de distância, e você pode visitá-los quando quiser."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:pasture"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How to use it",
+        "pt_br": "Como usar"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Use** the pasture to open its screen: it shows your PC, and clicking a Pokémon sends it out to the pasture. Recall it from the pasture's list to bring it back. Each pasture holds up to **16** Pokémon.",
+        "pt_br": "**Use** o pasto para abrir a tela dele: ela mostra o seu PC, e clicar num Pokémon manda ele para o pasto. Recolha ele pela lista do pasto para trazer de volta. Cada pasto guarda até **16** Pokémon."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Pastured Pokémon get hungry and rest over time. Breaking the pasture sends them all back to the PC.",
+        "pt_br": "Os Pokémon no pasto sentem fome e descansam com o tempo. Quebrar o pasto manda todos de volta para o PC."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every Pokémon out in the world is drawn and moves around, so many busy pastures can slow the game down. For big farms, the **{item:caraca_customs:portable_pasture}** keeps them inside the block.",
+        "pt_br": "Cada Pokémon solto no mundo é desenhado e se movimenta, então muitos pastos cheios podem deixar o jogo lento. Para fazendas grandes, o **{item:caraca_customs:portable_pasture}** mantém eles dentro do bloco."
+      }
+    }
+  ]
+}

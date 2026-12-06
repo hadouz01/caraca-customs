@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Cold seas, floating ice, long silent nights. The far north is where I'm from.",
+        "pt_br": "{sound}. Mares gelados, gelo flutuante, noites longas e silenciosas. O extremo norte é de onde eu venho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water and Ice barely scratch me. Cold sea creature, thick skin.",
+        "pt_br": "{sound}. Água e Gelo mal me arranham. Criatura de mar gelado, pele grossa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric, Fighting, Rock. They all find a way through my blubber. Rude.",
+        "pt_br": "{sound}. Planta, Elétrico, Lutador, Pedra. Todos acham um jeito de passar pela minha gordura. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I sleep on ice floes and wake up in a different place. The current decides. I just float.",
+        "pt_br": "{sound}. Durmo em blocos de gelo e acordo em outro lugar. A correnteza decide. Eu só boio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I slide on my belly across the ice! Faster than walking! More fun too! Try it, {trainer}!",
+        "pt_br": "{sound}~ Eu deslizo de barriga no gelo! Mais rápido que andar! Mais divertido também! Tenta, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Under the ice, the water is dark and quiet. I go down there to think. Nobody follows.",
+        "pt_br": "{sound}. Debaixo do gelo, a água é escura e quieta. Eu desço lá pra pensar. Ninguém me segue."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! Fish! Cold fish! The best kind! Fresh from under the ice! Want one, {trainer}?",
+        "pt_br": "{sound}! Peixe! Peixe gelado! O melhor tipo! Fresquinho debaixo do gelo! Quer um, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My breath freezes the water I breathe out. Little ice bubbles. Pretty, right?",
+        "pt_br": "{sound}. Minha respiração congela a água que eu solto. Bolhinhas de gelo. Bonito, né?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Warm places make me sleepy and slow. Cold places make me alive. Take me north, {trainer}.",
+        "pt_br": "{sound}. Lugar quente me deixa com sono e lerd{s:o|a|e}. Lugar frio me deixa viv{s:o|a|e}. Me leva pro norte, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I miss the sound of the ice cracking in spring. It's sad and beautiful. Like goodbyes.",
+        "pt_br": "{sound}... sinto falta do som do gelo rachando na primavera. É triste e lindo. Como despedida."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ My body is cold, but my heart is warm. Especially when you're here, {trainer}.",
+        "pt_br": "{sound}~ Meu corpo é frio, mas meu coração é quente. Principalmente quando você tá aqui, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold water, cold shoulder. You know which one I'm giving you today, {trainer}.",
+        "pt_br": "{sound}. Água fria, ombro frio. Você sabe qual dos dois eu tô te dando hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ It's hot today. Lean on me, {trainer}. I'm cold and soft. Like a pillow made of snow!",
+        "pt_br": "{sound}~ Tá quente hoje. Encosta em mim, {trainer}. Sou fri{s:o|a|e} e maci{s:o|a|e}. Tipo um travesseiro de neve!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too warm. Too dry. Too loud. Take me back to the ice where nobody bothers me.",
+        "pt_br": "{sound}. Quente demais. Seco demais. Barulhento demais. Me leva de volta pro gelo onde ninguém me incomoda."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's water bucket solid. He's been hitting it with a stick! Hehe!",
+        "pt_br": "{sound}! Congelei o balde de água do aldeão inteirinho. Ele tá batendo nele com um graveto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small fish got stuck in a frozen puddle. I melted it out with my breath. Slowly. It swam away.",
+        "pt_br": "{sound}. Um peixinho ficou preso numa poça congelada. Derreti com meu sopro. Devagar. Ele foi embora nadando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Belly slide! Splash! Belly slide! Splash! I could do this all day! I WILL do this all day!",
+        "pt_br": "{sound}! Escorregar de barriga! Tchibum! Escorregar de barriga! Tchibum! Eu fazia isso o dia todo! VOU fazer isso o dia todo!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Ice is just water standing still. When I'm still, I wonder if I'm freezing too.",
+        "pt_br": "{sound}. Gelo é só água parada. Quando eu fico parad{s:o|a|e}, me pergunto se tô congelando também."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! Snow on the water! The whole world is turning into my home!",
+        "pt_br": "{sound}! Neve! Neve na água! O mundo inteiro tá virando minha casa!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. I'm melting into a puddle of sadness. Water, {trainer}. Cold water. Please.",
+        "pt_br": "{sound}... quente demais. Tô derretendo numa poça de tristeza. Água, {trainer}. Água gelada. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold stars over cold water. The quietest view in the world. Sit with me, {trainer}.",
+        "pt_br": "{sound}. Estrelas frias sobre água fria. A vista mais quieta do mundo. Senta comigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Frozen sea! Icebergs! This is home, {trainer}! Let me swim! Just a bit!",
+        "pt_br": "{sound}! Mar congelado! Icebergs! Isso é casa, {trainer}! Me deixa nadar! Só um pouco!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "biome": [
+          "frozen_ocean",
+          "deep_frozen_ocean",
+          "snowy_beach"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Ice blocks. Solid, cool, smooth. I'll lie on this for a minute.",
+        "pt_br": "{sound}~ Blocos de gelo. Firmes, frescos, lisinhos. Vou deitar aqui um minuto."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "block": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Too hot! Way too hot! I'm going to evaporate! Out, {trainer}! Out out out!",
+        "pt_br": "{sound}! Quente demais! Muito quente! Vou evaporar! Pra fora, {trainer}! Fora fora fora!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Cold air? Good. Water nearby? Even better.",
+        "pt_br": "{sound}~ Saí. Ar frio? Bom. Água perto? Melhor ainda."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got splashed and frozen solid! The cold always wins!",
+        "pt_br": "{sound}! {foe} levou um banho e congelou na hora! O frio sempre vence!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} hit right through my blubber. That shouldn't be possible. It was.",
+        "pt_br": "{sound}... {foe} acertou direto pela minha gordura. Isso não devia ser possível. Foi."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cold water and rest, {trainer}. That's all I need. Ice in it, if you can.",
+        "pt_br": "{sound}... água fria e descanso, {trainer}. É tudo que eu preciso. Com gelo, se der."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps standing too close. I'm melting, {mate}! Personal space! Cold space!",
+        "pt_br": "{sound}. {mate} fica perto demais. Tô derretendo, {mate}! Espaço pessoal! Espaço gelado!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Cold water, quiet heart, thick skin. The north made me. I carry it everywhere.",
+        "pt_br": "{sound}. Água fria, coração quieto, pele grossa. O norte me fez. Eu levo ele pra todo lado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

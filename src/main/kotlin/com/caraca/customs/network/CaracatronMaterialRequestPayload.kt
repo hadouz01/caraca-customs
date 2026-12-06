@@ -12,7 +12,7 @@ import net.minecraft.resources.ResourceLocation
  * @property item Selected item identifier.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialRequestPayload(val item: ResourceLocation) : CustomPacketPayload {
 

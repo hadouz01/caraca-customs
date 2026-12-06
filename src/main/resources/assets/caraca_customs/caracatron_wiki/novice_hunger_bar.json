@@ -1,0 +1,67 @@
+{
+  "category": "explanation",
+  "group": "survival",
+  "tier": "novice",
+  "subject": [
+    "minecraft:cooked_beef",
+    "minecraft:bread"
+  ],
+  "order": 1,
+  "title": {
+    "en_us": "The Hunger Bar",
+    "pt_br": "A Barra de Fome"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The 10 drumsticks above your hotbar are your hunger. They go down as you walk, **run, jump, fight and heal**, faster when sprinting.",
+        "pt_br": "As 10 coxinhas acima da hotbar são a sua fome. Elas descem conforme você anda, **corre, pula, luta e se cura**, mais rápido correndo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "What each level does",
+        "pt_br": "O que cada nível faz"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **9 drumsticks or more:** your health comes back by itself.\n• **3 drumsticks or less:** you can't sprint.\n• **Empty:** you start taking damage. On Easy it stops at half your health, on Normal at half a heart, and on Hard it can kill you.",
+        "pt_br": "• **9 coxinhas ou mais:** sua vida volta sozinha.\n• **3 coxinhas ou menos:** você não consegue correr.\n• **Vazia:** você começa a tomar dano. No Fácil para na metade da vida, no Normal em meio coração, e no Difícil pode te matar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Saturation",
+        "pt_br": "Saturação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every food also gives a hidden **saturation**, which is spent before the drumsticks start going down. Cooked meat, golden carrots and stews fill a lot of it, so they keep you full longer than berries or bread.",
+        "pt_br": "Toda comida também dá uma **saturação** escondida, que é gasta antes das coxinhas começarem a descer. Carne cozida, cenouras douradas e ensopados enchem bastante, então mantêm você cheio por mais tempo que frutinhas ou pão."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "On Peaceful, hunger never goes down.",
+        "pt_br": "No Pacífico, a fome nunca desce."
+      }
+    }
+  ]
+}

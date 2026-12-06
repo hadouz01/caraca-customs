@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon that breathes venom instead of fire. The air around me turns sick. Stay upwind, {trainer}.",
+        "pt_br": "{sound}. Um dragão que sopra veneno em vez de fogo. O ar em volta de mim adoece. Fica contra o vento, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Electric, Fighting, Poison and Bug barely touch me. Fairies don't scare me at all.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Elétrico, Lutador, Veneno e Inseto mal me atingem. Fadas não me assustam nem um pouco."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Ice, Psychic and Dragon. The earth, the cold, the mind and my own kind. Annoying list.",
+        "pt_br": "{sound}. Terrestre, Gelo, Psíquico e Dragão. A terra, o frio, a mente e minha própria espécie. Lista irritante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Most dragons fear fairies. Not me. My venom melts their sparkle. Fairies fear me.",
+        "pt_br": "{sound}. A maioria dos dragões teme fadas. Eu não. Meu veneno derrete o brilho delas. As fadas é que me temem."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I hide in toxic swamps and kelp forests. Patient. Still. Then I strike. Venom and claw together.",
+        "pt_br": "{sound}. Me escondo em pântano tóxico e em floresta de algas. Paciente. Parad{s:o|a|e}. Depois ataco. Veneno e garra juntos."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I breathed on the Villager's garden. All his flowers turned black. He says it's a new variety. Hehe.",
+        "pt_br": "{sound}. Soprei no jardim do aldeão. Todas as flores ficaram pretas. Ele diz que é uma variedade nova. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A dragon's strength with venom in every fang. Ancient. Patient. Deadly. Underestimate me once. Only once.",
+        "pt_br": "{sound}. Força de dragão com veneno em cada presa. Antig{s:o|a|e}. Paciente. Mortal. Me subestima uma vez. Só uma."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Other dragons look down on me. \"Poisoned. Impure.\" Fine. I'll show them impure.",
+        "pt_br": "{sound}. Outros dragões me olham de cima. \"Envenenado. Impuro.\" Tá bom. Vou mostrar o que é impuro."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Poison scales, toxic breath, cold eyes. Dragons are proud. I'm proud AND dangerous.",
+        "pt_br": "{sound}. Escama envenenada, sopro tóxico, olho frio. Dragões são orgulhosos. Eu sou orgulhos{s:o|a|e} E perigos{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairy types skip toward me, smiling. Then they smell my breath. Then they skip away. Fast.",
+        "pt_br": "{sound}. Tipos Fada vêm saltitando, sorrindo. Aí sentem meu sopro. Aí vão embora saltitando. Rápido."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I turn my head away when I breathe near you, {trainer}. Every time. A dragon's courtesy. Only for you.",
+        "pt_br": "{sound}. Viro a cabeça quando respiro perto de você, {trainer}. Toda vez. Cortesia de dragão. Só pra você."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A toxic dragon in a bad mood. Do you really want to test me today, {trainer}?",
+        "pt_br": "{sound}. Um dragão tóxico de mau humor. Você quer mesmo me testar hoje, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... dragons curl around their treasure to protect it. I'd curl around you. But my scales... So I curl around the camp instead. Close enough.",
+        "pt_br": "{sound}... dragões se enrolam em volta do tesouro pra proteger. Eu me enrolaria em você. Mas minhas escamas... Então me enrolo em volta do acampamento. Perto o bastante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone covers their nose around me. A dragon deserves respect, not handkerchiefs.",
+        "pt_br": "{sound}. Todo mundo tapa o nariz perto de mim. Um dragão merece respeito, não lenço."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I breathed a little puff into the Villager's chimney. Purple smoke rose from it. He thinks his house is cursed. Hehe.",
+        "pt_br": "{sound}. Soprei um pouquinho na chaminé do aldeão. Saiu fumaça roxa. Ele acha que a casa tá amaldiçoada. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young dragon was being picked on by fairies. I stood beside it and breathed once. Just once. The fairies left.",
+        "pt_br": "{sound}. Um dragão novinho tava sendo atormentado por fadas. Fiquei do lado dele e soprei uma vez. Só uma. As fadas foram embora."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Toxic breath! Sharp claws! Roar! Everyone run! Hehe!",
+        "pt_br": "{sound}! Sopro tóxico! Garra afiada! Rugido! Todo mundo corre! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Dragons are said to be pure power. I'm power with something rotten in it. Maybe that's more honest.",
+        "pt_br": "{sound_long}. Dizem que dragões são poder puro. Eu sou poder com algo podre dentro. Talvez isso seja mais sincero."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. My venom runs into the streams. The water downstream will be... interesting.",
+        "pt_br": "{sound}. Chuva. Meu veneno escorre pros riachos. A água rio abaixo vai ficar... interessante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. My scales stiffen. My venom thickens. Dragons and ice don't mix. Let's go somewhere warmer.",
+        "pt_br": "{sound}. Frio. Minhas escamas travam. Meu veneno engrossa. Dragão e gelo não combinam. Vamos pra um lugar mais quente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I'll coil around the camp. Anything that comes close breathes me in. Sleep, {trainer}.",
+        "pt_br": "{sound}. Noite. Vou me enrolar em volta do acampamento. O que chegar perto me respira. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Toxic waters. Thick mist. My kind of hunting ground. I feel strong here.",
+        "pt_br": "{sound}~ Água tóxica. Névoa densa. Meu tipo de território de caça. Me sinto forte aqui."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "warm_ocean"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. Pure, proud, powerful. Let's see how it handles venom.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Puro, orgulhoso, poderoso. Vamos ver como lida com veneno."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. I'll hold my breath while we pass. Literally. Walk fast, {trainer}.",
+        "pt_br": "{sound}. Uma vila. Vou prender a respiração enquanto a gente passa. Literalmente. Anda rápido, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Venom and fang! The toxic dragon is here!",
+        "pt_br": "{sound}! Saí! Veneno e presa! O dragão tóxico chegou!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} breathed in the wrong air. Dragon venom. Lesson learned.",
+        "pt_br": "{sound}. {foe} respirou o ar errado. Veneno de dragão. Lição aprendida."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze me. Of course. Ice. Every dragon's curse. I'll remember.",
+        "pt_br": "{sound}... {foe} me congelou. Claro. Gelo. A maldição de todo dragão. Vou lembrar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... scales cracked, breath weak, {trainer}. Toss me something from there. Don't come close.",
+        "pt_br": "{sound}... escamas rachadas, sopro fraco, {trainer}. Me joga alguma coisa daí. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a fairy. On our team. It's... complicated. I hold my breath around {mate}. Out of respect.",
+        "pt_br": "{sound}. {mate} é fada. Do nosso time. É... complicado. Prendo a respiração perto de {mate}. Por respeito."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A toxic dragon has no friends. Only enemies and you, {trainer}. You're enough.",
+        "pt_br": "{sound}. Dragão tóxico não tem amigo. Só inimigo e você, {trainer}. Você basta."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

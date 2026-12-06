@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I'm a little ghost who wants friends! Will you be my friend? Please? ✧",
+        "pt_br": "{sound}~ Sou um fantasminha que quer amigos! Quer ser {t:meu amigo|minha amiga|meu amigo}? Por favor? ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fighting and Dragon can't touch me at all! Bug barely does! That's a lot of immunity!",
+        "pt_br": "{sound}. Normal, Lutador e Dragão nem encostam em mim! Inseto mal atinge! É muita imunidade!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ghost and Steel. Things that haunt ghosts or ignore fairy magic. Not nice!",
+        "pt_br": "{sound}. Fantasma e Aço. Coisas que assombram fantasma ou ignoram magia de fada. Nada legal!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I wear a disguise so people will like me. Under it, I'm... shy. Don't peek. Please don't peek.",
+        "pt_br": "{sound}. Uso um disfarce pra as pessoas gostarem de mim. Embaixo, sou... tímid{s:o|a|e}. Não espia. Por favor, não espia."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}... some spirits stay because they're lonely. That's why I'm still here, I think. I just wanted a friend.",
+        "pt_br": "{sound}... alguns espíritos ficam porque tão sozinhos. Acho que é por isso que eu ainda tô aqui. Só queria um amigo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I floated into the Villager's room and sang him a lullaby! He fell asleep smiling! Then he woke up screaming! Hehe~",
+        "pt_br": "{sound}~ Flutuei até o quarto do aldeão e cantei uma canção de ninar! Ele dormiu sorrindo! Depois acordou gritando! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Fairies give life. Ghosts are what's left after. I'm both. A little alive, a little not. It's confusing.",
+        "pt_br": "{sound}. Fada dá vida. Fantasma é o que sobra depois. Sou os dois. Um pouco viv{s:o|a|e}, um pouco não. É confuso."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made you a flower crown out of ghostly flowers, {trainer}! They glow in the dark! Do you like it? ✧",
+        "pt_br": "{sound}~ Fiz uma coroa de flores fantasmas pra você, {trainer}! Brilham no escuro! Gostou? ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pale, sparkly, a little sad. A ghost who still believes in happy endings.",
+        "pt_br": "{sound}. Pálid{s:o|a|e}, brilhante, um pouco triste. Um fantasma que ainda acredita em final feliz."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Steel types ignore my magic. And Ghost types see right through my disguise. Both scare me.",
+        "pt_br": "{sound}. Tipos Aço ignoram minha magia. E tipos Fantasma veem através do meu disfarce. Os dois me assustam."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're my very first real friend, {trainer}! I've waited so long! I'm never letting go! ✧",
+        "pt_br": "{sound}~ Você é {t:meu primeiro amigo|minha primeira amiga|meu primeiro amigo} de verdade, {trainer}! Esperei tanto! Nunca vou soltar! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... you don't want to be my friend, {trainer}? That's okay. I'm used to it. ...It's not okay.",
+        "pt_br": "{sound}... você não quer ser {t:meu amigo|minha amiga|meu amigo}, {trainer}? Tudo bem. Tô acostumad{s:o|a|e}. ...Não tá tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You had a bad dream! I floated in and sprinkled it with sparkles! It turned into a nice dream! (◕‿◕✿)",
+        "pt_br": "{sound}~ Você teve um sonho ruim! Flutuei pra dentro e salpiquei brilho! Virou um sonho bom! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. People scream when they see me. I'm sparkly! I'm cute! Why do they scream? Rude.",
+        "pt_br": "{sound}. As pessoas gritam quando me veem. Sou brilhante! Sou fofinh{s:o|a|e}! Por que gritam? Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I left glowing flowers on every doorstep in the village! Nobody knows who did it! It's me! Hehe~",
+        "pt_br": "{sound}~ Deixei flores brilhantes na porta de todo mundo da vila! Ninguém sabe quem foi! Fui eu! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A spirit was lost and crying. I gave it a glowing flower and stayed by its side. It found its way home.",
+        "pt_br": "{sound}. Um espírito tava perdido e chorando. Dei uma flor brilhante e fiquei do lado dele. Ele achou o caminho de casa."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Float! Sparkle! Boo! Sparkle! The friendliest haunting ever! ✧",
+        "pt_br": "{sound}! Flutua! Brilha! Bu! Brilha! A assombração mais amigável de todas! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I'm a ghost, I already died once. But I'm still sparkling. Maybe magic doesn't stop just because life does.",
+        "pt_br": "{sound}. Se eu sou fantasma, já morri uma vez. Mas ainda brilho. Talvez a magia não pare só porque a vida parou."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night! I glow brighter at night! Like a little star that floats next to you!",
+        "pt_br": "{sound}~ Noite! Brilho mais forte à noite! Tipo uma estrelinha que flutua do seu lado!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too bright. I'm almost invisible in the sun. Can you still see me, {trainer}? Please say yes.",
+        "pt_br": "{sound}... claro demais. Fico quase invisível no sol. Você ainda me vê, {trainer}? Por favor, diz que sim."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon! Ghosts and fairies both love the full moon! It's double magic tonight! ✧",
+        "pt_br": "{sound}~ Lua cheia! Fantasma e fada amam lua cheia! É magia dobrada hoje! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Spooky woods. Lots of lonely spirits here. I'll leave a glowing flower for each of them.",
+        "pt_br": "{sound}. Mata assombrada. Muito espírito solitário aqui. Vou deixar uma flor brilhante pra cada um."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "biome": [
+          "spooky",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Flowers! I'm going to make them glow! A ghostly garden! So pretty!",
+        "pt_br": "{sound}! Flores! Vou fazer elas brilharem! Um jardim fantasma! Tão bonito!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Steel. Cold, hard, ignores my magic. I don't like it. Let's go somewhere softer.",
+        "pt_br": "{sound}. Aço. Frio, resistente, ignora minha magia. Não gosto. Vamos pra um lugar mais macio."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Boo! Hehe! Hello! It's me! ✧",
+        "pt_br": "{sound}~ Bu! Hehe! Oi! Sou eu! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} was scared AND charmed! Boo and sparkle! Hehe~",
+        "pt_br": "{sound}~ {foe} se assustou E se encantou! Bu e brilho! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} saw through my disguise. That hurts more than the attacks.",
+        "pt_br": "{sound}... {foe} viu através do meu disfarce. Isso dói mais que os ataques."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm fading, {trainer}. Don't forget me. A flower and a quiet place. I'll come back.",
+        "pt_br": "{sound}... tô sumindo, {trainer}. Não esquece de mim. Uma flor e um lugar quieto. Eu volto."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is a ghost too! We can haunt together! Friendly haunting! Right, {mate}?",
+        "pt_br": "{sound}~ {mate} também é fantasma! A gente pode assombrar junto! Assombração amigável! Né, {mate}?"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ I stayed in this world because I was lonely. Now I stay because of you, {trainer}! Best reason ever! ✧",
+        "pt_br": "{sound}~ Fiquei nesse mundo porque tava sozinh{s:o|a|e}. Agora fico por sua causa, {trainer}! Melhor motivo de todos! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

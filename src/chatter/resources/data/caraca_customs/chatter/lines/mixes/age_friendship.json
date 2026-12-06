@@ -1,0 +1,144 @@
+{
+  "lines": [
+    {
+      "id": "af_baby_high",
+      "text": {
+        "en_us": "{sound}~ You're my favorite, {trainer}! My favorite favorite! (っ´▽`)っ",
+        "pt_br": "{sound}~ Você é {t:meu favorito|minha favorita|meu favorito}, {trainer}! {t:Meu favorito favorito|Minha favorita favorita|Meu favorito favorito}! (っ´▽`)っ"
+      },
+      "when": {
+        "age": "baby",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "af_baby_low",
+      "text": {
+        "en_us": "{sound}... you don't play with me much, {trainer}. Did I do something wrong? (｡•́︿•̀｡)",
+        "pt_br": "{sound}... você não brinca muito comigo, {trainer}. Eu fiz alguma coisa errada? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "age": "baby",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "af_child_high",
+      "text": {
+        "en_us": "{sound}! When I grow up, I want to be strong like you, {trainer}! Well, strong like a Pokémon!",
+        "pt_br": "{sound}! Quando eu crescer, quero ser forte que nem você, {trainer}! Bom, forte que nem Pokémon!"
+      },
+      "when": {
+        "age": "child",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "af_child_low",
+      "text": {
+        "en_us": "{sound}. Other trainers play with their Pokémon. Just saying. Loudly.",
+        "pt_br": "{sound}. Outros treinadores brincam com os Pokémon deles. Só tô falando. Bem alto."
+      },
+      "when": {
+        "age": "child",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "af_teen_high",
+      "text": {
+        "en_us": "{sound}. Don't tell anyone, but you're the coolest trainer I know, {trainer}. Okay, the only one. Still.",
+        "pt_br": "{sound}. Não conta pra ninguém, mas você é {t:o treinador mais legal|a treinadora mais legal|o treinador mais legal} que eu conheço, {trainer}. Tá, {t:o único|a única|o único}. Mesmo assim."
+      },
+      "when": {
+        "age": "teen",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "af_teen_low",
+      "text": {
+        "en_us": "{sound}. {trainer}, you don't get me. You never did. Whatever.",
+        "pt_br": "{sound}. {trainer}, você não me entende. Nunca entendeu. Tanto faz."
+      },
+      "when": {
+        "age": "teen",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "af_adult_high",
+      "text": {
+        "en_us": "{sound}. We've been through so much together, {trainer}. I'd do it all again. Every step.",
+        "pt_br": "{sound}. A gente passou por tanta coisa junto, {trainer}. Eu faria tudo de novo. Cada passo."
+      },
+      "when": {
+        "age": "adult",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "af_adult_low",
+      "text": {
+        "en_us": "{sound}. We're a team on paper, {trainer}. Let's see if we can be one for real someday.",
+        "pt_br": "{sound}. Somos um time no papel, {trainer}. Vamos ver se um dia viramos um de verdade."
+      },
+      "when": {
+        "age": "adult",
+        "friendship": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "af_elder_high",
+      "text": {
+        "en_us": "{sound_long}. {trainer}, in all my years, few trainers were as kind as you. I'm glad I lived long enough to meet you.",
+        "pt_br": "{sound_long}. {trainer}, em todos os meus anos, poucos treinadores foram gentis que nem você. Que bom que vivi o bastante pra te conhecer."
+      },
+      "when": {
+        "age": "elder",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "af_elder_low",
+      "text": {
+        "en_us": "{sound_long}. Trust takes time, young one. I've been hurt before. Give it time.",
+        "pt_br": "{sound_long}. Confiança leva tempo, jovem. Já me machucaram antes. Dá tempo ao tempo."
+      },
+      "when": {
+        "age": "elder",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

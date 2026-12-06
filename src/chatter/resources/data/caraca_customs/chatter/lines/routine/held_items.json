@@ -1,0 +1,1046 @@
+{
+  "lines": [
+    {
+      "id": "hb_any_1",
+      "text": {
+        "en_us": "{sound}. I'm holding on to this {held} for when I really need it.",
+        "pt_br": "{sound}. Tô guardando essa {held} pra quando eu precisar de verdade."
+      },
+      "when": {
+        "held_group": "berry"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_any_2",
+      "text": {
+        "en_us": "{sound}... this {held} smells so good. Must... not... eat it... yet.",
+        "pt_br": "{sound}... essa {held} tem um cheiro tão bom. Não... posso... comer... ainda."
+      },
+      "when": {
+        "held_group": "berry",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "hb_any_3",
+      "text": {
+        "en_us": "{sound}~ Thanks for the {held}, {trainer}. I'll keep it safe.",
+        "pt_br": "{sound}~ Obrigad{s:o|a|o} pela {held}, {trainer}. Vou guardar direitinho."
+      },
+      "when": {
+        "held_group": "berry"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hb_heal_1",
+      "text": {
+        "en_us": "{sound}. If I get hurt, I'll eat my {held} and feel better. Good plan.",
+        "pt_br": "{sound}. Se eu me machucar, como minha {held} e fico melhor. Bom plano."
+      },
+      "when": {
+        "held_group": "berry_heal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_heal_2",
+      "text": {
+        "en_us": "{sound}! With this {held}, I can take a few more hits!",
+        "pt_br": "{sound}! Com essa {held}, aguento mais uns golpes!"
+      },
+      "when": {
+        "held_group": "berry_heal"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hb_heal_3",
+      "text": {
+        "en_us": "{sound}! A healing berry! It's like a snack and medicine at once!",
+        "pt_br": "{sound}! Uma fruta que cura! É lanche e remédio ao mesmo tempo!"
+      },
+      "when": {
+        "held_group": "berry_heal",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hb_status_1",
+      "text": {
+        "en_us": "{sound}. This {held} will fix me up if something nasty sticks to me.",
+        "pt_br": "{sound}. Essa {held} me conserta se alguma coisa ruim grudar em mim."
+      },
+      "when": {
+        "held_group": "berry_status"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_status_2",
+      "text": {
+        "en_us": "{sound}. Poison, burns, sleep, {trainer}? I've got a {held} for that.",
+        "pt_br": "{sound}. Veneno, queimadura, sono, {trainer}? Tenho uma {held} pra isso."
+      },
+      "when": {
+        "held_group": "berry_status"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hb_status_3",
+      "text": {
+        "en_us": "{sound}. This {held} tastes funny, but it works. That's what matters.",
+        "pt_br": "{sound}. Essa {held} tem um gosto estranho, mas funciona. É o que importa."
+      },
+      "when": {
+        "held_group": "berry_status"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hb_pinch_1",
+      "text": {
+        "en_us": "{sound}. When things get really tough, this {held} will give me a boost.",
+        "pt_br": "{sound}. Quando a coisa apertar, essa {held} me dá um empurrão."
+      },
+      "when": {
+        "held_group": "berry_pinch"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hb_pinch_2",
+      "text": {
+        "en_us": "{sound}. A berry for the worst moments. I hope I never need it.",
+        "pt_br": "{sound}. Uma fruta pros piores momentos. Espero nunca precisar."
+      },
+      "when": {
+        "held_group": "berry_pinch"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_pinch_3",
+      "text": {
+        "en_us": "{sound}! A secret power berry! When I'm almost down, watch out!",
+        "pt_br": "{sound}! Uma fruta de poder secreto! Quando eu tiver quase caindo, cuidado!"
+      },
+      "when": {
+        "held_group": "berry_pinch"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hb_resist_1",
+      "text": {
+        "en_us": "{sound}. This {held} softens one kind of hit. The one that scares me most.",
+        "pt_br": "{sound}. Essa {held} amortece um tipo de golpe. O que mais me assusta."
+      },
+      "when": {
+        "held_group": "berry_resist"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_resist_2",
+      "text": {
+        "en_us": "{sound}. Go ahead, try that move on me. My {held} is ready.",
+        "pt_br": "{sound}. Vai, tenta aquele golpe em mim. Minha {held} tá pronta."
+      },
+      "when": {
+        "held_group": "berry_resist"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hb_resist_3",
+      "text": {
+        "en_us": "{sound}. A berry that knows my weakness better than I do. Smart berry.",
+        "pt_br": "{sound}. Uma fruta que conhece minha fraqueza melhor que eu. Fruta esperta."
+      },
+      "when": {
+        "held_group": "berry_resist"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hb_ev_1",
+      "text": {
+        "en_us": "{sound}. This {held} makes me forget some training. Strange, but useful sometimes.",
+        "pt_br": "{sound}. Essa {held} me faz esquecer um pouco do treino. Estranho, mas útil às vezes."
+      },
+      "when": {
+        "held_group": "berry_ev"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hb_ev_2",
+      "text": {
+        "en_us": "{sound}. A berry to start fresh. I trust your plan, {trainer}.",
+        "pt_br": "{sound}. Uma fruta pra recomeçar. Confio no seu plano, {trainer}."
+      },
+      "when": {
+        "held_group": "berry_ev"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_ev_3",
+      "text": {
+        "en_us": "{sound}~ It tastes nice, and it makes me friendlier. I like this {held}.",
+        "pt_br": "{sound}~ Tem gosto bom e me deixa mais amigável. Gosto dessa {held}."
+      },
+      "when": {
+        "held_group": "berry_ev"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hb_other_1",
+      "text": {
+        "en_us": "{sound}. A {held}. Not sure what it does, but it smells nice.",
+        "pt_br": "{sound}. Uma {held}. Não sei bem o que faz, mas tem cheiro bom."
+      },
+      "when": {
+        "held_group": "berry_other"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_other_2",
+      "text": {
+        "en_us": "{sound}. What's special about this {held}? I'll find out eventually.",
+        "pt_br": "{sound}. O que essa {held} tem de especial? Uma hora eu descubro."
+      },
+      "when": {
+        "held_group": "berry_other"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hb_other_3",
+      "text": {
+        "en_us": "{sound}! Can I just eat the {held}? It's a berry. Berries are for eating.",
+        "pt_br": "{sound}! Posso só comer a {held}? É fruta. Fruta é pra comer."
+      },
+      "when": {
+        "held_group": "berry_other",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "hi_exp_1",
+      "text": {
+        "en_us": "{sound}! With this {held}, I learn more from every battle!",
+        "pt_br": "{sound}! Com {held}, aprendo mais em cada batalha!"
+      },
+      "when": {
+        "held_group": "exp"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_exp_2",
+      "text": {
+        "en_us": "{sound}. This {held} helps me grow faster. I can feel it working.",
+        "pt_br": "{sound}. {held} me ajuda a crescer mais rápido. Dá pra sentir funcionando."
+      },
+      "when": {
+        "held_group": "exp"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_exp_3",
+      "text": {
+        "en_us": "{sound}! I'm going to be big and strong super fast with this!",
+        "pt_br": "{sound}! Vou ficar grande e forte rapidinho com isso!"
+      },
+      "when": {
+        "held_group": "exp",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_rec_1",
+      "text": {
+        "en_us": "{sound}. My {held} patches me up a little bit every turn. Handy.",
+        "pt_br": "{sound}. {held} me cura um pouquinho a cada turno. Prático."
+      },
+      "when": {
+        "held_group": "recovery"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_rec_2",
+      "text": {
+        "en_us": "{sound}. Little by little, this {held} keeps me going. I like it.",
+        "pt_br": "{sound}. Pouco a pouco, {held} me mantém de pé. Gosto disso."
+      },
+      "when": {
+        "held_group": "recovery"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hi_rec_3",
+      "text": {
+        "en_us": "{sound}! I nibble on this {held} during battles. Don't judge me, {trainer}.",
+        "pt_br": "{sound}! Eu belisco {held} durante as batalhas. Não me julga, {trainer}."
+      },
+      "when": {
+        "held_group": "recovery",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "hi_choice_1",
+      "text": {
+        "en_us": "{sound}! With this {held}, I hit so much harder! But I can only use one move...",
+        "pt_br": "{sound}! Com {held}, eu bato muito mais forte! Mas só posso usar um golpe..."
+      },
+      "when": {
+        "held_group": "choice"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_choice_2",
+      "text": {
+        "en_us": "{sound}. This {held} locks me into one move. Choose wisely, {trainer}.",
+        "pt_br": "{sound}. {held} me prende num golpe só. Escolhe bem, {trainer}."
+      },
+      "when": {
+        "held_group": "choice"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hi_choice_3",
+      "text": {
+        "en_us": "{sound}. Power in exchange for freedom. A fair deal, sometimes.",
+        "pt_br": "{sound}. Poder em troca de liberdade. Às vezes é uma troca justa."
+      },
+      "when": {
+        "held_group": "choice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_focus_1",
+      "text": {
+        "en_us": "{sound}. With this {held}, I can survive one more hit. Even a huge one.",
+        "pt_br": "{sound}. Com {held}, aguento mais um golpe. Mesmo um enorme."
+      },
+      "when": {
+        "held_group": "focus"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_focus_2",
+      "text": {
+        "en_us": "{sound}. I hold on to my {held} and I don't fall. Not yet.",
+        "pt_br": "{sound}. Seguro firme {held} e não caio. Ainda não."
+      },
+      "when": {
+        "held_group": "focus"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_focus_3",
+      "text": {
+        "en_us": "{sound}. Knock me out in one hit, {trainer}? Not with this {held}.",
+        "pt_br": "{sound}. Me derrubar num golpe só, {trainer}? Não com {held}."
+      },
+      "when": {
+        "held_group": "focus"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_power_1",
+      "text": {
+        "en_us": "{sound}! This {held} makes my moves stronger! I can feel the power!",
+        "pt_br": "{sound}! {held} deixa meus golpes mais fortes! Sinto o poder!"
+      },
+      "when": {
+        "held_group": "power"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_power_2",
+      "text": {
+        "en_us": "{sound}. Extra power from my {held}. It costs me a little, but it's worth it.",
+        "pt_br": "{sound}. Força extra de {held}. Me custa um pouquinho, mas vale a pena."
+      },
+      "when": {
+        "held_group": "power"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_power_3",
+      "text": {
+        "en_us": "{sound}. With this {held}, every hit counts double. Almost.",
+        "pt_br": "{sound}. Com {held}, cada golpe vale o dobro. Quase."
+      },
+      "when": {
+        "held_group": "power"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_type_1",
+      "text": {
+        "en_us": "{sound}! My {held} makes my favorite moves even stronger!",
+        "pt_br": "{sound}! {held} deixa meus golpes favoritos ainda mais fortes!"
+      },
+      "when": {
+        "held_group": "type_boost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_type_2",
+      "text": {
+        "en_us": "{sound}. This {held} matches my power. We work well together.",
+        "pt_br": "{sound}. {held} combina com meu poder. A gente funciona bem junto."
+      },
+      "when": {
+        "held_group": "type_boost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_type_3",
+      "text": {
+        "en_us": "{sound}. With my {held}, my moves hit like they mean it.",
+        "pt_br": "{sound}. Com {held}, meus golpes acertam pra valer."
+      },
+      "when": {
+        "held_group": "type_boost"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_ever_1",
+      "text": {
+        "en_us": "{sound}. This Everstone keeps me just the way I am. I don't mind.",
+        "pt_br": "{sound}. Essa Pedra Eterna me mantém do jeitinho que eu sou. Não me importo."
+      },
+      "when": {
+        "held_group": "everstone"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_ever_2",
+      "text": {
+        "en_us": "{sound}... with this stone, I won't evolve. Do you like me as I am, {trainer}?",
+        "pt_br": "{sound}... com essa pedra, não vou evoluir. Você gosta de mim do jeito que eu sou, {trainer}?"
+      },
+      "when": {
+        "held_group": "everstone"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hi_ever_3",
+      "text": {
+        "en_us": "{sound}~ You want me to stay like this, {trainer}? Okay. I like being me.",
+        "pt_br": "{sound}~ Você quer que eu continue assim, {trainer}? Tudo bem. Gosto de ser eu."
+      },
+      "when": {
+        "held_group": "everstone"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_evio_1",
+      "text": {
+        "en_us": "{sound}. Not fully evolved, but with this {held}, I'm tough as anyone.",
+        "pt_br": "{sound}. Não totalmente evoluíd{s:o|a|o}, mas com {held}, sou tão dur{s:o|a|o} quanto qualquer um."
+      },
+      "when": {
+        "held_group": "eviolite"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_evio_2",
+      "text": {
+        "en_us": "{sound}. This {held} sparkles. It makes my body sturdier.",
+        "pt_br": "{sound}. {held} brilha. Deixa meu corpo mais resistente."
+      },
+      "when": {
+        "held_group": "eviolite"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_evio_3",
+      "text": {
+        "en_us": "{sound}. Small but solid. That's me with my {held}.",
+        "pt_br": "{sound}. Pequen{s:o|a|o} mas sólid{s:o|a|o}. Esse sou eu com {held}."
+      },
+      "when": {
+        "held_group": "eviolite"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_def_1",
+      "text": {
+        "en_us": "{sound}. With my {held}, anyone who hits me will regret it.",
+        "pt_br": "{sound}. Com {held}, quem me bater vai se arrepender."
+      },
+      "when": {
+        "held_group": "defense"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_def_2",
+      "text": {
+        "en_us": "{sound}. This {held} keeps me safe. I feel protected.",
+        "pt_br": "{sound}. {held} me mantém segur{s:o|a|o}. Me sinto protegid{s:o|a|o}."
+      },
+      "when": {
+        "held_group": "defense"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_def_3",
+      "text": {
+        "en_us": "{sound}. Armored up with my {held}. Let them try.",
+        "pt_br": "{sound}. Blindad{s:o|a|o} com {held}. Deixa eles tentarem."
+      },
+      "when": {
+        "held_group": "defense"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_spd_1",
+      "text": {
+        "en_us": "{sound}! Sometimes this {held} lets me move first! Zoom!",
+        "pt_br": "{sound}! Às vezes {held} me deixa agir primeiro! Zum!"
+      },
+      "when": {
+        "held_group": "speed"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_spd_2",
+      "text": {
+        "en_us": "{sound}. A little luck, a little speed. That's my {held}.",
+        "pt_br": "{sound}. Um pouco de sorte, um pouco de velocidade. É isso que {held} me dá."
+      },
+      "when": {
+        "held_group": "speed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_spd_3",
+      "text": {
+        "en_us": "{sound}! With this {held}, I'm faster than I look!",
+        "pt_br": "{sound}! Com {held}, sou mais rápid{s:o|a|o} do que pareço!"
+      },
+      "when": {
+        "held_group": "speed"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hi_train_1",
+      "text": {
+        "en_us": "{sound}. This {held} is so heavy. But I can feel myself getting stronger in one way.",
+        "pt_br": "{sound}. {held} é tão pesado. Mas sinto que tô ficando mais forte num ponto."
+      },
+      "when": {
+        "held_group": "training"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hi_train_2",
+      "text": {
+        "en_us": "{sound}! Training weights! Every battle makes me stronger, right where you want, {trainer}!",
+        "pt_br": "{sound}! Peso de treino! Cada batalha me deixa mais forte, bem onde você quer, {trainer}!"
+      },
+      "when": {
+        "held_group": "training"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_train_3",
+      "text": {
+        "en_us": "{sound}... I'm so slow with this {held}. Is it worth it? I trust you, {trainer}.",
+        "pt_br": "{sound}... tô tão lent{s:o|a|o} com {held}. Vale a pena? Confio em você, {trainer}."
+      },
+      "when": {
+        "held_group": "training"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hi_luck_1",
+      "text": {
+        "en_us": "{sound}~ This {held} feels lucky. Good things will happen, I just know it.",
+        "pt_br": "{sound}~ {held} parece dar sorte. Coisas boas vão acontecer, eu sei."
+      },
+      "when": {
+        "held_group": "luck"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_luck_2",
+      "text": {
+        "en_us": "{sound}. A lucky charm. It hums softly when I hold it.",
+        "pt_br": "{sound}. Um amuleto da sorte. Ele zumbe baixinho quando eu seguro."
+      },
+      "when": {
+        "held_group": "luck"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_luck_3",
+      "text": {
+        "en_us": "{sound}! With this {held}, we're going to be so lucky together, {trainer}!",
+        "pt_br": "{sound}! Com {held}, a gente vai ter tanta sorte junto, {trainer}!"
+      },
+      "when": {
+        "held_group": "luck"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_escape_1",
+      "text": {
+        "en_us": "{sound}. If things go bad, my {held} gets me out of there.",
+        "pt_br": "{sound}. Se a coisa ficar feia, {held} me tira de lá."
+      },
+      "when": {
+        "held_group": "escape"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_escape_2",
+      "text": {
+        "en_us": "{sound}! A trick for getting away! Now you see me, now you don't, {trainer}!",
+        "pt_br": "{sound}! Um truque pra fugir! Agora você me vê, agora não vê, {trainer}!"
+      },
+      "when": {
+        "held_group": "escape"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hi_escape_3",
+      "text": {
+        "en_us": "{sound}. Good. With this {held}, nothing can trap me.",
+        "pt_br": "{sound}. Bom. Com {held}, nada consegue me prender."
+      },
+      "when": {
+        "held_group": "escape"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hi_herb_1",
+      "text": {
+        "en_us": "{sound}. This {held} smells strong. It'll help me once when I need it most.",
+        "pt_br": "{sound}. Essa {held} tem um cheiro forte. Vai me ajudar uma vez, quando eu mais precisar."
+      },
+      "when": {
+        "held_group": "herb"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_herb_2",
+      "text": {
+        "en_us": "{sound}~ A herb! It smells like home. Like the forest.",
+        "pt_br": "{sound}~ Uma erva! Tem cheiro de casa. De floresta."
+      },
+      "when": {
+        "held_group": "herb",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_herb_3",
+      "text": {
+        "en_us": "{sound}. Bitter. Very bitter. But it works.",
+        "pt_br": "{sound}. Amarga. Muito amarga. Mas funciona."
+      },
+      "when": {
+        "held_group": "herb"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hi_aim_1",
+      "text": {
+        "en_us": "{sound}. With my {held}, I aim straight for the weak spots.",
+        "pt_br": "{sound}. Com {held}, miro direto nos pontos fracos."
+      },
+      "when": {
+        "held_group": "aim"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_aim_2",
+      "text": {
+        "en_us": "{sound}. Everything looks sharper with this {held}.",
+        "pt_br": "{sound}. Tudo parece mais nítido com {held}."
+      },
+      "when": {
+        "held_group": "aim"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_aim_3",
+      "text": {
+        "en_us": "{sound}! Nothing gets past my aim now!",
+        "pt_br": "{sound}! Agora nada escapa da minha mira!"
+      },
+      "when": {
+        "held_group": "aim"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_flinch_1",
+      "text": {
+        "en_us": "{sound}. Sometimes my hits make them freeze up. It's this {held}.",
+        "pt_br": "{sound}. Às vezes meus golpes fazem eles travarem. É {held}."
+      },
+      "when": {
+        "held_group": "flinch"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hi_flinch_2",
+      "text": {
+        "en_us": "{sound}. This {held} feels important. Like it's waiting for something.",
+        "pt_br": "{sound}. {held} parece importante. Como se tivesse esperando alguma coisa."
+      },
+      "when": {
+        "held_group": "flinch"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hi_flinch_3",
+      "text": {
+        "en_us": "{sound}! One good hit and they won't move!",
+        "pt_br": "{sound}! Um golpe bom e eles não se mexem!"
+      },
+      "when": {
+        "held_group": "flinch"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hi_balloon_1",
+      "text": {
+        "en_us": "{sound}! I'm floating! Ground moves can't touch me!",
+        "pt_br": "{sound}! Tô flutuando! Golpe de terra não me pega!"
+      },
+      "when": {
+        "held_group": "balloon"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_balloon_2",
+      "text": {
+        "en_us": "{sound}... please don't pop, {trainer}. Please don't pop.",
+        "pt_br": "{sound}... por favor não estoura, {trainer}. Por favor não estoura."
+      },
+      "when": {
+        "held_group": "balloon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hi_balloon_3",
+      "text": {
+        "en_us": "{sound}! A balloon! I'm flying! Look, {trainer}!",
+        "pt_br": "{sound}! Um balão! Tô voando! Olha, {trainer}!"
+      },
+      "when": {
+        "held_group": "balloon",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hi_boots_1",
+      "text": {
+        "en_us": "{sound}. These {held} keep sharp rocks from hurting me.",
+        "pt_br": "{sound}. {held} impede pedra pontuda de me machucar."
+      },
+      "when": {
+        "held_group": "boots"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_boots_2",
+      "text": {
+        "en_us": "{sound}. Heavy things on my feet. Strange, but safe.",
+        "pt_br": "{sound}. Coisa pesada nos pés. Estranho, mas seguro."
+      },
+      "when": {
+        "held_group": "boots"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hi_boots_3",
+      "text": {
+        "en_us": "{sound}. Clunky. But no more spikes in my feet, so fine.",
+        "pt_br": "{sound}. Desajeitado. Mas sem espinho no pé, então tá bom."
+      },
+      "when": {
+        "held_group": "boots"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hi_item_1",
+      "text": {
+        "en_us": "{sound}. I'm holding a {held}. Not sure what it's for, but I'll keep it safe.",
+        "pt_br": "{sound}. Tô segurando {held}. Não sei bem pra que serve, mas vou guardar direitinho."
+      },
+      "when": {
+        "held_group": "item",
+        "not_held_group": [
+          "berry",
+          "exp",
+          "recovery",
+          "choice",
+          "focus",
+          "power",
+          "type_boost",
+          "everstone",
+          "eviolite",
+          "defense",
+          "speed",
+          "training",
+          "luck",
+          "escape",
+          "herb",
+          "aim",
+          "flinch",
+          "balloon",
+          "boots"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hi_item_2",
+      "text": {
+        "en_us": "{sound}~ You gave me a {held} to hold, {trainer}. I feel trusted.",
+        "pt_br": "{sound}~ Você me deu {held} pra segurar, {trainer}. Me sinto de confiança."
+      },
+      "when": {
+        "held_group": "item"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_item_3",
+      "text": {
+        "en_us": "{sound}. My {held} stays with me. I won't drop it.",
+        "pt_br": "{sound}. {held} fica comigo. Não vou deixar cair."
+      },
+      "when": {
+        "held_group": "item"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

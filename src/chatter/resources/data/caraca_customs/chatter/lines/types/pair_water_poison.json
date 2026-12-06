@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I drift through the sea, quiet and see-through. You won't see me until it's too late.",
+        "pt_br": "{sound}. Eu flutuo pelo mar, quiet{s:o|a|e} e transparente. Você não vai me ver até ser tarde demais."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel, Fighting, Poison, Bug and Fairy. Eight types, barely a scratch.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço, Lutador, Veneno, Inseto e Fada. Oito tipos, quase nenhum arranhão."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ground and Psychic types. They shock me, dry me out or poke my brain. I hate all three.",
+        "pt_br": "{sound}. Tipos Elétrico, Terrestre e Psíquico. Dão choque, me secam ou cutucam meu cérebro. Odeio os três."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Swimmers fear me and they're right to. One touch and their whole afternoon is ruined.",
+        "pt_br": "{sound}. Os nadadores têm medo de mim e com razão. Um toque e a tarde inteira deles tá arruinada."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I float near the beach and watch the swimmers scream. It's my favorite sport. Hehe.",
+        "pt_br": "{sound}~ Fico boiando perto da praia vendo os nadadores gritarem. É meu esporte favorito. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. The ocean is big and patient. So is venom. I'm a little of both.",
+        "pt_br": "{sound}. O oceano é grande e paciente. Veneno também. Eu sou um pouco dos dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... no one ever wants to swim with me. The water empties wherever I go. I'm used to it. Mostly.",
+        "pt_br": "{sound}... ninguém nunca quer nadar comigo. A água esvazia por onde eu passo. Tô acostumad{s:o|a|e}. Quase."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My tentacles taste everything they touch. That rock tastes like salt and old fish. Delightful.",
+        "pt_br": "{sound}. Meus tentáculos sentem o gosto de tudo que tocam. Aquela pedra tem gosto de sal e peixe velho. Delícia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pretty colors in the water. Look, but never touch. That's the deal with me, {trainer}.",
+        "pt_br": "{sound}. Cores bonitas na água. Olha, mas nunca toca. Esse é o acordo comigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everyone thinks the sea is beautiful until they meet what lives in it. Hello. I'm what lives in it.",
+        "pt_br": "{sound}. Todo mundo acha o mar lindo até conhecer o que mora nele. Oi. Eu sou o que mora nele."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I pull my tentacles in when you're near, {trainer}. All of them. Every time. That's how much you matter.",
+        "pt_br": "{sound}. Recolho meus tentáculos quando você tá perto, {trainer}. Todos. Toda vez. É o quanto você importa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep treating me like that and I'll float a little closer to you next time we swim, {trainer}.",
+        "pt_br": "{sound}. Continua me tratando assim e na próxima vez que a gente nadar eu boio um pouquinho mais perto de você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wanted to wrap a tentacle around you like the others hug. I can't. So I'll just float beside you. Close enough?",
+        "pt_br": "{sound}... eu queria enrolar um tentáculo em você, do jeito que os outros abraçam. Não posso. Então vou só boiar do seu lado. Perto o bastante?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Swim near me one more time. I dare you. My stingers are bored.",
+        "pt_br": "{sound}. Nada perto de mim mais uma vez. Eu desafio. Meus ferrões tão entediados."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I floated into the Villager's fishing net. He pulled it up and dropped everything! Hehe!",
+        "pt_br": "{sound}! Boiei pra dentro da rede de pesca do aldeão. Ele puxou e largou tudo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I swim away from the reef where the little fish live. My venom drifts. I'd rather it drift somewhere empty.",
+        "pt_br": "{sound}. Nado pra longe do recife onde os peixinhos moram. Meu veneno se espalha. Prefiro que se espalhe num lugar vazio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Pulse, pulse, pulse! I'm zooming through the water! Clear the way, fish! I sting!",
+        "pt_br": "{sound}! Pulsa, pulsa, pulsa! Tô voando pela água! Abre caminho, peixe! Eu pico!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Jellyfish have no brain and no heart. I have both. I wonder sometimes if that makes it harder.",
+        "pt_br": "{sound}. Água-viva não tem cérebro nem coração. Eu tenho os dois. Às vezes me pergunto se isso deixa tudo mais difícil."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain on the sea. Fresh water mixing with salt. I like the taste. Strange, I know.",
+        "pt_br": "{sound}~ Chuva no mar. Água doce misturando com a salgada. Gosto do sabor. Estranho, eu sei."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too dry. My tentacles are getting crispy. Water, {trainer}. Now.",
+        "pt_br": "{sound}... seco demais. Meus tentáculos tão ficando crocantes. Água, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my body glows a little in the water. Pretty, right? Still don't touch.",
+        "pt_br": "{sound}. À noite meu corpo brilha um pouquinho na água. Bonito, né? Mesmo assim, não toca."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Open sea! Warm water! So many places to drift! Bye, {trainer}! ...Just kidding. Mostly.",
+        "pt_br": "{sound}! Mar aberto! Água morna! Tanto lugar pra flutuar! Tchau, {trainer}! ...Brincadeira. Quase."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "biome": [
+          "ocean",
+          "warm_ocean",
+          "lukewarm_ocean"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Murky water, toxic mud. Not the sea, but it smells like it could be my second home.",
+        "pt_br": "{sound}. Água turva, lama tóxica. Não é o mar, mas tem cheiro de que podia ser minha segunda casa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ In the water I'm invisible. Want to swim, {trainer}? Watch where you put your feet. Hehe.",
+        "pt_br": "{sound}~ Na água eu fico invisível. Quer nadar, {trainer}? Cuidado onde põe os pés. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Everyone, take a step back. I'm dripping venom.",
+        "pt_br": "{sound}. Saí. Todo mundo, um passo pra trás. Tô pingando veneno."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} got tangled in my tentacles. Poison does the rest. Hehe.",
+        "pt_br": "{sound}. {foe} se enroscou nos meus tentáculos. O veneno faz o resto. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} zapped me out of the water. I'll drift back. And sting harder.",
+        "pt_br": "{sound}... {foe} me tirou da água com um choque. Eu volto flutuando. E pico mais forte."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... drying out. Water, please, {trainer}. Pour it from there. Don't touch me.",
+        "pt_br": "{sound}... secando. Água, por favor, {trainer}. Joga daí. Não encosta."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} wants to swim together. Brave. I'll keep my tentacles tucked in. For {mate}.",
+        "pt_br": "{sound}. {mate} quer nadar junto. Coragem. Vou deixar os tentáculos recolhidos. Por {mate}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Beautiful and dangerous, like the sea itself. I'm proud of that. You should be careful of it.",
+        "pt_br": "{sound}. Bonit{s:o|a|e} e perigos{s:o|a|e}, igual o próprio mar. Tenho orgulho disso. Você devia ter cuidado com isso."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

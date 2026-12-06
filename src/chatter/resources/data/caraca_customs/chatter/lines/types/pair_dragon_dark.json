@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon that devours. Three heads would be better. One is enough to end most things.",
+        "pt_br": "{sound}. Um dragão que devora. Três cabeças seria melhor. Uma basta pra acabar com quase tudo."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Electric, Ghost and Dark barely touch me. Psychics can't touch me at all.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Elétrico, Fantasma e Sombrio mal me atingem. Psíquicos nem encostam."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fairy. Four times the pain. Ice, Fighting, Bug and Dragon too. The sparkly ones are the worst.",
+        "pt_br": "{sound}. Fada. Quatro vezes a dor. Gelo, Lutador, Inseto e Dragão também. Os brilhantes são os piores."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My kind eats anything that moves. We don't see well. So we bite first and find out later.",
+        "pt_br": "{sound}. Minha espécie come tudo que se mexe. A gente não enxerga bem. Então morde primeiro e descobre depois."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Legends call dragons like me a calamity. A storm with teeth. They're not wrong. I've just chosen what to point it at.",
+        "pt_br": "{sound}. As lendas chamam dragões como eu de calamidade. Uma tempestade com dentes. Não tão erradas. Só escolhi pra onde apontar."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sat on the Villager's roof all night. In the morning, he found claw marks on every wall. Hehe. He's building a basement.",
+        "pt_br": "{sound}. Fiquei no telhado do aldeão a noite toda. De manhã, ele achou marca de garra em toda parede. Hehe. Tá construindo um porão."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Everyone wants a noble dragon. Gold scales, wise words. I'm the other kind. Hungry. Honest about it.",
+        "pt_br": "{sound}. Todo mundo quer um dragão nobre. Escama dourada, palavra sábia. Sou do outro tipo. Faminto. Sincero sobre isso."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Bullies pick on the small. I pick on bullies. It's the only rule I keep.",
+        "pt_br": "{sound}. Valentão implica com os pequenos. Eu implico com valentão. É a única regra que eu sigo."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Black scales, savage jaws, a roar that empties forests. A dragon from the dark side of the legends.",
+        "pt_br": "{sound}. Escama preta, mandíbula selvagem, um rugido que esvazia floresta. Um dragão do lado sombrio das lendas."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychic types try to tame my mind. There's nothing to tame. Just hunger and teeth. Hehe.",
+        "pt_br": "{sound}. Os tipos Psíquico tentam domar minha mente. Não tem nada pra domar. Só fome e dente. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I bite everything. Everything. Except you, {trainer}. I don't know when that started. I don't want it to stop.",
+        "pt_br": "{sound}. Mordo tudo. Tudo. Menos você, {trainer}. Não sei quando isso começou. Não quero que pare."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm hungry, {trainer}. And you're annoying me. Those two things together are dangerous.",
+        "pt_br": "{sound}. Tô com fome, {trainer}. E você tá me irritando. Essas duas coisas juntas são perigosas."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something stalked you in the woods. I ate it. Don't look behind that tree. Keep walking.",
+        "pt_br": "{sound}. Alguma coisa te espreitava na mata. Dei conta dela. Não olha atrás daquela árvore. Continua andando."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everything is either food or in my way. Today, mostly in my way. Move.",
+        "pt_br": "{sound}. Tudo é comida ou tá no meu caminho. Hoje, quase tudo no meu caminho. Sai."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I roared into the Villager's well. The echo lasted a minute. He hasn't drawn water since. Hehe.",
+        "pt_br": "{sound}. Rugi dentro do poço do aldeão. O eco durou um minuto. Ele não tirou água desde então. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A bigger Pokémon was bullying a little one. I stepped in. One roar. It ran. The little one hid behind my tail all day.",
+        "pt_br": "{sound}. Um Pokémon maior tava judiando de um pequeno. Me meti. Um rugido. Ele fugiu. O pequeno ficou escondido atrás da minha cauda o dia todo."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Charge! Bite! Roar! Rampage! Everything in sight! Let's go, {trainer}!",
+        "pt_br": "{sound}! Avança! Morde! Ruge! Fúria! Tudo que aparecer! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything eats. Everything gets eaten. Kings, dragons, mountains. Time eats them all. I'm just faster about it.",
+        "pt_br": "{sound}. Tudo come. Tudo é comido. Reis, dragões, montanhas. O tempo come todos. Eu só sou mais rápid{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The hunt begins. Stay by the fire, {trainer}. I'll be back by dawn.",
+        "pt_br": "{sound}~ Noite. A caça começa. Fica perto do fogo, {trainer}. Volto antes do amanhecer."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun. Prey sees me coming. Annoying. Wake me at dusk.",
+        "pt_br": "{sound}. Sol forte. A presa me vê chegando. Irritante. Me acorda no anoitecer."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Storm! The sky roars and so do I! Who's louder? Me!",
+        "pt_br": "{sound}! Tempestade! O céu ruge e eu também! Quem é mais alto? Eu!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Wild land. No villages, no rules. A good place for a dragon like me to stretch.",
+        "pt_br": "{sound}. Terra selvagem. Sem vila, sem regra. Bom lugar pra um dragão como eu se esticar."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "badlands",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Lots of food walking around. ...Livestock, {trainer}. I meant livestock. I'll behave.",
+        "pt_br": "{sound}. Uma vila. Muita comida andando por aí. ...Gado, {trainer}. Quis dizer gado. Vou me comportar."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. I'm curious how it tastes. Let's find out.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Tô curios{s:o|a|e} pra saber o gosto. Vamos descobrir."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Hungry! Who's first?",
+        "pt_br": "{sound}! Saí! Com fome! Quem é o primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} looked tasty. And now looks defeated. Both are good.",
+        "pt_br": "{sound}. {foe} parecia um petisco. Agora tá no chão. As duas coisas são boas."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} sparkled at me. Four times the pain. I hate fairies. I'll eat one someday.",
+        "pt_br": "{sound}... {foe} brilhou pra mim. Quatro vezes a dor. Odeio fada. Um dia eu mordo uma."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wounded, {trainer}. Don't fuss. Some meat and a dark cave. I'll heal.",
+        "pt_br": "{sound}... ferid{s:o|a|e}, {trainer}. Não faz alvoroço. Um pouco de carne e uma caverna escura. Eu me curo."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is sparkly and smells like flowers. I want to bite {mate}. I won't. Barely.",
+        "pt_br": "{sound}. {mate} brilha e tem cheiro de flor. Quero morder {mate}. Não vou. Por pouco."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A calamity with teeth walks beside you, {trainer}. Everything else should be afraid. You never need to be.",
+        "pt_br": "{sound}. Uma calamidade com dentes anda do seu lado, {trainer}. Todo o resto devia ter medo. Você nunca precisa ter."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

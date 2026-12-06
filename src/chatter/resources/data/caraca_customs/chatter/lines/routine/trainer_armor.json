@@ -1,0 +1,596 @@
+{
+  "lines": [
+    {
+      "id": "ta_none_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, no armor at all? Stay behind me when monsters come.",
+        "pt_br": "{sound}. {trainer}, sem armadura nenhuma? Fica atrás de mim quando vier monstro."
+      },
+      "when": {
+        "trainer_armor_full": "none"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ta_none_2",
+      "text": {
+        "en_us": "{sound}. Light and free. Just don't take any hits.",
+        "pt_br": "{sound}. Leve e livre. Só não leva nenhum golpe."
+      },
+      "when": {
+        "trainer_armor_full": "none"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_none_3",
+      "text": {
+        "en_us": "{sound}. You're not wearing armor, {trainer}. Then I'm your armor.",
+        "pt_br": "{sound}. Você não tá de armadura, {trainer}. Então eu sou sua armadura."
+      },
+      "when": {
+        "trainer_armor_full": "none",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ta_leather_1",
+      "text": {
+        "en_us": "{sound}. Leather. Soft and warm. Not much protection, though.",
+        "pt_br": "{sound}. Couro. Macio e quente. Mas protege pouco."
+      },
+      "when": {
+        "trainer_armor": "leather"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_leather_2",
+      "text": {
+        "en_us": "{sound}. Your armor smells like a cow, {trainer}. Just saying.",
+        "pt_br": "{sound}. Sua armadura tem cheiro de vaca, {trainer}. Só tô dizendo."
+      },
+      "when": {
+        "trainer_armor": "leather",
+        "body": [
+          "canine",
+          "feline"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_leather_3",
+      "text": {
+        "en_us": "{sound}! Leather armor! You look like an explorer, {trainer}!",
+        "pt_br": "{sound}! Armadura de couro! Você tá com cara de quem explora o mundo, {trainer}!"
+      },
+      "when": {
+        "trainer_armor": "leather"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_chain_1",
+      "text": {
+        "en_us": "{sound}. Chainmail. {trainer}, it jingles when you walk.",
+        "pt_br": "{sound}. Cota de malha. {trainer}, faz barulhinho quando você anda."
+      },
+      "when": {
+        "trainer_armor": "chainmail"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_chain_2",
+      "text": {
+        "en_us": "{sound}! Jingle jingle! I can always hear where you are, {trainer}!",
+        "pt_br": "{sound}! Plim plim! Sempre sei onde você tá, {trainer}!"
+      },
+      "when": {
+        "trainer_armor": "chainmail"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_chain_3",
+      "text": {
+        "en_us": "{sound}. Chainmail is rare. Where did you get it, {trainer}?",
+        "pt_br": "{sound}. Cota de malha é rara. Onde você conseguiu, {trainer}?"
+      },
+      "when": {
+        "trainer_armor": "chainmail"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_iron_1",
+      "text": {
+        "en_us": "{sound}. Iron armor. Good. I worry less now.",
+        "pt_br": "{sound}. Armadura de ferro. Bom. Me preocupo menos agora."
+      },
+      "when": {
+        "trainer_armor": "iron"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_iron_2",
+      "text": {
+        "en_us": "{sound}. Iron armor. You're almost a Steel type now, {trainer}.",
+        "pt_br": "{sound}. Armadura de ferro. Você é quase um tipo Aço agora, {trainer}."
+      },
+      "when": {
+        "trainer_armor": "iron",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_iron_3",
+      "text": {
+        "en_us": "{sound}! Iron conducts electricity! Don't stand too close to me when I spark, {trainer}!",
+        "pt_br": "{sound}! Ferro conduz eletricidade! Não fica muito perto quando eu soltar faísca, {trainer}!"
+      },
+      "when": {
+        "trainer_armor": "iron",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_gold_1",
+      "text": {
+        "en_us": "{sound}. Golden armor. Shiny, but soft.",
+        "pt_br": "{sound}. Armadura de ouro. Brilhante, mas mole."
+      },
+      "when": {
+        "trainer_armor": "golden"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_gold_2",
+      "text": {
+        "en_us": "{sound}. Gold in the Nether. Smart. The Piglins will leave you alone, {trainer}.",
+        "pt_br": "{sound}. Ouro no Nether. Esperto. Os Piglins vão te deixar em paz, {trainer}."
+      },
+      "when": {
+        "trainer_armor": "golden",
+        "dimension": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_gold_3",
+      "text": {
+        "en_us": "{sound}. Golden armor. At last you dress like the trainer of someone like me, {trainer}.",
+        "pt_br": "{sound}. Armadura de ouro. Enfim você se veste à altura de alguém como eu, {trainer}."
+      },
+      "when": {
+        "trainer_armor": "golden",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_diamond_1",
+      "text": {
+        "en_us": "{sound}! Diamond armor! {trainer}, you sparkle!",
+        "pt_br": "{sound}! Armadura de diamante! {trainer}, você brilha!"
+      },
+      "when": {
+        "trainer_armor": "diamond"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_diamond_2",
+      "text": {
+        "en_us": "{sound}. Diamond armor. You've come a long way, {trainer}.",
+        "pt_br": "{sound}. Armadura de diamante. Você chegou longe, {trainer}."
+      },
+      "when": {
+        "trainer_armor": "diamond"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_diamond_3",
+      "text": {
+        "en_us": "{sound_long}. I remember when you had nothing, {trainer}. Now look at you.",
+        "pt_br": "{sound_long}. Lembro de quando você não tinha nada, {trainer}. Agora olha só."
+      },
+      "when": {
+        "trainer_armor": "diamond",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_neth_1",
+      "text": {
+        "en_us": "{sound_long}! Netherite armor! {trainer}, you're basically a legend!",
+        "pt_br": "{sound_long}! Armadura de netherita! {trainer}, você é praticamente uma lenda!"
+      },
+      "when": {
+        "trainer_armor": "netherite"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_neth_2",
+      "text": {
+        "en_us": "{sound}. Netherite. Not even lava burns that. I feel safe next to you, {trainer}.",
+        "pt_br": "{sound}. Netherita. Nem lava queima isso. Me sinto segur{s:o|a|o} do seu lado, {trainer}."
+      },
+      "when": {
+        "trainer_armor": "netherite"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_neth_3",
+      "text": {
+        "en_us": "{sound}. Netherite armor. Fine. You don't need me to protect you anymore, {trainer}. ...Do you?",
+        "pt_br": "{sound}. Armadura de netherita. Tá. Você não precisa mais que eu te proteja, {trainer}. ...Precisa?"
+      },
+      "when": {
+        "trainer_armor": "netherite",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ta_turtle_1",
+      "text": {
+        "en_us": "{sound}~ A turtle shell helmet! {trainer}, you can breathe underwater a little longer!",
+        "pt_br": "{sound}~ Um capacete de casco de tartaruga! {trainer}, você respira debaixo d'água um pouco mais!"
+      },
+      "when": {
+        "trainer_armor": "turtle",
+        "type": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ta_turtle_2",
+      "text": {
+        "en_us": "{sound}. Is that... a shell? Like mine? Where did you get it, {trainer}?",
+        "pt_br": "{sound}. Isso é... um casco? Que nem o meu? Onde você arrumou, {trainer}?"
+      },
+      "when": {
+        "trainer_armor": "turtle",
+        "body": "turtle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_turtle_3",
+      "text": {
+        "en_us": "{sound}. A shell on your head, {trainer}. Funny, but useful.",
+        "pt_br": "{sound}. Um casco na cabeça, {trainer}. Engraçado, mas útil."
+      },
+      "when": {
+        "trainer_armor": "turtle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_elytra_1",
+      "text": {
+        "en_us": "{sound}! Wings! {trainer}, you can fly now! Fly with me!",
+        "pt_br": "{sound}! Asas! {trainer}, agora você voa! Voa comigo!"
+      },
+      "when": {
+        "trainer_armor": "elytra"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_elytra_2",
+      "text": {
+        "en_us": "{sound}. Borrowed wings. Not bad. Mine are better.",
+        "pt_br": "{sound}. Asa emprestada. Nada mal. As minhas são melhores."
+      },
+      "when": {
+        "trainer_armor": "elytra",
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_elytra_3",
+      "text": {
+        "en_us": "{sound}... please be careful gliding, {trainer}. The ground is hard.",
+        "pt_br": "{sound}... por favor cuidado planando, {trainer}. O chão é duro."
+      },
+      "when": {
+        "trainer_armor": "elytra"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ta_pumpkin_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, you have a pumpkin on your head! Hehe!",
+        "pt_br": "{sound}! {trainer}, você tá com uma abóbora na cabeça! Hehe!"
+      },
+      "when": {
+        "trainer_armor": "pumpkin"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_pumpkin_2",
+      "text": {
+        "en_us": "{sound}~ A pumpkin head! Now you're spooky like me, {trainer}!",
+        "pt_br": "{sound}~ Cabeça de abóbora! Agora você dá medo que nem eu, {trainer}!"
+      },
+      "when": {
+        "trainer_armor": "pumpkin",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_pumpkin_3",
+      "text": {
+        "en_us": "{sound}. Is that so the tall ones don't get angry, {trainer}? Clever.",
+        "pt_br": "{sound}. É pra os altos não ficarem bravos, {trainer}? Esperto."
+      },
+      "when": {
+        "trainer_armor": "pumpkin"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_full_1",
+      "text": {
+        "en_us": "{sound}. A full matching set. {trainer}, you look ready for anything.",
+        "pt_br": "{sound}. Um conjunto inteiro combinando. {trainer}, você parece pront{t:o|a|e} pra tudo."
+      },
+      "when": {
+        "trainer_armor_full": [
+          "iron",
+          "golden",
+          "diamond",
+          "netherite",
+          "leather",
+          "chainmail"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_full_2",
+      "text": {
+        "en_us": "{sound}. Fully armored. I'm proud to walk beside you, {trainer}.",
+        "pt_br": "{sound}. Armadura completa. Tenho orgulho de andar do seu lado, {trainer}."
+      },
+      "when": {
+        "trainer_armor_full": [
+          "iron",
+          "golden",
+          "diamond",
+          "netherite",
+          "leather",
+          "chainmail"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_full_3",
+      "text": {
+        "en_us": "{sound}! You look like a knight from a story, {trainer}!",
+        "pt_br": "{sound}! Parece coisa de cavaleiro de história, {trainer}!"
+      },
+      "when": {
+        "trainer_armor_full": [
+          "iron",
+          "golden",
+          "diamond",
+          "netherite",
+          "leather",
+          "chainmail"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_mixed_1",
+      "text": {
+        "en_us": "{sound}. Mixed armor. A bit of everything. It works!",
+        "pt_br": "{sound}. Armadura misturada. Um pouco de tudo. Funciona!"
+      },
+      "when": {
+        "trainer_armor_full": "mixed"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_mixed_2",
+      "text": {
+        "en_us": "{sound}. Your armor doesn't match, {trainer}. It bothers me. A lot.",
+        "pt_br": "{sound}. Sua armadura não combina, {trainer}. Me incomoda. Muito."
+      },
+      "when": {
+        "trainer_armor_full": "mixed",
+        "temperament": "elegant"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ta_mixed_3",
+      "text": {
+        "en_us": "{sound}. Wearing whatever you found, {trainer}. Smart, out here.",
+        "pt_br": "{sound}. Usando o que achou, {trainer}. Esperto, aqui fora."
+      },
+      "when": {
+        "trainer_armor_full": "mixed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_dmg_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, your armor is almost falling apart. Can we fix it soon?",
+        "pt_br": "{sound}. {trainer}, sua armadura tá quase caindo aos pedaços. Dá pra consertar logo?"
+      },
+      "when": {
+        "trainer_armor_state": "damaged"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ta_dmg_2",
+      "text": {
+        "en_us": "{sound}. Dented and scratched. Your armor has been through a lot, {trainer}. So have we.",
+        "pt_br": "{sound}. Amassada e arranhada. Sua armadura já passou por muita coisa, {trainer}. A gente também."
+      },
+      "when": {
+        "trainer_armor_state": "damaged"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_dmg_3",
+      "text": {
+        "en_us": "{sound}. Your armor needs an anvil, {trainer}. Trust me, I know about dents.",
+        "pt_br": "{sound}. Sua armadura precisa de uma bigorna, {trainer}. Confia, eu entendo de amassado."
+      },
+      "when": {
+        "trainer_armor_state": "damaged",
+        "type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_ench_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, your armor glows. Purple shimmers. Is it magic?",
+        "pt_br": "{sound}. {trainer}, sua armadura brilha. Uns reflexos roxos. É mágica?"
+      },
+      "when": {
+        "trainer_armor_state": "enchanted"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_ench_2",
+      "text": {
+        "en_us": "{sound}~ I can feel the magic on your armor, {trainer}. It hums.",
+        "pt_br": "{sound}~ Sinto a magia na sua armadura, {trainer}. Ela zumbe."
+      },
+      "when": {
+        "trainer_armor_state": "enchanted",
+        "type": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_ench_3",
+      "text": {
+        "en_us": "{sound}! Sparkly armor! You're like a shiny trainer, {trainer}!",
+        "pt_br": "{sound}! Armadura brilhante! Você é tipo um treinador shiny, {trainer}!"
+      },
+      "when": {
+        "trainer_armor_state": "enchanted"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

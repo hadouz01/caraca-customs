@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.griefing",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"CreeperGriefingMixin",
+		"EndermanBlockGoalMixin",
+		"GhastFireballGriefingMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

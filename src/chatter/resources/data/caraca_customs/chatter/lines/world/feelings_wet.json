@@ -1,0 +1,182 @@
+{
+  "lines": [
+    {
+      "id": "wb_01",
+      "text": {
+        "en_us": "{sound}... so much water around this place. I'm walking right down the middle of the dry part.",
+        "pt_br": "{sound}... quanta água por esse lugar. Vou andar bem no meio da parte seca."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wb_02",
+      "text": {
+        "en_us": "{sound}... the whole sea right there, rolling in and out. Every wave makes my flame flinch.",
+        "pt_br": "{sound}... o mar inteiro bem ali, indo e voltando. Cada onda faz minha chama encolher."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": "fire",
+        "biome": [
+          "ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wb_03",
+      "text": {
+        "en_us": "{sound}. Swamp. Water on the ground, water in the air. My flame is miserable.",
+        "pt_br": "{sound}. Pântano. Água no chão, água no ar. Minha chama tá infeliz."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": "fire",
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "wb_04",
+      "text": {
+        "en_us": "{sound}... water everywhere... hold me up high so the water can't reach my flame, {trainer}! (╥﹏╥)",
+        "pt_br": "{sound}... água pra todo lado... me segura bem no alto pra água não alcançar minha chama, {trainer}! (╥﹏╥)"
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wb_05",
+      "text": {
+        "en_us": "{sound}. Water. Far. Please, {trainer}.",
+        "pt_br": "{sound}. Água. Longe. Por favor, {trainer}."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": "fire",
+        "nature": "quiet"
+      }
+    },
+    {
+      "id": "wb_06",
+      "text": {
+        "en_us": "{sound}. Wet sand, wet stones, wet everything. I'll be scraping mud off for days.",
+        "pt_br": "{sound}. Areia molhada, pedra molhada, tudo molhado. Vou ficar tirando lama por dias."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "wb_07",
+      "text": {
+        "en_us": "{sound_long}. The sea grinds mountains into sand. I prefer to stay a mountain. Let's move on, {trainer}.",
+        "pt_br": "{sound_long}. O mar mói montanhas até virar areia. Prefiro continuar montanha. Vamos seguir, {trainer}."
+      },
+      "when": {
+        "dislikes": "wet",
+        "not_biome": "river",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wg_01",
+      "text": {
+        "en_us": "{sound_twice}! Water all around! The air even smells wet! This is my kind of place!",
+        "pt_br": "{sound_twice}! Água por todo lado! Até o ar tem cheiro de água! Esse é o meu tipo de lugar!"
+      },
+      "when": {
+        "likes": "wet",
+        "not_biome": "river",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "wg_02",
+      "text": {
+        "en_us": "{sound}~ The sound of water everywhere. I could stay here for a long, long time.",
+        "pt_br": "{sound}~ Barulho de água por todo lado. Eu ficava aqui por muito, muito tempo."
+      },
+      "when": {
+        "likes": "wet",
+        "not_biome": "river",
+        "type": "water",
+        "nature": [
+          "calm",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wg_03",
+      "text": {
+        "en_us": "{sound}~ Everything here drinks well. Look how green the plants are, {trainer}.",
+        "pt_br": "{sound}~ Tudo aqui bebe bem. Olha como as plantas tão verdinhas, {trainer}."
+      },
+      "when": {
+        "likes": "wet",
+        "not_biome": "river",
+        "type": "grass",
+        "not_type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

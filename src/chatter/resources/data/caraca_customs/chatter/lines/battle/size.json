@@ -1,0 +1,214 @@
+{
+  "lines": [
+    {
+      "id": "big_won_1",
+      "text": {
+        "en_us": "That {foe} was HUGE! And I still beat it! {sound}!",
+        "pt_br": "Aquele {foe} era ENORME! E eu ainda venci! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "bigger"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "big_won_2",
+      "text": {
+        "en_us": "{foe} was huge! The bigger they are, the harder they fall! Even onto little me! {sound_twice}!",
+        "pt_br": "{foe} era enorme! Quanto maior, maior o tombo! Até em cima de mim, pequenininh{s:o|a|e}! {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "bigger",
+        "size": "small"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "big_won_3",
+      "text": {
+        "en_us": "{sound_twice}... {foe} was huge. Size is only a number. Will is what decides.",
+        "pt_br": "{sound_twice}... {foe} era enorme. Tamanho é só um número. Quem decide é a vontade."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "bigger",
+        "nature": "stoic"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "big_won_4",
+      "text": {
+        "en_us": "{sound_long}... I beat {foe}! It was so big I had to look all the way up! But I wasn't scared! ...Much.",
+        "pt_br": "{sound_long}... Eu venci {foe}! Ele era tão grande que eu tive que olhar lá pra cima! Mas eu não tive medo! ...Muito."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "bigger",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "big_rem_1",
+      "text": {
+        "en_us": "I keep thinking about that giant {foe}. I felt so small next to it. But I won! {sound}.",
+        "pt_br": "Fico pensando naquele {foe} gigante. Me senti tão pequen{s:o|a|e} do lado dele. Mas eu ganhei! {sound}."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "bigger"
+      }
+    },
+    {
+      "id": "big_rem_2",
+      "text": {
+        "en_us": "{sound_twice}... That huge {foe} never saw me sneaking under it. Big and blind! Hehehe.",
+        "pt_br": "{sound_twice}... Aquele {foe} enorme nunca me viu passando por baixo dele. Grande e cego! Hehehe."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "bigger",
+        "nature": "trickster"
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "big_lost_1",
+      "text": {
+        "en_us": "That {foe} was just too big... how do you even fight something like that, {trainer}? {sound}~",
+        "pt_br": "Aquele {foe} era grande demais, {trainer}... como se luta contra algo assim? {sound}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "bigger"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "big_lost_2",
+      "text": {
+        "en_us": "That big {foe} was scary... but I'll grow too! Then we'll see! {sound}!",
+        "pt_br": "Aquele {foe} grandão era assustador... mas eu também vou crescer! Aí a gente vê! {sound}!"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "bigger",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "big_lost_3",
+      "text": {
+        "en_us": "{sound_twice}... Now that big {foe} is our friend. Think it'll let me ride on its back across a river? I earned it.",
+        "pt_br": "{sound_twice}... Agora aquele {foe} grandão é nosso amigo. Será que ele me leva nas costas pra atravessar um rio? Eu mereço."
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "bigger"
+      }
+    },
+    {
+      "id": "small_won_1",
+      "text": {
+        "en_us": "That little {foe} was tiny but brave. I respect it. {sound_twice}!",
+        "pt_br": "Aquele {foe} era pequenininho mas corajoso. Respeito ele. {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "smaller"
+      }
+    },
+    {
+      "id": "small_won_2",
+      "text": {
+        "en_us": "I hope I wasn't too rough with that little {foe}. It was so small... {sound}~",
+        "pt_br": "Espero não ter sido bruto demais com aquele {foe} pequenininho. Ele era tão pequeno... {sound}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "smaller",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "small_won_3",
+      "text": {
+        "en_us": "{foe} was tiny. Picking on something that small? Not my style. It started it. {sound}.",
+        "pt_br": "{foe} era minúsculo. Pegar no pé de algo tão pequeno? Não é meu estilo. Foi ele que começou. {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "smaller",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "small_won_4",
+      "text": {
+        "en_us": "I almost didn't see it down there. Sorry, little {foe}. {sound}.",
+        "pt_br": "{sound_twice}... Eu quase não vi ele lá embaixo. Desculpa, pequeno {foe}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "smaller",
+        "size": "tall"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "small_lost_1",
+      "text": {
+        "en_us": "{foe} beat me... I lost to something that small... I can't believe it. {sound}...",
+        "pt_br": "{foe} me venceu... Perdi pra algo tão pequeno... não acredito. {sound}..."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "smaller"
+      }
+    },
+    {
+      "id": "small_lost_2",
+      "text": {
+        "en_us": "{sound_long}... A tiny {foe} beat me. No one is to know about this, {trainer}. No one.",
+        "pt_br": "{sound_long}... Um {foe} minúsculo me venceu. Ninguém pode saber disso, {trainer}. Ninguém."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "smaller",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "small_lost_3",
+      "text": {
+        "en_us": "{sound}! That little {foe} beat me fair and square. Welcome to the team, tiny champion.",
+        "pt_br": "{sound}! Aquele {foe} pequeno me venceu de forma justa. Bem-vindo ao time, campeãozinho."
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "smaller"
+      }
+    }
+  ]
+}

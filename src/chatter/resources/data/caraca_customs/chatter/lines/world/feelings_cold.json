@@ -1,0 +1,305 @@
+{
+  "lines": [
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}... my leaves are getting stiff. Grass and frost don't get along, {trainer}.",
+        "pt_br": "{sound}... minhas folhas tão ficando rígidas de frio. Planta e geada não se dão bem, {trainer}."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound_long}... my leaves are frozen! They go crunch when I move! I don't like the crunch! (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}... minhas folhas congelaram! Fazem croc quando eu mexo! Não gosto do croc! (｡•́︿•̀｡)"
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grass_3",
+      "text": {
+        "en_us": "{sound_long}. Winter is when my kind sleeps underground. And yet here I am, walking in it. For you, {trainer}.",
+        "pt_br": "{sound_long}. O inverno é quando minha espécie dorme debaixo da terra. E cá estou, andando nele. Por você, {trainer}."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "grass",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "grass_4",
+      "text": {
+        "en_us": "{sound}. Snow. On my leaves. Melting into my roots. Just what I needed. Not.",
+        "pt_br": "{sound}. Neve. Nas minhas folhas. Derretendo nas minhas raízes. Era tudo que eu precisava. Só que não."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "grass",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "grass_5",
+      "text": {
+        "en_us": "{sound}... I'll be fine. But if you light a campfire later, could I sit close, {trainer}? Just a little closer than usual?",
+        "pt_br": "{sound}... vou ficar bem. Mas se você acender uma fogueira depois, posso sentar pertinho, {trainer}? Só um pouco mais perto que o normal?"
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "grass",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}! My flame is fighting the cold all by itself. It's tiring, keeping a whole fire going out here!",
+        "pt_br": "{sound}! Meu fogo tá lutando contra o frio sozinho. Cansa manter uma fogueira inteira acesa aqui fora!"
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}. Stay close to me, {trainer}. I may not like the snow, but I'll keep you warm.",
+        "pt_br": "{sound}. Fica perto de mim, {trainer}. Posso não gostar da neve, mas vou te manter aquecid{t:o|a|e}."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "fire",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound}! The snow keeps melting where I walk! I'm leaving a trail of puddles! ...My feet are cold now.",
+        "pt_br": "{sound}! A neve derrete onde eu piso! Tô deixando um rastro de poças! ...Agora meus pés tão gelados."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "dragon_1",
+      "text": {
+        "en_us": "{sound}. My scales are cold all the way through. Dragons were not made for ice, {trainer}.",
+        "pt_br": "{sound}. Minhas escamas tão geladas por inteiro. Dragões não foram feitos pro gelo, {trainer}."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "dragon_2",
+      "text": {
+        "en_us": "{sound}. I'm not shivering. Dragons don't shiver. This is... a warrior's tremble. Very different.",
+        "pt_br": "{sound}. Não tô tremendo. Dragão não treme. Isso é... um tremor de guerreiro. Bem diferente."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "dragon",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "dragon_3",
+      "text": {
+        "en_us": "{sound_long}. Ice is the old enemy of my kind. Even after all these years, I feel it in my bones.",
+        "pt_br": "{sound_long}. O gelo é o velho inimigo da minha espécie. Mesmo depois de tantos anos, sinto nos ossos."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "dragon",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "flying_1",
+      "text": {
+        "en_us": "{sound}! The wind up here cuts like a blizzard. My wings are frozen stiff. Let's walk for now, {trainer}.",
+        "pt_br": "{sound}! O vento aqui corta que nem nevasca. Minhas asas tão travadas de frio. Vamos andando por enquanto, {trainer}."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "flying_2",
+      "text": {
+        "en_us": "{sound}... my feathers are all puffed up! I look like a ball! A cold ball! (・_・;)",
+        "pt_br": "{sound}... minhas penas tão todas arrepiadas! Pareço uma bola! Uma bola gelada! (・_・;)"
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "flying",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}... my legs are moving slower. Bugs get sleepy in the cold. Very... sleepy...",
+        "pt_br": "{sound}... minhas patas tão mais lentas. Inseto fica sonolento no frio. Muito... sonolento..."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "bug_2",
+      "text": {
+        "en_us": "{sound}. Did you know most Bug types sleep through the winter, {trainer}? I'm starting to understand why.",
+        "pt_br": "{sound}. Sabia que a maioria dos tipo Inseto dorme o inverno todo, {trainer}? Tô começando a entender por quê."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "bug",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "ground_1",
+      "text": {
+        "en_us": "{sound}. The ground here is frozen hard. I can't even dig a little hole to warm up in.",
+        "pt_br": "{sound}. O chão aqui tá congelado. Não consigo nem cavar um cantinho pra me esquentar."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "ground"
+      }
+    },
+    {
+      "id": "ground_2",
+      "text": {
+        "en_us": "{sound}. Frozen earth. My claws ache. I'll keep going, but I'd like it on record that I don't like it.",
+        "pt_br": "{sound}. Terra congelada. Minhas garras doem. Vou continuar, mas quero deixar registrado que não gosto."
+      },
+      "when": {
+        "dislikes": "cold",
+        "type": "ground",
+        "nature": "stoic"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ice_1",
+      "text": {
+        "en_us": "{sound_twice}~ Finally, real cold! I was starting to melt in those warm places!",
+        "pt_br": "{sound_twice}~ Finalmente, frio de verdade! Eu tava começando a derreter naqueles lugares quentes!"
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "ice_2",
+      "text": {
+        "en_us": "{sound}! Snow! Let's make a snowman, {trainer}! It'll look like me! A snow-me! (≧◡≦)",
+        "pt_br": "{sound}! Neve! {trainer}, vamos fazer um boneco de neve! Ele vai parecer comigo! Um eu de neve! (≧◡≦)"
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "ice_3",
+      "text": {
+        "en_us": "{sound}~ Are you cold, {trainer}? Sorry, I'm loving it. I'll try to love it more quietly.",
+        "pt_br": "{sound}~ Tá com frio, {trainer}? Desculpa, eu tô amando. Vou tentar amar mais quietinh{s:o|a|o}."
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad",
+        "sweet"
+      ]
+    },
+    {
+      "id": "ice_4",
+      "text": {
+        "en_us": "{sound_long}. The cold keeps old things fresh. Me included. That's my secret.",
+        "pt_br": "{sound_long}. O frio conserva as coisas antigas. Eu incluíd{s:o|a|o}. Esse é meu segredo."
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "ice_5",
+      "text": {
+        "en_us": "{sound}! Snow on the ground, ice in my veins. Any Dragon type that shows up here is going to regret it.",
+        "pt_br": "{sound}! Neve no chão, gelo nas veias. Qualquer Dragão que aparecer aqui vai se arrepender."
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      }
+    },
+    {
+      "id": "ice_6",
+      "text": {
+        "en_us": "{sound}! I froze a puddle right on your path, {trainer}. ...Wait, don't step there! ...Too late. Sorry! Hehe.",
+        "pt_br": "{sound}! Congelei uma poça bem no seu caminho, {trainer}. ...Pera, não pisa aí! ...Tarde demais. Desculpa! Hehe."
+      },
+      "when": {
+        "likes": "cold",
+        "type": "ice",
+        "nature": "trickster"
+      },
+      "tone": [
+        "sad",
+        "playful"
+      ]
+    }
+  ]
+}

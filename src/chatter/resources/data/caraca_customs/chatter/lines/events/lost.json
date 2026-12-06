@@ -1,0 +1,448 @@
+{
+  "lines": [
+    {
+      "id": "lost_1",
+      "text": {
+        "en_us": "{foe} was too much for me. I'm sorry, {trainer}... I'll do better next time. {sound}...",
+        "pt_br": "{foe} foi demais pra mim. Desculpa, {trainer}... vou fazer melhor da próxima vez. {sound}..."
+      },
+      "when": {
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "lost_2",
+      "text": {
+        "en_us": "{foe} won. I don't want to talk about it. {sound}.",
+        "pt_br": "{foe} venceu. Não quero falar sobre isso. {sound}."
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "lost_3",
+      "text": {
+        "en_us": "{sound_long}... That {foe} was mean... (sniff)",
+        "pt_br": "{sound_long}... Esse {foe} foi malvado... (fungada)"
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "lost_4",
+      "text": {
+        "en_us": "{foe} beat me. {sound}, a loss is a teacher. I'm listening.",
+        "pt_br": "{foe} me venceu. {sound}, a derrota é uma professora. Tô ouvindo."
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "uncaught_1",
+      "text": {
+        "en_us": "{sound}... I can't forgive that {foe}... We have to get stronger to beat it next time! {sound} (#`Д´)",
+        "pt_br": "{sound}... Não consigo perdoar aquele {foe}... Temos que ficar mais fortes pra derrotar ele da próxima vez! {sound} (#`Д´)"
+      },
+      "when": {
+        "event": "lost_uncaught"
+      }
+    },
+    {
+      "id": "uncaught_2",
+      "text": {
+        "en_us": "{sound_long}... That {foe} is still out there somewhere. Let's find it again when I'm ready.",
+        "pt_br": "{sound_long}... Aquele {foe} ainda tá por aí em algum lugar. Vamos achar ele de novo quando eu estiver pront{s:o|a|e}."
+      },
+      "when": {
+        "event": "lost_uncaught"
+      }
+    },
+    {
+      "id": "uncaught_3",
+      "text": {
+        "en_us": "I hope that {foe} is doing well. I'll train so I can face it properly. {sound}.",
+        "pt_br": "Espero que aquele {foe} esteja bem. Vou treinar pra enfrentar ele direito. {sound}."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "uncaught_4",
+      "text": {
+        "en_us": "Next time I see that {foe}, I'm pulling every trick I know. {sound_long}~",
+        "pt_br": "Da próxima vez que eu ver aquele {foe}, vou usar todos os truques que eu sei. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "uncaught_5",
+      "text": {
+        "en_us": "{sound}, I let that {foe} win. ...At my age, I'm allowed to say that.",
+        "pt_br": "{sound}, eu deixei aquele {foe} vencer. ...Na minha idade, eu posso dizer isso."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "caught_1",
+      "text": {
+        "en_us": "{sound_long}~ (staring)... Next time I'm the one who wins, you hear me, {foe}?? ٩(๑`^´๑)۶",
+        "pt_br": "{sound_long}~ (encarando)... Da próxima vez quem vai vencer sou eu, ouviu bem, {foe}?? ٩(๑`^´๑)۶"
+      },
+      "when": {
+        "event": "lost_caught"
+      }
+    },
+    {
+      "id": "caught_2",
+      "text": {
+        "en_us": "So {foe} is on our team now... Fine. But I'm still the better one. {sound_long}~",
+        "pt_br": "Então {foe} agora é do nosso time... Tá bom. Mas eu ainda sou melhor. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_caught"
+      }
+    },
+    {
+      "id": "caught_3",
+      "text": {
+        "en_us": "{foe} beat me, but now we're teammates. I think we'll be good friends. {sound}.",
+        "pt_br": "{sound}, {foe} me venceu, mas agora somos do mesmo time. Acho que vamos ser bons amigos."
+      },
+      "when": {
+        "event": "lost_caught",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "caught_4",
+      "text": {
+        "en_us": "{sound_twice}... Of all the Pokémon you could catch, {trainer}... you caught {foe}. Great.",
+        "pt_br": "{sound_twice}... De todos os Pokémon que você podia pegar, {trainer}... você pegou {foe}. Que ótimo."
+      },
+      "when": {
+        "event": "lost_caught",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}... {foe} was mean... (sniff) it hurts... can you kiss it better? (╥﹏╥)",
+        "pt_br": "{sound_long}... {foe} foi malvado... (fungada) tá doendo... dá um beijinho pra sarar? (╥﹏╥)"
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "baby"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}... {foe} was too strong... I tried really really hard... (｡•́︿•̀｡)",
+        "pt_br": "{sound}... {foe} era forte demais... eu tentei muito muito... (｡•́︿•̀｡)"
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... {foe} won... that wasn't fair! ...Okay, it was fair. But I'll win next time!",
+        "pt_br": "{sound}... {foe} ganhou... isso não foi justo! ...Tá, foi justo. Mas da próxima eu ganho!"
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. {foe} won. Don't say anything. I know. I'll fix it.",
+        "pt_br": "{sound}. {foe} ganhou. Não fala nada. Eu sei. Vou resolver."
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. {foe} beat us. We lost. We learn. We return stronger.",
+        "pt_br": "{sound}. {foe} venceu a gente. A gente perdeu. A gente aprende. A gente volta mais forte."
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound_long}... {foe} has bested me. In defeat there is a teacher, if one is humble enough to listen.",
+        "pt_br": "{sound_long}... {foe} me superou. Na derrota há um mestre, para quem é humilde o bastante para ouvir."
+      },
+      "when": {
+        "event": "just_lost",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... {foe} beat me... I'm sorry, {trainer}. Are you okay? Don't be sad, okay?",
+        "pt_br": "{sound}... {foe} me venceu... desculpa, {trainer}. Você tá bem? Não fica triste, tá?"
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... {foe} beat me... you're not disappointed in me, right, {trainer}? Right? (・_・;)",
+        "pt_br": "{sound}... {foe} me venceu... você não tá decepcionad{t:o|a|e} comigo, né, {trainer}? Né? (・_・;)"
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {foe} won! Okay, okay! Rematch! Rematch rematch rematch!",
+        "pt_br": "{sound}! {foe} ganhou! Tá, tá! Revanche! Revanche revanche revanche!"
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. {foe} won. I let it win. Part of my long-term plan. Hehe... ow.",
+        "pt_br": "{sound}. {foe} ganhou. Eu deixei ele ganhar. Faz parte do meu plano de longo prazo. Hehe... ai."
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. That {foe} fought well. I'm glad it's alright.",
+        "pt_br": "{sound}. Aquele {foe} lutou bem. Fico feliz que ele esteja bem."
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}... {foe} won... victory, defeat... are they really different, in the end?",
+        "pt_br": "{sound}... {foe} ganhou... vitória, derrota... são mesmo diferentes, no fim?"
+      },
+      "when": {
+        "event": "just_lost",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. {foe}? Never heard of it. That never happened. We will never speak of it.",
+        "pt_br": "{sound}. {foe}? Nunca ouvi falar. Isso nunca aconteceu. Nunca vamos falar disso."
+      },
+      "when": {
+        "event": "just_lost",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}! That {foe} was strong! I loved it! Let's fight it again!",
+        "pt_br": "{sound}! Aquele {foe} era forte! Adorei! Vamos lutar de novo!"
+      },
+      "when": {
+        "event": "just_lost",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}... {foe} got through... I couldn't protect everyone. I'm sorry.",
+        "pt_br": "{sound}... {foe} passou... não consegui proteger todo mundo. Desculpa."
+      },
+      "when": {
+        "event": "just_lost",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave",
+        "sad"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}~ {foe} won! We lost, but hey, nobody's hurt badly! That's a win too!",
+        "pt_br": "{sound}~ {foe} ganhou! A gente perdeu, mas ei, ninguém se machucou feio! Isso também é vitória!"
+      },
+      "when": {
+        "event": "just_lost",
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}... {foe} beat me... thank you for still believing in me, {trainer}.",
+        "pt_br": "{sound}... {foe} me venceu... obrigad{s:o|a|e} por ainda acreditar em mim, {trainer}."
+      },
+      "when": {
+        "event": "just_lost",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound_long}! Come back, {foe}! I'm not done! Let me at it again!",
+        "pt_br": "{sound_long}! Volta aqui, {foe}! Eu não terminei! Me deixa ir de novo!"
+      },
+      "when": {
+        "event": "just_lost",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}... that mean {foe} is still out there... will it come back? (・_・;)",
+        "pt_br": "{sound}... aquele {foe} malvado ainda tá por aí... ele vai voltar? (・_・;)"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound}. That {foe} won't catch us unprepared again.",
+        "pt_br": "{sound}. Aquele {foe} não vai pegar a gente despreparado de novo."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}! I've been training in my head since that {foe}! I'm ready!",
+        "pt_br": "{sound}! Tô treinando na cabeça desde aquele {foe}! Tô pront{s:o|a|e}!"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "{sound}. That {foe} got lucky. Luck runs out.",
+        "pt_br": "{sound}. Aquele {foe} teve sorte. Sorte acaba."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}~ The {foe} that beat me is our friend now? Will it play with me? (◕ᴗ◕✿)",
+        "pt_br": "{sound}~ O {foe} que me venceu agora é nosso amigo? Ele vai brincar comigo? (◕ᴗ◕✿)"
+      },
+      "when": {
+        "event": "lost_caught",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "{sound_long}. Ah, {foe}. Yesterday's rival, today's companion. Such is the way of things.",
+        "pt_br": "{sound_long}. Ah, {foe}. O rival de ontem, o companheiro de hoje. Assim são as coisas."
+      },
+      "when": {
+        "event": "lost_caught",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}! {foe}, you're on the team now. That means we can spar every day!",
+        "pt_br": "{sound}! {foe}, agora você é do time. Quer dizer que a gente pode treinar luta todo dia!"
+      },
+      "when": {
+        "event": "lost_caught",
+        "temperament": "battle_eager"
+      }
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A black shadow in the night sky. People see me and think of bad luck. They're usually right.",
+        "pt_br": "{sound}. Uma sombra preta no céu da noite. As pessoas me veem e pensam em azar. Geralmente tão certas."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass, Ghost and Dark barely touch me. Psychic and Ground can't touch me at all.",
+        "pt_br": "{sound}. Planta, Fantasma e Sombrio mal me atingem. Psíquico e Terrestre nem encostam."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ice, Rock and Fairy. Things that knock a dark bird out of the sky. I watch for them.",
+        "pt_br": "{sound}. Elétrico, Gelo, Pedra e Fada. Coisas que derrubam um pássaro sombrio do céu. Fico de olho."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I steal shiny things. Rings, coins, emeralds. I don't need them. I just like having them. Hehe.",
+        "pt_br": "{sound}. Roubo coisas brilhantes. Anel, moeda, esmeralda. Não preciso delas. Só gosto de ter. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Crows gather where things end. Battlefields. Graveyards. Old ruins. I've seen a lot of endings.",
+        "pt_br": "{sound}. Corvos se juntam onde as coisas acabam. Campo de batalha. Cemitério. Ruína velha. Já vi muito final."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I stole the Villager's emerald while he was trading. He blamed the other Villager. Hehe. They're still arguing.",
+        "pt_br": "{sound}. Roubei a esmeralda do aldeão enquanto ele negociava. Ele culpou o outro aldeão. Hehe. Ainda tão discutindo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Happy songbirds singing at sunrise. So cheerful. So pointless. The night always comes back.",
+        "pt_br": "{sound}. Passarinho feliz cantando no amanhecer. Tão alegre. Tão inútil. A noite sempre volta."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I perch on dead branches and watch. Patient. Silent. Nothing escapes my notice. Nothing.",
+        "pt_br": "{sound}. Pouso em galho seco e observo. Paciente. Silencios{s:o|a|e}. Nada me escapa. Nada."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Black feathers, sharp beak, cold eyes. A bad omen with wings. Pleased to meet you.",
+        "pt_br": "{sound}. Pena preta, bico afiado, olho frio. Um mau presságio com asas. Prazer."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychic types try to read me and find nothing. Ground types try to reach me and can't. I'm untouchable. Almost.",
+        "pt_br": "{sound}. Os Psíquicos tentam me ler e não acham nada. Os Terrestres tentam me alcançar e não conseguem. Sou intocável. Quase."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I brought you something shiny, {trainer}. Don't ask where I found it. I don't give gifts. Except to you.",
+        "pt_br": "{sound}. Te trouxe uma coisa brilhante, {trainer}. Não pergunta onde achei. Não dou presente. Menos pra você."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Crows remember faces, {trainer}. Every insult. Every slight. I remember yours.",
+        "pt_br": "{sound}. Corvo lembra de rosto, {trainer}. Cada insulto. Cada desfeita. Lembro do seu."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something was stalking you yesterday. I made it go away. Don't ask how. Just walk faster today.",
+        "pt_br": "{sound}. Alguma coisa tava te seguindo ontem. Fiz ela ir embora. Não pergunta como. Só anda mais rápido hoje."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Bright sun. Happy birds. Everyone singing. I'm going to sulk in a dead tree until night.",
+        "pt_br": "{sound}. Sol forte. Passarinho feliz. Todo mundo cantando. Vou ficar emburrad{s:o|a|e} numa árvore seca até a noite."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I perched on the Villager's roof every night for a week. Just staring. He thinks he's cursed. Hehe.",
+        "pt_br": "{sound}. Pousei no telhado do aldeão toda noite por uma semana. Só encarando. Ele acha que tá amaldiçoado. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A nestling fell. Its parents were gone. I brought it food until it could fly. Nobody needs to know.",
+        "pt_br": "{sound}. Um filhote caiu. Os pais tinham sumido. Levei comida até ele conseguir voar. Ninguém precisa saber."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Night flight! Shadow wings! Swoop and steal! Let's go, {trainer}!",
+        "pt_br": "{sound}! Voo noturno! Asa de sombra! Rasante e roubo! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. People think I bring death. I don't. I just show up when it's near. It's not my fault. I'm just honest about it.",
+        "pt_br": "{sound}. As pessoas acham que eu trago a morte. Não trago. Só apareço quando ela tá perto. Não é culpa minha. Só sou sincer{s:o|a|e} sobre isso."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Black sky, black wings. Nobody sees me now. Perfect.",
+        "pt_br": "{sound}~ Noite. Céu preto, asa preta. Ninguém me vê agora. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Blue sky. Everyone can see me. A black bird in a blue sky. So obvious. I hate it.",
+        "pt_br": "{sound}. Céu azul. Todo mundo me vê. Pássaro preto em céu azul. Tão óbvio. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Complete dark. I'm invisible now. Even you can't see me, {trainer}. ...I'm right here.",
+        "pt_br": "{sound}. Sem lua. Escuro total. Tô invisível agora. Nem você me vê, {trainer}. ...Tô bem aqui."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Dead trees, cold mist, silence. My kind of place. Let me find a good branch.",
+        "pt_br": "{sound}. Árvore seca, névoa fria, silêncio. Meu tipo de lugar. Deixa eu achar um galho bom."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "spooky",
+          "swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Shiny things everywhere. Rings, bells, emeralds. So many things to borrow. Hehe.",
+        "pt_br": "{sound}. Uma vila. Coisa brilhante pra todo lado. Anel, sino, esmeralda. Tanta coisa pra levar emprestado. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Shiny! Shiny! Can I have it, {trainer}? I'll keep it safe! In my nest! Forever!",
+        "pt_br": "{sound}! Brilhante! Brilhante! Posso ficar, {trainer}? Vou guardar bem! No meu ninho! Pra sempre!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "block": [
+          "gold",
+          "gems"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. A shadow in the sky. Bad luck for someone.",
+        "pt_br": "{sound}. Saí. Uma sombra no céu. Azar pra alguém."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} saw a black bird and should've run. Too late.",
+        "pt_br": "{sound}. {foe} viu um pássaro preto e devia ter corrido. Tarde demais."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} knocked me out of the sky. I'll remember {foe}'s face. Crows always remember.",
+        "pt_br": "{sound}... {foe} me derrubou do céu. Vou lembrar da cara de {foe}. Corvo sempre lembra."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... feathers torn, {trainer}. Don't fuss. A dark branch and quiet. That's all.",
+        "pt_br": "{sound}... penas rasgadas, {trainer}. Não faz alvoroço. Um galho escuro e silêncio. Só isso."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to give me sparkly things. I refuse. ...I keep them in my nest. Don't tell {mate}.",
+        "pt_br": "{sound}. {mate} vive tentando me dar coisa brilhante. Eu recuso. ...Guardo no meu ninho. Não conta pra {mate}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A bad omen with black wings. But not for you, {trainer}. For you, I'm the shadow that watches over you.",
+        "pt_br": "{sound}. Um mau presságio de asa preta. Mas não pra você, {trainer}. Pra você, sou a sombra que te vigia."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

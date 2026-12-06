@@ -1,0 +1,101 @@
+{
+  "lines": [
+    {
+      "id": "ice_1",
+      "text": {
+        "en_us": "{sound_twice}~ Snow and ice right here! I'm going to roll in it! Don't wait for me, {trainer}!",
+        "pt_br": "{sound_twice}~ Neve e gelo bem aqui! Vou rolar nela! {trainer}, não me espera!"
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": "ice"
+      }
+    },
+    {
+      "id": "ice_2",
+      "text": {
+        "en_us": "{sound}! Ice! I'm going to slide on it! Wheee! ...I can't stop. I can't stop!",
+        "pt_br": "{sound}! Gelo! Vou escorregar! Uhuul! ...Não consigo parar. Não consigo parar!"
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}. Snow right next to me. It's melting where I'm standing. I'm leaving puddles everywhere. Sorry.",
+        "pt_br": "{sound}. Neve do meu lado. Tá derretendo onde eu piso. Tô deixando poça pra todo lado. Desculpa."
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": "fire",
+        "not_type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}... snow and ice around here. I'll walk on the dry spots, if you don't mind, {trainer}.",
+        "pt_br": "{sound}... neve e gelo por aqui. {trainer}, vou pisar nos lugares secos, se você não se importar."
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": [
+          "grass",
+          "dragon"
+        ],
+        "not_type": "ice"
+      }
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}~ Ice is just water that's taking a nap. Shh, don't wake it up.",
+        "pt_br": "{sound}~ Gelo é só água tirando um cochilo. Shh, não acorda ela."
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": "water",
+        "not_type": "ice"
+      }
+    },
+    {
+      "id": "fighting_1",
+      "text": {
+        "en_us": "{sound}! Ice block! Watch me break it with one {move:rocksmash}!",
+        "pt_br": "{sound}! Bloco de gelo! Olha eu quebrar ele com um {move:rocksmash}!"
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "type": "fighting"
+      }
+    }
+  ]
+}

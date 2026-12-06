@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I'm built low and wide. Nothing knocks me over. Not wind, not a stampede, not bad news.",
+        "pt_br": "{sound}. Sou baix{s:o|a|e} e larg{s:o|a|e}. Nada me derruba. Nem vento, nem estouro de boiada, nem notícia ruim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric types can't zap me and Ghost moves pass through. I'm hard to ruin, {trainer}.",
+        "pt_br": "{sound}. Tipos Elétrico não me dão choque e golpes Fantasma passam direto. É difícil me estragar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Simple body, solid ground. I don't need much. A patch of dirt and a reason to stay.",
+        "pt_br": "{sound}. Corpo simples, chão firme. Não preciso de muito. Um pedaço de terra e um motivo pra ficar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice, Fighting. Four ways to ruin my afternoon. I keep a list.",
+        "pt_br": "{sound}. Água, Planta, Gelo, Lutador. Quatro jeitos de estragar minha tarde. Eu tenho uma lista."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}! I'll charge straight through that bush! No, around it! No, through it! Here I go!",
+        "pt_br": "{sound}! Vou atravessar aquele arbusto de frente! Não, dar a volta! Não, atravessar! Lá vou eu!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I like to roll in the dust. It keeps the bugs away and the fur clean. Mostly the bugs.",
+        "pt_br": "{sound}. Gosto de rolar na poeira. Espanta os insetos e limpa o pelo. Principalmente os insetos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I dug a nap pit. It's exactly my size. You can't fit. Sorry, {trainer}.",
+        "pt_br": "{sound}~ Cavei uma cova de soneca. É do meu tamanho exato. Você não cabe. Desculpa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The ground here is soft. Something big walked by not long ago. Heavy steps. Let's be careful.",
+        "pt_br": "{sound}. O chão aqui tá fofo. Alguma coisa grande passou por aqui faz pouco tempo. Passos pesados. Vamos com cuidado."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Earth and plain fur. No glamour. Just a Pokémon that shows up and holds the line.",
+        "pt_br": "{sound}. Terra e pelo simples. Sem glamour. Só um Pokémon que aparece e segura a linha."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Point me at a wall, {trainer}. I'll go through it. Head first. That's the plan. That's always the plan.",
+        "pt_br": "{sound}. Me aponta pra uma parede, {trainer}. Eu atravesso. De cabeça. Esse é o plano. Sempre é o plano."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Wherever you stop, I dig in next to you. That's where I belong now, {trainer}. Right there.",
+        "pt_br": "{sound}. Onde você para, eu me firmo do seu lado. Agora é ali que eu pertenço, {trainer}. Bem ali."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a sturdy Pokémon, {trainer}. Not a pack mule. There's a difference. Learn it.",
+        "pt_br": "{sound}. Sou um Pokémon resistente, {trainer}. Não uma mula de carga. Tem diferença. Aprende."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I flattened the ground where you sleep. No rocks under your back tonight. You're welcome, {trainer}.",
+        "pt_br": "{sound}~ Aplainei o chão onde você dorme. Nenhuma pedra nas suas costas hoje. De nada, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Dust in my eyes, mud on my paws, and you want me to smile? Hmph.",
+        "pt_br": "{sound}. Poeira nos olhos, lama nas patas, e você quer que eu sorria? Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I kicked dirt on the Villager's clean doorstep. He swept it. I kicked it again. Hehe!",
+        "pt_br": "{sound}! Chutei terra na porta limpinha do aldeão. Ele varreu. Eu chutei de novo. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I walk around the anthills. They worked hard on those. I know what it's like to build with dirt.",
+        "pt_br": "{sound}. Eu dou a volta nos formigueiros. Elas trabalharam muito neles. Sei como é construir com terra."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Stampede! It's just me! But I'm a whole stampede! Out of the way!",
+        "pt_br": "{sound}! Estouro de boiada! Sou só eu! Mas eu sou uma boiada inteira! Sai da frente!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The ground carries everyone and nobody thanks it. I think about that when I lie down. Thank you, ground.",
+        "pt_br": "{sound}. O chão carrega todo mundo e ninguém agradece. Penso nisso quando deito. Obrigad{s:o|a|e}, chão."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Mud up to my knees. My plain fur is plain brown now. Lovely.",
+        "pt_br": "{sound}. Lama até os joelhos. Meu pelo simples agora é simplesmente marrom. Que lindo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Dry ground, hot sun! Perfect for a dust bath! Don't stand downwind, {trainer}!",
+        "pt_br": "{sound}! Chão seco, sol quente! Perfeito pra um banho de poeira! Não fica a favor do vento, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night I can feel everything walking through the ground. Sleep. I'll know if anything comes.",
+        "pt_br": "{sound}. À noite eu sinto tudo que anda pelo chão. Dorme. Eu vou saber se algo vier."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Open dry land. A herd could run here for days. I could too.",
+        "pt_br": "{sound}. Terra seca e aberta. Um rebanho podia correr aqui por dias. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "biome": [
+          "savanna",
+          "badlands",
+          "desert"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Cool earth all around. I feel heavy in a good way. Like I'm part of the cave.",
+        "pt_br": "{sound}. Terra fresca em volta. Me sinto pesad{s:o|a|e} do jeito bom. Como se eu fosse parte da caverna."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Water! Deep water! I'm a land Pokémon, {trainer}! Land! Get me out!",
+        "pt_br": "{sound}! Água! Água funda! Eu sou um Pokémon de terra, {trainer}! Terra! Me tira daqui!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Feet on the ground! Point me at something!",
+        "pt_br": "{sound}! Saí! Pés no chão! Me aponta pra alguma coisa!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} met a stampede and lost. Simple as that.",
+        "pt_br": "{sound}! {foe} encontrou um estouro de boiada e perdeu. Simples assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} washed me out like mud in the rain. I'll dry off. Then we'll talk.",
+        "pt_br": "{sound}... {foe} me lavou feito lama na chuva. Vou secar. Aí a gente conversa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm going to lie in the dirt for a while, {trainer}. Earth heals me. Slowly.",
+        "pt_br": "{sound}... vou deitar na terra um pouco, {trainer}. A terra me cura. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. Those animals graze like me. Different fur, same dirt. We understand each other.",
+        "pt_br": "{sound}. Esses bichos pastam igual eu. Pelo diferente, mesma terra. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ],
+        "near": [
+          "cow",
+          "horse",
+          "goat"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Steady steps. Low head. Long road. That's me, {trainer}.",
+        "pt_br": "{sound}. Passos firmes. Cabeça baixa. Estrada longa. Esse sou eu, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

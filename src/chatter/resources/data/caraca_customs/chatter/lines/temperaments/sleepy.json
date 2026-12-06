@@ -1,0 +1,160 @@
+{
+  "lines": [
+    {
+      "id": "nap_1",
+      "text": {
+        "en_us": "{sound_long}... Five more minutes... (zzz)",
+        "pt_br": "{sound_long}... Mais cinco minutinhos... (zzz)"
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "nap_2",
+      "text": {
+        "en_us": "{sound_long}... This spot looks perfect for a nap. Wake me up if anything happens. Or don't.",
+        "pt_br": "{sound_long}... Esse lugar parece perfeito pra uma soneca. Me acorda se acontecer algo. Ou não."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "nap_3",
+      "text": {
+        "en_us": "Walking is fine. Sleeping on a soft pile of wool is better. {sound}...",
+        "pt_br": "Andar é legal. Dormir num montinho macio de lã é melhor. {sound}..."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "nap_4",
+      "text": {
+        "en_us": "The sun is so warm... perfect nap weather... zzz... {sound}.",
+        "pt_br": "O sol tá tão quentinho... tempo perfeito pra soneca... zzz... {sound}."
+      },
+      "when": {
+        "temperament": "sleepy",
+        "time": "day",
+        "weather": "clear",
+        "not_dislikes": "sun"
+      }
+    },
+    {
+      "id": "dream_1",
+      "text": {
+        "en_us": "{sound_twice}... I dreamed we found a mountain of berries. {trainer}, can we go find it? After my nap.",
+        "pt_br": "{sound_twice}... Sonhei que a gente achava uma montanha de frutas. {trainer}, a gente pode procurar? Depois da minha soneca."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}... (yawn) Is it nap time? It feels like nap time.",
+        "pt_br": "{sound_long}... (bocejo) Já é hora da soneca? Parece hora da soneca."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}... I closed my eyes for one second and it was an hour. Magic.",
+        "pt_br": "{sound}... Fechei os olhos por um segundo e passou uma hora. Mágica."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "That patch of grass is calling my name. {sound}... Zzz...",
+        "pt_br": "Aquele pedacinho de grama tá chamando meu nome. {sound}... Zzz..."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_long}~ I dreamed I was awake. Then I woke up. Very confusing.",
+        "pt_br": "{sound_long}~ Sonhei que tava acordad{s:o|a|e}. Aí acordei. Muito confuso."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "Walk slowly, please. My legs are still asleep. Like a Snorlax. A small one. {sound}...",
+        "pt_br": "Anda devagar, por favor. Minhas pernas ainda tão dormindo. Que nem um Snorlax. Um pequeno. {sound}..."
+      },
+      "when": {
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}... battles are fun. Naps after battles are more fun.",
+        "pt_br": "{sound}... Batalha é divertido. Soneca depois de batalha é mais."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "Wake me up when something interesting happens. Like a Shiny. Not before. {sound}...",
+        "pt_br": "Me acorda quando acontecer algo interessante. Tipo um Shiny. Antes disso, não. {sound}..."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound_twice}... your back looks comfy, {trainer}. Can I sleep there?",
+        "pt_br": "{sound_twice}... suas costas parecem confortáveis, {trainer}. Posso dormir aí?"
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "I'm not lazy. I'm conserving energy for important things. Like naps. {sound}.",
+        "pt_br": "Eu não sou preguiços{s:o|a|e}. Tô guardando energia pra coisas importantes. Tipo soneca. {sound}."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}... (snore) ...huh? I'm listening. I'm totally listening.",
+        "pt_br": "{sound}... (ronco) ...hã? Tô ouvindo. Tô totalmente ouvindo."
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    }
+  ]
+}

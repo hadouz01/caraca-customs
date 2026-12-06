@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultracherryball/casual/sendflash",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultracherryball/casual/sendcasual"
+                "texture": "caraca_customs:textures/particles/balls/ultracherryball/casual/sendcasual"
             }
         },
         "components": {

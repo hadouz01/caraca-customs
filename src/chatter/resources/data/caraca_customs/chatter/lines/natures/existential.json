@@ -1,0 +1,412 @@
+{
+  "lines": [
+    {
+      "id": "think_1",
+      "text": {
+        "en_us": "Do you ever wonder why we're here, {trainer}? Like, here here? {sound}...",
+        "pt_br": "Você já se perguntou por que a gente tá aqui, {trainer}? Tipo, aqui mesmo? {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "think_2",
+      "text": {
+        "en_us": "If a Poké Ball closes in a forest and no one hears it... {sound}...",
+        "pt_br": "Se uma pokébola fecha na floresta e ninguém escuta... {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "think_3",
+      "text": {
+        "en_us": "Are we the ones exploring the world, or is the world exploring us, {trainer}? {sound}.",
+        "pt_br": "Somos nós que exploramos o mundo, ou é o mundo que explora a gente, {trainer}? {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "sky_1",
+      "text": {
+        "en_us": "The sky looks different every day. {trainer}, do you think it's the same sky? {sound_long}~",
+        "pt_br": "O céu fica diferente todo dia. {trainer}, você acha que é o mesmo céu? {sound_long}~"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "battle_1",
+      "text": {
+        "en_us": "{sound_twice}... We battle, we rest, we battle again, {trainer}... I think I like it. I think.",
+        "pt_br": "{sound_twice}... A gente batalha, descansa, batalha de novo, {trainer}... Acho que eu gosto. Acho."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "name_1",
+      "text": {
+        "en_us": "Is my name who I am, or just what you call me, {trainer}? {sound}...",
+        "pt_br": "Meu nome é quem eu sou, ou só como você me chama, {trainer}? {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "I don't know what anything means, {trainer}. But being with you feels like it means something. {sound}.",
+        "pt_br": "Eu não sei o que nada significa, {trainer}. Mas estar com você parece significar alguma coisa. {sound}."
+      },
+      "when": {
+        "nature": "existential",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound_twice}... The stars are so far away... and yet they're here, with us, {trainer}. Strange, isn't it?",
+        "pt_br": "{sound_twice}... As estrelas tão tão longe... e mesmo assim tão aqui com a gente, {trainer}. Estranho, né?"
+      },
+      "when": {
+        "nature": "existential",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... Every Poké Ball holds a whole little world. {trainer}, have you thought about that?",
+        "pt_br": "{sound_long}... Cada pokébola guarda um mundinho inteiro. {trainer}, já pensou nisso?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "If I had been caught by someone else... would I still be me, {trainer}? {sound_long}~",
+        "pt_br": "Se outra pessoa tivesse me capturado... eu ainda seria eu, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... Time passes even when we stand still. Strange, isn't it, {trainer}?",
+        "pt_br": "{sound_long}... O tempo passa mesmo quando a gente fica parado. Estranho, né, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "Maybe the point isn't to win. Maybe it's to walk together. {sound}...",
+        "pt_br": "Talvez o objetivo não seja vencer. Talvez seja caminhar junto. {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}... if I forget a memory, did it still happen, {trainer}?",
+        "pt_br": "{sound}... se eu esqueço uma lembrança, ela ainda aconteceu, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Every step we take, the world behind us changes a little. {sound}. Strange.",
+        "pt_br": "Cada passo que a gente dá, o mundo atrás muda um pouquinho. {sound}. Estranho."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound_long}... are the stars watching us, or are we watching them, {trainer}?",
+        "pt_br": "{sound_long}... as estrelas tão olhando pra gente, ou a gente que tá olhando pra elas, {trainer}?"
+      },
+      "when": {
+        "nature": "existential",
+        "weather": "clear",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I wonder what the wind thinks about. Probably nothing. Lucky wind. {sound}.",
+        "pt_br": "Fico pensando no que o vento pensa. Provavelmente nada. Vento sortudo. {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. {trainer}, why do we battle? To grow? To win? To feel alive? Maybe all of them.",
+        "pt_br": "{sound}. {trainer}, por que a gente batalha? Pra crescer? Pra vencer? Pra se sentir vivo? Talvez tudo isso."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "brave",
+        "curious"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "A Poké Ball is a tiny world. Your bag is a bigger one, {trainer}. The sky, bigger still. {sound}...",
+        "pt_br": "Uma pokébola é um mundinho. Sua mochila é um mundo maior, {trainer}. O céu, maior ainda. {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. When I evolve, will I remember thinking this, {trainer}?",
+        "pt_br": "{sound}. Quando eu evoluir, vou lembrar de ter pensado isso, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{trainer}, do you think rocks get lonely? They stay in one place forever. {sound}...",
+        "pt_br": "{trainer}, você acha que as pedras se sentem sozinhas? Elas ficam no mesmo lugar pra sempre. {sound}..."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Time is funny. Battles feel long and days feel short.",
+        "pt_br": "{sound}. O tempo é engraçado. Batalhas parecem longas e dias parecem curtos."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "If nobody remembers a Pokémon, does its story end? I'll remember you, {trainer}. {sound}.",
+        "pt_br": "Se ninguém lembra de um Pokémon, a história dele acaba? Eu vou lembrar de você, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound_twice}... I counted the clouds. Then they changed. Pointless. Beautiful.",
+        "pt_br": "{sound_twice}... Contei as nuvens. Aí elas mudaram. Inútil. Lindo."
+      },
+      "when": {
+        "nature": "existential",
+        "clouds": "on",
+        "sky": "open",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "What if the world is just a dream a Snorlax is having? {sound}... We should let it sleep, {trainer}.",
+        "pt_br": "E se o mundo for só um sonho que um Snorlax tá tendo? {sound}... Melhor deixar ele dormir, {trainer}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. I am made of the berries I ate and the battles I fought. And of you, a little, {trainer}.",
+        "pt_br": "{sound}. Eu sou feit{s:o|a|e} das frutas que comi e das batalhas que lutei. E de você, um pouquinho, {trainer}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Winning feels good for a moment. {trainer}, then the question comes back: what now? {sound}.",
+        "pt_br": "Vencer é bom por um momento. {trainer}, depois a pergunta volta: e agora? {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}... the ocean is so big. Makes my problems feel small. And me too.",
+        "pt_br": "{sound}... o oceano é tão grande. Faz meus problemas parecerem pequenos. E eu também."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "Maybe the meaning of life is just a good nap in the sun. {sound}. I'm testing it.",
+        "pt_br": "Talvez o sentido da vida seja só uma boa soneca no sol. {sound}. Tô testando."
+      },
+      "when": {
+        "nature": "existential",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. {trainer}, do other Pokémon wonder about things, or is it just me?",
+        "pt_br": "{sound}. {trainer}, os outros Pokémon também ficam pensando nessas coisas, ou sou só eu?"
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "Every leaf falls eventually. But it's still green for a while. {sound_long}...",
+        "pt_br": "Toda folha cai um dia. Mas ela fica verde por um tempo. {sound_long}..."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. You named me, {trainer}. Before that, who was I?",
+        "pt_br": "{sound}. Você me deu um nome, {trainer}. Antes disso, quem eu era?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{trainer}, the past is behind us, the future ahead, and here we are, walking. {sound}.",
+        "pt_br": "{trainer}, o passado ficou pra trás, o futuro tá na frente, e aqui estamos nós, andando. {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}... I watched an ant carry a leaf for an hour. Respect.",
+        "pt_br": "{sound}... Fiquei uma hora vendo uma formiga carregar uma folha. Respeito."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "If I'm a part of the world, then the world is a part of me. {sound}. Deep, right, {trainer}?",
+        "pt_br": "Se eu sou parte do mundo, então o mundo é parte de mim. {sound}. Profundo, né, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}. I'm not sad. I'm just thinking with my whole face.",
+        "pt_br": "{sound}. Não tô triste. Só tô pensando com a cara inteira."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "The moon goes away every month and always comes back. I find that comforting. {sound}.",
+        "pt_br": "A lua some todo mês e sempre volta. Acho isso reconfortante. {sound}."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound_long}... whatever this all means, I'm glad I'm living it with you, {trainer}.",
+        "pt_br": "{sound_long}... seja lá o que tudo isso significa, fico feliz de viver isso com você, {trainer}."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

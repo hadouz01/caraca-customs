@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I read minds and keep my own locked. I know your secrets. You'll never know mine.",
+        "pt_br": "{sound}. Leio mentes e mantenho a minha trancada. Sei seus segredos. Você nunca vai saber os meus."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Psychic types can't touch me. Ghost and Dark barely do. Few minds can reach mine.",
+        "pt_br": "{sound}. Tipos Psíquico nem encostam em mim. Fantasma e Sombrio mal atingem. Pouca mente alcança a minha."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug types. Four times the pain. Fairy too. Small, sparkly things that ruin me. Infuriating.",
+        "pt_br": "{sound}. Tipos Inseto. Quatro vezes a dor. Fada também. Coisa pequena e brilhante que acaba comigo. Enfurecedor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I flash lights to hypnotize prey. They walk right to me. Smiling. They don't remember why.",
+        "pt_br": "{sound}. Pisco luzes pra hipnotizar a presa. Ela vem andando até mim. Sorrindo. Não lembra por quê."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Everyone has a dark thought they never say out loud. I hear all of them. You'd be surprised. Or maybe not.",
+        "pt_br": "{sound}. Todo mundo tem um pensamento sombrio que nunca fala em voz alta. Eu ouço todos. Você se surpreenderia. Ou talvez não."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I made the Villager forget where he lives. He's been knocking on every door in town. Hehe. I'll fix it. Later.",
+        "pt_br": "{sound}. Fiz o aldeão esquecer onde mora. Tá batendo em toda porta da cidade. Hehe. Eu arrumo. Depois."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Other Psychics talk about harmony and light. I see what's under it. Envy. Fear. Hunger. That's the real mind.",
+        "pt_br": "{sound}. Outros Psíquicos falam de harmonia e luz. Eu vejo o que tem embaixo. Inveja. Medo. Fome. Essa é a mente de verdade."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Minds are puzzles. Some are easy. Some are locked. I like the locked ones. Patience opens everything.",
+        "pt_br": "{sound}. Mente é quebra-cabeça. Algumas são fáceis. Algumas são trancadas. Gosto das trancadas. Paciência abre tudo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Glowing spots, hypnotic eyes, a mind like a dark mirror. Look too long and you'll see yourself. All of it.",
+        "pt_br": "{sound}. Mancha brilhante, olho hipnótico, uma mente feito espelho escuro. Olha demais e você se vê. Inteir{t:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Other Psychics try to read me. They get nothing. Then I read them. They don't like that.",
+        "pt_br": "{sound}. Outros Psíquicos tentam me ler. Não conseguem nada. Aí eu leio eles. Não gostam disso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've seen every dark corner of your mind, {trainer}. And I stayed. That should tell you something.",
+        "pt_br": "{sound}. Já vi cada canto escuro da sua mente, {trainer}. E fiquei. Isso devia te dizer alguma coisa."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I know your weak spots, {trainer}. Every single one. Don't make me use them.",
+        "pt_br": "{sound}. Sei seus pontos fracos, {trainer}. Cada um. Não me faz usar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You had a dark thought last night. I took it. You won't miss it. Don't ask what it was.",
+        "pt_br": "{sound}. Você teve um pensamento sombrio ontem à noite. Eu tirei. Você não vai sentir falta. Não pergunta o que era."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Petty thoughts, small minds, everywhere. Everyone so busy lying to themselves. I'm tired of hearing it.",
+        "pt_br": "{sound}. Pensamento mesquinho, mente pequena, pra todo lado. Todo mundo tão ocupado mentindo pra si. Cansei de ouvir."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hypnotized the Villager to cluck like a chicken whenever he hears a bell. The village bell rings every hour. Hehe.",
+        "pt_br": "{sound}. Hipnotizei o aldeão pra cacarejar feito galinha toda vez que ouve um sino. O sino da vila toca toda hora. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was haunted by a bad memory. I took it away. Quietly. It doesn't know. It's happier. That's enough.",
+        "pt_br": "{sound}. Um Pokémon era assombrado por uma lembrança ruim. Tirei. Em silêncio. Ele não sabe. Tá mais feliz. Basta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Flash! Spin! Hypnotize! Everyone's dancing and nobody knows why! Hehe!",
+        "pt_br": "{sound}! Pisca! Gira! Hipnotiza! Todo mundo dançando e ninguém sabe por quê! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I can change what people remember, what's real? The memory or the truth? Most people choose the memory.",
+        "pt_br": "{sound}. Se eu consigo mudar o que as pessoas lembram, o que é real? A memória ou a verdade? A maioria escolhe a memória."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My spots glow. Minds are open and drowsy. My hours.",
+        "pt_br": "{sound}~ Noite. Minhas manchas brilham. As mentes tão abertas e sonolentas. Minhas horas."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright day. Everyone alert. Minds sharp and guarded. Boring. Wake me at night.",
+        "pt_br": "{sound}. Dia claro. Todo mundo alerta. Mente afiada e protegida. Chato. Me acorda à noite."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Only my glowing spots in the dark. Everyone who sees them stops. And stares. And forgets.",
+        "pt_br": "{sound}. Sem lua. Só minhas manchas brilhando no escuro. Todo mundo que vê para. E encara. E esquece."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The deep sea. Dark, cold, endless. Things down there think very strange thoughts. I like listening.",
+        "pt_br": "{sound}. O mar profundo. Escuro, frio, sem fim. As coisas lá embaixo pensam coisas muito estranhas. Gosto de escutar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village full of open minds. Secrets everywhere. Who stole the bread. Who's afraid of the dark. Hehe.",
+        "pt_br": "{sound}. Uma vila cheia de mente aberta. Segredo pra todo lado. Quem roubou o pão. Quem tem medo do escuro. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. Minds that lied on paper. I can tell which writers believed what they wrote. Most didn't.",
+        "pt_br": "{sound}. Livros. Mentes que mentiram no papel. Sei quais escritores acreditavam no que escreveram. A maioria não."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Look into my eyes. ...Good.",
+        "pt_br": "{sound}. Saí. Olha nos meus olhos. ...Isso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} looked into my eyes. That was the end.",
+        "pt_br": "{sound}. {foe} olhou nos meus olhos. Foi o fim."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was a bug. Of course. Too simple to hypnotize. Infuriating.",
+        "pt_br": "{sound}... {foe} era um inseto. Claro. Simples demais pra hipnotizar. Enfurecedor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... spots dim, mind tired, {trainer}. Somewhere dark. Leave me alone a while.",
+        "pt_br": "{sound}... manchas apagadas, mente cansada, {trainer}. Um lugar escuro. Me deixa sozinh{s:o|a|e} um pouco."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to read me. Gets nothing. Every time. I enjoy watching {mate} try. Hehe.",
+        "pt_br": "{sound}. {mate} vive tentando me ler. Não consegue nada. Toda vez. Gosto de ver {mate} tentando. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ],
+        "mate_type": "psychic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I could make you forget me in a second, {trainer}. I never will. I want you to remember. That's my promise.",
+        "pt_br": "{sound}. Eu podia te fazer esquecer de mim num segundo, {trainer}. Nunca vou fazer isso. Quero que você lembre. Essa é minha promessa."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

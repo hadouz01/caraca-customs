@@ -1,0 +1,333 @@
+{
+  "lines": [
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "{trainer}! Just wanted to say your name. {sound}~",
+        "pt_br": "{trainer}! Só queria falar seu nome. {sound}~"
+      },
+      "when": {
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "love_2",
+      "text": {
+        "en_us": "{trainer}, being your partner is the best thing that ever happened to me. {sound_twice}!",
+        "pt_br": "{trainer}, ser seu parceiro é a melhor coisa que já me aconteceu. {sound_twice}!"
+      },
+      "when": {
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "love_3",
+      "text": {
+        "en_us": "I'd never admit it out loud, {trainer}, but... you matter to me. {sound}~",
+        "pt_br": "Eu nunca admitiria em voz alta, {trainer}, mas... você importa pra mim. {sound}~"
+      },
+      "when": {
+        "friendship": "high",
+        "nature": [
+          "grumpy",
+          "stoic"
+        ]
+      }
+    },
+    {
+      "id": "love_4",
+      "text": {
+        "en_us": "You and me are the best team ever, {trainer}! Best friends forever! {sound_twice}!!",
+        "pt_br": "Eu e você somos o melhor time de todos, {trainer}! Melhores amigos pra sempre! {sound_twice}!!"
+      },
+      "when": {
+        "friendship": "high",
+        "nature": [
+          "energetic",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "excited",
+        "proud"
+      ]
+    },
+    {
+      "id": "love_5",
+      "text": {
+        "en_us": "{sound}! I'd stand by you in any battle, {trainer}. Rival or friend, I'm always on your side.",
+        "pt_br": "{sound}! Eu ficaria do seu lado em qualquer batalha, {trainer}. Rival ou amigo, sempre do seu lado."
+      },
+      "when": {
+        "friendship": "high",
+        "age": [
+          "adult",
+          "elder"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "love_6",
+      "text": {
+        "en_us": "When I'm with you, nothing is scary, {trainer}. {sound}~",
+        "pt_br": "Quando eu tô com você, nada dá medo, {trainer}. {sound}~"
+      },
+      "when": {
+        "friendship": "high",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet",
+        "brave"
+      ]
+    },
+    {
+      "id": "mid_1",
+      "text": {
+        "en_us": "I'm starting to like traveling with you, {trainer}. Starting. {sound_long}~",
+        "pt_br": "Tô começando a gostar de viajar com você, {trainer}. Começando. {sound_long}~"
+      },
+      "when": {
+        "friendship": "mid"
+      }
+    },
+    {
+      "id": "mid_2",
+      "text": {
+        "en_us": "{trainer}, you're not bad as a trainer. Let's keep going. {sound}.",
+        "pt_br": "{trainer}, você não é ruim como treinador{t:|a|e}. Vamos continuar. {sound}."
+      },
+      "when": {
+        "friendship": "mid"
+      }
+    },
+    {
+      "id": "low_1",
+      "text": {
+        "en_us": "{sound}! We're a team, {trainer}. That doesn't make us friends.",
+        "pt_br": "{sound}! A gente é um time, {trainer}. Isso não faz da gente amigos."
+      },
+      "when": {
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "low_2",
+      "text": {
+        "en_us": "I'll do my job. Don't ask me to do more than that, {trainer}. {sound_long}~",
+        "pt_br": "Eu faço minha parte. Não me peça mais do que isso, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "low_3",
+      "text": {
+        "en_us": "{sound_twice}... Good neighbors. That's what we are, {trainer}. Good neighbors.",
+        "pt_br": "{sound_twice}... Bons vizinhos. {trainer}, é isso que a gente é. Bons vizinhos."
+      },
+      "when": {
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "low_4",
+      "text": {
+        "en_us": "I don't know you very well yet, but I'll try my best, {trainer}. {sound}.",
+        "pt_br": "{sound}, eu ainda não te conheço muito bem, mas vou dar o meu melhor, {trainer}."
+      },
+      "when": {
+        "friendship": "low",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ You're my favorite in the whole world, {trainer}! Bigger than the sky! (づ｡◕‿‿◕｡)づ",
+        "pt_br": "{sound}~ Você é meu favorito do mundo inteiro, {trainer}! Maior que o céu! (づ｡◕‿‿◕｡)づ"
+      },
+      "when": {
+        "friendship": "high",
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_twice}~ {trainer}! {trainer}! I love you lots and lots! ♡",
+        "pt_br": "{sound_twice}~ {trainer}! {trainer}! Te amo muito muito! ♡"
+      },
+      "when": {
+        "friendship": "high",
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! You're like my big {t:brother|sister|sibling}! The best one!",
+        "pt_br": "{sound}! Você é tipo meu {t:irmão mais velho|irmã mais velha|irmão mais velho}! O melhor!"
+      },
+      "when": {
+        "friendship": "high",
+        "age": "child"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. Okay, fine. {trainer}, you're my best friend. Happy now?",
+        "pt_br": "{sound}. Tá, tá. {trainer}, você é meu melhor amigo. Feliz agora?"
+      },
+      "when": {
+        "friendship": "high",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. I'd follow you to the ends of the earth, {trainer}.",
+        "pt_br": "{sound}. Eu te seguiria até os confins da terra, {trainer}."
+      },
+      "when": {
+        "friendship": "high",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound_long}. In all my long years, few have earned my trust as you have, {trainer}.",
+        "pt_br": "{sound_long}. Em todos os meus longos anos, poucos conquistaram minha confiança como você, {trainer}."
+      },
+      "when": {
+        "friendship": "high",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I'm fierce to everyone. Except you, {trainer}. You get the soft side.",
+        "pt_br": "{sound}. Sou feroz com todo mundo. {trainer}, menos com você. Você ganha o lado mole."
+      },
+      "when": {
+        "friendship": "high",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound_long}~ Your lap is the best pillow, {trainer}. Don't move.",
+        "pt_br": "{sound_long}~ Seu colo é o melhor travesseiro, {trainer}. Não se mexe."
+      },
+      "when": {
+        "friendship": "high",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}... I don't know you very well, {trainer}... are you nice? (・_・)",
+        "pt_br": "{sound}... eu não te conheço direito, {trainer}... você é legal? (・_・)"
+      },
+      "when": {
+        "friendship": "low",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. Trust is earned slowly, young one. Like the growth of an oak.",
+        "pt_br": "{sound}. A confiança se conquista devagar, jovem. Como o crescer de um carvalho."
+      },
+      "when": {
+        "friendship": "low",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. You're okay, I guess, {trainer}. Not my favorite. The Villager who gave me bread is my favorite. For now.",
+        "pt_br": "{sound}. Você é legalzinh{t:o|a|e}, acho, {trainer}. Não é meu favorito. Meu favorito é o Aldeão que me deu pão. Por enquanto."
+      },
+      "when": {
+        "friendship": "low",
+        "age": "child"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}~ I like you more every day, {trainer}. Did you know that?",
+        "pt_br": "{sound}~ Gosto mais de você a cada dia, {trainer}. Sabia?"
+      },
+      "when": {
+        "friendship": "mid",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. {trainer}, you're growing on me. Like moss. Annoying moss.",
+        "pt_br": "{sound}. {trainer}, você tá crescendo em mim. Feito musgo. Musgo irritante."
+      },
+      "when": {
+        "friendship": "mid",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}. Our bond grows, slow and steady, like roots beneath stone.",
+        "pt_br": "{sound}. Nosso laço cresce, lento e firme, como raízes sob a pedra."
+      },
+      "when": {
+        "friendship": "mid",
+        "age": "elder"
+      }
+    }
+  ]
+}

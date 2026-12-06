@@ -1,0 +1,15 @@
+{
+  "temperaments": [
+    "grumpy",
+    "battle_eager",
+    "fierce"
+  ],
+  "sounds": [
+    "Prime",
+    "Primee",
+    "Ape"
+  ],
+  "bodies": [
+    "monkey"
+  ]
+}

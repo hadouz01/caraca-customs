@@ -13,7 +13,7 @@ import java.util.Collection;
  * the custom Poké Balls by their bare name, matching how {@link PokemonPropertiesPokeBallMixin} resolves them.
  *
  * @author hadouz01
- * @since 1.3.20
+ * @since 1.0.1
  */
 @Mixin(PropertiesCompletionProvider.class)
 public abstract class PropertiesCompletionProviderMixin {

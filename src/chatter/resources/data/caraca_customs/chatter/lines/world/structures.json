@@ -1,0 +1,955 @@
+{
+  "lines": [
+    {
+      "id": "su_village_1",
+      "text": {
+        "en_us": "{sound}! Houses, paths, a well! A whole village!",
+        "pt_br": "{sound}! Casas, caminhos, um poço! Uma vila inteira!"
+      },
+      "when": {
+        "structure": "village"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_village_2",
+      "text": {
+        "en_us": "{sound}~ Village sounds. Hammering, chatting, chickens. It feels lived in.",
+        "pt_br": "{sound}~ Barulho de vila. Martelada, conversa, galinha. Parece cheio de vida."
+      },
+      "when": {
+        "structure": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_village_3",
+      "text": {
+        "en_us": "{sound}. Which house has the bread, {trainer}? I can smell it from here.",
+        "pt_br": "{sound}. Qual casa tem o pão, {trainer}? Dá pra sentir o cheiro daqui."
+      },
+      "when": {
+        "structure": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_outpost_1",
+      "text": {
+        "en_us": "{sound}... a tall wooden tower with grey banners. Raiders live there. Let's keep away, {trainer}.",
+        "pt_br": "{sound}... uma torre alta de madeira com bandeira cinza. Saqueador mora ali. Vamos ficar longe, {trainer}."
+      },
+      "when": {
+        "structure": "outpost"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_outpost_2",
+      "text": {
+        "en_us": "{sound}. An outpost. If they come down, I'm ready.",
+        "pt_br": "{sound}. Um posto avançado. Se eles descerem, tô pront{s:o|a|o}."
+      },
+      "when": {
+        "structure": "outpost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "su_outpost_3",
+      "text": {
+        "en_us": "{sound}. Someone up there is watching us with a crossbow. {trainer}, feel that?",
+        "pt_br": "{sound}. Tem alguém lá em cima olhando a gente com uma besta. Sentiu, {trainer}?"
+      },
+      "when": {
+        "structure": "outpost"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_tower_1",
+      "text": {
+        "en_us": "{sound}. A tower! I wonder what you can see from the top, {trainer}.",
+        "pt_br": "{sound}. Uma torre! Fico pensando o que dá pra ver lá de cima, {trainer}."
+      },
+      "when": {
+        "structure": "tower"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_tower_2",
+      "text": {
+        "en_us": "{sound}! Let's climb it, {trainer}! All the way up!",
+        "pt_br": "{sound}! Vamos subir, {trainer}! Até o topo!"
+      },
+      "when": {
+        "structure": "tower"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_tower_3",
+      "text": {
+        "en_us": "{sound}. Tall and old. Towers like that have seen a lot of weather.",
+        "pt_br": "{sound}. Alta e antiga. Torres assim já viram muita chuva e sol."
+      },
+      "when": {
+        "structure": "tower"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_castle_1",
+      "text": {
+        "en_us": "{sound}. Thick walls, big gates. Someone important lived here, maybe.",
+        "pt_br": "{sound}. Muralha grossa, portão grande. Talvez alguém importante tenha morado aqui."
+      },
+      "when": {
+        "structure": "castle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_castle_2",
+      "text": {
+        "en_us": "{sound}... a fortress. Places like this are never empty. Careful, {trainer}.",
+        "pt_br": "{sound}... uma fortaleza. Lugar assim nunca tá vazio. Cuidado, {trainer}."
+      },
+      "when": {
+        "structure": "castle"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_castle_3",
+      "text": {
+        "en_us": "{sound}! A fortress! Whoever guards it, we'll get through, {trainer}!",
+        "pt_br": "{sound}! Uma fortaleza! {trainer}, quem guardar, a gente passa!"
+      },
+      "when": {
+        "structure": "castle"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "su_mansion_1",
+      "text": {
+        "en_us": "{sound}... a huge dark house in the forest. I don't think the people inside are friendly.",
+        "pt_br": "{sound}... uma casa enorme e escura na floresta. Acho que quem mora lá dentro não é amigável."
+      },
+      "when": {
+        "structure": "mansion"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_mansion_2",
+      "text": {
+        "en_us": "{sound}. So many rooms. So many windows. Who needs a house this big, {trainer}?",
+        "pt_br": "{sound}. Tanto quarto. Tanta janela. Quem precisa de uma casa desse tamanho, {trainer}?"
+      },
+      "when": {
+        "structure": "mansion"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_mansion_3",
+      "text": {
+        "en_us": "{sound}. Old dark wood and quiet halls. Let's not wander in without a plan, {trainer}.",
+        "pt_br": "{sound}. Madeira escura antiga e corredores quietos. {trainer}, vamos não entrar sem um plano."
+      },
+      "when": {
+        "structure": "mansion"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_temple_1",
+      "text": {
+        "en_us": "{sound}. An old temple. Someone built this long ago, for something important.",
+        "pt_br": "{sound}. Um templo antigo. Alguém construiu isso faz tempo, pra alguma coisa importante."
+      },
+      "when": {
+        "structure": "temple"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_temple_2",
+      "text": {
+        "en_us": "{sound}... temples have traps. Step only where I step.",
+        "pt_br": "{sound}... templo tem armadilha. Pisa só onde eu piso."
+      },
+      "when": {
+        "structure": "temple"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_temple_3",
+      "text": {
+        "en_us": "{sound}! There might be treasure inside! Let's look, {trainer}! Carefully!",
+        "pt_br": "{sound}! Pode ter tesouro lá dentro! {trainer}, vamos ver! Com cuidado!"
+      },
+      "when": {
+        "structure": "temple"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_ruins_1",
+      "text": {
+        "en_us": "{sound}. Broken walls and old stones. Something stood here once.",
+        "pt_br": "{sound}. Parede quebrada e pedra velha. Já teve alguma coisa de pé aqui."
+      },
+      "when": {
+        "structure": "ruins"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_ruins_2",
+      "text": {
+        "en_us": "{sound}. Ruins. I wonder who lived here, and why they left.",
+        "pt_br": "{sound}. Ruínas. Fico pensando quem morou aqui, e por que foi embora."
+      },
+      "when": {
+        "structure": "ruins"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_ruins_3",
+      "text": {
+        "en_us": "{sound}... places like this make me a little sad. Everything ends someday.",
+        "pt_br": "{sound}... lugar assim me deixa um pouco triste. Tudo acaba um dia."
+      },
+      "when": {
+        "structure": "ruins"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "su_dungeon_1",
+      "text": {
+        "en_us": "{sound}... there's something down there. I can hear it moving.",
+        "pt_br": "{sound}... tem alguma coisa lá embaixo. Dá pra ouvir se mexendo."
+      },
+      "when": {
+        "structure": "dungeon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_dungeon_2",
+      "text": {
+        "en_us": "{sound}! A dungeon! Monsters and treasure! Let's be careful, and brave, {trainer}!",
+        "pt_br": "{sound}! Uma masmorra! Monstro e tesouro! Vamos com cuidado, e com coragem, {trainer}!"
+      },
+      "when": {
+        "structure": "dungeon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "su_dungeon_3",
+      "text": {
+        "en_us": "{sound}. Mossy stone and cold air coming from below. This place is old.",
+        "pt_br": "{sound}. Pedra com musgo e ar frio vindo de baixo. Esse lugar é antigo."
+      },
+      "when": {
+        "structure": "dungeon"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_mine_1",
+      "text": {
+        "en_us": "{sound}. Old wooden supports and rails. Miners worked here long ago.",
+        "pt_br": "{sound}. Escora de madeira velha e trilho. Mineiros trabalharam aqui faz tempo."
+      },
+      "when": {
+        "structure": "mine"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_mine_2",
+      "text": {
+        "en_us": "{sound}... cobwebs everywhere. Where there are webs, there are spiders.",
+        "pt_br": "{sound}... teia por todo lado. Onde tem teia, tem aranha."
+      },
+      "when": {
+        "structure": "mine"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_mine_3",
+      "text": {
+        "en_us": "{sound}! Abandoned mines have chests with goodies! Let's find one, {trainer}!",
+        "pt_br": "{sound}! Mina abandonada tem baú com coisa boa! {trainer}, vamos achar um!"
+      },
+      "when": {
+        "structure": "mine"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_ship_1",
+      "text": {
+        "en_us": "{sound}. A wrecked ship. How did it end up here, {trainer}?",
+        "pt_br": "{sound}. Um navio naufragado. Como ele veio parar aqui, {trainer}?"
+      },
+      "when": {
+        "structure": "ship"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_ship_2",
+      "text": {
+        "en_us": "{sound}... someone sailed that ship once. I hope they made it home.",
+        "pt_br": "{sound}... alguém navegou nesse navio um dia. Espero que tenha chegado em casa."
+      },
+      "when": {
+        "structure": "ship"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "su_ship_3",
+      "text": {
+        "en_us": "{sound}! Shipwrecks have maps and treasure! Let's search it, {trainer}!",
+        "pt_br": "{sound}! Navio naufragado tem mapa e tesouro! {trainer}, vamos procurar!"
+      },
+      "when": {
+        "structure": "ship"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_house_1",
+      "text": {
+        "en_us": "{sound}. A little house out here, all alone. Who lives in it, {trainer}?",
+        "pt_br": "{sound}. Uma casinha aqui, sozinha. Quem mora nela, {trainer}?"
+      },
+      "when": {
+        "structure": "house"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_house_2",
+      "text": {
+        "en_us": "{sound}~ A small cozy house. Smoke from the chimney would be nice.",
+        "pt_br": "{sound}~ Uma casinha aconchegante. Fumaça na chaminé ia ficar bonito."
+      },
+      "when": {
+        "structure": "house"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_house_3",
+      "text": {
+        "en_us": "{sound}... an empty house in the middle of nowhere. That's how stories with witches start.",
+        "pt_br": "{sound}... uma casa vazia no meio do nada. É assim que começam as histórias com bruxa."
+      },
+      "when": {
+        "structure": "house"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_tavern_1",
+      "text": {
+        "en_us": "{sound}! A tavern! Food smells! Music! Let's go in, {trainer}!",
+        "pt_br": "{sound}! Uma taverna! Cheiro de comida! Música! Vamos entrar, {trainer}!"
+      },
+      "when": {
+        "structure": "tavern"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_tavern_2",
+      "text": {
+        "en_us": "{sound}~ A place for travelers to rest. Maybe we can rest too, {trainer}.",
+        "pt_br": "{sound}~ Um lugar pros viajantes descansarem. Talvez a gente possa descansar também, {trainer}."
+      },
+      "when": {
+        "structure": "tavern"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_tavern_3",
+      "text": {
+        "en_us": "{sound}! Taverns have stew! Hot stew! {trainer}, please?",
+        "pt_br": "{sound}! Taverna tem ensopado! Ensopado quente! {trainer}, por favor?"
+      },
+      "when": {
+        "structure": "tavern",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "su_underwater_1",
+      "text": {
+        "en_us": "{sound}. Something big is built under the water here. I can see shapes down there.",
+        "pt_br": "{sound}. Tem alguma coisa grande construída debaixo d'água aqui. Dá pra ver umas formas lá embaixo."
+      },
+      "when": {
+        "structure": "underwater"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_underwater_2",
+      "text": {
+        "en_us": "{sound}! Ruins under the sea! Let me dive and explore!",
+        "pt_br": "{sound}! Ruína no fundo do mar! Deixa eu mergulhar e explorar!"
+      },
+      "when": {
+        "structure": "underwater",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_underwater_3",
+      "text": {
+        "en_us": "{sound}... whatever lives down there, I'm not swimming to meet it.",
+        "pt_br": "{sound}... o que quer que more lá embaixo, eu não vou nadar pra conhecer."
+      },
+      "when": {
+        "structure": "underwater",
+        "not_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_deep_1",
+      "text": {
+        "en_us": "{sound}... shhh. An ancient city. Something enormous sleeps here. Don't wake it, {trainer}.",
+        "pt_br": "{sound}... shhh. Uma cidade antiga. Alguma coisa enorme dorme aqui. Não acorda ela, {trainer}."
+      },
+      "when": {
+        "structure": "deep"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_deep_2",
+      "text": {
+        "en_us": "{sound}... grey stone and blue moss. Who built a city this deep, {trainer}?",
+        "pt_br": "{sound}... pedra cinza e musgo azul. Quem construiu uma cidade tão funda, {trainer}?"
+      },
+      "when": {
+        "structure": "deep"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_deep_3",
+      "text": {
+        "en_us": "{sound}... every step echoes. Walk slowly. Very slowly.",
+        "pt_br": "{sound}... cada passo ecoa. Anda devagar. Bem devagar."
+      },
+      "when": {
+        "structure": "deep"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_portal_1",
+      "text": {
+        "en_us": "{sound}. A broken portal frame. Someone tried to go somewhere and didn't finish.",
+        "pt_br": "{sound}. Uma moldura de portal quebrada. Alguém tentou ir pra algum lugar e não terminou."
+      },
+      "when": {
+        "structure": "portal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_portal_2",
+      "text": {
+        "en_us": "{sound}... that black stone feels strange. It hums with something hot.",
+        "pt_br": "{sound}... aquela pedra preta é estranha. Zumbe com alguma coisa quente."
+      },
+      "when": {
+        "structure": "portal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_portal_3",
+      "text": {
+        "en_us": "{sound}! A ruined portal! There's usually a chest nearby!",
+        "pt_br": "{sound}! Um portal em ruínas! Geralmente tem um baú por perto!"
+      },
+      "when": {
+        "structure": "portal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_end_1",
+      "text": {
+        "en_us": "{sound}. Purple towers floating in the void. Who lives in a place like this, {trainer}?",
+        "pt_br": "{sound}. Torre roxa flutuando no vazio. Quem mora num lugar assim, {trainer}?"
+      },
+      "when": {
+        "structure": "end"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_end_2",
+      "text": {
+        "en_us": "{sound}... those box creatures live in there. They make you float, {trainer}. Careful.",
+        "pt_br": "{sound}... aquelas criaturas de caixa moram lá dentro. Elas fazem você flutuar, {trainer}. Cuidado."
+      },
+      "when": {
+        "structure": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_end_3",
+      "text": {
+        "en_us": "{sound}! A ship in the sky! {trainer}, is there treasure on board?",
+        "pt_br": "{sound}! Um navio no céu! {trainer}, tem tesouro a bordo?"
+      },
+      "when": {
+        "structure": "end"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_nether_1",
+      "text": {
+        "en_us": "{sound}... a dark fortress in the Nether. Blazes and skeletons live there. Stay close, {trainer}.",
+        "pt_br": "{sound}... uma fortaleza escura no Nether. Blaze e esqueleto moram lá. Fica pertinho, {trainer}."
+      },
+      "when": {
+        "structure": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_nether_2",
+      "text": {
+        "en_us": "{sound}! A fortress in the fire realm! I feel right at home here!",
+        "pt_br": "{sound}! Uma fortaleza no reino do fogo! Me sinto em casa aqui!"
+      },
+      "when": {
+        "structure": "nether",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "su_nether_3",
+      "text": {
+        "en_us": "{sound}. Black stone and gold. The Piglins guard this place. {trainer}, do you have gold boots on?",
+        "pt_br": "{sound}. Pedra preta e ouro. Os Piglins guardam esse lugar. {trainer}, você tá com bota de ouro?"
+      },
+      "when": {
+        "not_trainer_armor": "golden",
+        "structure": "nether"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_grave_1",
+      "text": {
+        "en_us": "{sound}... tombstones. Let's be quiet and respectful here, {trainer}.",
+        "pt_br": "{sound}... lápides. Vamos ficar quietos e respeitosos aqui, {trainer}."
+      },
+      "when": {
+        "structure": "graveyard"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_grave_2",
+      "text": {
+        "en_us": "{sound}~ A graveyard. Peaceful. Some old friends of mine might be around.",
+        "pt_br": "{sound}~ Um cemitério. Tranquilo. Uns amigos antigos meus podem tá por aqui."
+      },
+      "when": {
+        "structure": "graveyard",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_grave_3",
+      "text": {
+        "en_us": "{sound}... I don't like this place. {trainer}, can we walk faster? (°ロ°)",
+        "pt_br": "{sound}... não gosto desse lugar. {trainer}, a gente pode andar mais rápido? (°ロ°)"
+      },
+      "when": {
+        "structure": "graveyard",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_well_1",
+      "text": {
+        "en_us": "{sound}~ A well. Fresh water for anyone passing by.",
+        "pt_br": "{sound}~ Um poço. Água fresquinha pra quem passar."
+      },
+      "when": {
+        "structure": "well"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_well_2",
+      "text": {
+        "en_us": "{sound}! A well! Can I look inside, {trainer}? I want to see how deep it goes!",
+        "pt_br": "{sound}! Um poço! Posso olhar dentro, {trainer}? Quero ver o quanto é fundo!"
+      },
+      "when": {
+        "structure": "well",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_well_3",
+      "text": {
+        "en_us": "{sound}. {trainer}, if I drop a pebble in, how long until it splashes?",
+        "pt_br": "{sound}. {trainer}, se eu jogar uma pedrinha, quanto tempo até fazer tchibum?"
+      },
+      "when": {
+        "structure": "well"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_sky_1",
+      "text": {
+        "en_us": "{sound}! Islands floating in the sky! Look how high they are, {trainer}!",
+        "pt_br": "{sound}! Ilha flutuando no céu! Olha como são altas, {trainer}!"
+      },
+      "when": {
+        "structure": "sky"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_sky_2",
+      "text": {
+        "en_us": "{sound}! A place built among the clouds! My kind of place!",
+        "pt_br": "{sound}! Um lugar construído no meio das nuvens! Meu tipo de lugar!"
+      },
+      "when": {
+        "structure": "sky",
+        "type": "flying"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_sky_3",
+      "text": {
+        "en_us": "{sound}... one wrong step up here and it's a long, long fall.",
+        "pt_br": "{sound}... um passo errado aqui em cima e é uma queda bem, bem longa."
+      },
+      "when": {
+        "structure": "sky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_aether_1",
+      "text": {
+        "en_us": "{sound}. Golden light, floating stone. This place feels... holy.",
+        "pt_br": "{sound}. Luz dourada, pedra flutuando. Esse lugar parece... sagrado."
+      },
+      "when": {
+        "structure": "aether"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_aether_2",
+      "text": {
+        "en_us": "{sound}... a dungeon up in the clouds. Something guards it, I can feel it.",
+        "pt_br": "{sound}... uma masmorra lá nas nuvens. Tem alguma coisa guardando, dá pra sentir."
+      },
+      "when": {
+        "structure": "aether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_aether_3",
+      "text": {
+        "en_us": "{sound}! A sky dungeon! I bet the treasure up here is shiny!",
+        "pt_br": "{sound}! Uma masmorra no céu! Aposto que o tesouro aqui em cima é brilhante!"
+      },
+      "when": {
+        "structure": "aether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_cobblemon_1",
+      "text": {
+        "en_us": "{sound}. This place smells like other Pokémon. Lots of them, over a long time.",
+        "pt_br": "{sound}. Esse lugar tem cheiro de outros Pokémon. Muitos, por muito tempo."
+      },
+      "when": {
+        "structure": "cobblemon"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_cobblemon_2",
+      "text": {
+        "en_us": "{sound}! Look at this place, {trainer}! It feels like it was made for Pokémon!",
+        "pt_br": "{sound}! Olha esse lugar, {trainer}! Parece que foi feito pra Pokémon!"
+      },
+      "when": {
+        "structure": "cobblemon"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_cobblemon_3",
+      "text": {
+        "en_us": "{sound_long}. Old stones, old stories. Pokémon have gathered here for ages.",
+        "pt_br": "{sound_long}. Pedra antiga, história antiga. Pokémon se reúnem aqui há muito tempo."
+      },
+      "when": {
+        "structure": "cobblemon",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "su_any_1",
+      "text": {
+        "en_us": "{sound}. Someone built something nearby. I can see it from here.",
+        "pt_br": "{sound}. Alguém construiu alguma coisa aqui perto. Dá pra ver daqui."
+      },
+      "when": {
+        "structure": [
+          "minecraft",
+          "cobblemon",
+          "terralith",
+          "t_and_t",
+          "aether",
+          "nova_structures"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "su_any_2",
+      "text": {
+        "en_us": "{sound}! A building! Let's explore it, {trainer}! Now!",
+        "pt_br": "{sound}! Uma construção! Vamos explorar, {trainer}! Agora!"
+      },
+      "when": {
+        "structure": [
+          "minecraft",
+          "cobblemon",
+          "terralith",
+          "t_and_t",
+          "aether",
+          "nova_structures"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "su_any_3",
+      "text": {
+        "en_us": "{sound}. Unknown buildings can hide unknown dangers. Let's look before we go in, {trainer}.",
+        "pt_br": "{sound}. Construção desconhecida pode esconder perigo desconhecido. {trainer}, vamos olhar antes de entrar."
+      },
+      "when": {
+        "structure": [
+          "minecraft",
+          "cobblemon",
+          "terralith",
+          "t_and_t",
+          "aether",
+          "nova_structures"
+        ],
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "su_any_4",
+      "text": {
+        "en_us": "{sound_long}. Every building has a story. Most of them we'll never know, {trainer}.",
+        "pt_br": "{sound_long}. Toda construção tem uma história. A maioria a gente nunca vai saber, {trainer}."
+      },
+      "when": {
+        "structure": [
+          "minecraft",
+          "cobblemon",
+          "terralith",
+          "t_and_t",
+          "aether",
+          "nova_structures"
+        ],
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

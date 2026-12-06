@@ -1,0 +1,339 @@
+{
+  "lines": [
+    {
+      "id": "fire_cold_baby_1",
+      "text": {
+        "en_us": "Everyone can stand next to me to warm up! I'm the team heater! {sound}~",
+        "pt_br": "Todo mundo pode ficar do meu lado pra esquentar! Eu sou o aquecedor do time! {sound}~"
+      },
+      "when": {
+        "type": "fire",
+        "climate": "cold",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "water_hot_1",
+      "text": {
+        "en_us": "{sound_long}... Desert. Of course. Where else would we bring a water type.",
+        "pt_br": "{sound_long}... Deserto. Claro. Onde mais a gente levaria um tipo Água."
+      },
+      "when": {
+        "type": "water",
+        "climate": "hot",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "grass_night_elder_1",
+      "text": {
+        "en_us": "{sound}, the flowers close at night, and so do my eyes. Good night, little ones.",
+        "pt_br": "{sound}, as flores se fecham à noite, e meus olhos também. Boa noite, pequenos."
+      },
+      "when": {
+        "type": "grass",
+        "time": "night",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "ghost_night_trickster_1",
+      "text": {
+        "en_us": "Perfect night for scaring trainers. Want to help, {trainer}? Hehehe... {sound}~",
+        "pt_br": "Noite perfeita pra assustar treinadores. Quer ajudar, {trainer}? Hehehe... {sound}~"
+      },
+      "when": {
+        "type": "ghost",
+        "time": "night",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "ghost_day_gentle_1",
+      "text": {
+        "en_us": "{trainer}, the sun is a bit much for me, but I'll stay out for you. {sound}.",
+        "pt_br": "{trainer}, o sol é meio demais pra mim, mas eu fico do lado de fora por você. {sound_long}~"
+      },
+      "when": {
+        "type": "ghost",
+        "time": "day",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "ice_snow_energetic_1",
+      "text": {
+        "en_us": "SNOW! Snowball fight! You versus me, {trainer}! GO! {sound_twice}!!",
+        "pt_br": "NEVE! Guerra de bola de neve! Você contra mim, {trainer}! VAI! {sound_twice}!!"
+      },
+      "when": {
+        "type": "ice",
+        "weather": "snow",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    },
+    {
+      "id": "electric_thunder_baby_1",
+      "text": {
+        "en_us": "The sky is doing my thing! Big sparks! Wheee! {sound}!",
+        "pt_br": "O céu tá fazendo a minha coisa! Faíscas grandes! Uhuu! {sound}!"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "thunder",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "flying_rain_stoic_1",
+      "text": {
+        "en_us": "{sound}! Wet wings, steady heart. We fly when the rain stops.",
+        "pt_br": "{sound}! Asas molhadas, coração firme. Voamos quando a chuva parar."
+      },
+      "when": {
+        "type": "flying",
+        "weather": "rain",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "dark_night_gentle_1",
+      "text": {
+        "en_us": "People think the dark is scary. I'll show you it can be peaceful, {trainer}. {sound}.",
+        "pt_br": "As pessoas acham o escuro assustador. Vou te mostrar que ele pode ser tranquilo, {trainer}. {sound}~"
+      },
+      "when": {
+        "type": "dark",
+        "time": "night",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fairy_night_affectionate_1",
+      "text": {
+        "en_us": "The moonlight makes your face glow, {trainer}. You look lovely. {sound}~",
+        "pt_br": "A luz da lua faz seu rosto brilhar, {trainer}. Você tá lind{t:o|a|e}. {sound}~"
+      },
+      "when": {
+        "type": "fairy",
+        "time": "night",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "rock_nether_1",
+      "text": {
+        "en_us": "{sound_twice}... The stone here is warm and crumbly. Not like home at all.",
+        "pt_br": "{sound_twice}... A pedra daqui é quente e esfarela. Nada a ver com minha casa."
+      },
+      "when": {
+        "type": "rock",
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "dragon_end_1",
+      "text": {
+        "en_us": "There was a dragon here once. I can feel it. A strong one. {sound}~",
+        "pt_br": "Já teve um dragão aqui. Dá pra sentir. Um bem forte. {sound}~"
+      },
+      "when": {
+        "type": "dragon",
+        "dimension": "end"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ The sky is giving me a bath! Splishy splashy! (≧▽≦)",
+        "pt_br": "{sound}~ O céu tá me dando banho! Chuá chuá! (≧▽≦)"
+      },
+      "when": {
+        "type": "water",
+        "weather": "rain",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. Sunlight on old leaves. There are few pleasures finer.",
+        "pt_br": "{sound_long}. Luz do sol em folhas antigas. Poucos prazeres são mais refinados."
+      },
+      "when": {
+        "type": "grass",
+        "weather": "clear",
+        "time": "day",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... the snow is hissing on my flame. Let's find a cave, {trainer}.",
+        "pt_br": "{sound}... a neve tá chiando na minha chama. Vamos achar uma caverna, {trainer}."
+      },
+      "when": {
+        "type": "fire",
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}... I'm melting! Help! {trainer}, is there ice cream? (;ω;)",
+        "pt_br": "{sound}... tô derretendo! Socorro! {trainer}, tem sorvete? (;ω;)"
+      },
+      "when": {
+        "type": "ice",
+        "climate": "hot",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ The lanterns! The lights! I must go to the lights!",
+        "pt_br": "{sound}~ As lanternas! As luzes! Preciso ir até as luzes!"
+      },
+      "when": {
+        "type": "bug",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. Wet rock. Sad rock. Grumpy rock.",
+        "pt_br": "{sound}. Pedra molhada. Pedra triste. Pedra rabugenta."
+      },
+      "when": {
+        "type": "rock",
+        "weather": "rain",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! Clear skies! I'm going up! Way up! {trainer}, catch you later!",
+        "pt_br": "{sound_twice}! Céu limpo! Vou subir! Bem alto! {trainer}, te vejo depois!"
+      },
+      "when": {
+        "type": "flying",
+        "weather": "clear",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}~ Mud! Glorious mud! Best day!",
+        "pt_br": "{sound}~ Lama! Gloriosa lama! Melhor dia!"
+      },
+      "when": {
+        "type": "ground",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Minds are quieter at night. I can finally hear myself think.",
+        "pt_br": "{sound}. As mentes ficam mais quietas à noite. Finalmente consigo me ouvir pensar."
+      },
+      "when": {
+        "type": "psychic",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound_long}... rain on these old plates. I can feel every bit of rust.",
+        "pt_br": "{sound_long}... chuva nessas velhas placas. Sinto cada pedacinho de ferrugem."
+      },
+      "when": {
+        "type": "steel",
+        "weather": "rain",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ Sunshine makes my sparkles extra sparkly! ✧",
+        "pt_br": "{sound}~ O sol deixa meu brilho mais brilhante ainda! ✧"
+      },
+      "when": {
+        "type": "fairy",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}. Too clean here. Where's the swamp, {trainer}?",
+        "pt_br": "{sound}. Limpo demais aqui. Cadê o pântano, {trainer}?"
+      },
+      "when": {
+        "type": "poison",
+        "climate": "mild"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}! Rain and sparkles! {trainer}, wait, is that safe? (°ロ°)",
+        "pt_br": "{sound}! Chuva e faísca! Espera, isso é seguro, {trainer}? (°ロ°)"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "rain",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}... too much light. I feel exposed.",
+        "pt_br": "{sound}... luz demais. Me sinto expost{s:o|a|e}."
+      },
+      "when": {
+        "type": "dark",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. My scales stiffen in the cold. Dragons were made for warmer skies.",
+        "pt_br": "{sound}. Minhas escamas endurecem no frio. Dragões foram feitos pra céus mais quentes."
+      },
+      "when": {
+        "type": "dragon",
+        "climate": "cold"
+      }
+    }
+  ]
+}

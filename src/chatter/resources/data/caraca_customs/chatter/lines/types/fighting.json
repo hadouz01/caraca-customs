@@ -1,0 +1,242 @@
+{
+  "lines": [
+    {
+      "id": "train_1",
+      "text": {
+        "en_us": "One hundred punches before dinner! Count with me, {trainer}! {sound}!",
+        "pt_br": "Cem socos antes do jantar! Conta comigo, {trainer}! {sound}!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "spar_1",
+      "text": {
+        "en_us": "Want to spar? I'll go easy on you, {trainer}. Maybe. {sound}.",
+        "pt_br": "Quer treinar luta, {trainer}? Eu pego leve. Talvez. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "strong_1",
+      "text": {
+        "en_us": "I can feel my muscles getting stronger every day. {sound_twice}!",
+        "pt_br": "Sinto meus músculos ficando mais fortes todo dia. {sound_twice}!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "honor_1",
+      "text": {
+        "en_us": "{sound_long}... A real fighter respects every opponent. Even the weak ones.",
+        "pt_br": "{sound_long}... Um lutador de verdade respeita todo oponente. Até os mais fracos."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "psychic_1",
+      "text": {
+        "en_us": "{sound_twice}... I don't trust Psychic types. They know my moves before I do them!",
+        "pt_br": "{sound_twice}... Eu não confio em tipo Psíquico. Eles sabem meus golpes antes de eu fazer!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Stretch with me, {trainer}! A warm body is a strong body! {sound}!",
+        "pt_br": "Alonga comigo, {trainer}! Corpo aquecido é corpo forte! {sound}!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "A fighter's best friend is a good rest. ...And a better punch. {sound_long}~",
+        "pt_br": "O melhor amigo do lutador é um bom descanso. ...E um soco melhor ainda. {sound_long}~"
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! One, two! One, two! Keep your guard up, {trainer}!",
+        "pt_br": "{sound}! Um, dois! Um, dois! Guarda alta, {trainer}!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Psychic types read my moves before I make them. Cheaters. {sound}.",
+        "pt_br": "Tipo Psíquico lê meus golpes antes de eu fazer. Trapaceiros. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. A fighter's spirit is tested in defeat, not in victory.",
+        "pt_br": "{sound}. O espírito de um lutador é testado na derrota, não na vitória."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Rock, steel, ice, dark, normal. I punch through all of them! {sound_twice}!",
+        "pt_br": "Pedra, aço, gelo, sombrio, normal. Eu soco todos! {sound_twice}!"
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! Did a hundred squats this morning. My legs are jelly. Worth it.",
+        "pt_br": "{sound}! Fiz cem agachamentos hoje cedo. Minhas pernas viraram geleia. Valeu a pena."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Fairy types are deceptively strong. Don't let the sparkles fool you, {trainer}. {sound}.",
+        "pt_br": "Tipo Fada é mais forte do que parece, {trainer}. Não se deixa enganar pelo brilho. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Bow to your opponent before and after, {trainer}. That's respect.",
+        "pt_br": "{sound}. {trainer}, faz reverência ao oponente antes e depois. Isso é respeito."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I punched a tree once. The tree won. I've trained since. {sound}.",
+        "pt_br": "Uma vez soquei uma árvore. A árvore ganhou. Treinei desde então. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}! {move:focuspunch} needs focus. Don't talk to me for a second, {trainer}.",
+        "pt_br": "{sound_long}! {move:focuspunch} precisa de foco. Não fala comigo por um segundo, {trainer}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Stretching is half the battle. The other half is punching. {sound}!",
+        "pt_br": "Alongar é metade da batalha. A outra metade é socar. {sound}!"
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I don't fight angry. Anger makes your fists sloppy, {trainer}.",
+        "pt_br": "{sound}. Eu não luto com raiva. Raiva deixa o soco desleixado, {trainer}."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Flying types are slippery. Hard to land a punch on a bird. {sound}.",
+        "pt_br": "Tipo Voador é escorregadio. Difícil acertar um soco num pássaro. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}! Let's spar, {trainer}! Loser carries the bag! ...I'll carry it anyway.",
+        "pt_br": "{sound}! {trainer}, vamos treinar luta! Quem perder carrega a mochila! ...Eu carrego de qualquer jeito."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Every bruise is proof I didn't quit. {sound}.",
+        "pt_br": "Cada roxo é prova de que eu não desisti. {sound}."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. My fists are yours, {trainer}. Point me at a challenge.",
+        "pt_br": "{sound}. Meus punhos são seus, {trainer}. Me aponta um desafio."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

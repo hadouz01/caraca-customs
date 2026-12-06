@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I bounce on the water like a little ball of joy! Boing! Splash! Boing!",
+        "pt_br": "{sound}~ Eu quico na água feito uma bolinha de alegria! Boing! Tchibum! Boing!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Fighting, Bug and Dark barely touch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Lutador, Inseto e Sombrio mal me atingem. Dragões nem encostam em mim!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric and Poison types. They're mean to cute water Pokémon. I'm a cute water Pokémon.",
+        "pt_br": "{sound}. Tipos Planta, Elétrico e Venenoso. São malvados com Pokémon de água fofos. Eu sou um Pokémon de água fofo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Bubbles that sparkle! I make them when I'm happy. I'm happy a lot. So, lots of bubbles!",
+        "pt_br": "{sound}. Bolhas que brilham! Eu faço quando tô feliz. Fico feliz muito. Então, muitas bolhas!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I blew a bubble around a Wooloo and it floated! Just for a second! It looked so surprised! Hehe~",
+        "pt_br": "{sound}~ Fiz uma bolha em volta de um Wooloo e ele flutuou! Só um segundinho! Ficou tão surpreso! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Clear streams and moonlight. That's where fairies of the water like to rest.",
+        "pt_br": "{sound}. Riachos limpos e luar. É onde as fadas da água gostam de descansar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ The fish in this pond are so pretty! I named all of them! That one is Sparkles. That one is also Sparkles.",
+        "pt_br": "{sound}~ Os peixes desse lago são tão bonitos! Dei nome pra todos! Aquele é o Brilhinho. Aquele também é o Brilhinho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Cute isn't weak. Ask any dragon who's met me. Oh, wait, they can't hit me. Hehe.",
+        "pt_br": "{sound}. Fofura não é fraqueza. Pergunta pra qualquer dragão que já me conheceu. Ah, espera, eles não conseguem me acertar. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Rainbows appear when sun and water meet. I'm a little bit of rainbow on legs.",
+        "pt_br": "{sound}. Arco-íris aparece quando sol e água se encontram. Eu sou um pouquinho de arco-íris com pernas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! A fountain! A real fountain! Can I play in it, {trainer}? Pleeease?",
+        "pt_br": "{sound}! Uma fonte! Uma fonte de verdade! Posso brincar nela, {trainer}? Por favooor?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You make my bubbles sparkle brighter, {trainer}! Look! That one is shaped like a heart! Sort of!",
+        "pt_br": "{sound}~ Você faz minhas bolhas brilharem mais, {trainer}! Olha! Aquela tem formato de coração! Mais ou menos!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my bubbles keep popping too fast. That only happens when I'm sad. Hmm. Wonder why.",
+        "pt_br": "{sound}... minhas bolhas tão estourando rápido demais. Isso só acontece quando eu tô triste. Hmm. Por que será."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hug! A splashy hug! You're a little soaked now but it's a happy soak, {trainer}! (っ◕‿◕)っ",
+        "pt_br": "{sound}~ Abraço! Um abraço com respingo! Você ficou meio encharcad{t:o|a|e} mas é um encharcado feliz, {trainer}! (っ◕‿◕)っ"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Yes, I'm round and blue and bouncy. No, you can't squeeze me. Hands off, {trainer}.",
+        "pt_br": "{sound}. Sim, eu sou redond{s:o|a|e}, azul e saltitante. Não, você não pode me apertar. Mãos longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I filled the Villager's hat with bubbles while he napped! He woke up in a cloud! Hehe~",
+        "pt_br": "{sound}~ Enchi o chapéu do aldeão de bolhas enquanto ele cochilava! Ele acordou numa nuvem! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon got hurt in the river. I sang a little and splashed clean water on the scratch. It feels better now.",
+        "pt_br": "{sound}. Um Pokémon se machucou no rio. Cantei um pouquinho e joguei água limpa no arranhão. Tá melhor agora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Bounce! Splash! Spin! Bubble! Again! I'm the happiest puddle in the world!",
+        "pt_br": "{sound}! Quica! Tchibum! Gira! Bolha! De novo! Sou a poça mais feliz do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Bubbles are so pretty and then they pop. I think that's why they're pretty. Because they don't last.",
+        "pt_br": "{sound}. Bolhas são tão bonitas e depois estouram. Acho que é por isso que são bonitas. Porque não duram."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! It's raining on the pond! So many little splashes! The pond is dancing with me!",
+        "pt_br": "{sound}! Chuva! Tá chovendo no lago! Tantos respinguinhos! O lago tá dançando comigo!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sun on the water makes little rainbows in my bubbles! Look, {trainer}!",
+        "pt_br": "{sound}~ O sol na água faz arco-irisinhos nas minhas bolhas! Olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon on the pond. The water glows silver. Fairies of the water dance on nights like this.",
+        "pt_br": "{sound}~ Lua cheia no lago. A água brilha prateada. As fadas da água dançam em noites assim."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Clear water! Pretty flowers! This is the most beautiful place, {trainer}!",
+        "pt_br": "{sound}! Água limpa! Flores bonitas! Esse é o lugar mais lindo, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "biome": [
+          "river",
+          "beach",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ In the water! I'm floating like a cloud! A splashy cloud!",
+        "pt_br": "{sound}~ Na água! Tô boiando que nem nuvem! Uma nuvem de água!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Cake! Can I have cake and then a swim? Or a swim and then cake? Both? Both!",
+        "pt_br": "{sound}! Bolo! Posso comer bolo e depois nadar? Ou nadar e depois bolo? Os dois? Os dois!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello! Bubbles for everyone! ✧",
+        "pt_br": "{sound}~ Oi! Bolhas pra todo mundo! ✧"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got bubbled! Pop! Hehe~ Cute AND strong!",
+        "pt_br": "{sound}~ {foe} levou bolha! Pop! Hehe~ Fofura E força!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} popped all my bubbles. That's not nice. I'll make new ones. Later.",
+        "pt_br": "{sound}... {foe} estourou todas as minhas bolhas. Isso não foi legal. Faço novas. Depois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm all deflated, {trainer}. Some fresh water and a nap, please.",
+        "pt_br": "{sound}... tô murch{s:o|a|e}, {trainer}. Um pouco de água fresca e uma soneca, por favor."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}! Bubble fight! Whoever makes the biggest bubble wins! Go!",
+        "pt_br": "{sound}~ {mate}! Guerra de bolhas! Quem fizer a maior bolha ganha! Vai!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ A little water, a little magic, lots of joy. That's what I'm made of, {trainer}!",
+        "pt_br": "{sound}~ Um pouco de água, um pouco de magia, muita alegria. É disso que eu sou feit{s:o|a|e}, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

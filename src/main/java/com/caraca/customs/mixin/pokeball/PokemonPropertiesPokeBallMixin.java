@@ -17,7 +17,7 @@ import java.util.List;
  * resolve to the custom Poké Balls before Cobblemon defaults them to the {@code cobblemon} namespace.
  *
  * @author hadouz01
- * @since 1.3.20
+ * @since 1.0.1
  */
 @Mixin(PokemonProperties.Companion.class)
 public abstract class PokemonPropertiesPokeBallMixin {

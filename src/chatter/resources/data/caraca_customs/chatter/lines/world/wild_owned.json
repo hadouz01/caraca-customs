@@ -1,0 +1,166 @@
+{
+  "lines": [
+    {
+      "id": "ow_01",
+      "text": {
+        "en_us": "{sound}. Look, a {wild}. It reminds me of {wild_mine}... I wonder how {wild_mine} is doing today.",
+        "pt_br": "{sound}. Olha só um {wild}. Me lembra {wild_mine}... Como será que {wild_mine} tá hoje?"
+      },
+      "when": {
+        "wild_owned": true
+      }
+    },
+    {
+      "id": "ow_02",
+      "text": {
+        "en_us": "{sound}. Another {wild}. We already have one, you know. {wild_mine} would want to say hi.",
+        "pt_br": "{sound}. Mais um {wild}. A gente já tem um, sabe. {wild_mine} ia querer dar oi."
+      },
+      "when": {
+        "wild_owned": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ow_03",
+      "text": {
+        "en_us": "{sound}. That {wild} walks just like {wild_mine}. Funny how each one is a little different, though.",
+        "pt_br": "{sound}. Aquele {wild} anda igualzinho {wild_mine}. Engraçado como cada um é um pouco diferente."
+      },
+      "when": {
+        "wild_owned": true,
+        "wild_moves": "walk"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ow_04",
+      "text": {
+        "en_us": "{sound}~ A wild {wild}. Ours is cuter. Don't tell anyone I said that about {wild_mine}.",
+        "pt_br": "{sound}~ Um {wild} selvagem. O nosso é mais fofo. Não conta pra ninguém que eu disse isso de {wild_mine}."
+      },
+      "when": {
+        "wild_owned": true,
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ow_05",
+      "text": {
+        "en_us": "{sound}. A {wild}. We have {wild_mine} already. One is plenty.",
+        "pt_br": "{sound}. Um {wild}. A gente já tem {wild_mine}. Um tá bom demais."
+      },
+      "when": {
+        "wild_owned": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ow_06",
+      "text": {
+        "en_us": "{sound}! A {wild}! Like {wild_mine}! Is it {wild_mine}'s friend? Brother? Sister?",
+        "pt_br": "{sound}! Um {wild}! Que nem {wild_mine}! É amigo de {wild_mine}? Irmão? Irmã?"
+      },
+      "when": {
+        "wild_owned": true,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ow_07",
+      "text": {
+        "en_us": "{sound_long}. Every {wild} I see now makes me think of {wild_mine}. That's what a family does to you.",
+        "pt_br": "{sound_long}. Todo {wild} que eu vejo agora me faz pensar em {wild_mine}. É isso que uma família faz com a gente."
+      },
+      "when": {
+        "wild_owned": true,
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ow_08",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! Let's see if it's as strong as {wild_mine}!",
+        "pt_br": "{sound}! Um {wild} selvagem! Vamos ver se é tão forte quanto {wild_mine}!"
+      },
+      "when": {
+        "wild_owned": true,
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ow_09",
+      "text": {
+        "en_us": "{sound}... a {wild}. I miss {wild_mine}. Can we visit the PC later?",
+        "pt_br": "{sound}... um {wild}. Sinto falta de {wild_mine}. A gente pode visitar o PC depois?"
+      },
+      "when": {
+        "wild_owned": true
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "oo_01",
+      "text": {
+        "en_us": "{sound}. {other_trainer} has a {other} too. Ours is {other_mine}. I wonder who's stronger.",
+        "pt_br": "{sound}. {other_trainer} também tem {other}. O nosso é {other_mine}. Fico pensando quem é mais forte."
+      },
+      "when": {
+        "other_owned": true
+      }
+    },
+    {
+      "id": "oo_02",
+      "text": {
+        "en_us": "{sound}~ That {other} looks a lot like {other_mine}. Hi, almost-{other_mine}!",
+        "pt_br": "{sound}~ Aquele {other} parece muito com {other_mine}. Oi, quase-{other_mine}!"
+      },
+      "when": {
+        "other_owned": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "oo_03",
+      "text": {
+        "en_us": "{sound}. Another trainer's {other}. Same species as {other_mine}, but it holds itself differently.",
+        "pt_br": "{sound}. {other} de outro treinador. Mesma espécie de {other_mine}, mas se porta diferente."
+      },
+      "when": {
+        "other_owned": true
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

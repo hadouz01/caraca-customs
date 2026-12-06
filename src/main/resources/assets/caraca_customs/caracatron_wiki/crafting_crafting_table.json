@@ -1,0 +1,40 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "#c:player_workstations/crafting_tables",
+    "minecraft:crafting_table"
+  ],
+  "order": 4,
+  "title": {
+    "en_us": "Crafting the Crafting Table",
+    "pt_br": "Criando a Bancada de Trabalho"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "4 planks of any wood make a **{item:minecraft:crafting_table}**, right in your inventory's grid. Mods that add one table per wood show theirs here too.",
+        "pt_br": "4 tábuas de qualquer madeira fazem uma **{item:minecraft:crafting_table}**, direto na grade do inventário. Mods que adicionam uma bancada para cada madeira mostram as deles aqui também."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

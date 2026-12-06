@@ -1,0 +1,49 @@
+{
+  "category": "crafting",
+  "group": "workstations",
+  "tier": "novice",
+  "subject": [
+    "minecraft:stonecutter",
+    "minecraft:anvil",
+    "minecraft:grindstone",
+    "minecraft:smithing_table",
+    "minecraft:loom",
+    "minecraft:cartography_table",
+    "minecraft:fletching_table",
+    "minecraft:composter",
+    "minecraft:lectern",
+    "minecraft:brewing_stand",
+    "minecraft:enchanting_table"
+  ],
+  "order": 71,
+  "title": {
+    "en_us": "Crafting Other Workstations",
+    "pt_br": "Criando Outras Estações de Trabalho"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe of every workstation from the guide before, one after the other.",
+        "pt_br": "A receita de cada estação de trabalho do guia anterior, uma depois da outra."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

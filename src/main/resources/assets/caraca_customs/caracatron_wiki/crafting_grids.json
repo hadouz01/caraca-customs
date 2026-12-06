@@ -1,0 +1,96 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "minecraft:crafting_table",
+  "order": 2,
+  "title": {
+    "en_us": "Inventory x Crafting Table",
+    "pt_br": "Inventário x Bancada"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Your inventory has a small crafting grid with **4 slots** (2 × 2). It's enough for anything that fits in a 2 × 2 square: planks, sticks, torches and the **{item:minecraft:crafting_table}** itself.",
+        "pt_br": "O seu inventário tem uma grade de criação pequena, com **4 espaços** (2 × 2). Ela basta para tudo que cabe num quadrado 2 × 2: tábuas, gravetos, tochas e a própria **{item:minecraft:crafting_table}**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "crafting",
+      "layout": "inventory",
+      "show_name": true,
+      "grid": [
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"]
+      ],
+      "result": "minecraft:crafting_table"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "items",
+      "items": [
+        "#minecraft:planks",
+        "minecraft:stick",
+        "minecraft:torch",
+        "minecraft:crafting_table"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:minecraft:crafting_table}** has the full grid with **9 slots** (3 × 3). Tools, armor, chests, furnaces and most other recipes need it: place it and right-click it to use it.",
+        "pt_br": "A **{item:minecraft:crafting_table}** tem a grade completa, com **9 espaços** (3 × 3). Ferramentas, armaduras, baús, fornalhas e a maioria das outras receitas precisam dela: coloque no chão e clique com o botão direito para usar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "crafting",
+      "show_name": true,
+      "grid": [
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        null,
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"],
+        ["minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:cherry_planks"]
+      ],
+      "result": "minecraft:chest"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A chest needs 8 planks around an empty middle, a shape that only fits in the 3 × 3 grid.",
+        "pt_br": "Um baú precisa de 8 tábuas em volta de um meio vazio, um formato que só cabe na grade 3 × 3."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Shaped recipes can go anywhere on the grid as long as the shape stays the same, and many can be mirrored. Shapeless recipes only care about the items, not where they are.",
+        "pt_br": "Receitas com formato podem ir em qualquer lugar da grade, desde que o formato continue igual, e muitas podem ser espelhadas. Receitas sem formato só ligam para os itens, não para onde eles estão."
+      }
+    }
+  ]
+}

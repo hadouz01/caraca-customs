@@ -1,0 +1,483 @@
+{
+  "lines": [
+    {
+      "id": "ur_01",
+      "text": {
+        "en_us": "{sound}! A Rare Candy! I feel... bigger! Stronger! A whole level stronger!",
+        "pt_br": "{sound}! Um Doce Raro! Tô me sentindo... maior! Mais forte! Um nível inteiro mais forte!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "rare_candy"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ur_02",
+      "text": {
+        "en_us": "{sound}. Sweet. And suddenly I know more than before. Strange candy.",
+        "pt_br": "{sound}. Doce. E de repente eu sei mais que antes. Doce estranho."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "rare_candy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ur_03",
+      "text": {
+        "en_us": "{sound}. Candy instead of training, {trainer}? Fine. But I earned the last level myself.",
+        "pt_br": "{sound}. Doce em vez de treino, {trainer}? Tá. Mas o último nível eu ganhei sozinh{s:o|a|o}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "rare_candy",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ue_01",
+      "text": {
+        "en_us": "{sound}! Yum! I can feel all that experience going right to my head!",
+        "pt_br": "{sound}! Que delícia! Dá pra sentir toda essa experiência indo direto pra cabeça!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "exp_candy"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ue_02",
+      "text": {
+        "en_us": "{sound}. A candy full of battles I never fought. Thank you, {trainer}.",
+        "pt_br": "{sound}. Um doce cheio de batalhas que eu nunca lutei. Obrigad{s:o|a|o}, {trainer}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "exp_candy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ue_03",
+      "text": {
+        "en_us": "{sound}! Another one! More candy! For... training. Yes. Training.",
+        "pt_br": "{sound}! Mais um! Mais doce! Pra... treinar. É. Treinar."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "exp_candy",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "up_01",
+      "text": {
+        "en_us": "{sound}~ Ahh, that feels so much better. Thank you, {trainer}.",
+        "pt_br": "{sound}~ Ahh, bem melhor. Obrigad{s:o|a|o}, {trainer}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "potion"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "up_02",
+      "text": {
+        "en_us": "{sound}. The pain is fading. Good medicine.",
+        "pt_br": "{sound}. A dor tá passando. Remédio bom."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "potion"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "up_03",
+      "text": {
+        "en_us": "{sound}. It stings, but it works. Fine. Thanks.",
+        "pt_br": "{sound}. Arde, mas funciona. Tá. Obrigad{s:o|a|o}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "potion",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "up_04",
+      "text": {
+        "en_us": "{sound}~ The owie is going away! You're the best, {trainer}! (≧◡≦)",
+        "pt_br": "{sound}~ O dodói tá passando! Você é demais, {trainer}! (≧◡≦)"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "potion",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "uv_01",
+      "text": {
+        "en_us": "{sound}... I'm back? I'm back! Thank you for not giving up on me, {trainer}.",
+        "pt_br": "{sound}... voltei? Voltei! Obrigad{s:o|a|o} por não desistir de mim, {trainer}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "revive"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "uv_02",
+      "text": {
+        "en_us": "{sound}. Everything went dark... and now I'm awake again. That was close.",
+        "pt_br": "{sound}. Tudo ficou escuro... e agora acordei de novo. Foi por pouco."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "revive"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "uv_03",
+      "text": {
+        "en_us": "{sound}! Back on my feet! Let's go again, {trainer}!",
+        "pt_br": "{sound}! De pé de novo! {trainer}, vamos de novo!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "revive"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "us_01",
+      "text": {
+        "en_us": "{sound}. Ahh, that awful feeling is gone. Thank you.",
+        "pt_br": "{sound}. Ahh, aquela sensação horrível passou. Obrigad{s:o|a|o}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "status_heal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "us_02",
+      "text": {
+        "en_us": "{sound}! I feel like myself again!",
+        "pt_br": "{sound}! Me sinto eu mesm{s:o|a|o} de novo!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "status_heal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "us_03",
+      "text": {
+        "en_us": "{sound}~ You always know just what I need, {trainer}.",
+        "pt_br": "{sound}~ Você sempre sabe exatamente o que eu preciso, {trainer}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "status_heal"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ub_01",
+      "text": {
+        "en_us": "{sound}! A berry! Mmm! Juicy!",
+        "pt_br": "{sound}! Uma fruta! Hmm! Suculenta!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "berry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ub_02",
+      "text": {
+        "en_us": "{sound}~ That {used} was delicious. And I feel better, too.",
+        "pt_br": "{sound}~ Essa {used} tava deliciosa. E ainda me sinto melhor."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "berry"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ub_03",
+      "text": {
+        "en_us": "{sound}! More berries! {trainer}, please! That was the best snack!",
+        "pt_br": "{sound}! Mais fruta! {trainer}, por favor! Foi o melhor lanche!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "berry",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "uvi_01",
+      "text": {
+        "en_us": "{sound}! I feel stronger already! That {used} tasted chalky, but it works!",
+        "pt_br": "{sound}! Já me sinto mais forte! Esse {used} tem gosto de giz, mas funciona!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "vitamin"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "uvi_02",
+      "text": {
+        "en_us": "{sound}. Bleh. Vitamins. Good for me, I know. Still bleh.",
+        "pt_br": "{sound}. Eca. Vitamina. Faz bem, eu sei. Mesmo assim, eca."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "vitamin"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "uvi_03",
+      "text": {
+        "en_us": "{sound}. A shortcut for training. My body feels different already.",
+        "pt_br": "{sound}. Um atalho no treino. Meu corpo já tá diferente."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "vitamin"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ufe_01",
+      "text": {
+        "en_us": "{sound}. A feather, {trainer}? What do I do with it? ...Oh. I feel a little stronger.",
+        "pt_br": "{sound}. Uma pena, {trainer}? O que eu faço com ela? ...Ah. Me sinto um pouco mais forte."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "feather"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ufe_02",
+      "text": {
+        "en_us": "{sound}~ Soft and light, but it made me tougher. Funny.",
+        "pt_br": "{sound}~ Macia e leve, mas me deixou mais forte. Engraçado."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "feather"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ufe_03",
+      "text": {
+        "en_us": "{sound}. Whose feather is this, {trainer}? ...Never mind. It worked.",
+        "pt_br": "{sound}. {trainer}, de quem é essa pena? ...Deixa pra lá. Funcionou."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "feather",
+        "body": "bird"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "uc_01",
+      "text": {
+        "en_us": "{sound}! A shiny cap! I feel like I was born better, somehow!",
+        "pt_br": "{sound}! Uma tampinha brilhante! Sinto que nasci melhor, de algum jeito!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "bottle_cap"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "uc_02",
+      "text": {
+        "en_us": "{sound}. Something deep inside me changed. In a good way.",
+        "pt_br": "{sound}. Alguma coisa lá no fundo de mim mudou. Pra melhor."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "bottle_cap"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "uc_03",
+      "text": {
+        "en_us": "{sound}~ You believed I could be better. Thank you, {trainer}.",
+        "pt_br": "{sound}~ Você acreditou que eu podia ser melhor. Obrigad{s:o|a|o}, {trainer}."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "bottle_cap"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "um_01",
+      "text": {
+        "en_us": "{sound}. That mint was so fresh! I feel... different. Like I think differently now.",
+        "pt_br": "{sound}. Essa menta tava tão refrescante! Me sinto... diferente. Como se eu pensasse diferente agora."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "mint"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "um_02",
+      "text": {
+        "en_us": "{sound}~ A fresh mint. My mood feels new. Interesting.",
+        "pt_br": "{sound}~ Uma menta fresquinha. Meu humor tá diferente. Interessante."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "mint"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "um_03",
+      "text": {
+        "en_us": "{sound}! Minty breath! Smell! ...Okay, don't smell.",
+        "pt_br": "{sound}! Hálito de menta! Cheira! ...Tá, não cheira."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "mint"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ug_01",
+      "text": {
+        "en_us": "{sound}~ A {used} for me to hold, {trainer}? I'll take good care of it.",
+        "pt_br": "{sound}~ {used} pra eu segurar, {trainer}? Vou cuidar bem."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "held_given"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ug_02",
+      "text": {
+        "en_us": "{sound}. Oh, {trainer}? A {used}. What does it do? I'll find out.",
+        "pt_br": "{sound}. Hm, {trainer}? {used}. O que faz? Vou descobrir."
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "held_given"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ug_03",
+      "text": {
+        "en_us": "{sound}! A gift! Thank you, {trainer}!",
+        "pt_br": "{sound}! Um presente! Obrigad{s:o|a|o}, {trainer}!"
+      },
+      "when": {
+        "event": "item_used",
+        "used_group": "held_given"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

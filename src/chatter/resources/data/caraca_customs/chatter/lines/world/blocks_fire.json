@@ -1,0 +1,247 @@
+{
+  "lines": [
+    {
+      "id": "lava_fire_1",
+      "text": {
+        "en_us": "{sound}! Lava! {trainer}, look at it glow! It's like a warm bath for me! ...Okay, maybe too warm. Almost.",
+        "pt_br": "{sound}! Lava! {trainer}, olha como brilha! É tipo um banho quentinho pra mim! ...Tá, talvez quente demais. Quase."
+      },
+      "when": {
+        "block": "lava",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "lava_fire_2",
+      "text": {
+        "en_us": "{sound_long}. The lava sings the oldest song of the world. I could listen for hours.",
+        "pt_br": "{sound_long}. A lava canta a canção mais antiga do mundo. Eu ouviria por horas."
+      },
+      "when": {
+        "block": "lava",
+        "type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "lava_water_1",
+      "text": {
+        "en_us": "{sound}! Lava! If I spray it, it turns into obsidian. Want me to make a floor for you, {trainer}?",
+        "pt_br": "{sound}! Lava! Se eu jogar água, ela vira obsidiana. Quer que eu faça um chão pra você, {trainer}?"
+      },
+      "when": {
+        "block": "lava",
+        "type": "water"
+      }
+    },
+    {
+      "id": "lava_grass_1",
+      "text": {
+        "en_us": "{sound_long}! Lava! Too close, too close! Let's go back, {trainer}!",
+        "pt_br": "{sound_long}! Lava! Perto demais, perto demais! Vamos voltar, {trainer}!"
+      },
+      "when": {
+        "block": "lava",
+        "type": [
+          "grass",
+          "bug",
+          "ice"
+        ],
+        "not_type": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lava_any_1",
+      "text": {
+        "en_us": "{sound}... the orange stuff is bubbling. It's not juice, is it, {trainer}? It looks like juice. It's not juice.",
+        "pt_br": "{sound}... a coisa laranja tá borbulhando. Não é suco, né, {trainer}? Parece suco. Não é suco."
+      },
+      "when": {
+        "block": "lava",
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "lava_any_2",
+      "text": {
+        "en_us": "{sound}. Lava nearby. Watch your step, {trainer}. I'll walk on the side closest to it.",
+        "pt_br": "{sound}. Lava por perto. Cuidado onde pisa, {trainer}. Eu ando do lado mais perto dela."
+      },
+      "when": {
+        "block": "lava",
+        "not_type": "fire",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "fire_fire_1",
+      "text": {
+        "en_us": "{sound}~ A fire! Hello, little fire! {trainer}, you're doing a great job!",
+        "pt_br": "{sound}~ Um fogo! Oi, foguinho! {trainer}, você tá indo muito bem!"
+      },
+      "when": {
+        "block": "fire",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "fire_water_1",
+      "text": {
+        "en_us": "{sound}! Something's burning! Leave it to me! {sound_twice}! ...There, all put out. You're welcome, {trainer}.",
+        "pt_br": "{sound}! Tem alguma coisa queimando! Deixa comigo! {sound_twice}! ...Pronto, apagado. De nada, {trainer}."
+      },
+      "when": {
+        "block": "fire",
+        "type": "water"
+      }
+    },
+    {
+      "id": "fire_grass_1",
+      "text": {
+        "en_us": "{sound}! Fire! Fire near the grass! Put it out, put it out!",
+        "pt_br": "{sound}! Fogo! Fogo perto do mato! Apaga, apaga!"
+      },
+      "when": {
+        "block": "fire",
+        "type": [
+          "grass",
+          "bug"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "camp_fire_1",
+      "text": {
+        "en_us": "{sound}~ A campfire. I feel like I'm visiting a cousin. A cousin who stays in one place.",
+        "pt_br": "{sound}~ Uma fogueira. Parece que tô visitando um primo. Um primo que fica parado num lugar só."
+      },
+      "when": {
+        "block": "campfire",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "camp_ice_1",
+      "text": {
+        "en_us": "{sound}... a campfire. I'll sit over here. Way over here. You enjoy it for me, {trainer}.",
+        "pt_br": "{sound}... uma fogueira. Vou sentar aqui. Bem aqui longe. Aproveita por mim, {trainer}."
+      },
+      "when": {
+        "block": "campfire",
+        "type": "ice",
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "camp_any_1",
+      "text": {
+        "en_us": "{sound}~ A campfire! Let's sit together for a bit, {trainer}. The crackling is so cozy.",
+        "pt_br": "{sound}~ Uma fogueira! Vamos sentar juntinhos um pouco, {trainer}. O estalo do fogo é tão aconchegante."
+      },
+      "when": {
+        "block": "campfire",
+        "not_type": "ice",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "camp_any_2",
+      "text": {
+        "en_us": "{sound}! A campfire! {trainer}, are we cooking? Are we making Poké Snacks? Please say we're cooking!",
+        "pt_br": "{sound}! Uma fogueira! {trainer}, a gente vai cozinhar? Vai fazer Poké-lanche? Fala que a gente vai cozinhar!"
+      },
+      "when": {
+        "block": "campfire",
+        "not_type": "ice",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "camp_any_3",
+      "text": {
+        "en_us": "{sound_long}. A campfire is where every good story is told. Sit, and I'll tell you one, {trainer}.",
+        "pt_br": "{sound_long}. É na fogueira que toda boa história é contada. Senta, que eu te conto uma, {trainer}."
+      },
+      "when": {
+        "block": "campfire",
+        "not_type": "ice",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "magma_fire_1",
+      "text": {
+        "en_us": "{sound}~ A magma block! Warm floor! My feet are so happy right now!",
+        "pt_br": "{sound}~ Um bloco de magma! Chão quentinho! Meus pés tão muito felizes agora!"
+      },
+      "when": {
+        "block": "magma",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "magma_any_1",
+      "text": {
+        "en_us": "{sound}! Don't step on that glowing block, {trainer}! It burns! I learned that the hard way.",
+        "pt_br": "{sound}! Não pisa naquele bloco brilhando, {trainer}! Ele queima! Eu aprendi isso do pior jeito."
+      },
+      "when": {
+        "block": "magma",
+        "not_type": "fire",
+        "not_size": "tall"
+      }
+    },
+    {
+      "id": "soul_ghost_1",
+      "text": {
+        "en_us": "{sound_twice}~ Blue flames and soul sand. It feels like a family reunion. Quiet ones, but family.",
+        "pt_br": "{sound_twice}~ Chamas azuis e areia das almas. Parece reunião de família. Uma família quietinha, mas família."
+      },
+      "when": {
+        "block": "soul",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "soul_young_1",
+      "text": {
+        "en_us": "{sound}... that fire is blue! Fire isn't supposed to be blue! Why is it blue, {trainer}?! (°ロ°)",
+        "pt_br": "{sound}... aquele fogo é azul! Fogo não devia ser azul! Por que ele é azul, {trainer}?! (°ロ°)"
+      },
+      "when": {
+        "block": "soul",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

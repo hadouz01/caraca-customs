@@ -1,0 +1,66 @@
+{
+  "lines": [
+    {
+      "id": "legend_1",
+      "text": {
+        "en_us": "Few have walked beside me as you do, {trainer}. Do not take it lightly. {sound}~",
+        "pt_br": "Poucos caminharam ao meu lado como você, {trainer}. Não encare isso com leveza. {sound}~"
+      },
+      "when": {
+        "legendary": true
+      }
+    },
+    {
+      "id": "legend_2",
+      "text": {
+        "en_us": "{sound_twice}... The world feels my presence even now. {trainer}, can you?",
+        "pt_br": "{sound_twice}... O mundo sente minha presença até agora. {trainer}, e você?"
+      },
+      "when": {
+        "legendary": true
+      }
+    },
+    {
+      "id": "legend_3",
+      "text": {
+        "en_us": "{sound}! Legends speak of my kind. Most of them are wrong.",
+        "pt_br": "{sound}! As lendas falam da minha espécie. A maioria está errada."
+      },
+      "when": {
+        "legendary": true
+      }
+    },
+    {
+      "id": "legend_4",
+      "text": {
+        "en_us": "I was here long before your kind built its towns, {trainer}. I will be here long after. {sound_long}~",
+        "pt_br": "Eu estava aqui muito antes de sua espécie erguer cidades, {trainer}. Estarei aqui muito depois. {sound_long}~"
+      },
+      "when": {
+        "legendary": true
+      }
+    },
+    {
+      "id": "legend_5",
+      "text": {
+        "en_us": "{sound_twice}... I chose you, {trainer}. Remember that, whenever you doubt yourself.",
+        "pt_br": "{sound_twice}... Eu escolhi você, {trainer}. Lembre-se disso sempre que duvidar de si."
+      },
+      "when": {
+        "legendary": true,
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "legend_6",
+      "text": {
+        "en_us": "{sound}, do not mistake my company for obedience.",
+        "pt_br": "{sound}, não confunda minha companhia com obediência."
+      },
+      "when": {
+        "legendary": true,
+        "friendship": "low"
+      }
+    }
+  ]
+}

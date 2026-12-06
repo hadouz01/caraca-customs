@@ -1,0 +1,50 @@
+{
+  "category": "crafting",
+  "group": "storage",
+  "tier": "basic",
+  "subject": "@ironchests",
+  "order": 84,
+  "title": {
+    "en_us": "Iron Chests: Containers and Upgrades",
+    "pt_br": "Iron Chests: Recipientes e Melhorias"
+  },
+  "requires": [
+    "ironchests"
+  ],
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every crafting recipe of **Iron Chests**: its new containers, the stronger tiers and the upgrades that turn one tier into the next, one after the other.",
+        "pt_br": "Todas as receitas de criação do **Iron Chests**: os recipientes novos, os níveis mais fortes e as melhorias que transformam um nível no próximo, uma depois da outra."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipes come straight from the game, so they always match the version of the mod you have.",
+        "pt_br": "As receitas vêm direto do jogo, então sempre batem com a versão do mod que você tem."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

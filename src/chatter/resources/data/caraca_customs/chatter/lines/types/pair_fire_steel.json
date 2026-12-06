@@ -1,0 +1,501 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Forged in my own fire. Every plate of my armor was born in heat.",
+        "pt_br": "{sound}. Forjad{s:o|a|e} no meu próprio fogo. Cada placa da minha armadura nasceu no calor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Bug, Steel, Fairy, Grass, Ice. They all melt or crack against me. Poison does nothing.",
+        "pt_br": "{sound}. Inseto, Aço, Fada, Planta, Gelo. Todos derretem ou racham contra mim. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. The earth smothers my fire and shakes my armor loose.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. A terra abafa meu fogo e solta minha armadura."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My body is a furnace and my skin is iron. I'm my own forge, {trainer}.",
+        "pt_br": "{sound}. Meu corpo é uma fornalha e minha pele é ferro. Eu sou minha própria forja, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Steel is fire made patient. Melt it, shape it, cool it, and it holds forever.",
+        "pt_br": "{sound}. Aço é fogo que aprendeu paciência. Derrete, molda, esfria, e ele aguenta pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I can melt iron with my breath and then shape it with my body! I'm a walking blacksmith!",
+        "pt_br": "{sound}! Consigo derreter ferro com meu sopro e depois moldar com meu corpo! Sou um ferreiro que anda!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Glowing metal sings when it cools. Hear that? Clink, tink, hiss. That's the sound of something new.",
+        "pt_br": "{sound}. Metal em brasa canta quando esfria. Ouviu? Clink, tink, shhh. É o som de algo novo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Rust doesn't stand a chance against me. Too hot. Too dry. Too stubborn.",
+        "pt_br": "{sound}. Ferrugem não tem chance contra mim. Quente demais. Sec{s:o|a|e} demais. Teimos{s:o|a|e} demais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heat and armor. Fire that wears a shield. People don't know whether to run or hide. Both work.",
+        "pt_br": "{sound}. Calor e armadura. Fogo que usa escudo. As pessoas não sabem se correm ou se escondem. Os dois funcionam."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. My plates glow orange when I'm working hard. That's how you know I'm giving it everything.",
+        "pt_br": "{sound}. Minhas placas brilham laranja quando eu trabalho pesado. É assim que você sabe que eu tô dando tudo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Steel remembers the shape it was given. You shaped me, {trainer}. I'll hold that shape forever.",
+        "pt_br": "{sound}. O aço lembra a forma que recebeu. Você me moldou, {trainer}. Vou manter essa forma pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Hot metal, short temper. Don't touch me today, {trainer}. You'll get burned through gloves.",
+        "pt_br": "{sound}. Metal quente, pavio curto. Não encosta em mim hoje, {trainer}. Vai se queimar até com luva."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I heated a flat stone for your feet tonight. Metal and fire make the best foot warmers.",
+        "pt_br": "{sound}. Esquentei uma pedra lisa pros seus pés hoje. Metal e fogo fazem os melhores aquecedores de pé."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Clang. That's me hitting the wall because I'm annoyed. Don't make me do it again.",
+        "pt_br": "{sound}. Clang. Esse sou eu batendo na parede porque tô irritad{s:o|a|e}. Não me faz fazer de novo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I warmed the Villager's iron door handle. He grabbed it, yelped, and blamed the sun! Hehe!",
+        "pt_br": "{sound}! Esquentei a maçaneta de ferro do aldeão. Ele encostou, gritou e culpou o sol! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I can forge or I can destroy. I choose to forge. Fixing things feels better than breaking them.",
+        "pt_br": "{sound}. Eu posso forjar ou destruir. Escolho forjar. Consertar é melhor que quebrar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Clang! Fwoosh! Clang! I'm hammering and burning and I can't stop! Let's build something!",
+        "pt_br": "{sound}! Clang! Fuuush! Clang! Tô martelando e queimando e não consigo parar! Vamos construir alguma coisa!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every sword was a rock once. Every rock was magma once. Everything is just fire, waiting.",
+        "pt_br": "{sound}. Toda espada já foi pedra. Toda pedra já foi magma. Tudo é só fogo, esperando."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on hot metal. Steam and hissing. And later, rust spots. Wonderful. Cloth, {trainer}?",
+        "pt_br": "{sound}. Chuva em metal quente. Vapor e chiado. E depois, manchas de ferrugem. Maravilha. Um pano, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold air on hot steel. My armor tightens and my core works harder. I don't mind.",
+        "pt_br": "{sound}. Ar frio em aço quente. Minha armadura aperta e meu núcleo trabalha mais. Não me importo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Ore in the walls. Iron, copper, maybe gold. I could smelt it all right here. Want some ingots, {trainer}?",
+        "pt_br": "{sound}. Minério nas paredes. Ferro, cobre, talvez ouro. Eu fundia tudo aqui mesmo. Quer uns lingotes, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. An anvil. Where steel becomes something. I feel at home next to it.",
+        "pt_br": "{sound}. Uma bigorna. Onde o aço vira alguma coisa. Me sinto em casa do lado dela."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ A furnace. Little sibling. Mine is bigger. And it walks.",
+        "pt_br": "{sound}~ Uma fornalha. Irmãzinha. A minha é maior. E anda."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "block": "furnace"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Heat everywhere! My metal is singing! Let's mine some netherite, {trainer}!",
+        "pt_br": "{sound}! Calor pra todo lado! Meu metal tá cantando! Vamos minerar netherite, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Armor hot! Ready to melt anything that stands in front of me!",
+        "pt_br": "{sound}! Saí! Armadura quente! Pront{s:o|a|e} pra derreter qualquer coisa que fique na minha frente!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit hot steel and lost! Ouch, I bet that burned!",
+        "pt_br": "{sound}! {foe} bateu em aço quente e perdeu! Ai, aposto que queimou!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} shook the ground until my armor cracked. I'll be back. Reforged.",
+        "pt_br": "{sound}... {foe} tremeu o chão até minha armadura rachar. Eu volto. Reforjad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my forge is cooling, {trainer}. Plates loose. Let me rest by a fire.",
+        "pt_br": "{sound}... minha forja tá esfriando, {trainer}. Placas soltas. Me deixa descansar perto de uma fogueira."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} has a dent. I could fix it in a minute. Hold still, {mate}. This might be warm.",
+        "pt_br": "{sound}. {mate} tem um amassado. Eu conserto num minuto. Fica parad{m:o|a|e}, {mate}. Pode ficar quentinho."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Fire to shape, steel to hold. That's me. Strong, warm and a little stubborn.",
+        "pt_br": "{sound}. Fogo pra moldar, aço pra segurar. Esse sou eu. Forte, quente e um pouco teimos{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "lines": [
+    {
+      "id": "higher_won_1",
+      "text": {
+        "en_us": "That {foe} was way more experienced than me, and I still won! {sound_twice}!",
+        "pt_br": "Aquele {foe} tinha muito mais experiência que eu, e mesmo assim eu ganhei! {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "higher_level"
+      }
+    },
+    {
+      "id": "higher_won_2",
+      "text": {
+        "en_us": "{foe} was strong. {sound}, a stronger opponent teaches more. I learned a lot today.",
+        "pt_br": "{foe} era forte. {sound}, um oponente mais forte ensina mais. Aprendi muito hoje."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "higher_level",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "higher_won_3",
+      "text": {
+        "en_us": "I beat {foe}! I beat a grown-up Pokémon! Did you see, {trainer}? Did you?! {sound}!",
+        "pt_br": "Eu venci {foe}! Eu venci um Pokémon adulto! Você viu, {trainer}? Viu?! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "higher_level",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "higher_won_4",
+      "text": {
+        "en_us": "{foe} was so strong... I was scared, but I knew you believed in me. Thank you, {trainer}. {sound}~",
+        "pt_br": "{foe} era tão forte... Eu tava com medo, mas sabia que você acreditava em mim. Obrigad{s:o|a|e}, {trainer}. {sound}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "higher_level",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "scared",
+        "sweet"
+      ]
+    },
+    {
+      "id": "higher_rem_1",
+      "text": {
+        "en_us": "{sound}, remember that strong {foe}? It was way stronger than me. I'm getting there.",
+        "pt_br": "{sound}, lembra daquele {foe} forte? Ele era bem mais forte que eu. Tô chegando lá."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "higher_level"
+      }
+    },
+    {
+      "id": "higher_rem_2",
+      "text": {
+        "en_us": "Beating that {foe} proves what I always knew. I'm meant for greater things. {sound_twice}!",
+        "pt_br": "Vencer aquele {foe} prova o que eu sempre soube. Eu nasci pra coisas maiores. {sound_twice}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "higher_level",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "higher_lost_1",
+      "text": {
+        "en_us": "{sound_twice}... That {foe} was much stronger. I'll train until I'm at its level.",
+        "pt_br": "{sound_twice}... Aquele {foe} era muito mais forte. Vou treinar até ficar no nível dele."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "higher_level"
+      }
+    },
+    {
+      "id": "higher_lost_2",
+      "text": {
+        "en_us": "{sound_long}... It's alright, {trainer}. That {foe} was simply further along. We'll get there together.",
+        "pt_br": "{sound_long}... Tá tudo bem, {trainer}. Aquele {foe} só tava mais adiantado. A gente chega lá junt{t:o|a|e}s."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "higher_level",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "higher_lost_3",
+      "text": {
+        "en_us": "{sound}! Having {foe} on the team is great. It can teach me a thing or two. Maybe three.",
+        "pt_br": "{sound}! Ter {foe} no time é ótimo. Ele pode me ensinar uma coisa ou duas. Talvez três."
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "higher_level"
+      }
+    },
+    {
+      "id": "lower_won_1",
+      "text": {
+        "en_us": "That {foe} was just starting out. I remember being like that. {sound}.",
+        "pt_br": "{sound}! Aquele {foe} tava só começando. Eu lembro de ser assim."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "lower_level"
+      }
+    },
+    {
+      "id": "lower_won_2",
+      "text": {
+        "en_us": "{foe} was an easy one. Picking easy fights is smart, not lazy. Hehe. {sound_long}~",
+        "pt_br": "{foe} foi fácil. Escolher brigas fáceis é esperteza, não preguiça. Hehe. {sound_long}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "lower_level",
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave",
+        "playful"
+      ]
+    },
+    {
+      "id": "lower_won_3",
+      "text": {
+        "en_us": "Young ones have so much fire. That {foe} will be strong one day. {sound}~",
+        "pt_br": "Os jovens têm tanto fogo. Aquele {foe} vai ser forte um dia. {sound}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "lower_level",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "lower_won_4",
+      "text": {
+        "en_us": "{foe} barely put up a fight. Too easy. I want an opponent who makes me sweat. {sound}.",
+        "pt_br": "{foe} mal lutou. Fácil demais. Quero um oponente que me faça suar. {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "lower_level",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "lower_lost_1",
+      "text": {
+        "en_us": "{sound}! I lost to a {foe} weaker than me... I got careless. Never again.",
+        "pt_br": "{sound}! Perdi pra um {foe} mais fraco que eu... fiquei descuidad{s:o|a|e}. Nunca mais."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "lower_level"
+      }
+    },
+    {
+      "id": "lower_lost_2",
+      "text": {
+        "en_us": "We don't talk about that {foe}. Ever. {sound_twice}!",
+        "pt_br": "A gente não fala sobre aquele {foe}. Nunca. {sound_twice}!"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "lower_level",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "lower_lost_3",
+      "text": {
+        "en_us": "{foe} beat me even though it's younger. I'm keeping an eye on that one. {sound_long}~",
+        "pt_br": "{foe} me venceu mesmo sendo mais novo. Vou ficar de olho nesse aí. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "lower_level"
+      }
+    }
+  ]
+}

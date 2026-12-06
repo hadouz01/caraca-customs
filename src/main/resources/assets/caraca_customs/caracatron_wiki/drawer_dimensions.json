@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Other Dimensions",
+    "pt_br": "Outras Dimensões"
+  },
+  "subject": ["minecraft:obsidian", "minecraft:flint_and_steel", "minecraft:ender_eye"],
+  "order": 4
+}

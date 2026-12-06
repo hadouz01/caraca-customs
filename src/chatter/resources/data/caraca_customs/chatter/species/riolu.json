@@ -1,0 +1,16 @@
+{
+  "age": "child",
+  "temperaments": [
+    "battle_eager",
+    "aura",
+    "loyal"
+  ],
+  "sounds": [
+    "Rio",
+    "Rioo",
+    "Riolu"
+  ],
+  "bodies": [
+    "canine"
+  ]
+}

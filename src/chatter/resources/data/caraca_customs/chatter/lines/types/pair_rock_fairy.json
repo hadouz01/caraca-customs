@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I'm a jewel! A sparkling, shining jewel! The prettiest stone in the whole cave! ✧",
+        "pt_br": "{sound}~ Sou uma joia! Uma joia brilhante e cintilante! A pedra mais bonita da caverna inteira! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Flying, Bug and Dark barely touch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Normal, Fogo, Voador, Inseto e Sombrio mal me atingem. Dragões nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Steel types. Four times the pain. Water, Grass and Ground too. Mean things that scratch jewels.",
+        "pt_br": "{sound}. Tipos Aço. Quatro vezes a dor. Água, Planta e Terrestre também. Coisas malvadas que arranham joia."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Deep in the earth, pressure turns coal into diamond. I was made the same way. Slowly. With a little magic.",
+        "pt_br": "{sound}. Bem fundo na terra, a pressão transforma carvão em diamante. Eu fui feit{s:o|a|e} do mesmo jeito. Devagar. Com um pouco de magia."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I sparkled so bright in the Villager's mine that he thought he found diamonds! It was just me! Hehe~",
+        "pt_br": "{sound}~ Brilhei tão forte na mina do aldeão que ele achou que tinha encontrado diamante! Era só eu! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! Look at me sparkle in the light! Every facet a different color! I'm a rainbow made of stone! ✧",
+        "pt_br": "{sound}! Olha eu brilhando na luz! Cada face de uma cor! Sou um arco-íris de pedra! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Gems are beautiful because they're strong. Pressure, time, patience. Beauty that lasts.",
+        "pt_br": "{sound}. Joia é bonita porque é forte. Pressão, tempo, paciência. Beleza que dura."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made a little crystal for you, {trainer}! It's pink! It sparkles when you smile! Try it! ✧",
+        "pt_br": "{sound}~ Fiz um cristalzinho pra você, {trainer}! É rosa! Brilha quando você sorri! Tenta!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Hard as stone, bright as a star. People want to keep me. Only one gets to. You, {trainer}.",
+        "pt_br": "{sound}. Resistente como pedra, brilhante como estrela. As pessoas querem me guardar. Só uma consegue. Você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons hate me. Stone AND fairy. They can't touch me and I hit them hard. Pretty AND powerful!",
+        "pt_br": "{sound}. Dragão me odeia. Pedra E fada. Não me alcança e eu bato forte. Bonit{s:o|a|e} E poderos{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'm the most precious jewel in the world. And you're the only one who gets to keep me, {trainer}! ✧",
+        "pt_br": "{sound}~ Sou a joia mais preciosa do mundo. E você é a única pessoa que pode me guardar, {trainer}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my sparkle is cloudy today, {trainer}. Jewels get cloudy when they're not cared for. Hint, hint.",
+        "pt_br": "{sound}... meu brilho tá embaçado hoje, {trainer}. Joia embaça quando não é cuidada. Indireta, indireta."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ It's dark in the cave! I'll glow for you! Follow my sparkle, {trainer}! (◕‿◕✿)",
+        "pt_br": "{sound}~ Tá escuro na caverna! Vou brilhar pra você! Segue meu brilho, {trainer}! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone wants to take a piece of me. \"Just a little shard!\" No! I'm not a souvenir!",
+        "pt_br": "{sound}. Todo mundo quer levar um pedaço de mim. \"Só uma lasquinha!\" Não! Não sou lembrancinha!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I hid in the Villager's treasure chest! When he opened it, I sparkled at him! He fainted from joy! Hehe~",
+        "pt_br": "{sound}~ Me escondi no baú de tesouro do aldeão! Quando ele abriu, brilhei pra ele! Ele desmaiou de alegria! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon was lost in a dark mine. I glowed softly so it could find the way out. It thanked me with a flower.",
+        "pt_br": "{sound}. Um Pokémon pequeno tava perdido numa mina escura. Brilhei bem fraquinho pra ele achar a saída. Ele agradeceu com uma flor."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Sparkle! Spin! Shine! Sparkle! Diamond storm! ✧",
+        "pt_br": "{sound}! Brilha! Gira! Reluz! Brilha! Tempestade de diamante! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. People value gems because they're rare. But I don't want to be valued. I want to be loved. Is that different?",
+        "pt_br": "{sound}. As pessoas valorizam joia porque é rara. Mas eu não quero ser valorizad{s:o|a|e}. Quero ser amad{s:o|a|e}. Isso é diferente?"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunlight! I'm sparkling like crazy! Rainbows everywhere! ✧",
+        "pt_br": "{sound}! Luz do sol! Tô brilhando muito! Arco-íris pra todo lado! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... rain. No sun to sparkle in. I'm just a gray stone in the rain. Sad.",
+        "pt_br": "{sound}... chuva. Sem sol pra brilhar. Sou só uma pedra cinza na chuva. Triste."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon! Moonlight makes me sparkle silver! A different kind of pretty!",
+        "pt_br": "{sound}~ Lua cheia! A luz da lua me faz brilhar prateado! Outro tipo de bonito!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Underground. Dark, quiet, full of hidden gems. My family is everywhere here.",
+        "pt_br": "{sound}~ Debaixo da terra. Escuro, quieto, cheio de joia escondida. Minha família tá em todo lugar aqui."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Gems! Cousins! Hello! You're pretty! But I'm prettier! Hehe!",
+        "pt_br": "{sound}! Joias! Primas! Oi! Vocês são lindas! Mas eu sou mais! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "block": [
+          "gems",
+          "amethyst"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Steel. Hard, cold, scratchy. Four times the pain. Keep it away from my facets, {trainer}.",
+        "pt_br": "{sound}. Aço. Resistente, frio, arranhento. Quatro vezes a dor. Mantém longe das minhas faces, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Sparkle sparkle! Look at me shine! ✧",
+        "pt_br": "{sound}~ Saí! Brilha brilha! Olha eu reluzindo! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} was dazzled by my sparkle! And then got hit by a rock! Hehe~",
+        "pt_br": "{sound}~ Meu brilho ofuscou {foe}! E depois veio a pedrada! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} scratched my facets. That's so mean. I'll polish them. Prettier than ever.",
+        "pt_br": "{sound}... {foe} arranhou minhas faces. Que maldade. Vou polir. Mais bonit{s:o|a|e} que nunca."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my sparkle is cracked, {trainer}. Sunlight and something sweet, please. I'll shine again.",
+        "pt_br": "{sound}... meu brilho tá rachado, {trainer}. Luz do sol e alguma coisa doce, por favor. Vou brilhar de novo."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is steel. Hard, scratchy steel. I stay a few blocks away. Nothing personal, {mate}!",
+        "pt_br": "{sound}. {mate} é de aço. Aço resistente e arranhento. Fico a uns blocos de distância. Nada pessoal, {mate}!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ The prettiest jewel in the world, and I'm yours, {trainer}! Keep me safe! I'll keep sparkling for you! ✧",
+        "pt_br": "{sound}~ A joia mais bonita do mundo, e eu sou sua, {trainer}! Me guarda bem! Vou continuar brilhando pra você! ✧"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "lines": [
+    {
+      "id": "go_1",
+      "text": {
+        "en_us": "LET'S GOOO, {trainer}! Where are we going? Doesn't matter! {sound_twice}!!",
+        "pt_br": "BORAAA, {trainer}! Pra onde a gente vai? Não importa! {sound_twice}!!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "go_2",
+      "text": {
+        "en_us": "I could run around this whole village ten times! Twenty! The Villagers would get dizzy just watching! {sound}!",
+        "pt_br": "Eu dava dez voltas nessa vila inteira! Vinte! Os Aldeões iam ficar tontos só de olhar! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "battle_1",
+      "text": {
+        "en_us": "{sound_twice}... Is that a trainer? Let's battle them, {trainer}! Let's battle everyone! (ง •̀_•́)ง",
+        "pt_br": "{sound_twice}... Aquilo é um treinador? Vamos batalhar, {trainer}! Vamos batalhar com todo mundo! (ง •̀_•́)ง"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "jump_1",
+      "text": {
+        "en_us": "{sound}! {sound}! {sound}! Sorry, I just had to jump.",
+        "pt_br": "{sound}! {sound}! {sound}! Desculpa, eu só precisava pular."
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "idea_1",
+      "text": {
+        "en_us": "I have SO many ideas! Okay, I forgot them. But they were great! {sound_long}~",
+        "pt_br": "Eu tenho TANTAS ideias! Tá, esqueci. Mas eram ótimas! {sound_long}~"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "fun_1",
+      "text": {
+        "en_us": "Today is the best day ever! Yesterday too! Tomorrow too! {sound}!",
+        "pt_br": "Hoje é o melhor dia de todos! Ontem também! Amanhã também! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "Adventures with you are the BEST, {trainer}! {sound_twice}!!",
+        "pt_br": "Aventuras com você são as MELHORES, {trainer}! {sound_twice}!!"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited",
+        "proud"
+      ]
+    },
+    {
+      "id": "bored_1",
+      "text": {
+        "en_us": "Standing still is the worst. Can we go mining, {trainer}? Fishing? Catching something? Anything? {sound}!",
+        "pt_br": "Ficar paradinho é a pior coisa. Vamos minerar, {trainer}? Pescar? Capturar alguém? Qualquer coisa? {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "Who needs sleep, {trainer}? I've got energy for three Pokémon! {sound}!",
+        "pt_br": "Quem precisa dormir, {trainer}? Eu tenho energia por três Pokémon! {sound}!"
+      },
+      "when": {
+        "nature": "energetic",
+        "time": "night"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Race you, {trainer}! Ready, set... I already started! {sound}!",
+        "pt_br": "Aposto corrida, {trainer}! Preparar, apontar... eu já comecei! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "I just did twenty laps around you, {trainer}. You didn't even notice! {sound_long}~",
+        "pt_br": "Acabei de dar vinte voltas em você, {trainer}. Você nem percebeu! {sound_long}~"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "Why walk when you can RUN, {trainer}? Why run when you can JUMP? {sound_twice}!",
+        "pt_br": "Por que andar se dá pra CORRER, {trainer}? Por que correr se dá pra PULAR? {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "Let's climb that mountain, {trainer}! Today! Right now! {sound}!",
+        "pt_br": "Vamos escalar aquela montanha, {trainer}! Hoje! Agora! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I just ran to that tree and back! Twice! WANNA SEE AGAIN, {trainer}?!",
+        "pt_br": "{sound}! Acabei de correr até aquela árvore e voltar! Duas vezes! QUER VER DE NOVO, {trainer}?!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Sitting still is impossible! My legs won't let me! {sound_twice}!",
+        "pt_br": "Ficar parad{s:o|a|e} é impossível! Minhas pernas não deixam! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Next battle, next battle, next battle! When's the next battle, {trainer}?!",
+        "pt_br": "{sound}! Próxima batalha, próxima batalha, próxima batalha! {trainer}, quando é a próxima batalha?!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I woke up before the sun! I beat the sun! {sound}! I'm faster than the SUN!",
+        "pt_br": "Acordei antes do sol! Ganhei do sol! {sound}! Sou mais rápid{s:o|a|e} que o SOL!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}! I'm SO excited and I don't even know why!",
+        "pt_br": "{sound_long}! Tô MUITO empolgad{s:o|a|e} e nem sei por quê!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Let's explore EVERYTHING today, {trainer}! That cave! That hill! That other hill! {sound}!",
+        "pt_br": "{trainer}, vamos explorar TUDO hoje! Aquela caverna! Aquele morro! Aquele outro morro! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! I did a flip! Did you see the flip, {trainer}? I'll do another flip!",
+        "pt_br": "{sound}! Dei uma cambalhota! Viu a cambalhota, {trainer}? Vou dar outra!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Every day is the best day when you're with me, {trainer}! {sound_twice}!!",
+        "pt_br": "Todo dia é o melhor dia quando você tá comigo, {trainer}! {sound_twice}!!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited",
+        "proud"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! I challenged a tree to a race. I won. The tree didn't move. Still counts!",
+        "pt_br": "{sound}! Desafiei uma árvore pra uma corrida. Ganhei. A árvore não se mexeu. Conta mesmo assim!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Come on, come on, come on, {trainer}! Adventure is waiting! {sound}!",
+        "pt_br": "Vamos, vamos, vamos, {trainer}! A aventura tá esperando! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! If I go any faster, I'll start flying. Is that possible? Let's find out, {trainer}!",
+        "pt_br": "{sound}! Se eu for mais rápido, vou sair voando. Será que dá? Vamos descobrir, {trainer}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{trainer}, rest? REST? I'll rest when I'm a fossil! {sound_twice}!",
+        "pt_br": "{trainer}, descansar? DESCANSAR? Descanso quando virar fóssil! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "I've got so much energy I could dig a tunnel straight to the Nether! ...Wait, is that how it works, {trainer}? {sound}!",
+        "pt_br": "Tenho tanta energia que cavava um túnel direto pro Nether! ...Pera, é assim que funciona, {trainer}? {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Let's train, {trainer}! Then battle! Then train again! Then snack! Then battle! {sound}!",
+        "pt_br": "Vamos treinar, {trainer}! Depois batalhar! Depois treinar de novo! Depois lanchar! Depois batalhar! {sound}!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}! The wind is fast today! I have to beat it!",
+        "pt_br": "{sound_long}! O vento tá rápido hoje! Tenho que ganhar dele!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "Oh! Oh! Look at that, {trainer}! And that! And THAT! {sound}! Everything is amazing!",
+        "pt_br": "Oh! Oh! Olha aquilo, {trainer}! E aquilo! E AQUILO! {sound}! Tudo é incrível!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "Let's sing, {trainer}! Loud! Louder! Loud enough to scare off every Phantom in the sky! {sound_twice}!",
+        "pt_br": "Vamos cantar, {trainer}! Alto! Mais alto! Alto o bastante pra espantar todo Phantom do céu! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "I'm not hyper, I'm enthusiastic! There's a difference! {sound_twice}!",
+        "pt_br": "Eu não sou agitad{s:o|a|e}, sou entusiasmad{s:o|a|e}! Tem diferença! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}! Tag, you're it! No tag-backs! Run, {trainer}, run!",
+        "pt_br": "{sound}! Pega, tá com você! Sem devolver! Corre, {trainer}, corre!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I bet I can climb that mountain before lunch! {sound}! Wanna bet, {trainer}?",
+        "pt_br": "Aposto que subo aquela montanha antes do almoço! {sound}! Quer apostar, {trainer}?"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}! Hey! Hey! {trainer}! Guess what! ...I forgot! But it was GREAT!",
+        "pt_br": "{sound}! Ei! Ei! {trainer}! Adivinha! ...Esqueci! Mas era ÓTIMO!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "My heart goes boom boom boom when we battle, {trainer}! {sound}! I love it!",
+        "pt_br": "Meu coração faz bum bum bum quando a gente batalha, {trainer}! {sound}! Eu amo isso!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}! Whoever reaches that rock last does twenty push-ups! GO!",
+        "pt_br": "{sound}! Quem chegar por último naquela pedra faz vinte flexões! VAI!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Sleep is just a long blink. I'll be back in a second! {sound_twice}!",
+        "pt_br": "Dormir é só uma piscada longa. Volto num segundo! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}! Thanks for being the best trainer for an energetic Pokémon like me!",
+        "pt_br": "{sound}! Valeu por ser {t:o melhor treinador|a melhor treinadora|a melhor pessoa} pra um Pokémon agitado como eu!"
+      },
+      "when": {
+        "nature": "energetic"
+      },
+      "tone": [
+        "sweet",
+        "proud"
+      ]
+    }
+  ]
+}

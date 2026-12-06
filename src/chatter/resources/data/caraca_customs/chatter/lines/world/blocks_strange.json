@@ -1,0 +1,169 @@
+{
+  "lines": [
+    {
+      "id": "sculk_1",
+      "text": {
+        "en_us": "{sound}... shh. That blue stuff listens. If we make noise, something big comes. Tiptoe, {trainer}.",
+        "pt_br": "{sound}... shh. Essa coisa azul escuta. Se a gente fizer barulho, vem uma coisa grande. Na pontinha dos pés, {trainer}."
+      },
+      "when": {
+        "block": "sculk",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "sculk_2",
+      "text": {
+        "en_us": "{sound_long}... it's pulsing... like it's breathing... I don't like it... carry me past it... (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}... tá pulsando... parece que tá respirando... não gosto... me carrega pra passar... (｡•́︿•̀｡)"
+      },
+      "when": {
+        "block": "sculk",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sculk_3",
+      "text": {
+        "en_us": "{sound}. Sculk. Quiet, dark, alive in a strange way. I find it rather charming.",
+        "pt_br": "{sound}. Sculk. Quieto, escuro, vivo de um jeito estranho. Acho até charmoso."
+      },
+      "when": {
+        "block": "sculk",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sculk_4",
+      "text": {
+        "en_us": "{sound}. There's something in that sculk. Not a mind. More like an echo of thousands of them.",
+        "pt_br": "{sound}. Tem alguma coisa nesse sculk. Não é uma mente. É mais um eco de milhares delas."
+      },
+      "when": {
+        "block": "sculk",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "red_1",
+      "text": {
+        "en_us": "{sound}! Redstone! It tingles like a tiny storm! I could power the whole contraption myself!",
+        "pt_br": "{sound}! Redstone! Formiga que nem uma tempestade pequenininha! Eu ligava a engenhoca toda sozinh{s:o|a|o}!"
+      },
+      "when": {
+        "block": "redstone",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "red_2",
+      "text": {
+        "en_us": "{sound}! Red dust that carries signals! How does it know where to go, {trainer}? Who taught it?",
+        "pt_br": "{sound}! Pó vermelho que leva sinal! Como ele sabe pra onde ir, {trainer}? Quem ensinou ele?"
+      },
+      "when": {
+        "block": "redstone",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "rod_1",
+      "text": {
+        "en_us": "{sound}! A lightning rod! It's like a big welcome sign for lightning. And for me!",
+        "pt_br": "{sound}! Um para-raios! É tipo uma placa de boas-vindas pro raio. E pra mim!"
+      },
+      "when": {
+        "block": "lightning_rod",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "rod_2",
+      "text": {
+        "en_us": "{sound}. A lightning rod. Good. If a storm comes, I'll stay far from that thing and close to the ground.",
+        "pt_br": "{sound}. Um para-raios. Ótimo. Se vier tempestade, eu fico longe dessa coisa e perto do chão."
+      },
+      "when": {
+        "block": "lightning_rod",
+        "type": "flying",
+        "not_type": "electric"
+      }
+    },
+    {
+      "id": "tnt_1",
+      "text": {
+        "en_us": "{sound}! TNT! That's... that's a lot of TNT. I'm going to stand very still. My flame is not going anywhere near it.",
+        "pt_br": "{sound}! Dinamite! Isso... isso é muita dinamite. Vou ficar paradinh{s:o|a|o}. Meu fogo não chega nem perto."
+      },
+      "when": {
+        "block": "tnt",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "tnt_2",
+      "text": {
+        "en_us": "{sound}... that red block with the white stripe. Sparks plus that equals boom. I'm keeping my cheeks quiet.",
+        "pt_br": "{sound}... aquele bloco vermelho com a faixa branca. Faísca mais aquilo dá bum. Vou deixar minhas bochechas quietas."
+      },
+      "when": {
+        "block": "tnt",
+        "type": "electric"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tnt_3",
+      "text": {
+        "en_us": "{sound}! TNT! {trainer}, can we light it? From far away? Very far away? ...Fine. Not today.",
+        "pt_br": "{sound}! Dinamite! {trainer}, a gente pode acender? De longe? Bem de longe? ...Tá. Hoje não."
+      },
+      "when": {
+        "block": "tnt",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "tnt_4",
+      "text": {
+        "en_us": "{sound}! What does the red box do? It says T-N-T. Is it a toy? Why are you making that face, {trainer}? (・o・)",
+        "pt_br": "{sound}! O que a caixa vermelha faz? Tá escrito D-I-N-A... Dinamite. É brinquedo? Por que você tá com essa cara, {trainer}? (・o・)"
+      },
+      "when": {
+        "block": "tnt",
+        "not_type": [
+          "fire",
+          "electric"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    }
+  ]
+}

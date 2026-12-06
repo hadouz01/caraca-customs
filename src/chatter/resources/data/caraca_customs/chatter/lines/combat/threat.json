@@ -1,0 +1,595 @@
+{
+  "lines": [
+    {
+      "id": "t_one_1",
+      "text": {
+        "en_us": "{sound}! {threat} is coming after you, {trainer}! Behind you!",
+        "pt_br": "{sound}! {threat} tá vindo atrás de você, {trainer}! Atrás!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_one_2",
+      "text": {
+        "en_us": "{sound}! {threat} wants a fight! It found one!",
+        "pt_br": "{sound}! {threat} quer briga! Achou!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_one_3",
+      "text": {
+        "en_us": "{sound}. One monster on your trail, {trainer}. Turn and face it.",
+        "pt_br": "{sound}. Um monstro no seu rastro, {trainer}. Vira e encara."
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "t_few_1",
+      "text": {
+        "en_us": "{sound}! There's more than one! They're all after you, {trainer}!",
+        "pt_br": "{sound}! Tem mais de um! Tão todos atrás de você, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "few"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_few_2",
+      "text": {
+        "en_us": "{sound}! A few of them! {trainer}, take them one at a time, I've got your back!",
+        "pt_br": "{sound}! Alguns deles! {trainer}, pega um de cada vez, eu te cubro!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "few"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_few_3",
+      "text": {
+        "en_us": "{sound}. Several coming. Find a wall to put your back against, {trainer}.",
+        "pt_br": "{sound}. Vários vindo. Acha uma parede pra encostar as costas, {trainer}."
+      },
+      "when": {
+        "event": "threat",
+        "threat": "few"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "t_horde_1",
+      "text": {
+        "en_us": "{sound_long}! A horde! There are so many! We have to run, {trainer}!",
+        "pt_br": "{sound_long}! Uma horda! Tem muitos! A gente tem que correr, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_horde_2",
+      "text": {
+        "en_us": "{sound}! A whole horde! Then we fight like a whole team!",
+        "pt_br": "{sound}! Uma horda inteira! Então a gente luta como um time inteiro!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_horde_3",
+      "text": {
+        "en_us": "{sound}. Too many to fight in the open. Narrow path, {trainer}. Make them come one by one.",
+        "pt_br": "{sound}. Muitos pra lutar no aberto. Caminho estreito, {trainer}. Faz eles virem um por um."
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "t_horde_4",
+      "text": {
+        "en_us": "{sound}. Wonderful. An entire crowd of monsters. Just for us.",
+        "pt_br": "{sound}. Maravilha. Uma multidão inteira de monstro. Só pra gente."
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_horde_5",
+      "text": {
+        "en_us": "{sound_long}... so many monsters... I want to go in the ball... (╥﹏╥)",
+        "pt_br": "{sound_long}... tanto monstro... quero ir pra pokébola... (╥﹏╥)"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_undead_1",
+      "text": {
+        "en_us": "{sound}! The groaning one is after you, {trainer}!",
+        "pt_br": "{sound}! Aquele que geme tá atrás de você, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one",
+        "threat_group": "undead"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_undead_2",
+      "text": {
+        "en_us": "{sound}! The walking dead! A whole bunch of them!",
+        "pt_br": "{sound}! Os mortos-vivos! Um monte deles!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_group": "undead"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_undead_3",
+      "text": {
+        "en_us": "{sound}! Undead coming! Good thing fire is my specialty!",
+        "pt_br": "{sound}! Morto-vivo vindo! Ainda bem que fogo é minha especialidade!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "undead",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_arth_1",
+      "text": {
+        "en_us": "{sound}! A spider is crawling toward you, {trainer}!",
+        "pt_br": "{sound}! Uma aranha tá rastejando na sua direção, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one",
+        "threat_group": "arthropod"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_arth_2",
+      "text": {
+        "en_us": "{sound}! Spiders! Lots of spiders! Too many legs!",
+        "pt_br": "{sound}! Aranhas! Muitas aranhas! Perna demais!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_group": "arthropod"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_arth_3",
+      "text": {
+        "en_us": "{sound}! Crawlers coming! I'll handle them!",
+        "pt_br": "{sound}! Rastejante vindo! Deixa comigo!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "arthropod",
+        "type": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_crp_1",
+      "text": {
+        "en_us": "{sound}! A Creeper is sneaking up on you, {trainer}! Don't let it get close!",
+        "pt_br": "{sound}! Um Creeper tá chegando de fininho em você, {trainer}! Não deixa ele chegar perto!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one",
+        "threat_kind": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_crp_2",
+      "text": {
+        "en_us": "{sound}! More than one Creeper! This is how houses disappear!",
+        "pt_br": "{sound}! Mais de um Creeper! É assim que casa some!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_kind": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_crp_3",
+      "text": {
+        "en_us": "{sound}. Creeper. Bow, distance, patience. No swords.",
+        "pt_br": "{sound}. Creeper. Arco, distância, paciência. Nada de espada."
+      },
+      "when": {
+        "event": "threat",
+        "threat_kind": "creeper",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_skel_1",
+      "text": {
+        "en_us": "{sound}! A Skeleton is aiming at you, {trainer}! Take cover!",
+        "pt_br": "{sound}! Um Esqueleto tá mirando em você, {trainer}! Se protege!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "one",
+        "threat_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_skel_2",
+      "text": {
+        "en_us": "{sound}! Arrows from everywhere! Find cover!",
+        "pt_br": "{sound}! Flecha de todo lado! Acha uma proteção!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_skel_3",
+      "text": {
+        "en_us": "{sound}! Close the distance! Archers hate that!",
+        "pt_br": "{sound}! Chega perto! Arqueiro odeia isso!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_ill_1",
+      "text": {
+        "en_us": "{sound}! Raiders! Protect the village!",
+        "pt_br": "{sound}! Saqueadores! Protege a vila!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "illager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_ill_2",
+      "text": {
+        "en_us": "{sound}! It's a raid! A full raid!",
+        "pt_br": "{sound}! É uma invasão! Uma invasão inteira!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde",
+        "threat_group": "illager"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_ill_3",
+      "text": {
+        "en_us": "{sound}. Grey faces and crossbows. I knew this day would come.",
+        "pt_br": "{sound}. Cara cinza e besta. Eu sabia que esse dia ia chegar."
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "illager"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_neth_1",
+      "text": {
+        "en_us": "{sound}! Fire creatures coming! Watch the lava, {trainer}!",
+        "pt_br": "{sound}! Criatura de fogo vindo! Cuidado com a lava, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_neth_2",
+      "text": {
+        "en_us": "{sound}! Fire monsters! Let me cool them down!",
+        "pt_br": "{sound}! Monstro de fogo! Deixa eu esfriar eles!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "nether",
+        "type": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_neth_3",
+      "text": {
+        "en_us": "{sound}! The whole Nether is coming for us!",
+        "pt_br": "{sound}! O Nether inteiro tá vindo atrás da gente!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": "horde",
+        "threat_group": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_end_1",
+      "text": {
+        "en_us": "{sound}! The tall ones are angry! Don't look at them, {trainer}!",
+        "pt_br": "{sound}! Os altos ficaram bravos! Não olha pra eles, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_end_2",
+      "text": {
+        "en_us": "{sound}! Get near water! They hate it!",
+        "pt_br": "{sound}! Vai pra perto da água! Eles odeiam!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_end_3",
+      "text": {
+        "en_us": "{sound}... they're teleporting all around us...",
+        "pt_br": "{sound}... eles tão teleportando em volta da gente..."
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_group": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_aq_1",
+      "text": {
+        "en_us": "{sound}! Something in the water is after you, {trainer}! Get out!",
+        "pt_br": "{sound}! Tem alguma coisa na água atrás de você, {trainer}! Sai!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "aquatic"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_aq_2",
+      "text": {
+        "en_us": "{sound}! In the water, {trainer}? That's my territory!",
+        "pt_br": "{sound}! Na água, {trainer}? Esse é meu território!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "aquatic",
+        "type": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_aq_3",
+      "text": {
+        "en_us": "{sound}! Tridents! Many of them! To the shore!",
+        "pt_br": "{sound}! Tridentes! Muitos! Pra margem!"
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_group": "aquatic"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_slime_1",
+      "text": {
+        "en_us": "{sound}! Bouncy monsters! Boing, boing, coming for you, {trainer}!",
+        "pt_br": "{sound}! Monstro pulante! Boing, boing, vindo atrás de você, {trainer}!"
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "slime"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "t_slime_2",
+      "text": {
+        "en_us": "{sound}. So many slimes. This is going to be sticky.",
+        "pt_br": "{sound}. Tanto slime. Isso vai ser grudento."
+      },
+      "when": {
+        "event": "threat",
+        "threat": [
+          "few",
+          "horde"
+        ],
+        "threat_group": "slime"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_slime_3",
+      "text": {
+        "en_us": "{sound}. Slimes split. Fight the big one first.",
+        "pt_br": "{sound}. Slime se divide. Luta com o grande primeiro."
+      },
+      "when": {
+        "event": "threat",
+        "threat_group": "slime"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

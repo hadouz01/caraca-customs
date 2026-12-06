@@ -1,0 +1,94 @@
+{
+  "lines": [
+    {
+      "id": "w_01",
+      "text": {
+        "en_us": "{sound_long}~ Water! Finally! Ahhh, this is the life.",
+        "pt_br": "{sound_long}~ Água! Até que enfim! Ahhh, isso que é vida."
+      },
+      "when": {
+        "place": "water",
+        "type": "water"
+      }
+    },
+    {
+      "id": "w_02",
+      "text": {
+        "en_us": "{sound}! Water! Get me out, get me OUT! My flame!",
+        "pt_br": "{sound}! Água! Me tira daqui, me TIRA! Minha chama!"
+      },
+      "when": {
+        "place": "water",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "w_03",
+      "text": {
+        "en_us": "{sound}... I'm sinking a little. I'm made of rock, {trainer}. Rocks don't float.",
+        "pt_br": "{sound}... tô afundando um pouquinho. Eu sou feit{s:o|a|e} de pedra, {trainer}. Pedra não boia."
+      },
+      "when": {
+        "place": "water",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "w_04",
+      "text": {
+        "en_us": "Splash splash! I'm swimming! Am I swimming, {trainer}? I'm floating! Close enough! {sound}! (≧▽≦)",
+        "pt_br": "Tchibum! Tô nadando! Tô nadando, {trainer}? Tô boiando! Quase isso! {sound}! (≧▽≦)"
+      },
+      "when": {
+        "place": "water",
+        "age": "baby",
+        "not_dislikes": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "w_05",
+      "text": {
+        "en_us": "{sound}... water and electricity. Everyone stand back. Way back.",
+        "pt_br": "{sound}... água e eletricidade. Todo mundo pra trás. Bem pra trás."
+      },
+      "when": {
+        "place": "water",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "w_06",
+      "text": {
+        "en_us": "{sound}. Soaked. Again. It'll take hours to dry off.",
+        "pt_br": "{sound}. Encharcad{s:o|a|e}. De novo. Vai levar horas pra secar."
+      },
+      "when": {
+        "place": "water",
+        "nature": "grumpy",
+        "not_likes": "water"
+      }
+    },
+    {
+      "id": "w_07",
+      "text": {
+        "en_us": "{sound_twice}! Splash fight! I'll start! You can't dodge, {trainer}!",
+        "pt_br": "{sound_twice}! Guerra de água! Eu começo! Você não desvia, {trainer}!"
+      },
+      "when": {
+        "place": "water",
+        "temperament": "playful",
+        "not_dislikes": "water"
+      },
+      "tone": [
+        "brave",
+        "playful"
+      ]
+    }
+  ]
+}

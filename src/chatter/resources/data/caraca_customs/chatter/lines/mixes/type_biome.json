@@ -1,0 +1,386 @@
+{
+  "lines": [
+    {
+      "id": "tbi_fire_desert",
+      "text": {
+        "en_us": "{sound}! Hot sand under my feet! This place feels like home!",
+        "pt_br": "{sound}! Areia quente nos pés! Esse lugar parece casa!"
+      },
+      "when": {
+        "type": "fire",
+        "biome": [
+          "desert",
+          "badlands",
+          "arid"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_fire_snow",
+      "text": {
+        "en_us": "{sound}. Snow everywhere. My flame keeps hissing. Who lives here, {trainer}? Why?",
+        "pt_br": "{sound}. Neve pra todo lado. Minha chama fica chiando. Quem mora aqui, {trainer}? Por quê?"
+      },
+      "when": {
+        "type": "fire",
+        "biome": [
+          "freezing",
+          "snowy_plains",
+          "ice_spikes",
+          "snowy_taiga",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tbi_water_ocean",
+      "text": {
+        "en_us": "{sound}! The ocean! So big and blue! {trainer}, can I swim to the horizon? Just to look?",
+        "pt_br": "{sound}! O mar! Tão grande e azul! {trainer}, posso nadar até o horizonte? Só pra olhar?"
+      },
+      "when": {
+        "type": "water",
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_water_desert",
+      "text": {
+        "en_us": "{sound}... my skin is drying up. Is there any water in this whole desert, {trainer}?",
+        "pt_br": "{sound}... minha pele tá secando. Tem água em algum lugar desse deserto, {trainer}?"
+      },
+      "when": {
+        "type": "water",
+        "biome": [
+          "desert",
+          "badlands",
+          "arid"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tbi_grass_jungle",
+      "text": {
+        "en_us": "{sound}~ So many trees! They're all talking through their roots. I can feel them.",
+        "pt_br": "{sound}~ Tanta árvore! Todas conversando pelas raízes. Consigo sentir."
+      },
+      "when": {
+        "type": "grass",
+        "biome": [
+          "jungle",
+          "forest"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tbi_grass_nether",
+      "text": {
+        "en_us": "{sound}... nothing green here. Everything is red and hot. I want to go back.",
+        "pt_br": "{sound}... nada verde aqui. Tudo vermelho e quente. Quero voltar."
+      },
+      "when": {
+        "type": "grass",
+        "dimension": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tbi_ice_peaks",
+      "text": {
+        "en_us": "{sound}. Cold wind, white peaks. Finally I can breathe properly.",
+        "pt_br": "{sound}. Vento frio, picos brancos. Finalmente consigo respirar direito."
+      },
+      "when": {
+        "type": "ice",
+        "biome": [
+          "frozen_peaks",
+          "jagged_peaks",
+          "snowy_slopes",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tbi_ice_jungle",
+      "text": {
+        "en_us": "{sound}... I'm sweating. Ice types shouldn't sweat. Can we find some shade, {trainer}?",
+        "pt_br": "{sound}... tô suando. Tipo Gelo não devia suar. Dá pra achar uma sombra, {trainer}?"
+      },
+      "when": {
+        "type": "ice",
+        "biome": [
+          "jungle",
+          "desert",
+          "savanna"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tbi_ground_badlands",
+      "text": {
+        "en_us": "{sound}. Red clay, layered stone. This land was made by time. I respect it.",
+        "pt_br": "{sound}. Argila vermelha, pedra em camadas. Essa terra foi feita pelo tempo. Respeito."
+      },
+      "when": {
+        "type": [
+          "ground",
+          "rock"
+        ],
+        "biome": "badlands"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tbi_fly_mountain",
+      "text": {
+        "en_us": "{sound}! Mountain winds! Perfect for gliding! Let me soar for a bit!",
+        "pt_br": "{sound}! Vento de montanha! Perfeito pra planar! Deixa eu voar um pouco!"
+      },
+      "when": {
+        "type": "flying",
+        "biome": [
+          "mountain",
+          "windswept_hills",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_bug_flower",
+      "text": {
+        "en_us": "{sound}! Flowers, flowers, flowers! I don't know which one to visit first!",
+        "pt_br": "{sound}! Flor, flor, flor! Não sei qual visitar primeiro!"
+      },
+      "when": {
+        "type": "bug",
+        "biome": [
+          "flower_forest",
+          "sunflower_plains",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_ghost_swamp",
+      "text": {
+        "en_us": "{sound}. Fog, dark water, crooked trees. Cozy. Very cozy.",
+        "pt_br": "{sound}. Neblina, água escura, árvore torta. Aconchegante. Muito aconchegante."
+      },
+      "when": {
+        "type": "ghost",
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tbi_ghost_flower",
+      "text": {
+        "en_us": "{sound}. Too bright, too colorful, too happy. Let's find somewhere gloomier, {trainer}.",
+        "pt_br": "{sound}. Claro demais, colorido demais, feliz demais. Vamos achar um lugar mais sombrio, {trainer}."
+      },
+      "when": {
+        "type": "ghost",
+        "biome": [
+          "flower_forest",
+          "sunflower_plains",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tbi_psy_cherry",
+      "text": {
+        "en_us": "{sound}~ The pink leaves here feel magical. Like the air itself is dreaming.",
+        "pt_br": "{sound}~ As folhas rosa daqui parecem mágicas. Como se o próprio ar estivesse sonhando."
+      },
+      "when": {
+        "type": [
+          "psychic",
+          "fairy"
+        ],
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tbi_dragon_mountain",
+      "text": {
+        "en_us": "{sound}. High peaks. Dragons in old stories always lived on peaks like these.",
+        "pt_br": "{sound}. Pico alto. Os dragões das histórias antigas sempre moravam em picos assim."
+      },
+      "when": {
+        "type": "dragon",
+        "biome": [
+          "mountain",
+          "frozen_peaks",
+          "jagged_peaks",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tbi_dark_forest",
+      "text": {
+        "en_us": "{sound}. No sun gets through here. My kind of place. Stay close, {trainer}, it gets confusing.",
+        "pt_br": "{sound}. O sol não passa aqui. Meu tipo de lugar. Fica perto, {trainer}, aqui confunde."
+      },
+      "when": {
+        "type": "dark",
+        "biome": [
+          "dark_forest",
+          "deep_dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tbi_steel_cave",
+      "text": {
+        "en_us": "{sound}. I can hear the ores in the walls. Iron hums, gold sings. Listen, {trainer}.",
+        "pt_br": "{sound}. Escuto os minérios nas paredes. O ferro zumbe, o ouro canta. Escuta, {trainer}."
+      },
+      "when": {
+        "type": [
+          "steel",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tbi_elec_storm",
+      "text": {
+        "en_us": "{sound}! A storm on the mountain! The sky is full of energy! I want all of it!",
+        "pt_br": "{sound}! Tempestade na montanha! O céu tá cheio de energia! Quero tudo!"
+      },
+      "when": {
+        "type": "electric",
+        "biome": [
+          "windswept_hills",
+          "mountain"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_normal_plains",
+      "text": {
+        "en_us": "{sound}. Open grass, gentle wind. Nothing special. That's what I like about it.",
+        "pt_br": "{sound}. Grama aberta, vento leve. Nada especial. É disso que eu gosto."
+      },
+      "when": {
+        "type": "normal",
+        "biome": [
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tbi_poison_swamp",
+      "text": {
+        "en_us": "{sound}! Murky water, rotting leaves! It smells amazing here! ...To me.",
+        "pt_br": "{sound}! Água turva, folha apodrecendo! O cheiro aqui é incrível! ...Pra mim."
+      },
+      "when": {
+        "type": "poison",
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tbi_fairy_mushroom",
+      "text": {
+        "en_us": "{sound}! Giant mushrooms! This place looks like it came from a fairy tale! Like me!",
+        "pt_br": "{sound}! Cogumelo gigante! Esse lugar parece saído de um conto de fadas! Que nem eu!"
+      },
+      "when": {
+        "type": "fairy",
+        "biome": "mushroom_fields"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tbi_water_river",
+      "text": {
+        "en_us": "{sound}. The river sings when it runs over the rocks. I could listen to it all day.",
+        "pt_br": "{sound}. O rio canta quando passa pelas pedras. Eu escutava o dia todo."
+      },
+      "when": {
+        "type": "water",
+        "biome": "river"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

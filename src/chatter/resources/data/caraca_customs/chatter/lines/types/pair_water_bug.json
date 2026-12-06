@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! I can walk on water! Little steps, very fast! Watch me, {trainer}! Skitter skitter!",
+        "pt_br": "{sound}! Eu ando sobre a água! Passinhos, bem rápidos! Olha, {trainer}! Tique-tique-tique!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel and Fighting barely touch me. Small but well protected.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço e Lutador mal me atingem. Pequen{s:o|a|e} mas bem protegid{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Flying and Rock types. Sparks, beaks and stones. The three things a pond bug fears.",
+        "pt_br": "{sound}. Tipos Elétrico, Voador e Pedra. Faíscas, bicos e pedras. As três coisas que um inseto de lago teme."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I live on the surface of the pond. Not in the water, not in the air. Right on the line between.",
+        "pt_br": "{sound}. Eu moro na superfície do lago. Nem na água, nem no ar. Bem na linha entre os dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Raindrops make huge waves when you're this small. It's like an ocean storm. Every time.",
+        "pt_br": "{sound}. Gota de chuva faz onda enorme quando você é desse tamanho. É tipo tempestade no oceano. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I made a bubble and lived in it for an hour. Underwater! My own little house!",
+        "pt_br": "{sound}~ Fiz uma bolha e morei nela por uma hora. Debaixo d'água! Minha casinha!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... a big fish shadow passed under me. I held very still. Is it gone, {trainer}?",
+        "pt_br": "{sound}... a sombra de um peixe grande passou debaixo de mim. Fiquei bem paradinh{s:o|a|e}. Foi embora, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Pond life is quiet. Dragonflies, frogs, lily pads. And me, skating around.",
+        "pt_br": "{sound}. Vida de lago é quieta. Libélulas, sapos, vitórias-régias. E eu, patinando por aí."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small, fast, light. Water bugs survive by being impossible to catch. I'm very good at it.",
+        "pt_br": "{sound}. Pequeno, rápido, leve. Inseto d'água sobrevive sendo impossível de alcançar. Sou muito bo{s:m|a|m} nisso."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! A pond! A perfect, calm, flat pond! My ice rink! Let me skate!",
+        "pt_br": "{sound}! Um lago! Um lago perfeito, calmo, liso! Minha pista de patinação! Me deixa patinar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I always skate in circles around you when you're near water, {trainer}. It's my happy dance.",
+        "pt_br": "{sound}~ Eu sempre patino em círculos em volta de você quando tá perto da água, {trainer}. É minha dança feliz."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... you almost stepped on me at the pond. Again. I'm small, but I'm not invisible, {trainer}.",
+        "pt_br": "{sound}... você quase pisou em mim no lago. De novo. Sou pequen{s:o|a|e}, mas não sou invisível, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll skate next to your boat the whole way! You won't be alone on the water, {trainer}!",
+        "pt_br": "{sound}~ Vou patinar do lado do seu barco o caminho todo! Você não vai ficar sozinh{t:o|a|e} na água, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Splash near my pond one more time. One more. My bite is small but it stings.",
+        "pt_br": "{sound}. Espirra água perto do meu lago mais uma vez. Mais uma. Minha mordida é pequena mas arde."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I skated circles around the Villager's fishing bobber! He thought he had a bite! Hehe!",
+        "pt_br": "{sound}! Patinei em círculos em volta da boia de pesca do aldeão! Ele achou que tinha peixe! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little bug fell into the pond. I skated over and pulled it onto a leaf. It shook off and flew away.",
+        "pt_br": "{sound}. Um insetinho caiu no lago. Patinei até lá e puxei ele pra uma folha. Ele se sacudiu e voou."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Zip! Zip! Zip! Across the pond and back! Faster than any fish! Count, {trainer}!",
+        "pt_br": "{sound}! Zum! Zum! Zum! Atravessando o lago e voltando! Mais rápido que qualquer peixe! Conta, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The surface of the water is a whole world for me. For you, it's just where the pond starts. Funny, how big small things are.",
+        "pt_br": "{sound}. A superfície da água é um mundo inteiro pra mim. Pra você, é só onde o lago começa. Engraçado como as coisas pequenas são grandes."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Every drop is a cannonball! Hide me under a lily pad, {trainer}!",
+        "pt_br": "{sound}! Chuva! Cada gota é uma bala de canhão! Me esconde debaixo de uma vitória-régia, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Calm water, warm sun! The pond is like glass! Perfect skating day!",
+        "pt_br": "{sound}! Água calma, sol quente! O lago tá que nem vidro! Dia perfeito pra patinar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ At night the pond reflects the stars. I skate across them. Like flying.",
+        "pt_br": "{sound}~ À noite o lago reflete as estrelas. Eu patino por cima delas. Parece que tô voando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Calm water everywhere! So many ponds to skate on! This place is perfect!",
+        "pt_br": "{sound}! Água calma pra todo lado! Tanto lago pra patinar! Esse lugar é perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "biome": [
+          "swamp",
+          "river"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Lily pads. My little rest stops. I'll take a break on that one.",
+        "pt_br": "{sound}~ Vitórias-régias. Minhas paradinhas de descanso. Vou dar uma pausa naquela."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! A frog! Frogs eat bugs! Stay between us, {trainer}! Please!",
+        "pt_br": "{sound}! Um sapo! Sapo come inseto! Fica entre a gente, {trainer}! Por favor!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "near": "frog"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Any water nearby? I want to skate!",
+        "pt_br": "{sound}! Saí! Tem água por perto? Quero patinar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} couldn't catch me! Too small, too fast! Hehe!",
+        "pt_br": "{sound}! {foe} não conseguiu me alcançar! Pequen{s:o|a|e} demais, rápid{s:o|a|e} demais! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw a rock. A rock! At a bug! That's so unfair.",
+        "pt_br": "{sound}... {foe} jogou uma pedra. Uma pedra! Num inseto! Isso é tão injusto."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my legs are tired, {trainer}. I keep sinking. Put me on a leaf to rest.",
+        "pt_br": "{sound}... minhas perninhas tão cansadas, {trainer}. Fico afundando. Me põe numa folha pra descansar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} swims under, I skate above! We're a team! The pond is ours!",
+        "pt_br": "{sound}~ {mate} nada embaixo, eu patino em cima! Somos um time! O lago é nosso!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Tiny, quick and always on the surface. Small life, big pond, happy heart.",
+        "pt_br": "{sound}. Pequenin{s:o|a|e}, rápid{s:o|a|e} e sempre na superfície. Vida pequena, lago grande, coração feliz."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

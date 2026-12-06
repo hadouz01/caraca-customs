@@ -1,0 +1,549 @@
+{
+  "lines": [
+    {
+      "id": "m_01",
+      "text": {
+        "en_us": "{sound}~ Hi hi! I'm out! {trainer}, did you miss me? I missed you! (≧◡≦)",
+        "pt_br": "{sound}~ Oi oi! Saí! Sentiu minha falta? {trainer}, eu senti a sua! (≧◡≦)"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "m_02",
+      "text": {
+        "en_us": "{sound_long}~ It was dark in there... can I stay out with you, {trainer}? (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}~ Tava escurinho lá dentro... posso ficar aqui fora com você, {trainer}? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "m_03",
+      "text": {
+        "en_us": "{sound}! Play time, {trainer}? Is it play time? It's play time! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound}! Hora de brincar, {trainer}? É hora de brincar? É hora de brincar! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_04",
+      "text": {
+        "en_us": "{sound}... (yawn) I was napping in there... carry me, {trainer}? (˘ω˘)",
+        "pt_br": "{sound}... (bocejo) eu tava cochilando lá dentro... me carrega, {trainer}? (˘ω˘)"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "m_05",
+      "text": {
+        "en_us": "{sound}! Finally! What are we doing, {trainer}? Exploring? Battling? Both?!",
+        "pt_br": "{sound}! Finalmente! O que a gente vai fazer, {trainer}? Explorar? Batalhar? Os dois?!"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "child"
+      }
+    },
+    {
+      "id": "m_06",
+      "text": {
+        "en_us": "{sound}~ I was so bored in there! Let's go somewhere cool, {trainer}!",
+        "pt_br": "{sound}~ Eu tava tão entediad{s:o|a|e} lá dentro! Vamos pra algum lugar legal, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "child"
+      }
+    },
+    {
+      "id": "m_07",
+      "text": {
+        "en_us": "{sound}! Race you to that tree, {trainer}! Go!",
+        "pt_br": "{sound}! Aposto corrida até aquela árvore, {trainer}! Vai!"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "child"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_08",
+      "text": {
+        "en_us": "{sound}. About time. I was starting to think you forgot about me, {trainer}.",
+        "pt_br": "{sound}. Até que enfim. Já tava achando que você tinha esquecido de mim, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "m_09",
+      "text": {
+        "en_us": "{sound}. Okay, I'm out. What's the plan, {trainer}?",
+        "pt_br": "{sound}. Tá, saí. Qual é o plano, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "m_10",
+      "text": {
+        "en_us": "{sound}. Needed some air. Thanks. Not that I asked.",
+        "pt_br": "{sound}. Tava precisando de ar. Valeu. Não que eu tenha pedido."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "m_11",
+      "text": {
+        "en_us": "{sound}. Ready when you are, {trainer}.",
+        "pt_br": "{sound}. Pront{s:o|a|e} quando você estiver, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "m_12",
+      "text": {
+        "en_us": "{sound}. Good to stretch my legs. Lead the way.",
+        "pt_br": "{sound}. Bom esticar as pernas. Vai na frente."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "m_13",
+      "text": {
+        "en_us": "{sound}. I'll keep watch while we walk, {trainer}. No monster sneaks up on us.",
+        "pt_br": "{sound}. {trainer}, eu vigio enquanto a gente anda. Nenhum monstro chega de fininho."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "adult"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_14",
+      "text": {
+        "en_us": "{sound_long}. Ah, the open air. One never tires of it, even after so many years.",
+        "pt_br": "{sound_long}. Ah, o ar livre. A gente nunca se cansa dele, nem depois de tantos anos."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "m_15",
+      "text": {
+        "en_us": "{sound_long}... These old bones welcome a walk. Slowly, if you please, {trainer}.",
+        "pt_br": "{sound_long}... Estes ossos velhos agradecem uma caminhada. Devagar, por gentileza, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "m_16",
+      "text": {
+        "en_us": "{sound}. You called, young {trainer}. What wisdom do you seek today?",
+        "pt_br": "{sound}. Você chamou, jovem {trainer}. Que sabedoria busca hoje?"
+      },
+      "when": {
+        "event": "sent_out",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "m_17",
+      "text": {
+        "en_us": "{sound}~ You called me, {trainer}! Hug first, then adventure! ♡",
+        "pt_br": "{sound}~ Você me chamou, {trainer}! Primeiro abraço, depois aventura! ♡"
+      },
+      "when": {
+        "event": "sent_out",
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "m_18",
+      "text": {
+        "en_us": "{sound}... you took a while to call me, {trainer}. I was waiting. (・_・;)",
+        "pt_br": "{sound}... você demorou pra me chamar, {trainer}. Eu tava esperando. (・_・;)"
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "m_19",
+      "text": {
+        "en_us": "{sound_twice}~ Me! {trainer}, you picked me! Not the others! Me!",
+        "pt_br": "{sound_twice}~ Eu! {trainer}, você me escolheu! Não os outros! Eu!"
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "m_20",
+      "text": {
+        "en_us": "{sound}. Hello, {trainer}. It's a lovely day to be by your side.",
+        "pt_br": "{sound}. Olá, {trainer}. É um dia lindo pra estar do seu lado."
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "m_21",
+      "text": {
+        "en_us": "{sound}!! OUT! I'M OUT! Let's run, {trainer}! Let's jump! Let's GO!",
+        "pt_br": "{sound}!! SAÍ! TÔ FORA! Vamos correr, {trainer}! Vamos pular! VAMOS!"
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "m_22",
+      "text": {
+        "en_us": "{sound}~ Surprise! {trainer}, did you miss me? Don't answer, I know you did. Hehe.",
+        "pt_br": "{sound}~ Surpresa, {trainer}! Sentiu minha falta? Não responde, eu sei que sim. Hehe."
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_23",
+      "text": {
+        "en_us": "{sound}. What. I was comfortable in there.",
+        "pt_br": "{sound}. Que foi. Eu tava confortável lá dentro."
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "m_24",
+      "text": {
+        "en_us": "{sound}. Fine, I'm out. Don't expect me to be cheerful.",
+        "pt_br": "{sound}. Tá, saí. Não espera que eu fique animad{s:o|a|e}."
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "m_25",
+      "text": {
+        "en_us": "{sound}. Present. Awaiting orders.",
+        "pt_br": "{sound}. Presente. Aguardando ordens."
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "m_26",
+      "text": {
+        "en_us": "{sound}... inside the ball, outside the ball... which one is the real world, {trainer}?",
+        "pt_br": "{sound}... dentro da pokébola, fora da pokébola... qual dos dois é o mundo de verdade, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "m_27",
+      "text": {
+        "en_us": "{sound_long}... five more minutes... in the ball... please, {trainer}... (zzz)",
+        "pt_br": "{sound_long}... mais cinco minutinhos... na pokébola... por favor, {trainer}... (zzz)"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "m_28",
+      "text": {
+        "en_us": "{sound}! Out! {trainer}, is there food out here? I smell food.",
+        "pt_br": "{sound}! Saí! {trainer}, tem comida aqui fora? Tô sentindo cheiro de comida."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "m_29",
+      "text": {
+        "en_us": "{sound}! Out already, {trainer}? Where's the opponent? I'm ready!",
+        "pt_br": "{sound}! Já saí, {trainer}? Cadê o oponente? Tô pront{s:o|a|e}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "m_30",
+      "text": {
+        "en_us": "{sound_twice}! Let's play! Tag, you're it, {trainer}!",
+        "pt_br": "{sound_twice}! Vamos brincar! Pega, tá com você, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_31",
+      "text": {
+        "en_us": "{sound}... a lot of open space out here... can I stay behind you, {trainer}?",
+        "pt_br": "{sound}... muito espaço aberto aqui fora... posso ficar atrás de você, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "m_32",
+      "text": {
+        "en_us": "{sound}. Behold. I have arrived.",
+        "pt_br": "{sound}. Contemplem. Eu cheguei."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "m_33",
+      "text": {
+        "en_us": "{sound}! New place! New smells! What's that over there, {trainer}?",
+        "pt_br": "{sound}! Lugar novo! Cheiros novos! O que é aquilo ali, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "m_34",
+      "text": {
+        "en_us": "{sound}... it's nice not to be alone in there anymore. Thanks for calling me.",
+        "pt_br": "{sound}... é bom não ficar mais sozinh{s:o|a|e} lá dentro. Obrigad{s:o|a|e} por me chamar."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "lonely"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "m_35",
+      "text": {
+        "en_us": "{sound}~ Hello world! Hello {trainer}! What a great day!",
+        "pt_br": "{sound}~ Olá, mundo! Olá, {trainer}! Que dia ótimo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "m_36",
+      "text": {
+        "en_us": "{sound}. I'm out. Nothing gets near you now, {trainer}.",
+        "pt_br": "{sound}. Saí. Nada chega perto de você agora, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "m_37",
+      "text": {
+        "en_us": "{sound}! I'm out! {trainer}, any Zombie around here want to test me?",
+        "pt_br": "{sound}! Saí! {trainer}, algum Zumbi por aqui quer me testar?"
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "m_38",
+      "text": {
+        "en_us": "{sound}~ A graceful entrance, as always.",
+        "pt_br": "{sound}~ Uma entrada elegante, como sempre."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "m_39",
+      "text": {
+        "en_us": "{sound}! You called and I answered, {trainer}. Always.",
+        "pt_br": "{sound}! Você chamou e eu atendi, {trainer}. Sempre."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "m_40",
+      "text": {
+        "en_us": "{sound}~ I'm out! Time to cause a little trouble. Just a little. Hehe.",
+        "pt_br": "{sound}~ Saí! Hora de aprontar um pouquinho. Só um pouquinho. Hehe."
+      },
+      "when": {
+        "event": "sent_out",
+        "temperament": "mischievous"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_41",
+      "text": {
+        "en_us": "{sound}~ {trainer}! I love being by your side!",
+        "pt_br": "{sound}~ {trainer}! Eu amo ficar do seu lado!"
+      },
+      "when": {
+        "event": "sent_out",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "m_42",
+      "text": {
+        "en_us": "{sound}. You called, {trainer}. Here I am.",
+        "pt_br": "{sound}. Você chamou, {trainer}. Aqui estou."
+      },
+      "when": {
+        "event": "sent_out",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "m_43",
+      "text": {
+        "en_us": "{sound}! I want to get stronger today! Let's find some battles, {trainer}!",
+        "pt_br": "{sound}! Quero ficar mais fort{s:e|e|e} hoje! {trainer}, vamos achar umas batalhas!"
+      },
+      "when": {
+        "event": "sent_out",
+        "level": "low"
+      }
+    },
+    {
+      "id": "m_44",
+      "text": {
+        "en_us": "{sound}. Few things out here can challenge me anymore. But I'll walk with you anyway, {trainer}.",
+        "pt_br": "{sound}. Pouca coisa aqui fora ainda me desafia. Mas ando com você mesmo assim, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "level": "top"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "m_45",
+      "text": {
+        "en_us": "{sound}! Wheee! I'm out! I'm out! I'm OUT! (≧▽≦)",
+        "pt_br": "{sound}! Uhuu! Saí! Saí! SAÍ! (≧▽≦)"
+      },
+      "when": {
+        "event": "sent_out",
+        "nature": "energetic",
+        "age": "baby"
+      }
+    }
+  ]
+}

@@ -32,7 +32,6 @@ import net.minecraft.world.item.enchantment.Enchantments
 object BerryHarvestHandler {
 
     private const val RICH_MULCH_YIELD_MULTIPLIER = 2
-    private const val FORTUNE_BERRIES_PER_ROLL = 2
 
     /**
      * Registers the yield and harvest listeners on Cobblemon's events.
@@ -45,7 +44,7 @@ object BerryHarvestHandler {
     /**
      * Replaces the native yield with the configured bounds, applies Rich Mulch and consumes one mulch use.
      *
-     * @param event Yield calculation event context.
+     * @param event Yield calculation event.
      */
     private fun handleBerryYield(event: BerryYieldCalculationEvent) {
         if (!Feature.BERRY_MECHANICS.isEnabled) return
@@ -61,50 +60,50 @@ object BerryHarvestHandler {
     /**
      * Appends extra berries to the harvest drops based on the player's held Fortune hoe.
      *
-     * @param event Harvest event context.
+     * @param event Harvest event.
      */
     private fun handleBerryHarvest(event: BerryHarvestEvent) {
         if (!Feature.BERRY_MECHANICS.isEnabled) return
         val berryItem = event.berry.item() ?: return
-        val bonus = calculateHoeFortuneBonus(event.player, event.world.random)
+        val perRoll = DynamicConfig.getConfigFor(event.berry.identifier.toString()).fortuneBonus
+        val bonus = calculateHoeFortuneBonus(event.player, event.world.random, perRoll)
         if (bonus > 0) {
             event.drops += ItemStack(berryItem, bonus)
         }
     }
 
     /**
-     * Rolls the base berry amount within the configured bounds, up to [DynamicConfig.MAX_YIELD_CAP]. Rich Mulch doubles
-     * both bounds, never going below [DynamicConfig.MIN_RICH_MULCH_YIELD] or above [DynamicConfig.MAX_RICH_MULCH_YIELD].
+     * Rolls the base berry amount within the configured bounds, already kept under [DynamicConfig.MAX_YIELD_CAP] by
+     * [DynamicConfig.getConfigFor]. Rich Mulch doubles both bounds, never going below [DynamicConfig.MIN_RICH_MULCH_YIELD]
+     * or above [DynamicConfig.MAX_RICH_MULCH_YIELD].
      *
      * @param config Settings of the berry.
      * @param isRichMulch Whether the berry has Rich Mulch.
      */
     private fun calculateBaseYield(config: BerryConfigEntry, isRichMulch: Boolean): Int {
-        var minYield = config.minYield.coerceAtMost(DynamicConfig.MAX_YIELD_CAP)
-        var maxYield = config.maxYield.coerceAtMost(DynamicConfig.MAX_YIELD_CAP)
-        if (isRichMulch) {
-            minYield = (minYield * RICH_MULCH_YIELD_MULTIPLIER)
-                .coerceIn(DynamicConfig.MIN_RICH_MULCH_YIELD, DynamicConfig.MAX_RICH_MULCH_YIELD)
-            maxYield = (maxYield * RICH_MULCH_YIELD_MULTIPLIER)
-                .coerceIn(DynamicConfig.MIN_RICH_MULCH_YIELD, DynamicConfig.MAX_RICH_MULCH_YIELD)
-        }
+        if (!isRichMulch) return (config.minYield..config.maxYield).random()
+        return (richMulchYield(config.minYield)..richMulchYield(config.maxYield)).random()
+    }
 
-        return if (minYield <= maxYield) (minYield..maxYield).random() else minYield
+    private fun richMulchYield(yield: Int): Int {
+        return (yield * RICH_MULCH_YIELD_MULTIPLIER).coerceIn(DynamicConfig.MIN_RICH_MULCH_YIELD, DynamicConfig.MAX_RICH_MULCH_YIELD)
     }
 
     /**
-     * Rolls one chance per Fortune level of the held hoe, each success adding [FORTUNE_BERRIES_PER_ROLL] berries.
+     * Rolls one chance per Fortune level of the held hoe, each success adding the berry's Fortune Quantity Bonus. Apricorns
+     * use it too ([ApricornHarvestHandler]).
      *
      * @param entity Entity harvesting.
      * @param random Random used for the rolls.
+     * @param perRoll Berries each successful roll adds.
      * @return How many extra berries drop.
      */
-    private fun calculateHoeFortuneBonus(entity: LivingEntity, random: RandomSource): Int {
+    internal fun calculateHoeFortuneBonus(entity: LivingEntity, random: RandomSource, perRoll: Int): Int {
         val hoeStack = resolveHeldHoe(entity) ?: return 0
         val fortuneLevel = resolveFortuneLevel(entity, hoeStack)
         val chancePerLevel = DynamicConfig.data.globalHoeFortuneChance
 
-        return (0 until fortuneLevel).count { random.nextFloat() < chancePerLevel } * FORTUNE_BERRIES_PER_ROLL
+        return (0 until fortuneLevel).count { random.nextFloat() < chancePerLevel } * perRoll
     }
 
     /**
@@ -120,11 +119,11 @@ object BerryHarvestHandler {
     }
 
     /**
-     * Queries the Fortune enchantment level of an item stack.
+     * Gets the Fortune level of the hoe.
      *
-     * @param entity Entity providing registry access.
-     * @param stack Item stack.
-     * @return Fortune level, or 0 if absent.
+     * @param entity Entity, for the registries.
+     * @param stack Hoe stack.
+     * @return Fortune level, or 0 without it.
      */
     private fun resolveFortuneLevel(entity: LivingEntity, stack: ItemStack): Int {
         val fortune = entity.level().registryAccess()

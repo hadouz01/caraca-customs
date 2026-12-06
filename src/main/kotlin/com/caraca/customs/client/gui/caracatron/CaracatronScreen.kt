@@ -1,12 +1,18 @@
 package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.CaracaCustoms
+import com.caraca.customs.caracatron.CaracatronForms
+import com.caraca.customs.client.radar.RadarClient
+import com.caraca.customs.client.gui.caracatron.notes.CaracatronNotesScreen
+import com.caraca.customs.client.gui.caracatron.wiki.CaracatronWikiScreen
+import com.caraca.customs.config.ConfigData
+import com.caraca.customs.config.DynamicConfig
+import com.caraca.customs.constants.CaracatronMemory
 import com.caraca.customs.network.CaracatronMaterialInfoPayload
 import com.caraca.customs.network.CaracatronMaterialRequestPayload
 import com.caraca.customs.network.CaracatronOpenPayload
 import com.caraca.customs.network.CaracatronSpawnInfoPayload
 import com.caraca.customs.network.CaracatronSpawnRequestPayload
-import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.api.gui.blitk
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies
 import com.cobblemon.mod.common.client.CobblemonResources
@@ -14,6 +20,7 @@ import com.cobblemon.mod.common.client.gui.TypeIcon
 import com.cobblemon.mod.common.client.gui.drawProfilePokemon
 import com.cobblemon.mod.common.client.render.drawScaledText
 import com.cobblemon.mod.common.client.render.models.blockbench.FloatingState
+import com.cobblemon.mod.common.pokemon.FormData
 import com.cobblemon.mod.common.pokemon.RenderablePokemon
 import com.cobblemon.mod.common.pokemon.Species
 import com.cobblemon.mod.common.util.math.fromEulerXYZDegrees
@@ -24,18 +31,19 @@ import com.mojang.blaze3d.vertex.Tesselator
 import com.mojang.blaze3d.vertex.VertexFormat
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking
 import net.minecraft.ChatFormatting
+import net.minecraft.Util
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphics
 import net.minecraft.client.gui.screens.Screen
 import net.minecraft.client.renderer.GameRenderer
 import net.minecraft.client.renderer.LightTexture
-import net.minecraft.client.resources.sounds.SimpleSoundInstance
 import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.world.item.Item
 import net.minecraft.world.item.ItemStack
+import net.minecraft.world.level.block.state.BlockState
 import org.joml.Quaternionf
 import org.joml.Vector3f
 import org.lwjgl.opengl.GL11
@@ -43,33 +51,50 @@ import java.text.Normalizer
 import kotlin.math.ceil
 
 /**
- * Screen of the Caracatron 3000, laid out like Cobblemon's Pokédex, following `exemplo_caracatron.png`.
- *
- * The header shows the tier and the available and caught counts, the left panel lists species (search, filter and scroll
- * bar) and the right panel shows the selected species' spawns by rarity, or how to attract it with a snack.
- *
- * The same screen also runs the Drops page (search by item or species, drops on the right) and the Materials page
- * (search any item, its sources on the right in four tabs), through [page] and [showPage]. The other pages go through
- * [CaracatronPages]. Textures and text colors follow the picked screen color ([CaracatronColorSelect],
- * [CaracatronTextColors]).
+ * Screen of the Caracatron 3000, laid out like Cobblemon's Pokédex (`exemplo_caracatron.png`): the tier and counts on
+ * top, species on the left, the selected species' spawns or snack on the right. The same screen runs the Drops and
+ * Materials pages ([page], [showPage]); the others go through [CaracatronPages]. Everything follows the picked screen
+ * color ([CaracatronColorSelect], [CaracatronTextColors]).
  *
  * @param data Player progress sent by the server.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Component.translatable("$KEY.title")) {
 
     /**
-     * A species listed on the Caracatron.
+     * A slot of the Caracatron's list: a species, or one of its regional forms listed apart ([CaracatronForms]) with the
+     * same dex number.
      *
      * @property species Cobblemon species.
-     * @property tier Tier the species belongs to.
-     * @property searchName Translated name, lowercase and without accents.
+     * @property form Regional form of the slot, `null` for the species' own slot.
+     * @property tier Tier the species belongs to, [MOB_TIER] for Mobmon's mobs.
+     * @property searchName Translated name and form, lowercase and without accents.
      * @property color RGB color of the species' tier.
-     * @property index Position of the species in the full list, by dex number, used by the [CaracatronDropIndex].
+     * @property index Position of the slot in the full list, by dex number, used by the [CaracatronDropIndex].
      */
-    private data class Entry(val species: Species, val tier: Int, val searchName: String, val color: Int, val index: Int)
+    private data class Entry(val species: Species, val form: FormData?, val tier: Int, val searchName: String, val color: Int, val index: Int) {
+        /**
+         * Whether it's one of Mobmon's mobs, listed only on the drops page, with no dex number or tier.
+         */
+        val isMob: Boolean get() = tier == MOB_TIER
+
+        /**
+         * Form name of the slot, empty for the species' own, the way packets and the saved state name it.
+         */
+        val slot: String get() = form?.name.orEmpty()
+
+        /**
+         * Form the slot shows: its regional form, or the species' standard one.
+         */
+        val shownForm: FormData get() = form ?: species.standardForm
+
+        /**
+         * Key of the slot in the screen's caches, like `cobblemon:sandshrew` or `cobblemon:sandshrew/Alola`.
+         */
+        val key: String get() = keyOf(species.resourceIdentifier, slot)
+    }
 
     companion object {
         private const val KEY = "text.caraca_customs.caracatron"
@@ -90,6 +115,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val LIST_RIGHT = 158
         private const val COLUMNS = 5
         private const val SLOT_SIZE = 25
+        private const val MOB_TIER = Int.MAX_VALUE
         private const val SLOT_STEP = 27
         private const val SLOT_TOP_PADDING = 2
 
@@ -109,9 +135,14 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val ARROW_HEIGHT = 6
         private const val INFO_TAB_Y = 182
         private const val INFO_TAB_ARROW_Y = 177
-        private val INFO_TAB_X = intArrayOf(188, 218, 248, 278, 308)
-        private val INFO_TAB_ICONS = listOf("common_icon", "uncommon_icon", "rare_icon", "ultra_rare_icon", "snack_icon")
-        private val MATERIAL_TAB_ICONS = listOf("materials_world_icon", "materials_structure_icon", "materials_recipe_icon", "materials_brush_icon")
+        private val INFO_TAB_X = intArrayOf(188, 212, 236, 260, 284, 308)
+        private val INFO_TAB_ICONS = listOf("common_icon", "uncommon_icon", "rare_icon", "ultra_rare_icon", "evolution_icon", "snack_icon")
+
+        /**
+         * Width of the evolution tree icon, a copy of the Pokédex's own tab icon, one pixel wider than the others.
+         */
+        private const val EVOLUTION_ICON_WIDTH = 15
+        private val MATERIAL_TAB_ICONS = listOf("materials_recipe_icon", "materials_world_icon", "materials_structure_icon", "materials_brush_icon")
 
         /**
          * Left edges of the materials tab icons, spread "space around" over the info panel: the same gap between the icons
@@ -121,8 +152,9 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             val gap = (INFO_WIDTH - MATERIAL_TAB_ICONS.size * ICON_SIZE * SCALE) / MATERIAL_TAB_ICONS.size
             INFO_X + gap / 2 + index * (ICON_SIZE * SCALE + gap)
         }
+        private const val EVOLUTION_TAB = "evolution"
         private const val SNACK_TAB = "snack"
-        private val INFO_TABS = CaracatronSpawnText.BUCKETS + SNACK_TAB
+        private val INFO_TABS = CaracatronSpawnText.BUCKETS + EVOLUTION_TAB + SNACK_TAB
 
         private const val CATEGORY_ARROW_X = 153
         private const val CATEGORY_UP_Y = 181
@@ -130,7 +162,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val GLOBE_X = 152
         private const val GLOBE_Y = 30
 
-        private const val NAME_MAX_WIDTH = 70
+        private const val NAME_MAX_WIDTH = 60
         private const val MATERIAL_NAME_X = 212
         private const val MATERIAL_NAME_MAX_WIDTH = 104
         private const val MATERIAL_ICON_X = 186
@@ -139,6 +171,11 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val SLOT_ITEM_OFFSET = 4
         private const val INFO_ICON_OFFSET = 1
         private const val GRID_CELL_ON_LIGHT = 0x28000000
+
+        /**
+         * Alpha of a hovered recipe grid square, filled with the link hover color to show it can be clicked.
+         */
+        private const val GRID_CELL_HOVER_ALPHA = 0x60
         private const val ARROW_ON_LIGHT = 0x60000000
         private const val ARROW_ON_DARK = 0x60FFFFFF
         private const val STAGE_ON_LIGHT = 0x40000000
@@ -164,9 +201,28 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val GRID_CELL_ON_DARK = 0x30FFFFFF
 
         /**
-         * Recipe grid squares of the materials page on dark panels (Noir), 15% fainter than the snack tab's.
+         * Recipe grid squares of the materials page on dark panels (Noir), about 27% fainter than the snack tab's.
          */
-        private const val MATERIALS_GRID_CELL_ON_DARK = 0x29FFFFFF
+        private const val MATERIALS_GRID_CELL_ON_DARK = 0x23FFFFFF
+
+        /**
+         * Dots of the loading wheel, clockwise from the top, in font units from its center.
+         */
+        private val LOADING_DOTS = listOf(0 to -6, 4 to -4, 6 to 0, 4 to 4, 0 to 6, -4 to 4, -6 to 0, -4 to -4)
+        private const val LOADING_DOT_SIZE = 2
+        private const val LOADING_WHEEL_SIZE = 14
+        private const val LOADING_GAP = 4
+        private const val LOADING_STEP_MILLIS = 100L
+
+        /**
+         * Text between the icons drawn after a line, like the two berries of a mutation.
+         */
+        private const val ICON_SEPARATOR = " + "
+
+        /**
+         * How long a growth stage preview stays after the mouse leaves the stage.
+         */
+        private const val STAGE_PREVIEW_LINGER_MILLIS = 100L
 
         /**
          * How far the dex number and name move right for species with two types, clearing the longer type bar. The name
@@ -175,10 +231,18 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val DUAL_TYPE_SHIFT = 9
         private const val TOOLTIP_LINE_HEIGHT = 10
         private const val TOOLTIP_MARGIN = 16
-        private const val INFO_CAUGHT_X = 309.5f
+        private const val INFO_CAUGHT_X = 298.5f
         private const val INFO_CAUGHT_Y = 41.5f
+        private const val RADAR_X = 308.5f
+        private const val RADAR_Y = 40.5f
+        private const val RADAR_ICON_WIDTH = 22
+        private const val RADAR_ICON_HEIGHT = 20
+        private const val RADAR_AREA_WIDTH = 12
+        private const val RADAR_AREA_HEIGHT = 11
         private const val SLOT_CAUGHT_X = 18.0f
         private const val SLOT_CAUGHT_Y = 1.5f
+        private const val SLOT_AMOUNT_MARGIN = 2
+        private const val SLOT_AMOUNT_Y = 19.0
         private const val SMALL_ICON_SIZE = 11
         private const val TIER_LABEL_RIGHT = 318
         private const val TIER_LABEL_Y = 29
@@ -192,8 +256,9 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         private const val FILTER_Z = -1000.0f
 
         /**
-         * Opens the screen with the progress sent by the server, on the page, searches and selections the Caracatron was
-         * last closed with ([CaracatronState]).
+         * Opens the screen with the progress sent by the server. Following the player's [ConfigData.caracatronMemory], it
+         * opens on the first page, on the page it was last closed on, or on that page with its searches, selections and
+         * tabs ([CaracatronState]).
          *
          * @param data Player progress.
          */
@@ -201,10 +266,12 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             CaracatronTextColors.clear()
             CaracatronPokedexSkin.clear()
             CaracatronFuels.clear()
+            CaracatronGrowthStages.clear()
+            val memory = DynamicConfig.data.caracatronMemory
             val screen = CaracatronScreen(data)
-            screen.restore()
+            if (memory == CaracatronMemory.PAGE_AND_SEARCH) screen.restore()
             Minecraft.getInstance().setScreen(screen)
-            val last = CaracatronState.lastPage
+            val last = CaracatronState.lastPage.takeIf { memory != CaracatronMemory.NEVER && it.enabled } ?: CaracatronPage.first
             if (last != CaracatronPage.CARACA) CaracatronPages.open(last, screen, click = false)
         }
 
@@ -235,9 +302,27 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
          * Lowercases a text and strips its accents, so "Flabébé" matches "flabebe". Plain ASCII texts, most item ids and
          * names, skip the accent pass.
          */
-        private fun normalize(text: String): String {
+        fun normalize(text: String): String {
             if (text.all { it.code < 128 }) return text.lowercase()
             return ACCENTS.replace(Normalizer.normalize(text, Normalizer.Form.NFD), "").lowercase()
+        }
+
+        private fun keyOf(species: ResourceLocation, slot: String): String = if (slot.isEmpty()) species.toString() else "$species/$slot"
+
+        /**
+         * Name Cobblemon's Pokédex gives a form, like "Alolan Form", or the form's own name when it has none.
+         */
+        private fun formLabel(species: Species, form: FormData): MutableComponent {
+            val key = "cobblemon.ui.pokedex.info.form.${species.showdownId()}-${form.name.lowercase().replace("-", "")}"
+            return Component.translatableWithFallback(key, form.name)
+        }
+
+        /**
+         * Name of a slot: the species' name, followed by its form for regional forms, like "Sandshrew (Alolan Form)".
+         */
+        private fun nameOf(species: Species, form: FormData?): MutableComponent {
+            val name = species.translatedName.copy()
+            return if (form == null) name else name.append(" (").append(formLabel(species, form)).append(")")
         }
     }
 
@@ -255,13 +340,28 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     val selectedSpecies: ResourceLocation? get() = selected?.species?.resourceIdentifier
 
     /**
+     * Regional form of the selected slot, empty for a species' own slot or no selection.
+     */
+    private val selectedSlot: String get() = selected?.slot.orEmpty()
+
+    /**
      * Screen color select, shared with the other pages of the Caracatron so they show it in the same place.
      */
-    val colorSelect = CaracatronColorSelect(colors, folder) { picked ->
-        folder = picked
-        CaracatronColors.select(picked)
-        if (showsDrops || showsMaterials) rebuildInfo()
-    }
+    val colorSelect = CaracatronColorSelect(
+        colors,
+        folder,
+        { picked ->
+            folder = picked
+            CaracatronColors.select(picked)
+            if (showsDrops || showsMaterials) rebuildInfo()
+        },
+        { CaracatronPages.open(it, this) }
+    )
+
+    /**
+     * Settings panel on the right side, shared with the other pages like the color select.
+     */
+    val sidePanel = CaracatronSidePanel()
 
     private val screenTexture get() = part("caracatron_screen")
     private val searchBar get() = part("caracatron_screen_bar_search")
@@ -277,6 +377,10 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private val medalIcon = CaracatronColors.icon("medal_icon")
     private val searchIcon = CaracatronColors.icon("search_icon")
     private val globeIcon = CaracatronColors.icon("globe_icon")
+    private val radarIcon = CaracatronColors.icon("radar_icon")
+    private val radarBlancIcon = CaracatronColors.icon("radar_icon_blanc")
+    private val radarOnIcon =CaracatronColors.icon("radar_icon_on")
+    private val radarInfiniteIcon = CaracatronColors.icon("radar_icon_on_infinite")
     private val categoryIcon = CaracatronColors.icon("category_icon")
     private val selectArrow = CaracatronColors.icon("select_arrow")
     private val scrollbarSlide = CaracatronColors.icon("scrollbar_slide")
@@ -303,10 +407,20 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     /**
      * Drawer of the filter bar, on every page but Materials.
      */
-    private val filterSelect = CaracatronFilterSelect { picked ->
+    private val filterSelect = CaracatronFilterSelect<CaracatronFilter>({ it.label() }) { picked ->
         filter = picked
         updateFilter()
     }
+
+    /**
+     * Wiki page of this Caracatron, kept so its open guide, search and filter stay between page changes.
+     */
+    val wiki: CaracatronWikiScreen by lazy { CaracatronWikiScreen(this) }
+
+    /**
+     * Notes page of this Caracatron, kept so its open note and search stay between page changes.
+     */
+    val notes: CaracatronNotesScreen by lazy { CaracatronNotesScreen(this) }
 
     private val navigation: CaracatronNavigation get() = navigations.getValue(page)
 
@@ -318,16 +432,27 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
 
     private val showsSnack: Boolean get() = showsSpawns && selectedTab == SNACK_TAB
 
-    private val entries: List<Entry> = data.speciesTiers.mapNotNull { (id, tier) ->
+    private val showsEvolution: Boolean get() = showsSpawns && selectedTab == EVOLUTION_TAB
+
+    private val entries: List<Entry> = (data.speciesTiers + data.mobDrops.keys.associateWith { MOB_TIER }).mapNotNull { (id, tier) ->
         PokemonSpecies.getByIdentifier(id)?.let { it to tier }
-    }.sortedBy { (species, _) -> species.nationalPokedexNumber }.mapIndexed { index, (species, tier) ->
-        Entry(species, tier, normalize(species.translatedName.string), CaracatronTierColors.colorOf(tier, data.tierCount), index)
+    }.sortedBy { (species, _) -> species.nationalPokedexNumber }.flatMap { (species, tier) ->
+        val forms = if (tier == MOB_TIER) emptyList() else CaracatronForms.listedForms(species)
+        (listOf<FormData?>(null) + forms).map { form -> Triple(species, form, tier) }
+    }.mapIndexed { index, (species, form, tier) ->
+        val color = if (tier == MOB_TIER) 0 else CaracatronTierColors.colorOf(tier, data.tierCount)
+        Entry(species, form, tier, normalize(nameOf(species, form).string), color, index)
     }
+
+    /**
+     * Slots of whole species, the ones the tier counts go by.
+     */
+    private val speciesEntries: List<Entry> = entries.filter { it.form == null }
 
     /**
      * Item search of the drops page, built the first time it's needed.
      */
-    private val dropIndex: CaracatronDropIndex by lazy { CaracatronDropIndex(entries.map { it.species }, ::normalize) }
+    private val dropIndex: CaracatronDropIndex by lazy { CaracatronDropIndex(entries.map { it.species to it.form }, ::normalize, data.mobDrops) }
 
     /**
      * Item search of the materials page, shared between Caracatron screens ([CaracatronMaterialIndex.shared]).
@@ -338,8 +463,15 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private var matchedItems: Set<ResourceLocation> = emptySet()
     private var materials: List<Item> = emptyList()
     private var selectedMaterial: Item? = null
-    private var selectedMaterialTab = CaracatronMaterialText.WORLD
+    private var selectedMaterialTab = CaracatronMaterialText.TABS.first()
     private var hoveredDrop: ResourceLocation? = null
+    private var hoveredGridCell: Pair<Int, CaracatronRecipeGrid.Cell>? = null
+
+    /**
+     * Growth stage last under the mouse and when, so its preview stays [STAGE_PREVIEW_LINGER_MILLIS] after the mouse leaves.
+     */
+    private var lastStage: Pair<CaracatronGrowthStages, BlockState>? = null
+    private var lastStageMillis = 0L
     private var hoveredLink: String? = null
     private var pendingScroll = false
     private val materialStages = mutableMapOf<ResourceLocation, CaracatronGrowthStages?>()
@@ -362,18 +494,29 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private var dropQuery = ""
     private var dropSpecies: BooleanArray? = null
 
-    private val availableCount = entries.count { it.tier <= data.tier }
+    private val availableCount = speciesEntries.count { it.tier <= data.tier }
 
     private val listScroll = CaracatronScrollBar(159, 42, 177, 4, 4, 16)
     private val infoScroll = CaracatronScrollBar(315, 57, 172, 3, 1, 12)
 
-    private val renderables = mutableMapOf<ResourceLocation, RenderablePokemon>()
-    private val spawnInfo = mutableMapOf<ResourceLocation, CaracatronSpawnInfoPayload>()
+    private val renderables = mutableMapOf<String, RenderablePokemon>()
+    private val spawnInfo = mutableMapOf<String, CaracatronSpawnInfoPayload>()
     private val biomeTooltips = mutableMapOf<String, List<Component>>()
     private val itemTooltips = mutableMapOf<ResourceLocation, List<Component>>()
 
     private var showingWorld = data.isShared
     private var filter: CaracatronFilter = CaracatronFilter.AllByTier
+
+    /**
+     * Filter each page had when it was left, brought back when it shows again.
+     */
+    private val pageFilters = mutableMapOf<CaracatronPage, CaracatronFilter>()
+
+    /**
+     * Filter a page starts with: "All by #" on the drops page, "All by tier" on the others.
+     */
+    private val defaultFilter: CaracatronFilter
+        get() = if (showsDrops) CaracatronFilter.AllByNumber else CaracatronFilter.AllByTier
     private var filtered: List<Entry> = emptyList()
     private var selected: Entry? = null
     private var selectedTab = INFO_TABS.first()
@@ -399,18 +542,21 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         }
         addRenderableWidget(searchBox)
         updateFilter()
+        if (firstInit) forgetMobSelection()
         if (firstInit && showsSpawns) selected?.let(::requestSpawnInfo)
     }
 
     /**
-     * Brings back the searches, selections and tabs of the last time the Caracatron was closed, before the screen opens.
+     * Brings back the searches, selections, tabs and the Wiki's state of the last time the Caracatron was closed, before the
+     * screen opens.
      */
     private fun restore() {
         searches.putAll(CaracatronState.searches)
-        selected = CaracatronState.species?.let { id -> entries.firstOrNull { it.species.resourceIdentifier == id } }
+        selected = CaracatronState.species?.let { id -> entryOf(id, CaracatronState.form) }
         selectedMaterial = CaracatronState.material?.let { BuiltInRegistries.ITEM.getOptional(it).orElse(null) }
         CaracatronState.spawnTab?.takeIf { it in INFO_TABS }?.let { selectedTab = it }
         CaracatronState.materialTab?.takeIf { it in CaracatronMaterialText.TABS }?.let { selectedMaterialTab = it }
+        wiki.restore()
         pendingScroll = true
     }
 
@@ -421,12 +567,12 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         super.removed()
         if (::searchBox.isInitialized) searches[page] = searchBox.value
         val material = selectedMaterial?.let { BuiltInRegistries.ITEM.getKey(it) }
-        CaracatronState.remember(searches, selectedSpecies, material, selectedTab, selectedMaterialTab)
+        CaracatronState.remember(searches, selectedSpecies, selectedSlot, material, selectedTab, selectedMaterialTab)
     }
 
     /**
-     * Switches between the Caracatron page, its drops page and its materials page, keeping the selected species, item
-     * and filter. Each page keeps its own search text, since one searches Pokémon names and the others item names.
+     * Switches between the Caracatron page, its drops page and its materials page, keeping the selected species and item.
+     * Each page keeps its own search text, since one searches Pokémon names and the others item names, and its own filter.
      *
      * @param shown Page to show, [CaracatronPage.CARACA], [CaracatronPage.DROPS] or [CaracatronPage.MATERIALS].
      */
@@ -434,13 +580,16 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         if (shown == page || shown !in navigations) return
         filterSelect.close()
         if (::searchBox.isInitialized) searches[page] = searchBox.value
+        pageFilters[page] = filter
         page = shown
+        filter = pageFilters[page] ?: defaultFilter
         infoScroll.reset()
         if (::searchBox.isInitialized) {
             searchBox.placeholder = searchHint()
             searchBox.value = searches[page].orEmpty()
         }
         updateFilter()
+        forgetMobSelection()
         if (showsSpawns) selected?.let(::requestSpawnInfo)
         if (showsMaterials) selectedMaterial?.let(::requestMaterialInfo)
         rebuildInfo()
@@ -466,6 +615,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     override fun renderBackground(context: GuiGraphics, mouseX: Int, mouseY: Int, delta: Float) {
         val pose = context.pose()
         blitk(matrixStack = pose, texture = CaracatronPages.FRAME, x = left, y = top, width = BASE_WIDTH, height = BASE_HEIGHT)
+        sidePanel.render(context, left, top, (mouseX - left).toDouble(), (mouseY - top).toDouble())
         blitk(matrixStack = pose, texture = screenTexture, x = left, y = top, width = BASE_WIDTH, height = BASE_HEIGHT)
         blitk(matrixStack = pose, texture = searchBar, x = left + BAR_X, y = top + SEARCH_BAR_Y, width = BAR_WIDTH, height = BAR_HEIGHT)
         blitk(matrixStack = pose, texture = categoryBar, x = left + BAR_X, y = top + CATEGORY_BAR_Y, width = BAR_WIDTH, height = BAR_HEIGHT)
@@ -479,12 +629,13 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         if (showsMaterials) renderMaterialSlots(context, mouseX, mouseY) else renderSlots(context, mouseX, mouseY)
         if (pendingScroll) scrollToSelection()
         updateHoveredDrop(mouseX - left, mouseY - top)
+        hoveredGridCell = gridCellAt(mouseX - left, mouseY - top)
         val link = linkAt(mouseX - left, mouseY - top)
         if (link != hoveredLink) {
             hoveredLink = link
             rebuildInfo()
         }
-        renderInfo(context)
+        renderInfo(context, mouseX, mouseY)
         navigation.render(context, left, top, (mouseX - left).toDouble(), (mouseY - top).toDouble())
         if (!showsMaterials) {
             if (filterSelect.isOpen) {
@@ -493,8 +644,24 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             }
             filterSelect.render(context, left, top, (mouseX - left).toDouble(), (mouseY - top).toDouble(), filter, scrollbarTrack)
         }
-        colorSelect.render(context, left, top, (mouseX - left).toDouble(), (mouseY - top).toDouble(), page.label())
+        colorSelect.render(context, left, top, (mouseX - left).toDouble(), (mouseY - top).toDouble(), page.label(), page)
         renderTooltips(context, mouseX, mouseY)
+    }
+
+    /**
+     * Draws the header (tier, available and caught counts) for another page of the Caracatron, like the Wiki, laid out
+     * from that page's own corner since this screen may still have an older size.
+     *
+     * @param context Current GUI graphics.
+     * @param originX Page's left edge on screen.
+     * @param originY Page's top edge on screen.
+     */
+    fun renderHeader(context: GuiGraphics, originX: Int, originY: Int) {
+        val pose = context.pose()
+        pose.pushPose()
+        pose.translate((originX - left).toFloat(), (originY - top).toFloat(), 0.0f)
+        renderHeader(context)
+        pose.popPose()
     }
 
     private fun renderHeader(context: GuiGraphics) {
@@ -504,7 +671,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         icon(context, caughtSeenIcon, 252.0f, 15.0f, textureHeight = ICON_SIZE * 2)
         largeText(context, Component.literal(availableCount.toString().padStart(4, '0')), 262, 14)
 
-        val caughtCount = entries.count { it.tier <= data.tier && it.species.resourceIdentifier in caughtSpecies }
+        val caughtCount = speciesEntries.count { it.tier <= data.tier && it.species.resourceIdentifier in caughtSpecies }
         icon(context, caughtSeenIcon, 289.0f, 15.0f, vOffset = ICON_SIZE, textureHeight = ICON_SIZE * 2)
         largeText(context, Component.literal(caughtCount.toString().padStart(4, '0')), 299, 14)
     }
@@ -537,26 +704,38 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             renderSlotBackground(context, entry, x, y)
             renderSlotSelection(context, x, y, entry == selected, index == hovered)
 
-            val unfiltered = showsDrops || entry.species.resourceIdentifier in caughtSpecies
+            val unfiltered = showsDrops || isCaught(entry)
             renderModel(context, entry, x, y, unfiltered)
 
             val darkNumber = unfiltered && textColors.screen == CaracatronTextColors.DARK
+            val colour = if (darkNumber) SLOT_NUMBER_DARK else CaracatronTextColors.LIGHT
+            val (label, amount) = slotLabel(entry)
             pose.pushPose()
             pose.translate(0.0, 0.0, 100.0)
-            drawScaledText(
-                context = context,
-                text = Component.literal(entry.species.nationalPokedexNumber.toString().padStart(4, '0')),
-                x = x + 2,
-                y = y + 2.5,
-                scale = SCALE,
-                colour = if (darkNumber) SLOT_NUMBER_DARK else CaracatronTextColors.LIGHT,
-                shadow = !darkNumber
-            )
+            drawScaledText(context = context, text = Component.literal(label), x = x + 2, y = y + 2.5, scale = SCALE, colour = colour, shadow = !darkNumber)
+            if (amount != null) {
+                val amountX = x + SLOT_SIZE - SLOT_AMOUNT_MARGIN - font.width(amount) * SCALE
+                drawScaledText(context = context, text = Component.literal(amount), x = amountX, y = y + SLOT_AMOUNT_Y, scale = SCALE, colour = colour, shadow = !darkNumber)
+            }
             caughtIconHalf(entry)?.let { half ->
                 icon(context, caughtSlotSmallIcon, x - left + SLOT_CAUGHT_X, y - top + SLOT_CAUGHT_Y, width = SMALL_ICON_SIZE, height = SMALL_ICON_SIZE, vOffset = half * SMALL_ICON_SIZE, textureHeight = SMALL_ICON_SIZE * 2)
             }
             pose.popPose()
         }
+    }
+
+    /**
+     * Texts in a slot's corners: the dex number at the top, or on the drops page while searching an item, the chance of
+     * the species' best drop of it at the top ("10%") and its amount at the bottom ("1-2x").
+     *
+     * @return Top left text and bottom right text, `null` when there's none.
+     */
+    private fun slotLabel(entry: Entry): Pair<String, String?> {
+        val drop = if (showsDrops && dropSpecies?.get(entry.index) == true) dropIndex.bestEntry(entry.index, matchedItems) else null
+        if (drop == null) return dexNumber(entry) to null
+        val range = drop.quantityRange
+        val amount = if (range != null && range.first != range.last) "${range.first}-${range.last}" else (range?.first ?: drop.quantity).toString()
+        return CaracatronSpawnText.percent(drop.percentage.toDouble()) to "${amount}x"
     }
 
     /**
@@ -580,7 +759,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
 
         forEachVisibleSlot(context, materials.size) { index, x, y ->
             val item = materials[index]
-            blitk(matrixStack = context.pose(), texture = slotTexture, x = x, y = y, width = SLOT_SIZE, height = SLOT_SIZE)
+            blitk(matrixStack = context.pose(), texture = part("general_slot"), x = x, y = y, width = SLOT_SIZE, height = SLOT_SIZE)
             renderSlotSelection(context, x, y, item == selectedMaterial, index == hovered)
             context.renderItem(stackOf(item), x + SLOT_ITEM_OFFSET, y + SLOT_ITEM_OFFSET)
         }
@@ -649,10 +828,9 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * @return `1` for the bottom half, `0` for the top one, or `null` when nobody caught the species.
      */
     private fun caughtIconHalf(entry: Entry): Int? {
-        val id = entry.species.resourceIdentifier
-        return when (id) {
-            in data.ownCaught -> 1
-            in data.othersCaught -> 0
+        return when {
+            ownsSlot(entry) -> 1
+            entry.species.resourceIdentifier in data.othersCaught -> 0
             else -> null
         }
     }
@@ -666,8 +844,8 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * leaves the far [FILTER_Z] depth behind, so the dex number and caught icon still draw on top.
      */
     private fun renderModel(context: GuiGraphics, entry: Entry, x: Int, y: Int, caught: Boolean) {
-        val renderable = renderables.getOrPut(entry.species.resourceIdentifier) {
-            RenderablePokemon(entry.species, entry.species.standardForm.aspects.toSet())
+        val renderable = renderables.getOrPut(entry.key) {
+            RenderablePokemon(entry.species, entry.shownForm.aspects.toSet())
         }
         val state = FloatingState().also { it.currentAspects = renderable.aspects }
 
@@ -731,9 +909,13 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     /**
      * Draws a slot's background: the slot texture of the species' tier (`pokemon_slot_t<tier>`) when the icons folder has
      * one for every tier, otherwise the plain slot outlined with the tier's color, which covers tier counts past the
-     * textures shipped with the mod.
+     * textures shipped with the mod. Mobmon's mobs have no tier and get the plain slot.
      */
     private fun renderSlotBackground(context: GuiGraphics, entry: Entry, x: Int, y: Int) {
+        if (entry.isMob) {
+            blitk(matrixStack = context.pose(), texture = slotTexture, x = x, y = y, width = SLOT_SIZE, height = SLOT_SIZE)
+            return
+        }
         if (hasTierSlots) {
             blitk(matrixStack = context.pose(), texture = CaracatronColors.icon("pokemon_slot_t${entry.tier}"), x = x, y = y, width = SLOT_SIZE, height = SLOT_SIZE)
             return
@@ -747,6 +929,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * white outline so it stands out from the background.
      */
     private fun renderTierLabel(context: GuiGraphics, entry: Entry) {
+        if (entry.isMob) return
         val text = Component.translatable("$KEY.tier", roman(entry.tier))
             .withStyle { it.withFont(CobblemonResources.DEFAULT_LARGE).withBold(true) }
             .visualOrderText
@@ -804,7 +987,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         return MATERIAL_TAB_X.indices.firstOrNull { inside(x, y, (MATERIAL_TAB_X[it] - 1).toInt(), INFO_TAB_Y - 1, 9, 9) }
     }
 
-    private fun renderInfo(context: GuiGraphics) {
+    private fun renderInfo(context: GuiGraphics, mouseX: Int, mouseY: Int) {
         val pose = context.pose()
         val entry = selected
 
@@ -813,20 +996,20 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         if (showsMaterials) {
             if (material != null) renderMaterialHeader(context, material, panelColor)
         } else if (entry != null) {
-            val dualType = entry.species.secondaryType != null
+            val dualType = entry.shownForm.secondaryType != null
             val nameShift = if (dualType) DUAL_TYPE_SHIFT else 0
             blitk(matrixStack = pose, texture = if (dualType) typeBarLong else typeBar, x = left + INFO_X, y = top + INFO_Y, width = INFO_WIDTH, height = 25)
             TypeIcon(
                 x = left + 185,
                 y = top + 31,
-                type = entry.species.primaryType,
-                secondaryType = entry.species.secondaryType,
+                type = entry.shownForm.primaryType,
+                secondaryType = entry.shownForm.secondaryType,
                 secondaryOffset = 9.0f
             ).render(context)
             drawScaledText(
                 context = context,
                 font = CobblemonResources.DEFAULT_LARGE,
-                text = nameMatch(entry, entry.species.nationalPokedexNumber.toString().padStart(4, '0')).withStyle(ChatFormatting.BOLD),
+                text = nameMatch(entry, dexNumber(entry)).withStyle(ChatFormatting.BOLD),
                 x = left + 212 + nameShift,
                 y = top + 41,
                 colour = panelColor
@@ -844,15 +1027,29 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             caughtIconHalf(entry)?.let { half ->
                 icon(context, caughtSlotIcon, INFO_CAUGHT_X, INFO_CAUGHT_Y, vOffset = half * ICON_SIZE, textureHeight = ICON_SIZE * 2)
             }
+            if (radarEntry() != null) {
+                val id = entry.species.resourceIdentifier
+                val tracking = RadarClient.isTracking(id)
+                icon(
+                    context,
+                    if (RadarClient.isInfinite(id)) radarInfiniteIcon else if (tracking) radarOnIcon else if (folder == "blanc") radarBlancIcon else radarIcon,
+                    RADAR_X, RADAR_Y,
+                    width = RADAR_ICON_WIDTH, height = RADAR_ICON_HEIGHT
+                )
+            }
+        } else if (radarClearsAll()) {
+            icon(context, radarOnIcon, RADAR_X, RADAR_Y, width = RADAR_ICON_WIDTH, height = RADAR_ICON_HEIGHT)
         }
 
-        val info = entry?.let { spawnInfo[it.species.resourceIdentifier] }
+        val info = entry?.let { spawnInfo[it.key] }
         if (showsSpawns) {
             INFO_TABS.forEachIndexed { index, tab ->
                 val hasContent = info != null && hasContent(info, tab)
                 val x = INFO_TAB_X[index]
                 val lit = hasContent || tab == SNACK_TAB
-                icon(context, tabIcons[index], x.toFloat(), INFO_TAB_Y.toFloat(), alpha = if (lit) 1.0f else DIMMED_ALPHA)
+                val iconWidth = if (tab == EVOLUTION_TAB) EVOLUTION_ICON_WIDTH else ICON_SIZE
+                val iconX = x - (iconWidth - ICON_SIZE) * SCALE / 2
+                icon(context, tabIcons[index], iconX, INFO_TAB_Y.toFloat(), width = iconWidth, alpha = if (lit) 1.0f else DIMMED_ALPHA)
                 if (info != null && tab == selectedTab) {
                     arrow(context, x + 0.5f, INFO_TAB_ARROW_Y.toFloat(), pointingUp = false)
                 }
@@ -860,12 +1057,12 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         }
         if (showsMaterials) renderMaterialTabs(context)
 
+        val loading = if (showsMaterials) material != null && !showsInfoLines() else entry != null && !showsDrops && info == null
         val lines = when {
+            loading -> emptyList()
             showsMaterials && material == null -> placeholder("info.select_material")
-            showsMaterials -> if (showsInfoLines()) infoLines else placeholder("info.loading")
+            showsMaterials -> infoLines
             entry == null -> placeholder(if (showsDrops) "info.select_drops" else "info.select")
-            showsDrops -> infoLines
-            info == null -> placeholder("info.loading")
             else -> infoLines
         }
 
@@ -874,43 +1071,81 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         pose.pushPose()
         pose.translate((left + INFO_TEXT_X).toDouble(), top + INFO_TEXT_TOP - infoScroll.offset, 0.0)
         pose.scale(SCALE, SCALE, 1.0f)
+        val evolutionHover = evolutionHoverAt(mouseX - left, mouseY - top)
+        val evolutionLook = evolutionLook()
         lines.forEachIndexed { index, line ->
             val y = (index * INFO_LINE_HEIGHT / SCALE).toInt()
             val x = lineX(line)
             context.drawString(font, line.text, x, y + line.textOffset, panelTextColor(line.color, textColors), false)
             line.item?.let { context.renderItem(stackOf(it), 0, y + INFO_ICON_OFFSET) }
-            line.grid?.let { drawGrid(context, it, y) }
+            line.block?.let { CaracatronGrowthStages.renderIcon(context, it, 0, y, CaracatronInfoLine.BLOCK_ICON_SIZE, line.blockArea) }
+            if (line.icons.isNotEmpty()) drawInlineIcons(context, line, y, panelTextColor(line.color, textColors))
+            line.grid?.let { drawGrid(context, it, index, y) }
             line.stages?.render(context, y, if (textColors.darkPanel) STAGE_ON_DARK else STAGE_ON_LIGHT)
+            line.evolution?.let { it.render(context, y, evolutionLook, evolutionHover?.takeIf { (pair, _) -> pair === it }?.second) }
         }
         pose.popPose()
         context.disableScissor()
+        if (loading) renderLoading(context)
 
         infoScroll.render(context, left, top, scrollbarTrack, scrollbarTrack, trackAlpha = DIMMED_ALPHA)
     }
 
     /**
+     * Draws the loading state of the info panel: a pixelated spinning wheel over "Scanning...", both centered on the
+     * panel together, in the panel's text color. The wheel is a ring of dots, the brightest one going round and the
+     * ones behind it fading.
+     */
+    private fun renderLoading(context: GuiGraphics) {
+        val text = Component.translatable("$KEY.info.loading")
+        val color = panelTextColor(CaracatronSpawnText.TEXT_COLOR, textColors)
+        val height = LOADING_WHEEL_SIZE + LOADING_GAP + font.lineHeight
+        val wheelTop = -height / 2
+        val wheelCenterY = wheelTop + LOADING_WHEEL_SIZE / 2
+        val head = (Util.getMillis() / LOADING_STEP_MILLIS % LOADING_DOTS.size).toInt()
+
+        val pose = context.pose()
+        pose.pushPose()
+        pose.translate(left + INFO_TEXT_X + INFO_TEXT_WIDTH / 2.0f, top + (INFO_VIEW_TOP + INFO_VIEW_BOTTOM) / 2.0f, 0.0f)
+        pose.scale(SCALE, SCALE, 1.0f)
+        LOADING_DOTS.forEachIndexed { index, (dotX, dotY) ->
+            val behind = Math.floorMod(head - index, LOADING_DOTS.size)
+            val alpha = 0xFF * (LOADING_DOTS.size - behind) / LOADING_DOTS.size
+            val x = dotX - LOADING_DOT_SIZE / 2
+            val y = wheelCenterY + dotY - LOADING_DOT_SIZE / 2
+            context.fill(x, y, x + LOADING_DOT_SIZE, y + LOADING_DOT_SIZE, (alpha shl 24) or (color and 0xFFFFFF))
+        }
+        context.drawString(font, text, -font.width(text) / 2, wheelTop + LOADING_WHEEL_SIZE + LOADING_GAP, color, false)
+        pose.popPose()
+    }
+
+    /**
      * Draws a recipe grid on the info panel, in its scaled space: a faint square per slot with the item icon over it, the
-     * flame of furnace recipes, then the arrow, the result and how many it makes.
+     * flame of furnace recipes, then the arrow, the result and how many it makes. The square under the mouse holding an
+     * item takes the link hover color, since clicking it opens the item.
      *
+     * @param lineIndex Index of the grid's line, to match the hovered cell.
      * @param y Top of the grid, in font units.
      */
-    private fun drawGrid(context: GuiGraphics, grid: CaracatronRecipeGrid, y: Int) {
+    private fun drawGrid(context: GuiGraphics, grid: CaracatronRecipeGrid, lineIndex: Int, y: Int) {
         val cellColor = when {
             !textColors.darkPanel -> GRID_CELL_ON_LIGHT
             showsMaterials -> MATERIALS_GRID_CELL_ON_DARK
             else -> GRID_CELL_ON_DARK
         }
+        val hoverColor = (GRID_CELL_HOVER_ALPHA shl 24) or (textColors.linkHover and 0xFFFFFF)
         val left = gridLeft(grid)
         val cellSize = CaracatronRecipeGrid.CELL_SIZE
         grid.cells.forEach { cell ->
             val cellX = left + cell.x
             val cellY = y + cell.y
-            context.fill(cellX, cellY, cellX + cellSize, cellY + cellSize, cellColor)
+            val hovered = cell.shown != null && hoveredGridCell?.let { it.first == lineIndex && it.second == cell } == true
+            context.fill(cellX, cellY, cellX + cellSize, cellY + cellSize, if (hovered) hoverColor else cellColor)
             if (cell.kind == CaracatronRecipeGrid.Kind.FUEL) {
                 val inset = (cellSize - FLAME_SIZE) / 2
                 context.blitSprite(FLAME, cellX + inset, cellY + inset, FLAME_SIZE, FLAME_SIZE)
             }
-            cell.item?.let { gridIcon(context, it, cellX, cellY) }
+            cell.shown?.let { gridIcon(context, it, cellX, cellY) }
         }
 
         if (grid.result == null) return
@@ -922,16 +1157,11 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     }
 
     /**
-     * Draws an item icon a bit larger than usual, filling a recipe grid cell but its border.
+     * Draws an item icon centered on a recipe grid cell, at its own size so its pixels stay even.
      */
     private fun gridIcon(context: GuiGraphics, item: ResourceLocation, cellX: Int, cellY: Int) {
-        val inset = (CaracatronRecipeGrid.CELL_SIZE - CaracatronRecipeGrid.ICON_SIZE) / 2.0f
-        val pose = context.pose()
-        pose.pushPose()
-        pose.translate(cellX + inset, cellY + inset, 0.0f)
-        pose.scale(CaracatronRecipeGrid.ICON_SIZE / ITEM_SIZE.toFloat(), CaracatronRecipeGrid.ICON_SIZE / ITEM_SIZE.toFloat(), 1.0f)
-        context.renderItem(stackOf(item), 0, 0)
-        pose.popPose()
+        val inset = (CaracatronRecipeGrid.CELL_SIZE - CaracatronRecipeGrid.ICON_SIZE) / 2
+        context.renderItem(stackOf(item), cellX + inset, cellY + inset)
     }
 
     /**
@@ -952,7 +1182,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      */
     private fun lineX(line: CaracatronInfoLine): Int = when {
         line.centered -> (INFO_UNITS - font.width(line.text)) / 2
-        line.indented -> CaracatronInfoLine.ICON_INDENT
+        line.indented -> line.indent
         else -> 0
     }
 
@@ -962,6 +1192,72 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private fun gridLeft(grid: CaracatronRecipeGrid): Int = (INFO_UNITS - grid.widthUnits) / 2
 
     /**
+     * Draws the icons of a line right after its text, joined by [ICON_SEPARATOR], in the panel's scaled space.
+     *
+     * @param y Top of the line, in font units.
+     * @param color Color of the separators.
+     */
+    private fun drawInlineIcons(context: GuiGraphics, line: CaracatronInfoLine, y: Int, color: Int) {
+        inlineIconXs(line).forEachIndexed { index, x ->
+            context.renderItem(stackOf(line.icons[index]), x, y + INFO_ICON_OFFSET)
+            if (index < line.icons.lastIndex) context.drawString(font, ICON_SEPARATOR, x + ITEM_SIZE, y + line.textOffset, color, false)
+        }
+    }
+
+    /**
+     * Left edge of each icon of a line, in font units: after the text, then one icon and a separator apart.
+     */
+    private fun inlineIconXs(line: CaracatronInfoLine): List<Int> {
+        val step = ITEM_SIZE + font.width(ICON_SEPARATOR)
+        val start = lineX(line) + font.width(line.text)
+        return line.icons.indices.map { start + it * step }
+    }
+
+    /**
+     * Finds the block icon under the mouse on the info panel, like a plant harvested with a right click. It's
+     * [CaracatronInfoLine.BLOCK_ICON_SIZE] units wide and covers its line's [CaracatronInfoLine.blockArea].
+     *
+     * @param x Mouse x relative to the Caracatron.
+     * @param y Mouse y relative to the Caracatron.
+     * @return The block state, or `null` when the mouse isn't over one.
+     */
+    private fun infoBlockAt(x: Int, y: Int): BlockState? {
+        if (!showsInfoLines()) return null
+        val iconSize = CaracatronInfoLine.BLOCK_ICON_SIZE * SCALE
+        if (!inside(x, y, INFO_TEXT_X, INFO_VIEW_TOP, iconSize.toInt(), INFO_VIEW_BOTTOM - INFO_VIEW_TOP)) return null
+        val lineY = y - INFO_TEXT_TOP + infoScroll.offset
+        if (lineY < 0) return null
+        infoLines.forEachIndexed { index, line ->
+            val block = line.block ?: return@forEachIndexed
+            val top = index * INFO_LINE_HEIGHT
+            if (lineY >= top && lineY < top + line.blockArea * SCALE) return block
+        }
+        return null
+    }
+
+    /**
+     * Finds the icon under the mouse among the icons drawn after a line's text, like the berries of a mutation.
+     *
+     * @param x Mouse x relative to the Caracatron.
+     * @param y Mouse y relative to the Caracatron.
+     * @return The icon's item, or `null` when the mouse isn't over one.
+     */
+    private fun inlineIconAt(x: Int, y: Int): ResourceLocation? {
+        if (!showsInfoLines() || !inside(x, y, INFO_TEXT_X, INFO_VIEW_TOP, INFO_TEXT_WIDTH, INFO_VIEW_BOTTOM - INFO_VIEW_TOP)) return null
+        val unitX = (x - INFO_TEXT_X) / SCALE
+        val unitY = (y - INFO_TEXT_TOP + infoScroll.offset) / SCALE
+        infoLines.forEachIndexed { index, line ->
+            if (line.icons.isEmpty()) return@forEachIndexed
+            val top = (index * INFO_LINE_HEIGHT / SCALE).toInt() + INFO_ICON_OFFSET
+            if (unitY < top || unitY >= top + ITEM_SIZE) return@forEachIndexed
+            inlineIconXs(line).forEachIndexed { icon, iconX ->
+                if (unitX >= iconX && unitX < iconX + ITEM_SIZE) return line.icons[icon]
+            }
+        }
+        return null
+    }
+
+    /**
      * Finds the recipe grid item under the mouse on the info panel: a slot, the side column or the result.
      *
      * @param x Mouse x relative to the Caracatron.
@@ -969,6 +1265,18 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * @return The item, [FUEL_SLOT] over a flame, or `null` when the mouse isn't over a filled cell.
      */
     private fun gridItemAt(x: Int, y: Int): ResourceLocation? {
+        val cell = gridCellAt(x, y)?.second ?: return null
+        return if (cell.kind == CaracatronRecipeGrid.Kind.FUEL) FUEL_SLOT else cell.shown
+    }
+
+    /**
+     * Finds the recipe grid cell under the mouse on the info panel.
+     *
+     * @param x Mouse x relative to the Caracatron.
+     * @param y Mouse y relative to the Caracatron.
+     * @return The index of the grid's line and the cell, or `null` when the mouse isn't over one, or a drawer covers it.
+     */
+    private fun gridCellAt(x: Int, y: Int): Pair<Int, CaracatronRecipeGrid.Cell>? {
         if (!showsInfoLines() || !inside(x, y, INFO_TEXT_X, INFO_VIEW_TOP, INFO_TEXT_WIDTH, INFO_VIEW_BOTTOM - INFO_VIEW_TOP)) return null
         if (colorSelect.isOver(x.toDouble(), y.toDouble()) || filterSelect.isOverDrawer(x.toDouble(), y.toDouble())) return null
         val unitX = (x - INFO_TEXT_X) / SCALE
@@ -979,7 +1287,62 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             val gridX = unitX - gridLeft(grid)
             val gridY = unitY - index * INFO_LINE_HEIGHT / SCALE
             val cell = grid.cells.firstOrNull { gridX >= it.x && gridX < it.x + cellSize && gridY >= it.y && gridY < it.y + cellSize }
-            if (cell != null) return if (cell.kind == CaracatronRecipeGrid.Kind.FUEL) FUEL_SLOT else cell.item
+            if (cell != null) return index to cell
+        }
+        return null
+    }
+
+    /**
+     * Slot textures and dex number colors of the evolution tree tab, the same as the list's and the materials page's.
+     */
+    private fun evolutionLook(): CaracatronEvolutionPair.Look {
+        val dark = textColors.screen == CaracatronTextColors.DARK
+        return CaracatronEvolutionPair.Look(
+            slot = part("general_slot"),
+            slotSelect = slotSelect,
+            caughtIcon = caughtSlotSmallIcon,
+            caughtHalf = { species -> entries.firstOrNull { it.species.resourceIdentifier == species }?.let(::caughtIconHalf) },
+            numberColor = if (dark) SLOT_NUMBER_DARK else CaracatronTextColors.LIGHT,
+            numberShadow = !dark
+        )
+    }
+
+    /**
+     * Finds the slot under the mouse on the evolution tree tab: a species or the requirement slot between two.
+     *
+     * @param x Mouse x relative to the Caracatron.
+     * @param y Mouse y relative to the Caracatron.
+     * @return The evolution and what's hovered on it, or `null` when the mouse isn't over a slot.
+     */
+    private fun evolutionHoverAt(x: Int, y: Int): Pair<CaracatronEvolutionPair, CaracatronEvolutionPair.Hover>? {
+        if (!showsEvolution || !showsInfoLines()) return null
+        if (!inside(x, y, INFO_TEXT_X, INFO_VIEW_TOP, INFO_TEXT_WIDTH, INFO_VIEW_BOTTOM - INFO_VIEW_TOP)) return null
+        val unitX = (x - INFO_TEXT_X) / SCALE
+        val unitY = ((y - INFO_TEXT_TOP + infoScroll.offset) / SCALE).toFloat()
+        infoLines.forEachIndexed { index, line ->
+            val pair = line.evolution ?: return@forEachIndexed
+            val hover = pair.hoverAt(unitX, unitY - (index * INFO_LINE_HEIGHT / SCALE).toInt())
+            if (hover != null) return pair to hover
+        }
+        return null
+    }
+
+    /**
+     * Finds the growth stage under the mouse on the materials page.
+     *
+     * @param x Mouse x relative to the Caracatron.
+     * @param y Mouse y relative to the Caracatron.
+     * @return The stages and the hovered stage, or `null` when the mouse isn't over one.
+     */
+    private fun stageAt(x: Int, y: Int): Pair<CaracatronGrowthStages, BlockState>? {
+        if (!showsMaterials || !showsInfoLines()) return null
+        if (!inside(x, y, INFO_TEXT_X, INFO_VIEW_TOP, INFO_TEXT_WIDTH, INFO_VIEW_BOTTOM - INFO_VIEW_TOP)) return null
+        val unitX = (x - INFO_TEXT_X) / SCALE
+        val unitY = ((y - INFO_TEXT_TOP + infoScroll.offset) / SCALE).toFloat()
+        infoLines.forEachIndexed { index, line ->
+            val stages = line.stages ?: return@forEachIndexed
+            val state = stages.stateAt(unitX, unitY - (index * INFO_LINE_HEIGHT / SCALE).toInt())
+            if (state != null) return stages to state
         }
         return null
     }
@@ -1000,10 +1363,11 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     }
 
     /**
-     * Whether an info tab has something to show: spawns of that rarity, or seasonings that attract the species.
+     * Whether an info tab has something to show: spawns of that rarity, evolutions, or seasonings that attract the species.
      */
     private fun hasContent(info: CaracatronSpawnInfoPayload, tab: String): Boolean {
         if (tab == SNACK_TAB) return info.snackSeasonings.isNotEmpty()
+        if (tab == EVOLUTION_TAB) return info.evolutions.isNotEmpty()
         return info.entries.any { it.bucket == tab }
     }
 
@@ -1011,7 +1375,11 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         val x = mouseX - left
         val y = mouseY - top
         if (colorSelect.showsTooltip(x.toDouble(), y.toDouble())) {
-            context.renderComponentTooltip(font, CaracatronPages.wheelTooltip(Component.translatable("option.caraca_customs.caracatron_color")), mouseX, mouseY)
+            context.renderComponentTooltip(font, colorSelect.tooltip(x.toDouble(), y.toDouble()), mouseX, mouseY)
+            return
+        }
+        sidePanel.tooltip(x.toDouble(), y.toDouble())?.let { lines ->
+            context.renderComponentTooltip(font, lines, mouseX, mouseY)
             return
         }
         if (colorSelect.isOver(x.toDouble(), y.toDouble()) || filterSelect.isOverDrawer(x.toDouble(), y.toDouble())) return
@@ -1025,6 +1393,36 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             return
         }
 
+        evolutionHoverAt(x, y)?.let { (pair, hover) ->
+            when (hover) {
+                is CaracatronEvolutionPair.Hover.Species -> context.renderTooltip(font, pair.nameOf(hover.species), mouseX, mouseY)
+                CaracatronEvolutionPair.Hover.Requirements -> if (pair.requirementTooltip.isNotEmpty()) {
+                    context.renderComponentTooltip(font, pair.requirementTooltip, mouseX, mouseY)
+                }
+            }
+            return
+        }
+
+        val now = Util.getMillis()
+        stageAt(x, y)?.let { hovered ->
+            lastStage = hovered
+            lastStageMillis = now
+        }
+        lastStage?.takeIf { now - lastStageMillis < STAGE_PREVIEW_LINGER_MILLIS }?.let { (stages, state) ->
+            stages.renderPreview(context, state, mouseX, mouseY, width, height)
+            return
+        }
+
+        inlineIconAt(x, y)?.let { item ->
+            context.renderTooltip(font, stackOf(item).hoverName, mouseX, mouseY)
+            return
+        }
+
+        infoBlockAt(x, y)?.let { state ->
+            CaracatronGrowthStages.renderBlockPreview(context, state, mouseX, mouseY, width, height)
+            return
+        }
+
         infoItemAt(x, y)?.let { item ->
             if (showsSnack) {
                 context.renderComponentTooltip(font, itemSourceTooltip(item), mouseX, mouseY)
@@ -1034,6 +1432,10 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             return
         }
 
+        insertionAt(x, y)?.let(CaracatronCombinations::fromInsertion)?.let { combination ->
+            CaracatronCombinations.renderTooltip(context, font, combination, mouseX, mouseY, width, height)
+            return
+        }
         infoTooltipAt(x, y)?.let { lines ->
             if (lines.isNotEmpty()) {
                 val maxLines = (height - TOOLTIP_MARGIN) / TOOLTIP_LINE_HEIGHT
@@ -1052,11 +1454,12 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             inside(x, y, 251, 13, 34, 10) -> Component.translatable("$KEY.available")
             inside(x, y, 288, 13, 34, 10) -> Component.translatable(if (showingWorld) "$KEY.caught.world" else "$KEY.caught.player")
             inside(x, y, GLOBE_X - 1, GLOBE_Y - 1, 9, 9) -> globeTooltip()
+            overRadar(x, y) -> radarTooltip()
             inside(x, y, 26, 180, 125, 11) -> Component.translatable("$KEY.materials.count.tooltip")
             showsMaterials -> materialTabAt(x, y)?.let { Component.translatable("$KEY.materials.tab.${CaracatronMaterialText.TABS[it]}") }
                 ?: materials.getOrNull(slotAt(mouseX.toDouble(), mouseY.toDouble()))?.let { stackOf(it).hoverName }
             else -> infoTabAt(x, y)?.takeIf { showsSpawns }?.let { Component.translatable("$KEY.rarity.${INFO_TABS[it]}") }
-                ?: filtered.getOrNull(slotAt(mouseX.toDouble(), mouseY.toDouble()))?.species?.translatedName
+                ?: filtered.getOrNull(slotAt(mouseX.toDouble(), mouseY.toDouble()))?.let { nameOf(it.species, it.form) }
         }
 
         tooltip?.let { context.renderTooltip(font, it, mouseX, mouseY) }
@@ -1067,7 +1470,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * selected item's sources, once they're known.
      */
     private fun showsInfoLines(): Boolean = when (page) {
-        CaracatronPage.CARACA -> selected?.let { spawnInfo[it.species.resourceIdentifier] } != null
+        CaracatronPage.CARACA -> selected?.let { spawnInfo[it.key] } != null
         CaracatronPage.DROPS -> selected != null
         CaracatronPage.MATERIALS -> selectedMaterial?.let { materialInfo[BuiltInRegistries.ITEM.getKey(it)] } != null
         else -> false
@@ -1154,7 +1557,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * Builds how to get an item of the snack tab ([CaracatronItemSourceText]), cached while the screen is open.
      */
     private fun itemSourceTooltip(item: ResourceLocation): List<Component> = itemTooltips.getOrPut(item) {
-        val source = selected?.let { spawnInfo[it.species.resourceIdentifier] }?.itemSources?.firstOrNull { it.item == item }
+        val source = selected?.let { spawnInfo[it.key] }?.itemSources?.firstOrNull { it.item == item }
         CaracatronItemSourceText.tooltip(item, source)
     }
 
@@ -1184,6 +1587,26 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         return style.insertion
     }
 
+    private fun radarEntry(): Entry? = selected?.takeIf { showsSpawns && !it.isMob }
+
+    private fun radarClearsAll(): Boolean = showsSpawns && selected == null && RadarClient.isTrackingAny()
+
+    private fun overRadar(x: Number, y: Number): Boolean {
+        return (radarEntry() != null || radarClearsAll()) && inside(x, y, RADAR_X.toInt(), RADAR_Y.toInt(), RADAR_AREA_WIDTH, RADAR_AREA_HEIGHT)
+    }
+
+    private fun radarTooltip(): Component {
+        if (radarClearsAll()) return Component.translatable("$KEY.radar.clear")
+        val species = radarEntry()?.species?.resourceIdentifier
+        return Component.translatable(
+            when {
+                species != null && RadarClient.isInfinite(species) -> "$KEY.radar.infinite"
+                species != null && RadarClient.isTracking(species) -> "$KEY.radar.on"
+                else -> "$KEY.radar.off"
+            }
+        )
+    }
+
     private fun globeTooltip(): Component {
         if (!data.isShared) return Component.translatable("$KEY.globe.solo")
         return Component.translatable(if (showingWorld) "$KEY.globe.world" else "$KEY.globe.player")
@@ -1195,18 +1618,19 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
 
         if (button == 0) {
             if (colorSelect.mouseClicked(x, y)) {
-                playClick()
+                CaracatronPages.playClick()
                 return true
             }
             if (!showsMaterials && filterSelect.mouseClicked(x, y, filters, filter)) {
-                playClick()
+                CaracatronPages.playClick()
                 return true
             }
+            if (sidePanel.mouseClicked(x, y)) return true
             if (navigation.mouseClicked(x, y)) return true
             if (listScroll.startDrag(x, y) || infoScroll.startDrag(x, y)) return true
             dropItemAt(x.toInt(), y.toInt())?.let { item ->
                 searchBox.value = item.toString()
-                playClick()
+                CaracatronPages.playClick()
                 return true
             }
             gridItemAt(x.toInt(), y.toInt())?.takeIf { it != FUEL_SLOT }?.let { item ->
@@ -1217,12 +1641,20 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
                 ResourceLocation.tryParse(link.removePrefix(CaracatronSnackText.ITEM_INSERTION))?.let(::openMaterial)
                 return true
             }
+            (evolutionHoverAt(x.toInt(), y.toInt())?.second as? CaracatronEvolutionPair.Hover.Species)?.let { hover ->
+                selectSpecies(hover.species, hover.form)
+                return true
+            }
+            linkAt(x.toInt(), y.toInt())?.takeIf { it.startsWith(CaracatronEvolutionText.SPECIES_INSERTION) }?.let { link ->
+                ResourceLocation.tryParse(link.removePrefix(CaracatronEvolutionText.SPECIES_INSERTION))?.let { selectSpecies(it) }
+                return true
+            }
 
             when {
                 showsMaterials -> {
                     materialTabAt(x, y)?.let { index ->
                         selectMaterialTab(CaracatronMaterialText.TABS[index])
-                        playClick()
+                        CaracatronPages.playClick()
                         return true
                     }
                     insertionAt(x.toInt(), y.toInt())?.takeIf { it.startsWith(CaracatronMaterialText.DROPS_LINK) }?.let { link ->
@@ -1231,29 +1663,35 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
                     }
                     materials.getOrNull(slotAt(mouseX, mouseY))?.let { item ->
                         selectMaterial(item)
-                        playClick()
+                        CaracatronPages.playClick()
                         return true
                     }
                     return super.mouseClicked(mouseX, mouseY, button)
                 }
                 inside(x, y, CATEGORY_ARROW_X - 1, CATEGORY_UP_Y - 1, 8, 5) -> return changeFilter(-1)
                 inside(x, y, CATEGORY_ARROW_X - 1, CATEGORY_DOWN_Y - 1, 8, 5) -> return changeFilter(1)
+                overRadar(x, y) -> {
+                    val radar = radarEntry()
+                    if (radar != null) RadarClient.toggle(radar.species.resourceIdentifier) else RadarClient.clearAll()
+                    CaracatronPages.playClick()
+                    return true
+                }
                 inside(x, y, GLOBE_X - 1, GLOBE_Y - 1, 9, 9) && data.isShared -> {
                     showingWorld = !showingWorld
-                    playClick()
+                    CaracatronPages.playClick()
                     return true
                 }
             }
 
             infoTabAt(x, y)?.takeIf { showsSpawns }?.let { index ->
                 selectTab(INFO_TABS[index])
-                playClick()
+                CaracatronPages.playClick()
                 return true
             }
 
             filtered.getOrNull(slotAt(mouseX, mouseY))?.let { entry ->
                 select(entry)
-                playClick()
+                CaracatronPages.playClick()
                 return true
             }
         }
@@ -1281,7 +1719,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         if (filterSelect.mouseScrolled(x, y, scrollY)) return true
         if (navigation.mouseScrolled(x, y, scrollY)) return true
         if (!showsMaterials && scrollY != 0.0 && inside(x, y, BAR_X, CATEGORY_BAR_Y, BAR_WIDTH, BAR_HEIGHT)) {
-            return changeFilter(if (scrollY > 0) -1 else 1)
+            return CaracatronState.wheelLocked || changeFilter(if (scrollY > 0) -1 else 1)
         }
         when {
             inside(x, y, LIST_X, LIST_TOP, LIST_RIGHT - LIST_X + 6, LIST_BOTTOM - LIST_TOP) -> listScroll.scrollBy(-scrollY * SLOT_STEP)
@@ -1297,9 +1735,9 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * @param info Spawn pool of a species.
      */
     fun receiveSpawnInfo(info: CaracatronSpawnInfoPayload) {
-        spawnInfo[info.species] = info
-        if (selected?.species?.resourceIdentifier != info.species) return
-        if (selectedTab != SNACK_TAB && info.entries.none { it.bucket == selectedTab }) {
+        spawnInfo[keyOf(info.species, info.form)] = info
+        if (selected?.key != keyOf(info.species, info.form)) return
+        if (selectedTab in CaracatronSpawnText.BUCKETS && info.entries.none { it.bucket == selectedTab }) {
             info.entries.map { it.bucket }.firstOrNull { it in CaracatronSpawnText.BUCKETS }?.let { selectedTab = it }
         }
         rebuildInfo()
@@ -1321,6 +1759,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
 
     /**
      * Opens the first materials tab with content when the open one has nothing for the item, like the spawn rarities do.
+     * A newly picked item starts on the recipes, so items with a recipe open on it.
      */
     private fun pickMaterialTab(info: CaracatronMaterialInfoPayload) {
         val content = materialTabsWithContent(info)
@@ -1353,6 +1792,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * @param item Item id, searched as is (like `minecraft:emerald`).
      */
     private fun searchDrops(item: String) {
+        if (!CaracatronPage.DROPS.enabled) return
         searches[CaracatronPage.DROPS] = item
         CaracatronPages.open(CaracatronPage.DROPS, this)
         filtered.firstOrNull()?.let(::select)
@@ -1364,8 +1804,8 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private fun linkColor(): Int = if (hoveredLink?.startsWith(CaracatronMaterialText.DROPS_LINK) == true) textColors.linkHover else textColors.label
 
     /**
-     * Finds the link under the mouse on the info panel: the drops link of the materials page, or an item name of the
-     * snack tab.
+     * Finds the link under the mouse on the info panel: the drops link of the materials page, an item name of the snack
+     * or evolution tab, or a species name of the evolution tab.
      *
      * @param x Mouse x relative to the Caracatron.
      * @param y Mouse y relative to the Caracatron.
@@ -1375,22 +1815,25 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         if (colorSelect.isOver(x.toDouble(), y.toDouble()) || filterSelect.isOverDrawer(x.toDouble(), y.toDouble())) return null
         val insertion = insertionAt(x, y) ?: return null
         return when {
-            showsMaterials && insertion.startsWith(CaracatronMaterialText.DROPS_LINK) -> insertion
-            showsSnack && insertion.startsWith(CaracatronSnackText.ITEM_INSERTION) -> insertion
+            showsMaterials && insertion.startsWith(CaracatronMaterialText.DROPS_LINK) && CaracatronPage.DROPS.enabled -> insertion
+            showsSnack && insertion.startsWith(CaracatronSnackText.ITEM_INSERTION) && CaracatronPage.MATERIALS.enabled -> insertion
+            showsEvolution && insertion.startsWith(CaracatronSnackText.ITEM_INSERTION) && CaracatronPage.MATERIALS.enabled -> insertion
+            showsEvolution && insertion.startsWith(CaracatronEvolutionText.SPECIES_INSERTION) -> insertion
             else -> null
         }
     }
 
     /**
-     * Opens an item on the materials page, from the snack tab or a recipe grid: searches its id, selects it and goes back
-     * to the natural generation tab.
+     * Opens an item on the materials page, from the snack tab, a recipe grid or a Wiki guide: searches its id, selects it
+     * and goes back to the first tab, the recipes.
      *
      * @param id Item id.
      */
-    private fun openMaterial(id: ResourceLocation) {
+    fun openMaterial(id: ResourceLocation) {
+        if (!CaracatronPage.MATERIALS.enabled) return
         val item = BuiltInRegistries.ITEM.getOptional(id).orElse(null) ?: return
         searches[CaracatronPage.MATERIALS] = id.toString()
-        selectedMaterialTab = CaracatronMaterialText.WORLD
+        selectedMaterialTab = CaracatronMaterialText.TABS.first()
         selectedMaterial = item
         infoScroll.reset()
         if (showsMaterials) {
@@ -1423,6 +1866,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private fun selectMaterial(item: Item) {
         if (item == selectedMaterial) return
         selectedMaterial = item
+        selectedMaterialTab = CaracatronMaterialText.TABS.first()
         infoScroll.reset()
         requestMaterialInfo(item)
     }
@@ -1441,6 +1885,48 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
         }
     }
 
+    /**
+     * Selects a species named on the evolution tab, in the slot of its form when it has one of its own, clearing the
+     * search when it hides that slot.
+     *
+     * @param species Species identifier.
+     * @param form Form name, empty for the usual one.
+     */
+    private fun selectSpecies(species: ResourceLocation, form: String = "") {
+        val entry = entryOf(species, form) ?: return
+        if (entry !in filtered) searchBox.value = ""
+        select(entry)
+        pendingScroll = true
+        CaracatronPages.playClick()
+    }
+
+    /**
+     * Finds the slot of a species' form, falling back to the species' own slot when the form isn't listed apart.
+     *
+     * @param species Species identifier.
+     * @param form Form name, empty for the species' own slot.
+     */
+    private fun entryOf(species: ResourceLocation, form: String): Entry? {
+        val slots = entries.filter { it.species.resourceIdentifier == species }
+        return slots.firstOrNull { form.isNotEmpty() && it.slot.equals(form, ignoreCase = true) } ?: slots.firstOrNull()
+    }
+
+    /**
+     * Whether the player caught a slot: by form for species with regional forms, by species otherwise.
+     */
+    private fun ownsSlot(entry: Entry): Boolean {
+        val id = entry.species.resourceIdentifier
+        return data.ownForms[id]?.let { entry.slot in it } ?: (id in data.ownCaught)
+    }
+
+    /**
+     * Whether a slot counts as caught on the side the globe shows. The world's catches go by species, since the shared
+     * Pokédex doesn't keep forms.
+     */
+    private fun isCaught(entry: Entry): Boolean {
+        return if (showingWorld) entry.species.resourceIdentifier in data.worldCaught else ownsSlot(entry)
+    }
+
     private fun select(entry: Entry) {
         if (entry == selected) return
         selected = entry
@@ -1449,16 +1935,15 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     }
 
     /**
-     * Shows a species' cached spawn pool, or asks the server for it. The drops page never asks, its data is already on
-     * the client.
+     * Shows a slot's cached spawn pool, or asks the server for it. The drops page never asks, its data is already on the
+     * client.
      */
     private fun requestSpawnInfo(entry: Entry) {
-        val id = entry.species.resourceIdentifier
-        val cached = spawnInfo[id]
+        val cached = spawnInfo[entry.key]
         if (cached != null) {
             receiveSpawnInfo(cached)
         } else if (ClientPlayNetworking.canSend(CaracatronSpawnRequestPayload.TYPE)) {
-            ClientPlayNetworking.send(CaracatronSpawnRequestPayload(id))
+            ClientPlayNetworking.send(CaracatronSpawnRequestPayload(entry.species.resourceIdentifier, entry.slot))
         }
     }
 
@@ -1481,28 +1966,57 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
             return
         }
         val entry = selected ?: return
+        val lines = slotLines(entry, width) ?: return
+        infoLines = formTitle(entry, width) + lines
+    }
+
+    /**
+     * Info panel lines of a slot on the drops or progression page.
+     *
+     * @return The lines, or `null` while its spawn pool hasn't arrived.
+     */
+    private fun slotLines(entry: Entry, width: Int): List<CaracatronInfoLine>? {
         if (showsDrops) {
-            infoLines = CaracatronDropText.lines(dropIndex.dropsAt(entry.index), data.pastureLoot, matchedItems, textColors.match, hoveredDrop, font, width)
-            return
+            val pastureLoot = data.pastureLoot.takeUnless { entry.isMob }
+            return CaracatronDropText.lines(dropIndex.dropsAt(entry.index), pastureLoot, matchedItems, textColors.match, hoveredDrop, font, width)
         }
-        val info = spawnInfo[entry.species.resourceIdentifier] ?: return
-        infoLines = if (selectedTab == SNACK_TAB) {
+        val info = spawnInfo[entry.key] ?: return null
+        if (selectedTab == EVOLUTION_TAB) {
+            return CaracatronEvolutionText.lines(info, entry.species.resourceIdentifier, hoveredLink, textColors.linkHover, font, width)
+        }
+        return if (selectedTab == SNACK_TAB) {
             val hoveredItem = hoveredLink?.takeIf { showsSnack }?.removePrefix(CaracatronSnackText.ITEM_INSERTION)?.let(ResourceLocation::tryParse)
-            CaracatronSnackText.lines(info, entry.species, hoveredItem, textColors.linkHover, font, width)
+            CaracatronSnackText.lines(info, entry.shownForm, hoveredItem, textColors.linkHover, font, width)
         } else {
             CaracatronSpawnText.lines(info, selectedTab, data.tier, font, width)
         }
     }
 
+    /**
+     * The form's name on top of the info panel for regional form slots, like "Alolan Form", since the header only fits
+     * the species' name.
+     */
+    private fun formTitle(entry: Entry, width: Int): List<CaracatronInfoLine> {
+        val form = entry.form ?: return emptyList()
+        return CaracatronInfoLines(font, width).apply {
+            title(formLabel(entry.species, form))
+            space()
+        }.lines
+    }
+
+    /**
+     * Picks the filter a number of steps away from the selected one, going round the list like the color select.
+     *
+     * @param step Filters to move, negative going back.
+     * @return Always `true`, the wheel being used either way.
+     */
     private fun changeFilter(step: Int): Boolean {
         val available = filters
+        if (available.size < 2) return true
         val index = available.indexOf(filter).coerceAtLeast(0)
-        val next = (index + step).coerceIn(0, available.lastIndex)
-        if (next != index) {
-            filter = available[next]
-            updateFilter()
-            playClick()
-        }
+        filter = available[Math.floorMod(index + step, available.size)]
+        updateFilter()
+        CaracatronPages.playClick()
         return true
     }
 
@@ -1513,18 +2027,20 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
      * page lists the items matching the search instead ([CaracatronMaterialIndex]).
      *
      * "By biggest drop" puts first the species dropping the most of the searched items, by average amount times chance.
-     * It goes away with the search, and the list falls back to "All by tier".
+     * It goes away with the search, and the list falls back to the page's first filter ([defaultFilter]).
      */
     private fun updateFilter() {
         val query = normalize(searchBox.value.trim())
         if (showsMaterials) {
             materialQueryLength = query.length
-            materials = materialIndex.search(query)
+            materials = materialIndex.search(query).sortedByDescending { BuiltInRegistries.ITEM.getKey(it) in data.naturalBerries }
             listScroll.reset()
             return
         }
+        val startsSearch = showsDrops && query.isNotEmpty() && dropQuery.isEmpty()
         dropQuery = if (showsDrops) query else ""
-        if (filter !in filters) filter = CaracatronFilter.AllByTier
+        if (startsSearch) filter = CaracatronFilter.ByDrop
+        if (filter !in filters) filter = defaultFilter
         val current = filter
         val matching = if (showsDrops && query.isNotEmpty()) {
             val result = dropIndex.search(query)
@@ -1540,7 +2056,7 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
                 matchedItems = emptySet()
                 rebuildInfo()
             }
-            entries.filter { current.accepts(it.tier) && (showsDrops || matchesSearch(it, query)) }
+            entries.filter { current.accepts(it.tier) && (showsDrops || !it.isMob && matchesSearch(it, query)) }
         }
         filtered = when {
             current == CaracatronFilter.ByDrop -> matching.sortedByDescending { dropIndex.bestDrop(it.index, matchedItems) }
@@ -1585,7 +2101,19 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private fun matchesSearch(entry: Entry, query: String): Boolean {
         return query.isEmpty()
             || entry.searchName.contains(query)
-            || entry.species.nationalPokedexNumber.toString().padStart(4, '0').contains(query)
+            || dexNumber(entry).contains(query)
+    }
+
+    /**
+     * Four digit dex number of a species, like `0025`, or nothing for Mobmon's mobs.
+     */
+    private fun dexNumber(entry: Entry): String = if (entry.isMob) "" else entry.species.nationalPokedexNumber.toString().padStart(4, '0')
+
+    /**
+     * Forgets a Mobmon mob picked on the drops page when the progression page shows, since it isn't listed there.
+     */
+    private fun forgetMobSelection() {
+        if (showsSpawns && selected?.isMob == true) selected = null
     }
 
     /**
@@ -1668,11 +2196,5 @@ class CaracatronScreen(private val data: CaracatronOpenPayload) : Screen(Compone
     private fun largeText(context: GuiGraphics, text: MutableComponent, x: Int, y: Int) {
         val bold = text.withStyle(ChatFormatting.BOLD)
         CaracatronTextColors.drawHeaderText(context, bold, left + x, top + y, font = CobblemonResources.DEFAULT_LARGE)
-    }
-
-    private fun playClick() {
-        Minecraft.getInstance().soundManager.play(
-            SimpleSoundInstance.forUI(CobblemonSounds.POKEDEX_CLICK, 1.0f)
-        )
     }
 }

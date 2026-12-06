@@ -24,7 +24,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * item's own model.
  *
  * @author hadouz01
- * @since 1.18.0
+ * @since 1.7.3
  */
 @Mixin(ItemRenderer.class)
 public abstract class CaracatronItemRendererMixin {

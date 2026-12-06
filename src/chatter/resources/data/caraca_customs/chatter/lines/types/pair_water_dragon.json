@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Sea dragon. The tides answer to me. The old sailors' stories? Some of them were about my kind.",
+        "pt_br": "{sound}. Dragão do mar. As marés me obedecem. As histórias dos marinheiros antigos? Algumas eram sobre minha espécie."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water and Steel barely scratch my scales. Few things can touch a sea dragon.",
+        "pt_br": "{sound}. Fogo, Água e Aço mal arranham minhas escamas. Poucas coisas atingem um dragão do mar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Dragon and Fairy types. The only two things a sea dragon has to watch for.",
+        "pt_br": "{sound}. Tipos Dragão e Fada. As únicas duas coisas que um dragão do mar precisa vigiar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Whirlpools form where I swim. I don't make them on purpose. The sea just reacts to me.",
+        "pt_br": "{sound}. Redemoinhos se formam onde eu nado. Não faço de propósito. O mar só reage a mim."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Deep in the ocean, my ancestors slept for centuries. I can feel their dreams in the current.",
+        "pt_br": "{sound_long}. No fundo do oceano, meus antepassados dormiram por séculos. Sinto os sonhos deles na correnteza."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A storm at sea! Waves taller than houses! This is where I'm strongest!",
+        "pt_br": "{sound}! Tempestade no mar! Ondas mais altas que casas! É aqui que eu sou mais forte!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Calm water hides a lot. Including me. Most never know a dragon passed under their boat.",
+        "pt_br": "{sound}. Água calma esconde muita coisa. Inclusive eu. A maioria nunca sabe que um dragão passou debaixo do barco."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I splashed the fishing boat with my tail. Just a little wave! They screamed \"sea monster\"! Hehe!",
+        "pt_br": "{sound}~ Espirrei água no barco de pesca com a cauda. Só uma ondinha! Gritaram \"monstro marinho\"! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Elegant in water, clumsy on land. Every sea dragon has that problem. Don't laugh, {trainer}.",
+        "pt_br": "{sound}. Elegante na água, desajeitad{s:o|a|e} em terra. Todo dragão do mar tem esse problema. Não ri, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Call the tide and I'll come with it! Nothing stands against a sea dragon's wave!",
+        "pt_br": "{sound}! Chama a maré e eu venho com ela! Nada aguenta a onda de um dragão do mar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons of the sea choose who they protect. The whole ocean is mine to guard. But I chose you first, {trainer}.",
+        "pt_br": "{sound}. Dragões do mar escolhem quem protegem. O oceano inteiro é meu pra guardar. Mas escolhi você primeiro, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A sea dragon is not a boat, {trainer}. Respect the tide or it will turn.",
+        "pt_br": "{sound}. Um dragão do mar não é barco, {trainer}. Respeita a maré ou ela vira."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Rough sea? Climb on my back, {trainer}. I'll swim so smooth you won't even feel a wave.",
+        "pt_br": "{sound}~ Mar agitado? Sobe nas minhas costas, {trainer}. Vou nadar tão suave que você nem vai sentir onda."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Land. Dust. No water. Why do we always walk, {trainer}? I'm a sea dragon, not a cart.",
+        "pt_br": "{sound}. Terra. Poeira. Nada de água. Por que a gente sempre anda, {trainer}? Sou um dragão do mar, não uma carroça."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I raised a little wave right as the Villager stepped onto the dock. He's soaked to the bone! Hehe!",
+        "pt_br": "{sound}! Levantei uma ondinha bem quando o aldeão pisou no cais. Ficou encharcado até os ossos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A boat was in trouble in the storm. I calmed the water around it until it reached shore. Nobody saw me. That's fine.",
+        "pt_br": "{sound}. Um barco tava em apuros na tempestade. Acalmei a água em volta até ele chegar na margem. Ninguém me viu. Tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Let me race the waves! Let me chase the storm! The sea is calling, {trainer}!",
+        "pt_br": "{sound}! Me deixa apostar corrida com as ondas! Me deixa perseguir a tempestade! O mar tá chamando, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. The sea was here before the land. Dragons were here before the sea had names. Where does that leave me? Here, with you.",
+        "pt_br": "{sound_long}. O mar estava aqui antes da terra. Dragões estavam aqui antes do mar ter nome. Onde isso me deixa? Aqui, com você."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. The sky is joining the sea. I feel strong. And calm. Both.",
+        "pt_br": "{sound}~ Chuva. O céu tá se juntando ao mar. Me sinto forte. E calm{s:o|a|e}. Os dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Lightning over the waves! The sea is roaring! So am I! ROAR!",
+        "pt_br": "{sound}! Raio sobre as ondas! O mar tá rugindo! Eu também! ROAR!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Dry heat. My scales are tightening. Water, {trainer}. A lake. A river. Anything.",
+        "pt_br": "{sound}. Calor seco. Minhas escamas tão apertando. Água, {trainer}. Um lago. Um rio. Qualquer coisa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Open ocean. My domain. Every wave here knows my name.",
+        "pt_br": "{sound}. Oceano aberto. Meu domínio. Cada onda aqui sabe meu nome."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "warm_ocean"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Back in the water. Graceful again. Watch me, {trainer}. This is how a dragon really moves.",
+        "pt_br": "{sound}~ De volta na água. Elegante de novo. Me olha, {trainer}. É assim que um dragão se mexe de verdade."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Those spiked fish guard the old temple. They think they rule the deep. Let's show them otherwise.",
+        "pt_br": "{sound}. Aqueles peixes espinhentos guardam o templo antigo. Acham que mandam no fundo. Vamos mostrar o contrário."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "near": [
+          "guardian",
+          "elder_guardian"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The tide is rising! A sea dragon is here!",
+        "pt_br": "{sound}! Saí! A maré tá subindo! Um dragão do mar chegou!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} was swept away by a dragon's wave! The sea always wins!",
+        "pt_br": "{sound}! A onda de um dragão levou {foe}! O mar sempre vence!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} beat a sea dragon. The tide will turn. It always does.",
+        "pt_br": "{sound}... {foe} venceu um dragão do mar. A maré vai virar. Sempre vira."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... even sea dragons tire, {trainer}. Let me sink into deep water and rest.",
+        "pt_br": "{sound}... até dragão do mar cansa, {trainer}. Me deixa afundar em água funda e descansar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} rules the land or the sky. I rule the sea. Between us, nothing is safe.",
+        "pt_br": "{sound}. {mate} manda na terra ou no céu. Eu mando no mar. Entre a gente, nada tá seguro."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Old as the tides, deep as the ocean, loyal as the moon to the sea. That's me, {trainer}.",
+        "pt_br": "{sound}. Antig{s:o|a|e} como as marés, profund{s:o|a|e} como o oceano, fiel como a lua ao mar. Esse sou eu, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

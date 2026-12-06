@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A small mind that hears everything. Every buzz, every thought, every heartbeat in the forest.",
+        "pt_br": "{sound}. Uma mente pequena que ouve tudo. Cada zumbido, cada pensamento, cada batida de coração da floresta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Psychic, Grass and Ground barely touch me. My mind is bigger than my body.",
+        "pt_br": "{sound}. Lutador, Psíquico, Planta e Terrestre mal me atingem. Minha mente é maior que meu corpo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug, Rock, Ghost, Fire, Flying and Dark. Lots of things hunt small psychic bugs. I stay alert.",
+        "pt_br": "{sound}. Inseto, Pedra, Fantasma, Fogo, Voador e Sombrio. Muita coisa caça inseto psíquico pequeno. Fico alerta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Hives share one mind. I can hear it sometimes. Thousands of tiny thoughts, all saying \"work, work, work.\"",
+        "pt_br": "{sound}. Colmeia divide uma mente só. Às vezes consigo ouvir. Milhares de pensamentinhos, todos dizendo \"trabalha, trabalha, trabalha\"."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Bugs think in patterns. Simple, clear, perfect. Bigger minds are so messy. Including yours, {trainer}. Sorry.",
+        "pt_br": "{sound}. Inseto pensa em padrão. Simples, claro, perfeito. Mente grande é tão bagunçada. Inclusive a sua, {trainer}. Desculpa."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I told every ant in the Villager's garden to march in a circle! He's been watching for an hour! Hehe!",
+        "pt_br": "{sound}~ Mandei toda formiga do jardim do aldeão marchar em círculo! Ele tá olhando faz uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. My antennae pick up thoughts like the wind picks up pollen. Little bits from everywhere.",
+        "pt_br": "{sound}. Minhas antenas captam pensamento como o vento leva pólen. Pedacinhos de todo lugar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I can feel the whole meadow thinking! The flowers are happy! The bees are busy! The worms are sleepy!",
+        "pt_br": "{sound}! Consigo sentir o campo inteiro pensando! As flores tão felizes! As abelhas tão ocupadas! As minhocas tão com sono!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small body, big mind, delicate wings. Underestimate me and I'll know before you do.",
+        "pt_br": "{sound}. Corpo pequeno, mente grande, asa delicada. Me subestima e eu vou saber antes de você."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... a bird is thinking about eating me. I can hear it. Stay close, {trainer}. Please.",
+        "pt_br": "{sound}... um pássaro tá pensando em me comer. Consigo ouvir. Fica perto, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts are the warmest in the whole forest, {trainer}! I always know where you are by them!",
+        "pt_br": "{sound}~ Seus pensamentos são os mais quentinhos da floresta inteira, {trainer}! Sempre sei onde você tá por eles!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I can hear what you're thinking, {trainer}. \"Just a bug.\" I'm not just a bug.",
+        "pt_br": "{sound}. Consigo ouvir o que você tá pensando, {trainer}. \"Só um inseto.\" Não sou só um inseto."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You were worried last night. I sent you a quiet thought. A meadow at dawn. Did you dream of it?",
+        "pt_br": "{sound}~ Você tava preocupad{t:o|a|e} ontem. Te mandei um pensamento calmo. Um campo no amanhecer. Sonhou com ele?"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too many thoughts. Every bug in this forest is thinking at once. My antennae hurt. Leave me alone.",
+        "pt_br": "{sound}. Pensamento demais. Todo inseto dessa floresta tá pensando ao mesmo tempo. Minhas antenas doem. Me deixa em paz."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager think a bug was crawling on his back! There wasn't one! He's been scratching all day! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão achar que tinha um inseto andando nas costas dele! Não tinha! Ele tá se coçando o dia todo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A hive was in panic. Their queen was lost. I found her thoughts and guided them all back to her.",
+        "pt_br": "{sound}. Uma colmeia tava em pânico. A rainha tinha se perdido. Achei os pensamentos dela e guiei todas de volta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Buzz! Think! Flutter! Think! My brain and my wings are going so fast!",
+        "pt_br": "{sound}! Bzz! Pensa! Bate asa! Pensa! Meu cérebro e minhas asas tão indo tão rápido!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A bug lives a short life. But a mind can travel far in a short life. I try to think as far as I can.",
+        "pt_br": "{sound}. Inseto vive pouco. Mas uma mente viaja longe numa vida curta. Tento pensar o mais longe que eu consigo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny! Everyone's thinking happy thoughts! The whole meadow is buzzing!",
+        "pt_br": "{sound}! Sol! Todo mundo pensando coisa feliz! O campo inteiro tá zumbindo!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... rain. Everyone's thinking gloomy thoughts. And my wings are heavy. Double gloom.",
+        "pt_br": "{sound}... chuva. Todo mundo pensando coisa triste. E minhas asas tão pesadas. Tristeza dobrada."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. The forest dreams. Thousands of tiny dreams. They sound like a lullaby.",
+        "pt_br": "{sound}~ Noite. A floresta sonha. Milhares de sonhinhos. Parecem uma canção de ninar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! So many minds here! Bugs, flowers, birds! It's like a big friendly crowd!",
+        "pt_br": "{sound}! Tanta mente aqui! Inseto, flor, pássaro! É tipo uma multidão amigável!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "forest"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A beehive. One big mind made of tiny ones. They're very busy. And very loud. Let's not stay long.",
+        "pt_br": "{sound}. Uma colmeia. Uma mente grande feita de mentes pequenas. Muito ocupadas. E muito barulhentas. Melhor não ficar muito."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "block": "beehive"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. Big, loud, messy minds. My antennae are overloading. Let's pass quickly.",
+        "pt_br": "{sound}. Uma vila. Mentes grandes, barulhentas, bagunçadas. Minhas antenas tão sobrecarregadas. Vamos passar rápido."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Antennae up. Listening.",
+        "pt_br": "{sound}. Saí. Antenas pra cima. Escutando."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! I heard every move {foe} was going to make! Small mind, big win!",
+        "pt_br": "{sound}! Ouvi cada golpe que {foe} ia dar! Mente pequena, vitória grande!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was dark. I couldn't hear a thing. That's scary for a bug like me.",
+        "pt_br": "{sound}... a mente de {foe} era escura. Não ouvi nada. Isso é assustador pra um inseto como eu."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... antennae drooping, {trainer}. A quiet leaf, please. Somewhere with fewer thoughts.",
+        "pt_br": "{sound}... antenas caídas, {trainer}. Uma folha quieta, por favor. Num lugar com menos pensamento."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}'s thoughts are so simple and honest! I love listening to {mate}! It's very calming!",
+        "pt_br": "{sound}~ Os pensamentos de {mate} são tão simples e sinceros! Amo escutar {mate}! É muito calmante!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ],
+        "mate_type": "bug"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ A tiny mind that hears the whole world. And the thought I like most is yours, {trainer}!",
+        "pt_br": "{sound}~ Uma mentezinha que ouve o mundo inteiro. E o pensamento que eu mais gosto é o seu, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

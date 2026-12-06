@@ -19,7 +19,7 @@ import java.util.Map;
  * tags are read from the datapacks.
  *
  * @author hadouz01
- * @since 1.42.0
+ * @since 1.7.7
  */
 @Mixin(TagLoader.class)
 public abstract class BallMaterialTagMixin {

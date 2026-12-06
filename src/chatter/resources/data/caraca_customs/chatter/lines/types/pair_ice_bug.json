@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ A frost moth. My wings are covered in tiny ice scales. They glitter when I fly.",
+        "pt_br": "{sound}~ Uma mariposa de geada. Minhas asas são cobertas de escamas de gelo. Brilham quando eu voo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Ice and Ground barely touch me. Grass and Dragon types fear my frost.",
+        "pt_br": "{sound}. Gelo e Terrestre mal me atingem. Plantas e Dragões temem minha geada."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire types. Four times the pain. Rock, Steel and Flying hurt too. I'm fragile. Please be careful.",
+        "pt_br": "{sound}. Tipos Fogo. Quatro vezes a dor. Pedra, Aço e Voador também machucam. Sou frágil. Toma cuidado, por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I spin cocoons of frost. Inside, it's cold and quiet and safe. I sleep there all winter.",
+        "pt_br": "{sound}. Faço casulos de geada. Lá dentro é frio, quieto e seguro. Durmo lá o inverno todo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Most bugs sleep through winter. I wake up for it. Snow is when I'm most alive.",
+        "pt_br": "{sound}. A maioria dos insetos dorme o inverno inteiro. Eu acordo pra ele. Neve é quando eu tô mais viv{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I landed on the Villager's nose and left a little frost! He sneezed snowflakes! Hehe~",
+        "pt_br": "{sound}~ Pousei no nariz do aldeão e deixei uma geadinha! Ele espirrou floco de neve! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Ice silk is very strong. I weave it between pine branches. When the sun hits it, it looks like a chandelier.",
+        "pt_br": "{sound}. Seda de gelo é muito forte. Teço entre galhos de pinheiro. Quando o sol bate, parece um lustre."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made a little frost flower on your window, {trainer}! It's for you! It'll melt by noon, so look now!",
+        "pt_br": "{sound}~ Fiz uma florzinha de geada na sua janela, {trainer}! É pra você! Vai derreter até o meio-dia, então olha agora!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small, cold and delicate. But my frost bites hard. Don't let the pretty wings fool you.",
+        "pt_br": "{sound}. Pequen{s:o|a|e}, fri{s:o|a|e} e delicad{s:o|a|e}. Mas minha geada morde forte. Não se engana com as asas bonitas."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... warm days melt my scales. I lose my sparkle a little every summer. I wait for winter to get it back.",
+        "pt_br": "{sound}... dias quentes derretem minhas escamas. Perco um pouco do brilho todo verão. Espero o inverno pra recuperar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd leave the coldest forest in the world for you, {trainer}. Even if my wings dripped the whole way!",
+        "pt_br": "{sound}~ Eu deixaria a floresta mais fria do mundo por você, {trainer}. Mesmo se minhas asas pingassem o caminho todo!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Small bugs still bite. Cold bugs bite colder. Remember that, {trainer}.",
+        "pt_br": "{sound}. Inseto pequeno ainda morde. Inseto gelado morde mais gelado. Lembra disso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll flutter my wings near your face on hot days! Little cold breeze, just for you! (◕‿◕)",
+        "pt_br": "{sound}~ Vou bater as asas perto do seu rosto nos dias quentes! Brisinha gelada, só pra você! (◕‿◕)"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone wants to touch my shiny wings. They break, people. They BREAK. Hands off.",
+        "pt_br": "{sound}. Todo mundo quer tocar nas minhas asas brilhantes. Elas quebram, gente. QUEBRAM. Sem mão."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I frosted over the Villager's bread! He thought it was sugar! It was very crunchy! Hehe!",
+        "pt_br": "{sound}! Congelei o pão do aldeão! Ele achou que era açúcar! Ficou muito crocante! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little bugs freeze in the snow sometimes. I spin them a frost cocoon. Cold outside, safe inside.",
+        "pt_br": "{sound}. Insetinhos congelam na neve às vezes. Faço um casulo de geada pra eles. Frio por fora, seguro por dentro."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Flutter! Sparkle! Freeze! Flutter! I'm a little blizzard with wings!",
+        "pt_br": "{sound}! Bate asa! Brilha! Congela! Bate asa! Sou uma nevasquinha com asas!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Moths fly toward light and die. I fly toward cold and live. Maybe that's wisdom. Maybe it's just luck.",
+        "pt_br": "{sound}. Mariposa voa pra luz e morre. Eu voo pro frio e vivo. Talvez seja sabedoria. Talvez seja só sorte."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! My scales are glittering! Look at me shine, {trainer}!",
+        "pt_br": "{sound}! Neve! Minhas escamas tão brilhando! Olha eu brilhar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Too hot! My wings! My scales! Shade! Ice! Anything!",
+        "pt_br": "{sound}! Quente demais! Minhas asas! Minhas escamas! Sombra! Gelo! Qualquer coisa!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Cold night. I glitter in the moonlight. Watch me fly around the lantern, {trainer}. From a safe distance.",
+        "pt_br": "{sound}~ Noite fria. Brilho na luz da lua. Me olha voando em volta da lanterna, {trainer}. De uma distância segura."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Snowy pines! Frosty branches! The perfect place for my ice silk!",
+        "pt_br": "{sound}! Pinheiro nevado! Galho com geada! O lugar perfeito pra minha seda de gelo!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "biome": [
+          "snowy",
+          "taiga",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Light. I want to go look. But it's warm. Bug instinct versus ice instinct. Ice wins. Barely.",
+        "pt_br": "{sound}. Luz. Quero ir olhar. Mas é quente. Instinto de inseto contra instinto de gelo. O gelo ganha. Por pouco."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "block": [
+          "torch",
+          "lantern",
+          "campfire"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Flowers! I'll frost their petals a little. Just enough to sparkle. They'll be fine!",
+        "pt_br": "{sound}~ Flores! Vou congelar um pouquinho as pétalas. Só o bastante pra brilhar. Elas vão ficar bem!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Wings shimmering. Frost ready.",
+        "pt_br": "{sound}~ Saí. Asas cintilando. Geada pronta."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got caught in my frost silk! Small but cold! Hehe!",
+        "pt_br": "{sound}! Minha seda de geada prendeu {foe}! Pequen{s:o|a|e} mas gelad{s:o|a|e}! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my wings. That hurt so much. I need snow. A lot of snow.",
+        "pt_br": "{sound}... {foe} queimou minhas asas. Doeu tanto. Preciso de neve. Muita neve."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings cracked, scales falling, {trainer}. Somewhere cold and still, please.",
+        "pt_br": "{sound}... asas rachadas, escamas caindo, {trainer}. Um lugar frio e parado, por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a friend. A very warm friend. I'll be a friend from over here.",
+        "pt_br": "{sound}. {mate} é amig{m:o|a|e}. Amig{m:o|a|e} muito quente. Vou ser amig{s:o|a|e} daqui de longe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ A little frost moth, fragile and cold. But I'll glitter for you every winter, {trainer}!",
+        "pt_br": "{sound}~ Uma mariposinha de geada, frágil e fria. Mas vou brilhar pra você todo inverno, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

@@ -1,19 +1,27 @@
 package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.customs.network.CaracatronMaterialBlock
+import com.caraca.customs.network.CaracatronMaterialHarvest
 import com.caraca.customs.network.CaracatronMaterialInfoPayload
 import com.caraca.customs.network.CaracatronMaterialLoot
 import com.caraca.customs.network.CaracatronMaterialSpot
 import com.caraca.customs.network.CaracatronMaterialStructure
 import com.caraca.customs.network.CaracatronRecipe
+import com.caraca.customs.util.Names
+import com.cobblemon.mod.common.block.BerryBlock
 import net.minecraft.ChatFormatting
 import net.minecraft.client.gui.Font
+import net.minecraft.commands.arguments.blocks.BlockStateParser
 import net.minecraft.core.registries.BuiltInRegistries
+import net.minecraft.locale.Language
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.util.FormattedCharSequence
 import net.minecraft.world.item.Items
+import net.minecraft.world.level.block.Block
+import net.minecraft.world.level.block.state.BlockState
+import kotlin.math.ceil
 
 /**
  * Lines of the materials page, in four tabs: [WORLD] (natural generation, growth stages, berries and Pokémon drops),
@@ -23,7 +31,7 @@ import net.minecraft.world.item.Items
  * be hovered. Biome lists show [MAX_BIOMES] biomes, the rest goes in the tooltip of their last line.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 object CaracatronMaterialText {
 
@@ -50,7 +58,7 @@ object CaracatronMaterialText {
     /**
      * Tabs in the order of their icons.
      */
-    val TABS = listOf(WORLD, STRUCTURES, RECIPES, DIGGING)
+    val TABS = listOf(RECIPES, WORLD, STRUCTURES, DIGGING)
 
     /**
      * Style insertion of the Pokémon drops line, followed by the item id: clicking it opens the drops page searching
@@ -69,6 +77,8 @@ object CaracatronMaterialText {
     const val BIOME_SEPARATOR = ";"
 
     private const val KEY = "text.caraca_customs.caracatron.materials"
+    private const val LINE_UNITS = 10
+
     private const val BULLET = "• "
     private const val SUB_BULLET = "  ◦ "
     private const val MAX_BIOMES = 6
@@ -97,7 +107,8 @@ object CaracatronMaterialText {
         STRUCTURES -> info.blocks.any { it.structures.isNotEmpty() } || info.loot.any { it.kind == CaracatronMaterialLoot.CHEST }
         RECIPES -> info.source.recipes.isNotEmpty()
         DIGGING -> info.loot.any { it.kind == CaracatronMaterialLoot.BRUSH }
-        else -> info.blocks.any { it.spots.isNotEmpty() } || sourceLines(info, 0).isNotEmpty() || droppingSpecies > 0 || stages != null
+        else -> info.blocks.any { it.spots.isNotEmpty() } || sourceLines(info, 0).isNotEmpty() || info.source.mutations.isNotEmpty() || info.harvests.isNotEmpty() ||
+            droppingSpecies > 0 || stages != null
     }
 
     /**
@@ -144,8 +155,17 @@ object CaracatronMaterialText {
         out: CaracatronInfoLines
     ) {
         if (stages != null) {
-            title(out, "stages")
+            out.title(tr("stages"))
             out.stages(stages)
+            out.space()
+        }
+
+        if (info.harvests.isNotEmpty()) {
+            out.title(tr("harvest"))
+            info.harvests.forEach { harvest ->
+                out.space()
+                harvestLines(harvest, labelColor, font, width, out.lines)
+            }
             out.space()
         }
 
@@ -166,9 +186,14 @@ object CaracatronMaterialText {
         }
 
         val source = sourceLines(info, labelColor)
-        if (source.isNotEmpty()) {
-            title(out, "other")
+        val mutations = info.source.mutations
+        if (source.isNotEmpty() || mutations.isNotEmpty()) {
+            out.title(tr("other"))
             source.forEach(out::add)
+            if (mutations.isNotEmpty()) {
+                out.add(bulleted(label(Component.translatable("text.caraca_customs.caracatron.source.mutations"), labelColor, colon = false)))
+                mutations.forEach { (first, second) -> out.icons(Component.literal(SUB_BULLET), listOf(first, second)) }
+            }
             out.space()
         }
 
@@ -185,7 +210,7 @@ object CaracatronMaterialText {
             out.space()
         }
 
-        lootSection(info.loot.filter { it.kind == CaracatronMaterialLoot.CHEST }, false, labelColor, out) { title(out, "loot.chest") }
+        lootSection(info.loot.filter { it.kind == CaracatronMaterialLoot.CHEST }, false, labelColor, out) { out.title(tr("loot.chest")) }
         if (out.lines.isEmpty()) out.add(tr("none_structures"))
     }
 
@@ -206,7 +231,8 @@ object CaracatronMaterialText {
                     recipe.grid,
                     fuel = types.any { it in FUEL_TYPES },
                     result = info.item,
-                    resultCount = recipe.count
+                    resultCount = recipe.count,
+                    alternatives = recipe.alternatives
                 )
             )
         }
@@ -232,7 +258,56 @@ object CaracatronMaterialText {
         out.space()
     }
 
-    private fun title(out: CaracatronInfoLines, key: String) = out.add(tr(key).withStyle(ChatFormatting.BOLD), CaracatronSpawnText.TITLE_COLOR)
+
+    /**
+     * Adds a plant harvested with a right click: the grown plant drawn as an icon fitted to its model, its name in bold,
+     * how many items a harvest gives and how often, and the mod adding the harvest when it isn't the plant's own. Empty
+     * lines are added under the text until the icon fits, so every entry has the same gap above and below.
+     */
+    private fun harvestLines(harvest: CaracatronMaterialHarvest, labelColor: Int, font: Font, width: Int, lines: MutableList<CaracatronInfoLine>) {
+        val state = stateOf(harvest.state) ?: return
+        val textWidth = width - CaracatronInfoLine.BLOCK_INDENT
+        val amount = if (harvest.min == harvest.max) "${harvest.min}" else "${harvest.min}–${harvest.max}"
+        val details = mutableListOf<Component>(
+            label(tr("label.amount"), labelColor).append(" $amount   ").append(label(tr("label.chance"), labelColor)).append(" ${CaracatronSpawnText.percent(harvest.chance * 100.0)}")
+        )
+        harvest.mod?.let { mod ->
+            val name = Component.literal(Names.modName(mod))
+            details += label(tr("label.mod"), labelColor).append(" ").append(if (harvest.hoe) tr("harvest.hoe", name) else name)
+        }
+
+        val title = font.split(blockName(state.block).copy().withStyle(ChatFormatting.BOLD), textWidth)
+        val texts = title.map { it to CaracatronSpawnText.TITLE_COLOR } +
+            details.flatMap { line -> font.split(line, textWidth).map { it to CaracatronSpawnText.TEXT_COLOR } }
+        val iconLines = ceil(CaracatronGrowthStages.iconHeight(state, CaracatronInfoLine.BLOCK_ICON_SIZE) / LINE_UNITS.toDouble()).toInt()
+        val lineCount = maxOf(texts.size, iconLines)
+
+        repeat(lineCount) { index ->
+            val (text, color) = texts.getOrNull(index) ?: (FormattedCharSequence.EMPTY to CaracatronSpawnText.TEXT_COLOR)
+            lines += CaracatronInfoLine(
+                text,
+                color,
+                indented = true,
+                indent = CaracatronInfoLine.BLOCK_INDENT,
+                block = if (index == 0) state else null,
+                blockArea = if (index == 0) lineCount * LINE_UNITS else 0
+            )
+        }
+    }
+
+    /**
+     * Names a block. Cobblemon's berry blocks have no name of their own, so they're called after their berry, like
+     * "Yache Berry Bush".
+     */
+    private fun blockName(block: Block): Component {
+        if (Language.getInstance().has(block.descriptionId)) return block.name
+        val berry = (block as? BerryBlock)?.berry()?.item() ?: return block.name
+        return tr("berry_bush", berry.description)
+    }
+
+    private fun stateOf(text: String): BlockState? {
+        return runCatching { BlockStateParser.parseForBlock(BuiltInRegistries.BLOCK.asLookup(), text, false).blockState() }.getOrNull()
+    }
 
     /**
      * Adds a block's title: its icon spanning two lines, its name in bold, and a subtitle saying whether it's the item
@@ -243,7 +318,7 @@ object CaracatronMaterialText {
         val icon = blockType.asItem().takeIf { it != Items.AIR }?.let { BuiltInRegistries.ITEM.getKey(it) }
         val textWidth = width - CaracatronInfoLine.ICON_INDENT
 
-        val title = font.split(blockType.name.copy().withStyle(ChatFormatting.BOLD), textWidth)
+        val title = font.split(blockName(blockType).copy().withStyle(ChatFormatting.BOLD), textWidth)
         val subtitle = font.split(tr(subtitleKey), textWidth)
         title.forEachIndexed { index, text ->
             lines += CaracatronInfoLine(text, CaracatronSpawnText.TITLE_COLOR, if (index == 0) icon else null, indented = true)
@@ -349,8 +424,8 @@ object CaracatronMaterialText {
     }
 
     /**
-     * Describes the berry source of the item: where it grows naturally and its mutations, each as a list under its
-     * heading.
+     * Describes where the berry grows naturally, as a list under its heading. Its mutations are drawn as icons by
+     * [worldTab].
      */
     private fun sourceLines(info: CaracatronMaterialInfoPayload, labelColor: Int): List<Component> {
         val source = info.source
@@ -360,12 +435,6 @@ object CaracatronMaterialText {
             source.biomes.isNotEmpty() -> {
                 lines += bulleted(label(Component.translatable("text.caraca_customs.caracatron.source.grows_in"), labelColor, colon = false))
                 lines += cutBiomes(source.biomes.map { it.toString() }, SUB_BULLET)
-            }
-        }
-        if (source.mutations.isNotEmpty()) {
-            lines += bulleted(label(Component.translatable("text.caraca_customs.caracatron.source.mutations"), labelColor, colon = false))
-            source.mutations.forEach { (first, second) ->
-                lines += Component.literal(SUB_BULLET).append(Component.translatable("text.caraca_customs.caracatron.source.mutation", itemName(first), itemName(second)))
             }
         }
         return lines
@@ -398,7 +467,8 @@ object CaracatronMaterialText {
         }
         val title = label(Component.translatable("text.caraca_customs.caracatron.source.recipe", station), labelColor, colon = false)
         return listOf(title) + recipe.ingredients.map {
-            Component.translatable("text.caraca_customs.caracatron.snack.ingredient", it.count, itemName(it.item))
+            val name = if (it.foods) Component.translatable("gui.caraca_customs.belt_conveyor.foods") else CaracatronInfoLines.itemName(it.item)
+            Component.translatable("text.caraca_customs.caracatron.snack.ingredient", it.count, name)
         }
     }
 
@@ -469,7 +539,6 @@ object CaracatronMaterialText {
         return Component.translatableWithFallback("$KEY.dimension.${id.namespace}.${id.path.replace('/', '.')}", CaracatronSpawnText.readable(id.path))
     }
 
-    private fun itemName(id: ResourceLocation): Component = BuiltInRegistries.ITEM.get(id).description
 
     private fun bulleted(line: Component): Component = Component.literal(BULLET).append(line)
 

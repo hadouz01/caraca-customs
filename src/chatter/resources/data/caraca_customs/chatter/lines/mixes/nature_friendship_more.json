@@ -1,0 +1,200 @@
+{
+  "lines": [
+    {
+      "id": "nf_aff_high",
+      "text": {
+        "en_us": "{sound}~ Every day with you is a good day, {trainer}. Even the rainy ones. Especially the rainy ones.",
+        "pt_br": "{sound}~ Todo dia com você é um bom dia, {trainer}. Até os de chuva. Principalmente os de chuva."
+      },
+      "when": {
+        "nature": "affectionate",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nf_aff_low",
+      "text": {
+        "en_us": "{sound}... I want to be close to you, {trainer}. But you always walk so far ahead.",
+        "pt_br": "{sound}... quero ficar perto de você, {trainer}. Mas você sempre anda tão na frente."
+      },
+      "when": {
+        "nature": "affectionate",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nf_need_high",
+      "text": {
+        "en_us": "{sound}~ You always come back for me, {trainer}. Always. I don't need to worry anymore. Right?",
+        "pt_br": "{sound}~ Você sempre volta por mim, {trainer}. Sempre. Não preciso mais me preocupar. Né?"
+      },
+      "when": {
+        "nature": "needy",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nf_need_low",
+      "text": {
+        "en_us": "{sound}... are you going to leave me in the PC again, {trainer}? I'll be good. I promise.",
+        "pt_br": "{sound}... você vai me deixar no PC de novo, {trainer}? Eu me comporto. Prometo."
+      },
+      "when": {
+        "nature": "needy",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nf_gen_high",
+      "text": {
+        "en_us": "{sound}. {trainer}, walking quietly next to you is my favorite thing. No words needed.",
+        "pt_br": "{sound}. {trainer}, andar quietinho do seu lado é minha coisa favorita. Não precisa de palavras."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nf_ene_high",
+      "text": {
+        "en_us": "{sound}! You and me, {trainer}! Unstoppable! Let's go do something amazing!",
+        "pt_br": "{sound}! Você e eu, {trainer}! Imparáveis! Vamos fazer alguma coisa incrível!"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nf_ene_low",
+      "text": {
+        "en_us": "{sound}. I have so much energy and you never let me use it, {trainer}. What's the point?",
+        "pt_br": "{sound}. Tenho tanta energia e você nunca me deixa usar, {trainer}. Pra quê?"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nf_tri_high",
+      "text": {
+        "en_us": "{sound}! I only play tricks on people I like. {trainer}, so you get the most! Lucky you! Hehe!",
+        "pt_br": "{sound}! Só prego peça em quem eu gosto. {trainer}, então você ganha mais que todo mundo! Sortud{t:o|a|e}! Hehe!"
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "high"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nf_tri_low",
+      "text": {
+        "en_us": "{sound}. My pranks used to be fun. Now they're just... revenge. Hehe.",
+        "pt_br": "{sound}. Minhas pegadinhas eram divertidas. Agora são só... vingança. Hehe."
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nf_gru_high",
+      "text": {
+        "en_us": "{sound}. I complain about everything. Except you, {trainer}. Don't make it weird.",
+        "pt_br": "{sound}. Reclamo de tudo. Menos de você, {trainer}. Não deixa isso estranho."
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nf_sto_high",
+      "text": {
+        "en_us": "{sound}. I don't say it much. But I'd follow you anywhere, {trainer}. Anywhere.",
+        "pt_br": "{sound}. Não falo muito. Mas eu te seguia pra qualquer lugar, {trainer}. Qualquer lugar."
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nf_sto_low",
+      "text": {
+        "en_us": "{sound}. I'll do my job. That's all. Don't expect more than that, {trainer}.",
+        "pt_br": "{sound}. Vou fazer meu trabalho. Só isso. Não espera mais que isso, {trainer}."
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nf_exi_high",
+      "text": {
+        "en_us": "{sound_long}. I've thought about it a lot. Out of everything in the world, being here with you makes the most sense, {trainer}.",
+        "pt_br": "{sound_long}. Pensei muito sobre isso. De tudo no mundo, estar aqui com você é o que mais faz sentido, {trainer}."
+      },
+      "when": {
+        "nature": "existential",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nf_exi_low",
+      "text": {
+        "en_us": "{sound_long}. Why am I here? {trainer}, why with you? Some days I don't have an answer.",
+        "pt_br": "{sound_long}. Por que eu tô aqui? {trainer}, por que com você? Tem dia que não tenho resposta."
+      },
+      "when": {
+        "nature": "existential",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

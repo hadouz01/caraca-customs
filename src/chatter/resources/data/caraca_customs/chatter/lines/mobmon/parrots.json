@@ -1,0 +1,269 @@
+{
+  "group": "self",
+  "voice": [
+    "mob",
+    "pokemon"
+  ],
+  "lines": [
+    {
+      "id": "nonsense_1",
+      "text": {
+        "en_us": "R Frog Okra.",
+        "pt_br": "R Sapo Quiabo."
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_2",
+      "text": {
+        "en_us": "If I go there hi Miss {player} wooden nail.",
+        "pt_br": "Se eu for lá oi dona {player} prego de madeira."
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_3",
+      "text": {
+        "en_us": "{trainer}! {trainer}!",
+        "pt_br": "{trainer}! {trainer}!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_4",
+      "text": {
+        "en_us": "Cracker cracker, Tuesday is a spoon!",
+        "pt_br": "Biscoito biscoito, terça-feira é uma colher!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_5",
+      "text": {
+        "en_us": "Hello hello, the potato said goodbye.",
+        "pt_br": "Alô alô, a batata disse tchau."
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_6",
+      "text": {
+        "en_us": "Three buckets of whistle, please!",
+        "pt_br": "Três baldes de assobio, por favor!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_7",
+      "text": {
+        "en_us": "{trainer}, the moon is made of left socks!",
+        "pt_br": "{trainer}, a lua é feita de meias esquerdas!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_8",
+      "text": {
+        "en_us": "Brrrawk! Grandma's bicycle sings in the rain!",
+        "pt_br": "Brrrac! A bicicleta da vovó canta na chuva!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_9",
+      "text": {
+        "en_us": "Who's there? Banana. Banana who? Banana Tuesday!",
+        "pt_br": "Quem é? Banana. Que banana? Banana de terça!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_10",
+      "text": {
+        "en_us": "What a pretty bird! Hi, {player}! What a pretty doorknob!",
+        "pt_br": "Que pássaro lindo! Oi, {player}! Que maçaneta linda!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_11",
+      "text": {
+        "en_us": "Bawk! The carpet owes me a cookie.",
+        "pt_br": "Brac! O tapete me deve uma bolacha."
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_12",
+      "text": {
+        "en_us": "Seven, eleven, purple, cheese!",
+        "pt_br": "Sete, onze, roxo, queijo!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_13",
+      "text": {
+        "en_us": "Hey {player}, the chicken knows the password!",
+        "pt_br": "Ei {player}, a galinha sabe a senha!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_14",
+      "text": {
+        "en_us": "Squawk! Turn left at the sandwich!",
+        "pt_br": "Cuááá! Vira à esquerda no sanduíche!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_15",
+      "text": {
+        "en_us": "Good morning, good night, good furnace!",
+        "pt_br": "Bom dia, boa noite, boa fornalha!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_16",
+      "text": {
+        "en_us": "{trainer} {trainer} dinner cloud!",
+        "pt_br": "{trainer} {trainer} nuvem de janta!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_17",
+      "text": {
+        "en_us": "Paper boat, paper boat, captain cabbage!",
+        "pt_br": "Barquinho de papel, barquinho de papel, capitão repolho!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_18",
+      "text": {
+        "en_us": "Rawk! I sold the river for a button.",
+        "pt_br": "Rac! Vendi o rio por um botão."
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_19",
+      "text": {
+        "en_us": "The clock went to the beach in flip-flops!",
+        "pt_br": "O relógio foi à praia de chinelo!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    },
+    {
+      "id": "nonsense_20",
+      "text": {
+        "en_us": "Ding dong, {player}, it's raining pancakes!",
+        "pt_br": "Dim dom, {player}, tá chovendo panqueca!"
+      },
+      "when": {
+        "species": [
+          "parrot",
+          "chatot"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "lines": [
+    {
+      "id": "fight_1",
+      "text": {
+        "en_us": "My fists are itching. Find me a strong opponent, {trainer}! {sound}!",
+        "pt_br": "Meus punhos tão coçando. Me arruma um oponente forte, {trainer}! {sound}!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "fight_2",
+      "text": {
+        "en_us": "Every battle makes me stronger. I want more! {sound_twice}!",
+        "pt_br": "Cada batalha me deixa mais forte. Eu quero mais! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fight_3",
+      "text": {
+        "en_us": "That Pokémon over there looks tough. {trainer}, can I challenge it? Please? {sound}.",
+        "pt_br": "Aquele Pokémon ali parece forte. {trainer}, posso desafiar? Por favor? {sound}."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "rest_1",
+      "text": {
+        "en_us": "Resting is just training for the next fight. {sound}.",
+        "pt_br": "{sound_twice}... Descansar é só treino pra próxima luta."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave",
+        "calm"
+      ]
+    },
+    {
+      "id": "honor_1",
+      "text": {
+        "en_us": "{sound_long}... I don't fight to hurt. I fight to grow. And to win. Mostly to win.",
+        "pt_br": "{sound_long}... Eu não luto pra machucar. Luto pra crescer. E pra vencer. Principalmente pra vencer."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I can smell a strong opponent nearby. Let's find it, {trainer}!",
+        "pt_br": "{sound}! Sinto cheiro de oponente forte por perto. {trainer}, vamos achar!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "My muscles are warm and ready. Point me at something! {sound_twice}!",
+        "pt_br": "Meus músculos tão aquecidos e prontos. Me aponta pra alguma coisa! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Every trainer we pass is a potential rival. I like those odds.",
+        "pt_br": "{sound}. Todo treinador que a gente passa é um rival em potencial. Gosto dessas chances."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I shadow-boxed a tree for an hour. The tree didn't fight back. Boring. {sound}.",
+        "pt_br": "Fiz luta de sombra com uma árvore por uma hora. Ela não revidou. Chato. {sound}."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! One more battle! Just one! Okay, three!",
+        "pt_br": "{sound}! Mais uma batalha! Só uma! Tá, três!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "A day without battling is a day without growing. {sound}.",
+        "pt_br": "Um dia sem batalha é um dia sem crescer. {sound}."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}! I want to fight the strongest Pokémon in this region!",
+        "pt_br": "{sound_long}! Quero lutar com o Pokémon mais forte dessa região!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Resting, {trainer}? Fine. But I'm visualizing my next fight. {sound}.",
+        "pt_br": "Descansar, {trainer}? Tá. Mas tô imaginando minha próxima luta. {sound}."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave",
+        "calm"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Win or lose, I just want a good fight.",
+        "pt_br": "{sound}. Ganhando ou perdendo, só quero uma boa luta."
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Did that wild Pokémon just look at me? That's a challenge. {sound}! Accepted!",
+        "pt_br": "Aquele Pokémon selvagem me olhou? Isso é um desafio. {sound}! Aceito!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

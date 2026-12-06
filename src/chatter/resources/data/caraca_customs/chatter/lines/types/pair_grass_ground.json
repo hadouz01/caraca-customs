@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Roots in the earth, leaves in the sun. I'm half garden, half hill.",
+        "pt_br": "{sound}. Raízes na terra, folhas no sol. Sou metade jardim, metade morro."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing. Ground, Rock barely touch me. I'm deeply rooted. Literally.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada. Terrestre e Pedra mal me atingem. Tenho raízes profundas. Literalmente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. Frost kills my leaves and freezes my soil. Worst enemy.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. A geada mata minhas folhas e congela meu solo. Pior inimigo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. A whole tree grows on my back. Birds nest in it. I don't mind. I just walk carefully.",
+        "pt_br": "{sound}. Uma árvore inteira cresce nas minhas costas. Pássaros fazem ninho nela. Não ligo. Só ando com cuidado."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Ancient forests grew on the backs of creatures like me. The ground remembers.",
+        "pt_br": "{sound_long}. Florestas antigas cresciam nas costas de criaturas como eu. O chão lembra."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I dug a little pit and planted a seed in it! In a week it'll be a tree! On my back!",
+        "pt_br": "{sound}! Cavei a terra e plantei uma semente! Em uma semana vai ser uma árvore! Nas minhas costas!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. The soil here is rich. Dark, crumbly, full of worms. My roots are very happy.",
+        "pt_br": "{sound}. O solo aqui é rico. Escuro, fofinho, cheio de minhoca. Minhas raízes tão muito felizes."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. When I stomp, the ground shakes and the leaves on my back rustle. Very dramatic. I like it.",
+        "pt_br": "{sound}. Quando eu piso forte, o chão treme e as folhas nas minhas costas farfalham. Bem dramático. Gosto disso."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Slow. Heavy. Green. I'm basically a walking hill. Don't rush a hill, {trainer}.",
+        "pt_br": "{sound}. Lent{s:o|a|e}. Pesad{s:o|a|e}. Verde. Sou basicamente um morro que anda. Não apressa um morro, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Little Pokémon live in my branches. I'm a home on legs. It's a responsibility. I take it seriously.",
+        "pt_br": "{sound}. Pokémon pequenos moram nos meus galhos. Sou uma casa com pernas. É uma responsabilidade. Levo a sério."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I grew a new branch just so you'd have shade when you walk beside me, {trainer}.",
+        "pt_br": "{sound}~ Fiz crescer um galho novo só pra você ter sombra quando andar do meu lado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You hurry me along like a cart, {trainer}. Hills don't hurry. Neither will I.",
+        "pt_br": "{sound}. Você me apressa feito carroça, {trainer}. Morro não tem pressa. Eu também não vou ter."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Climb on my back and sit under the tree, {trainer}! It's the comfiest spot in the world!",
+        "pt_br": "{sound}~ Sobe nas minhas costas e senta debaixo da árvore, {trainer}! É o lugar mais confortável do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop climbing on me to pick fruit. It's my tree. On my back. Ask first.",
+        "pt_br": "{sound}. Para de subir em mim pra colher fruta. É minha árvore. Nas minhas costas. Pede primeiro."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sat very still and the Villager thought I was a small hill. He built a little fence around me! Hehe!",
+        "pt_br": "{sound}! Fiquei bem parad{s:o|a|e} e o aldeão achou que eu era um morrinho. Fez uma cerquinha em volta de mim! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I plant seeds wherever I walk. In a few years, this road will have trees. My gift to whoever comes after.",
+        "pt_br": "{sound}. Planto sementes por onde passo. Em uns anos, essa estrada vai ter árvores. Meu presente pra quem vier depois."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Earthquake AND leaf storm! I'm a natural disaster! A nice one! A green one!",
+        "pt_br": "{sound}! Terremoto E tempestade de folhas! Sou um desastre natural! Um bonzinho! Um verde!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. The earth grows things, and things grow on me. Where do I end and the land begin? I've stopped asking.",
+        "pt_br": "{sound_long}. A terra faz as coisas crescerem, e as coisas crescem em mim. Onde eu acabo e a terra começa? Parei de perguntar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! My tree drinks, my roots drink, the soil softens! Best weather!",
+        "pt_br": "{sound}! Chuva! Minha árvore bebe, minhas raízes bebem, o solo amolece! Melhor clima!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... snow. My leaves are freezing. My soil is hardening. Find me shelter, {trainer}.",
+        "pt_br": "{sound}... neve. Minhas folhas tão congelando. Meu solo tá endurecendo. Me acha um abrigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "climate": "cold",
+        "weather": "snow"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night birds come back to sleep in my tree. I stay very still until morning.",
+        "pt_br": "{sound}. À noite os pássaros voltam pra dormir na minha árvore. Fico bem parad{s:o|a|e} até de manhã."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Rich soil and open sky. This is good land. I could put my roots down here for a hundred years.",
+        "pt_br": "{sound}~ Solo rico e céu aberto. Essa é uma terra boa. Eu podia fincar minhas raízes aqui por cem anos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "biome": [
+          "forest",
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Good soil right here. Can I dig my feet in for a minute, {trainer}? It's like a snack for my roots.",
+        "pt_br": "{sound}. Solo bom bem aqui. Posso enfiar os pés um minuto, {trainer}? É tipo um lanchinho pras minhas raízes."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "block": "farmland"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ A farm! Little plants growing in rows! They're so cute! Like tiny versions of my tree!",
+        "pt_br": "{sound}~ Uma fazenda! Plantinhas crescendo em fileira! São tão fofas! Tipo versões pequenininhas da minha árvore!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Feet in the dirt, leaves in the sun. Ready.",
+        "pt_br": "{sound}~ Saí. Pés na terra, folhas no sol. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} learned that forests fight back! And the ground too!",
+        "pt_br": "{sound}! {foe} aprendeu que floresta revida! E o chão também!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze my leaves and my soil. I'll thaw. And I'll remember.",
+        "pt_br": "{sound}... {foe} congelou minhas folhas e meu solo. Vou descongelar. E vou lembrar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... let me put my roots in the ground a while, {trainer}. The earth will heal me.",
+        "pt_br": "{sound}... me deixa pôr as raízes no chão um pouco, {trainer}. A terra vai me curar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} likes to perch on my tree. I let {mate}. Birds belong in trees. Even moving ones.",
+        "pt_br": "{sound}. {mate} gosta de pousar na minha árvore. Eu deixo. Pássaro é de árvore. Mesmo das que andam."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A home for birds, shade for travelers, a friend for you. That's what a walking forest is for, {trainer}.",
+        "pt_br": "{sound}. Casa pros pássaros, sombra pros viajantes, amizade pra você. É pra isso que serve uma floresta que anda, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

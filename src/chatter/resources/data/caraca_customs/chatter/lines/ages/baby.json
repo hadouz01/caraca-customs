@@ -1,0 +1,735 @@
+{
+  "lines": [
+    {
+      "id": "walk_1",
+      "text": {
+        "en_us": "{sound_long}! {trainer}, wait for me, my legs are tiny!",
+        "pt_br": "{sound_long}! {trainer}, me espera, minhas perninhas são pequenininhas!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "walk_2",
+      "text": {
+        "en_us": "Are we there yet, {trainer}? My little legs walked past three whole Oak trees! Are weee? {sound}!",
+        "pt_br": "Já chegamos, {trainer}? Minhas perninhas já passaram por três árvores de Carvalho inteiras! Já chegamooos? {sound}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "look_1",
+      "text": {
+        "en_us": "{trainer}, look! A bug! Can I keep it? {sound_twice}!",
+        "pt_br": "{trainer}, olha! Um bichinho! Posso ficar com ele? {sound_twice}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "look_2",
+      "text": {
+        "en_us": "Everything is so bigger than me out here... {sound}... (・o・)",
+        "pt_br": "Tudo é tão maior que eu aqui fora... {sound}... (・o・)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "hold_1",
+      "text": {
+        "en_us": "Can you carry me for a little bit, {trainer}? I'm so light, even a Pidgey could carry me! {sound}~",
+        "pt_br": "Me leva no colo um pouquinho, {trainer}? Eu sou tão levinh{s:o|a|e} que até um Pidgey me carregava! {sound}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "proud_1",
+      "text": {
+        "en_us": "I walked all this way by myself! Did you see, {trainer}? {sound}!",
+        "pt_br": "Eu andei tudo isso sozinh{s:o|a}! Você viu, {trainer}? {sound}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "hungry_1",
+      "text": {
+        "en_us": "My tummy is making noises... {sound}... is it snack time, {trainer}?",
+        "pt_br": "Minha barriguinha tá fazendo barulho... {sound}... já é hora do lanche, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "scared_1",
+      "text": {
+        "en_us": "That noise was scary! Was it a Zombie, {trainer}? Stay close, okay? {sound}...",
+        "pt_br": "Esse barulho foi assustador! Era um Zumbi, {trainer}??? Fica pertinho, tá? {sound}..."
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "play_1",
+      "text": {
+        "en_us": "Let's play tag! {trainer}, you're it! {sound_twice}~",
+        "pt_br": "Vamos brincar de pega-pega! {trainer}, tá com você! {sound_twice}~"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "song_1",
+      "text": {
+        "en_us": "{sound}, {sound_short}, {sound_twice}! I made a song for the Chickens! Do you like it, {trainer}?",
+        "pt_br": "{sound}, {sound_short}, {sound_twice}! Fiz uma música pras Galinhas! Gostou, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "learn_1",
+      "text": {
+        "en_us": "{sound_long}... I want to be big and strong one day, just like you, {trainer}!",
+        "pt_br": "{sound_long}... Um dia eu quero ser grande e forte igual a você, {trainer}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "yawn_1",
+      "text": {
+        "en_us": "{sound_long}... (yawn) I'm not sleepy... I'm just resting my eyes...",
+        "pt_br": "{sound_long}... (bocejo) Eu não tô com sono... só tô descansando meus olhinhos..."
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "I love you this much, {trainer}! (stretches out as wide as it can) {sound_twice}!",
+        "pt_br": "Eu te amo deeeste tamanho, {trainer}! (se espicha o máximo que consegue) {sound_twice}!"
+      },
+      "when": {
+        "age": "baby",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "love_2",
+      "text": {
+        "en_us": "{trainer}, you're my favorite person in the whole wide world! {sound}~ (≧◡≦)",
+        "pt_br": "{trainer}, você é minha pessoa favorita do mundo inteirinho, sabia?? {sound}~ (≧◡≦)"
+      },
+      "when": {
+        "age": "baby",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "shy_1",
+      "text": {
+        "en_us": "...who are you again? {sound}... I'm watching you.",
+        "pt_br": "...quem é você mesmo? {sound}... tô de olho em você."
+      },
+      "when": {
+        "age": "baby",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound_long}... (yawn) so sleepy... can I take a little nap here, {trainer}? :3",
+        "pt_br": "{sound_long}... (bocejo) que soninho... será que posso tirar um cochilinho aqui, {trainer}? :3"
+      },
+      "when": {
+        "age": "baby",
+        "time": "night"
+      }
+    },
+    {
+      "id": "night_2",
+      "text": {
+        "en_us": "It's so dark... can I walk right up against you, {trainer}? {sound}...",
+        "pt_br": "Tá tão escuro... posso andar encostadinh{s:o|a|o} em você, {trainer}? {sound}..."
+      },
+      "when": {
+        "age": "baby",
+        "time": "night"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I counted all my toes! There's... a lot! {sound}~",
+        "pt_br": "Eu contei todos os dedinhos! Tem... um montão! {sound}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Is that cloud shaped like a berry, {trainer}? It is! I want to eat the cloud! {sound_long}~",
+        "pt_br": "Aquela nuvem tem formato de fruta, {trainer}? Tem sim! Quero comer a nuvem! {sound_long}~"
+      },
+      "when": {
+        "age": "baby",
+        "clouds": "on",
+        "sky": "open",
+        "time": "day"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "I'm being very brave today. Did you notice, {trainer}? {sound}.",
+        "pt_br": "{sound_long}... Eu tô sendo muito corajos{s:o|a|e} hoje. Você reparou, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "{trainer}, {trainer}, {trainer}! ...I forgot what I wanted to say. {sound}~",
+        "pt_br": "{trainer}, {trainer}, {trainer}! ...Esqueci o que ia falar. {sound}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "more_5",
+      "text": {
+        "en_us": "When I grow up, can I still sleep next to you, {trainer}? {sound}...",
+        "pt_br": "Quando eu crescer, ainda posso dormir do seu lado, {trainer}? {sound}..."
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "more_6",
+      "text": {
+        "en_us": "That flower said hi to me! ...Okay, it was the wind. But still! {sound_long}~",
+        "pt_br": "Aquela flor me deu oi! ...Tá, foi o vento. Mas mesmo assim! {sound_long}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I found a pebble! It's the most beautiful pebble ever! (✿◠‿◠)",
+        "pt_br": "{sound}~ Achei uma pedrinha! É a pedrinha mais linda do mundo! (✿◠‿◠)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{trainer}, my tummy says hi! {sound_twice}! (｡•ᴗ•｡)",
+        "pt_br": "{trainer}, minha barriguinha tá dando oi! {sound_twice}! (｡•ᴗ•｡)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "Wait wait wait, {trainer}! My shoe... I don't have shoes. Never mind! {sound}~",
+        "pt_br": "Espera espera espera, {trainer}! Meu sapato... eu não tenho sapato. Deixa pra lá! {sound}~"
+      },
+      "when": {
+        "age": "baby",
+        "egg_group": "human_like"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_long}... I tripped. But I didn't cry! Okay, a little. (╥﹏╥)",
+        "pt_br": "{sound_long}... eu tropecei. Mas não chorei! Tá, só um pouquinho. (╥﹏╥)"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "Is this a puddle or a tiny ocean, {trainer}? {sound}?! (°o°)",
+        "pt_br": "Isso é uma poça ou um oceaninho, {trainer}? {sound}?! (°o°)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I want to walk so close to you that we bump into each other, {trainer}. {sound}~ (っ˘ω˘ς)",
+        "pt_br": "Quero andar tão pertinho de você que a gente vai se esbarrar, {trainer}. {sound}~ (っ˘ω˘ς)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "Bzzz! I'm a Beedrill! ...No, I'm me again. {sound_twice}!",
+        "pt_br": "Bzzz! Eu sou um Beedrill! ...Não, voltei a ser eu. {sound_twice}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}! Can we name that cloud, {trainer}? I'll call it Fluffy! (≧▽≦)",
+        "pt_br": "{sound}! A gente pode dar nome pra aquela nuvem, {trainer}? Vou chamar de Fofinha! (≧▽≦)"
+      },
+      "when": {
+        "age": "baby",
+        "clouds": "on",
+        "sky": "open",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "Why do trees not walk, {trainer}? They have legs! Roots are legs, right? {sound}?",
+        "pt_br": "Por que as árvores não andam, {trainer}? Elas têm pernas! Raiz é perna, né? {sound}?"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I can count to five! One, two, {sound}, four, five! Yay!",
+        "pt_br": "Eu sei contar até cinco! Um, dois, {sound}, quatro, cinco! Eba!"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "My legs are tired... carry me like a sack of berries, {trainer}? {sound_long}~ (´•ω•`)",
+        "pt_br": "Minhas perninhas cansaram... me carrega igual um saquinho de frutas, {trainer}? {sound_long}~ (´•ω•`)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I made a friend! It was a ladybug. It flew away. {sound}... (｡•́︿•̀｡)",
+        "pt_br": "Fiz um amiguinho! Era uma joaninha. Ela voou embora. {sound}... (｡•́︿•̀｡)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_twice}! I'm a big helper! {trainer}, what can I help with? Anything!",
+        "pt_br": "{sound_twice}! Eu sou um ajudante grandão! Ajudo com o quê, {trainer}? Qualquer coisa!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "When you laugh, I laugh too, {trainer}! {sound}~ Hihihi! (≧◡≦)",
+        "pt_br": "Quando você ri, eu rio também, {trainer}! {sound}~ Hihihi! (≧◡≦)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "I'm hiding! You can't see me, {trainer}! {sound}... (I'm behind your leg)",
+        "pt_br": "Eu tô escondid{s:o|a|e}! Você não me vê, {trainer}! {sound}... (tô atrás da sua perna)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{trainer}, can I have the shiny thing? Pleeeease? {sound_long}~ (◕ᴗ◕✿)",
+        "pt_br": "{trainer}, posso ficar com a coisa brilhante? Por favooooor? {sound_long}~ (◕ᴗ◕✿)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "I sneezed and it was so loud! {sound}! Achoo! Did you hear, {trainer}?",
+        "pt_br": "Eu espirrei e foi muito alto! {sound}! Atchim! Você ouviu, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "The grass tickles my feet! {sound_twice}! Hehehe!",
+        "pt_br": "A grama faz cócegas nos meus pezinhos! {sound_twice}! Hehehe!"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}... is that big Pokémon mean? {trainer}, will you protect me? (・_・;)",
+        "pt_br": "{sound}... aquele Pokémon grandão é malvado? {trainer}, você me protege? (・_・;)"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I love you more than berries, {trainer}! And I love berries a LOT! {sound}~ ♡",
+        "pt_br": "Eu te amo mais que fruta, {trainer}! E eu amo MUITO fruta! {sound}~ ♡"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}! Look, I can spin, {trainer}! Wheee... I'm dizzy... @_@",
+        "pt_br": "{sound}! Olha, eu sei girar, {trainer}! Uhuuu... fiquei tont{s:o|a|e}... @_@"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "My name is {self}! Do you know my name? {sound}? I know yours! {trainer}!",
+        "pt_br": "Meu nome é {self}! Você sabe meu nome? {sound}? Eu sei o seu! {trainer}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "When I'm big I'll carry YOU, {trainer}. Promise! {sound}! (ง'̀-'́)ง",
+        "pt_br": "Quando eu for grande, eu que vou te carregar, {trainer}. Prometo! {sound}! (ง'̀-'́)ง"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Shhh, the flowers are sleeping. {sound}... (˘ω˘)",
+        "pt_br": "Shhh, as florzinhas tão dormindo. {sound}... (˘ω˘)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "I drew a circle in the dirt. {trainer}, it's you! {sound}~ Do you like it?",
+        "pt_br": "Desenhei um círculo na terra. {trainer}, é você! {sound}~ Gostou?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "{sound_long}... I want a snack... a small one... a medium one... a big one!",
+        "pt_br": "{sound_long}... eu quero um lanchinho... um pequeno... um médio... um grandão!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "Butterflies are my best friends today. Tomorrow too! {sound}~ (ﾉ´ヮ`)ﾉ*: ･ﾟ",
+        "pt_br": "As Butterfrees são minhas melhores amigas hoje. Amanhã também! {sound}~ (ﾉ´ヮ`)ﾉ*: ･ﾟ"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "{sound}! I'm not lost, I'm exploring! ...Where are we, {trainer}?",
+        "pt_br": "{sound}! Eu não tô perdid{s:o|a|e}, tô explorando! ...Onde a gente tá, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "Can I sleep in your bag tonight, {trainer}? It looks cozy. {sound}~",
+        "pt_br": "Posso dormir na sua mochila hoje, {trainer}? Parece quentinha. {sound}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "You smell like home, {trainer}. {sound_long}~ (*˘︶˘*)",
+        "pt_br": "Você tem cheirinho de casa, {trainer}. {sound_long}~ (*˘︶˘*)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_31",
+      "text": {
+        "en_us": "The big ones say I'm small. I'm not small, I'm fun-sized! {sound}!",
+        "pt_br": "Os grandes dizem que eu sou pequen{s:o|a|e}. Eu não sou pequen{s:o|a|e}, sou tamanho divertido! {sound}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_32",
+      "text": {
+        "en_us": "{sound_twice}! I want to battle! ...Can you stay right behind me while I battle, {trainer}?",
+        "pt_br": "{sound_twice}! Quero batalhar! ...Você fica bem atrás de mim enquanto eu batalho, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_33",
+      "text": {
+        "en_us": "A bird looked at me! I looked back! {sound}! We're friends now, {trainer}!",
+        "pt_br": "Um Pidgey olhou pra mim! Eu olhei de volta! {sound}! Agora somos amigos, {trainer}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_34",
+      "text": {
+        "en_us": "{sound}... I had a bad dream... can I stay close, {trainer}? (｡•́︿•̀｡)",
+        "pt_br": "{sound}... tive um sonho ruim... posso ficar pertinho, {trainer}? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_35",
+      "text": {
+        "en_us": "Is it my birthday, {trainer}? Every day should be my birthday! {sound}~",
+        "pt_br": "É meu aniversário, {trainer}? Todo dia devia ser meu aniversário! {sound}~"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_36",
+      "text": {
+        "en_us": "I learned a new word today: \"adventure\"! {sound}! Ad-ven-ture!",
+        "pt_br": "Aprendi uma palavra nova hoje: \"aventura\"! {sound}! A-ven-tu-ra!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_37",
+      "text": {
+        "en_us": "{sound_long}~ Your hands are warm, {trainer}. Pat me more? (´ ω `♡)",
+        "pt_br": "{sound_long}~ Suas mãos são quentinhas, {trainer}. Faz mais carinho? (´ ω `♡)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_38",
+      "text": {
+        "en_us": "I'm going to be brave like the big ones! {sound}! ...After my nap.",
+        "pt_br": "Eu vou ser corajos{s:o|a|e} igual os grandes! {sound}! ...Depois da soneca."
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_39",
+      "text": {
+        "en_us": "Mud! I'm brown now! {sound_twice}! Do I look cool, {trainer}?",
+        "pt_br": "Lama! Agora eu tô marrom! {sound_twice}! Tô legal, {trainer}?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_40",
+      "text": {
+        "en_us": "{sound}! Where do berries come from? {trainer}, do they grow in your bag?",
+        "pt_br": "{sound}! De onde vêm as frutas? {trainer}, elas nascem na sua mochila?"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_41",
+      "text": {
+        "en_us": "Bye bye, little flower! I'll visit you tomorrow, {trainer}! {sound}~ (^_^)/",
+        "pt_br": "Tchau tchau, florzinha! Amanhã eu te visito, {trainer}! {sound}~ (^_^)/"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_42",
+      "text": {
+        "en_us": "I'm one whole Pokémon tall! That's really tall! {sound}!",
+        "pt_br": "Eu tenho a altura de um Pokémon inteiro! Isso é muito alto! {sound}!"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_43",
+      "text": {
+        "en_us": "{sound}~ I'll share my favorite stick with you, {trainer}. It's very special.",
+        "pt_br": "{sound}~ Vou dividir meu graveto favorito com você, {trainer}. Ele é muito especial."
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_44",
+      "text": {
+        "en_us": "Uh oh... I think I ate something weird. {sound_long}... (×_×)",
+        "pt_br": "Ih... acho que comi alguma coisa esquisita. {sound_long}... (×_×)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_45",
+      "text": {
+        "en_us": "Hug time! Hug time! {sound_twice}! ⊂(◉‿◉)つ",
+        "pt_br": "Hora do abraço! Hora do abraço! {sound_twice}! ⊂(◉‿◉)つ"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

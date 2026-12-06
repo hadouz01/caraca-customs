@@ -1,0 +1,188 @@
+{
+  "lines": [
+    {
+      "id": "ser_1",
+      "text": {
+        "en_us": "Listen, {trainer}... the wind is singing through the leaves. {sound}...",
+        "pt_br": "Escuta, {trainer}... o vento tá cantando entre as folhas. {sound}..."
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    },
+    {
+      "id": "ser_2",
+      "text": {
+        "en_us": "{sound}! There's no rush. Let's enjoy the path, {trainer}.",
+        "pt_br": "{sound}! Não há pressa. Vamos aproveitar o caminho, {trainer}."
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ser_3",
+      "text": {
+        "en_us": "Breathe in slowly. Breathe out. See, {trainer}? Better already. {sound}.",
+        "pt_br": "Inspira devagar. Expira. Viu, {trainer}? Já tá melhor. {sound_long}~"
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ser_4",
+      "text": {
+        "en_us": "The world gets quiet at this hour. I love this feeling. {sound}~",
+        "pt_br": "O mundo fica quieto nessa hora. Adoro essa sensação. {sound}~"
+      },
+      "when": {
+        "temperament": "serene",
+        "time": [
+          "dusk",
+          "night"
+        ]
+      },
+      "tone": [
+        "sweet",
+        "calm"
+      ]
+    },
+    {
+      "id": "ser_5",
+      "text": {
+        "en_us": "{sound_twice}... Rain on still water... the most peaceful sound there is.",
+        "pt_br": "{sound_twice}... Chuva em água parada... o som mais tranquilo que existe."
+      },
+      "when": {
+        "temperament": "serene",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "The world is loud. Let's sit by this river like the Lotad and be quiet for a moment, {trainer}. {sound}~",
+        "pt_br": "O mundo é barulhento. {trainer}, vamos sentar na beira desse rio que nem os Lotad e ficar em silêncio um pouco. {sound}~"
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Watch the leaves drift down, {trainer}. No hurry, no worry. {sound_long}~",
+        "pt_br": "Olha as folhas descendo, {trainer}. Sem pressa, sem preocupação. {sound_long}~"
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Breathe with me. In... out... there.",
+        "pt_br": "{sound}. Respira comigo. Inspira... expira... pronto."
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Calm water reflects the sky perfectly. A calm mind does the same. {sound}.",
+        "pt_br": "Água calma reflete o céu perfeitamente. Uma mente calma também. {sound}."
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ The sound of the wind through the grass is my favorite song.",
+        "pt_br": "{sound}~ O som do vento na grama é minha música favorita."
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Anger is heavy. Let's put it down here and walk on, {trainer}. {sound}.",
+        "pt_br": "A raiva é pesada. Vamos deixar ela aqui e seguir em frente, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}. Everything in its time. The flowers know this.",
+        "pt_br": "{sound_long}. Tudo a seu tempo. As flores sabem disso."
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "A gentle day is a gift. Let's not waste it, {trainer}. {sound}.",
+        "pt_br": "Um dia tranquilo é um presente. N desperdiçar, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "serene"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. I feel at peace when you're near, {trainer}.",
+        "pt_br": "{sound}. Me sinto em paz quando você tá por perto, {trainer}."
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Even after battles, the world returns to stillness. {sound}. So do I.",
+        "pt_br": "Até depois das batalhas, o mundo volta à calmaria. {sound}. Eu também."
+      },
+      "when": {
+        "temperament": "serene"
+      }
+    }
+  ]
+}

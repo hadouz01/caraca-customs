@@ -14,19 +14,23 @@ import kotlin.math.ceil
  * Screen color select at the top of the Caracatron. Clicking it opens a drawer with every color ([CaracatronColors]),
  * [VISIBLE_ROWS] at a time. While it's open it takes every click: a row picks that color, anywhere else closes it.
  * Closed, it shows the name of the current page; the mouse wheel still switches colors over it. The select grows with
- * the name it shows, centered, with its arrow right after the name.
+ * the name it shows, centered, with its arrow right after the name and a lock before it, which stops the wheel from
+ * changing the color while closed. While the lock is closed, clicking the name opens a drawer with the pages instead
+ * ([CaracatronPage]).
  *
  * @param colors Color folders to choose from.
  * @param selected Color folder in use.
  * @param onSelect Called with the folder of a newly picked color.
+ * @param onPage Called with the page picked from the page drawer.
  *
  * @author hadouz01
- * @since 1.16.0
+ * @since 1.7.2
  */
 class CaracatronColorSelect(
     private val colors: List<String>,
     selected: String,
-    private val onSelect: (String) -> Unit
+    private val onSelect: (String) -> Unit,
+    private val onPage: (CaracatronPage) -> Unit = {}
 ) {
 
     companion object {
@@ -39,8 +43,8 @@ class CaracatronColorSelect(
         private const val DRAWER_WIDTH = 52
 
         private const val DRAWER_TOP = 24
-        private const val ROW_HEIGHT = 7
         private const val VISIBLE_ROWS = 5
+        private const val PAGE_ROWS = 6
         private const val ROW_SWATCH_SIZE = 5
         private const val BOX_SWATCH_SIZE = 3
         private const val SWATCH_U = 40
@@ -52,11 +56,16 @@ class CaracatronColorSelect(
         private const val ARROW_HEIGHT = 6
         private const val SCALE = 0.5f
 
-        private const val HOVER_COLOR = 0x30FFFFFF
-        private const val SELECTED_COLOR = 0x50FFFFFF
-        private const val DRAWER_COLOR = 0xF0141E21.toInt()
-        private const val DRAWER_BORDER = 0xFF606B6E.toInt()
-        private const val DRAWER_Z = 400.0f
+        private const val LOCK_GAP = 1
+        private const val LOCK_WIDTH = 4
+        private const val LOCK_COLOR = 0xFFFFFFFF.toInt()
+        private const val LOCK_SHADOW = 0xFF3F3F3F.toInt()
+
+        /**
+         * Lock icons drawn pixel by pixel at half size, closed and open, `#` being a pixel.
+         */
+        private val LOCKED = listOf("..###..", ".#...#.", ".#...#.", ".#...#.", "#######", "###.###", "###.###", "#######", "#######")
+        private val UNLOCKED = listOf("..###..", ".#...#.", ".#.....", ".#.....", "#######", "###.###", "###.###", "#######", "#######")
     }
 
     /**
@@ -65,22 +74,24 @@ class CaracatronColorSelect(
     var selected: String = selected
         private set
 
+    private val drawer = CaracatronDrawer(DRAWER_X, DRAWER_WIDTH, DRAWER_TOP, opensUp = false, visibleRows = colors.size.coerceAtLeast(VISIBLE_ROWS))
+
+    private val pageDrawer = CaracatronDrawer(DRAWER_X, DRAWER_WIDTH, DRAWER_TOP, opensUp = false, visibleRows = PAGE_ROWS)
+
+    private var shownPage: CaracatronPage? = null
+
+    private val pages: List<CaracatronPage> get() = CaracatronPage.entries.filter { it.enabled }
+
     /**
-     * Whether the drawer is open.
+     * Whether the color drawer or the page drawer is open.
      */
-    var isOpen: Boolean = false
-        private set
+    val isOpen: Boolean get() = drawer.isOpen || pageDrawer.isOpen
 
     /**
      * Left edge and width of the select, sized to the name it shows and centered on [CENTER_X] on every draw.
      */
     private var boxX = DRAWER_X
     private var boxWidth = DRAWER_WIDTH
-
-    private val rows: Int get() = colors.size.coerceAtMost(VISIBLE_ROWS)
-    private val drawerBottom: Int get() = DRAWER_TOP + rows * ROW_HEIGHT
-
-    private val scroll = CaracatronScrollBar(DRAWER_X + DRAWER_WIDTH - 3, DRAWER_TOP + 1, DRAWER_TOP + VISIBLE_ROWS * ROW_HEIGHT - 1, 2, 1, 6)
 
     /**
      * Draws the select and, while open, the drawer over everything else.
@@ -92,6 +103,7 @@ class CaracatronColorSelect(
      * @param mouseY Mouse y relative to the Caracatron.
      * @param pageName Name of the page being shown, written in bold on the select while it's closed. While it's open, the
      * select shows the color in use, like the drawer.
+     * @param page Page being shown, marked in the page drawer.
      */
     fun render(
         context: GuiGraphics,
@@ -99,62 +111,76 @@ class CaracatronColorSelect(
         originY: Int,
         mouseX: Double,
         mouseY: Double,
-        pageName: Component
+        pageName: Component,
+        page: CaracatronPage? = null
     ) {
-        val label = if (isOpen) CaracatronColors.displayName(selected).copy() else pageName.copy().withStyle(ChatFormatting.BOLD)
+        shownPage = page
+        val label = if (drawer.isOpen) CaracatronColors.displayName(selected).copy() else pageName.copy().withStyle(ChatFormatting.BOLD)
         val nameWidth = ceil(Minecraft.getInstance().font.width(label) * SCALE).toInt()
         boxWidth = NAME_X + nameWidth + NAME_GAP + (ARROW_WIDTH * SCALE).toInt() + 1
         boxX = CENTER_X - boxWidth / 2
 
         if (!isOpen && isOverBox(mouseX, mouseY)) {
-            context.fill(originX + boxX, originY + BOX_Y, originX + boxX + boxWidth, originY + BOX_Y + BOX_HEIGHT, HOVER_COLOR)
+            context.fill(originX + boxX, originY + BOX_Y, originX + boxX + boxWidth, originY + BOX_Y + BOX_HEIGHT, CaracatronDrawer.HOVER_COLOR)
         }
         swatch(context, selected, originX + boxX + 1.0f, originY + BOX_Y + 1.0f, BOX_SWATCH_SIZE)
         CaracatronTextColors.drawHeaderText(context, label, originX + boxX + NAME_X, originY + BOX_Y + 0.5, scale = SCALE)
         val arrowX = boxX + NAME_X + nameWidth + NAME_GAP
         arrow(context, CaracatronColors.icon("select_arrow"), originX + arrowX.toFloat(), originY + BOX_Y + 1.0f, pointingUp = isOpen)
 
-        if (isOpen) renderDrawer(context, originX, originY, mouseX, mouseY)
+        renderLock(context, originX, originY, mouseX, mouseY)
+
+        pageDrawer.render(context, originX, originY, mouseX, mouseY, pages.indexOf(page), CaracatronColors.part(selected, "scrollbar_track")) { index, left, rowY ->
+            drawScaledText(context = context, text = pages[index].label().copy(), x = left + 3, y = rowY + 1.5, scale = SCALE, shadow = true)
+        }
+
+        drawer.render(context, originX, originY, mouseX, mouseY, colors.indexOf(selected), CaracatronColors.part(selected, "scrollbar_track")) { index, left, rowY ->
+            val color = colors[index]
+            swatch(context, color, left + 2.0f, rowY + 1.0f, ROW_SWATCH_SIZE)
+            drawScaledText(context = context, text = CaracatronColors.displayName(color).copy(), x = left + 9, y = rowY + 1.5, scale = SCALE, shadow = true)
+        }
     }
 
-    private fun renderDrawer(
-        context: GuiGraphics,
-        originX: Int,
-        originY: Int,
-        mouseX: Double,
-        mouseY: Double
-    ) {
+    /**
+     * Draws the lock right before the select, closed while the color is locked, with a hover box like the select's.
+     */
+    private fun renderLock(context: GuiGraphics, originX: Int, originY: Int, mouseX: Double, mouseY: Double) {
+        val x = originX + lockX
+        val y = originY + BOX_Y
+        if (!isOpen && isOverLock(mouseX, mouseY)) context.fill(x, y, x + LOCK_WIDTH, y + BOX_HEIGHT, CaracatronDrawer.HOVER_COLOR)
+        val pixels = if (CaracatronState.colorWheelLocked) LOCKED else UNLOCKED
         val pose = context.pose()
         pose.pushPose()
-        pose.translate(0.0f, 0.0f, DRAWER_Z)
-
-        val left = originX + DRAWER_X
-        val right = left + DRAWER_WIDTH
-        context.fill(left, originY + DRAWER_TOP, right, originY + drawerBottom, DRAWER_COLOR)
-        context.renderOutline(left - 1, originY + DRAWER_TOP - 1, DRAWER_WIDTH + 2, rows * ROW_HEIGHT + 2, DRAWER_BORDER)
-
-        val hovered = rowAt(mouseX, mouseY)
-        context.enableScissor(left, originY + DRAWER_TOP, right, originY + drawerBottom)
-        colors.forEachIndexed { index, color ->
-            val rowY = originY + DRAWER_TOP + index * ROW_HEIGHT - scroll.offset.toInt()
-            when {
-                color == selected -> context.fill(left, rowY, right, rowY + ROW_HEIGHT, SELECTED_COLOR)
-                index == hovered -> context.fill(left, rowY, right, rowY + ROW_HEIGHT, HOVER_COLOR)
+        pose.translate(x.toFloat(), y.toFloat(), 0.0f)
+        pose.scale(SCALE, SCALE, 1.0f)
+        listOf(1 to LOCK_SHADOW, 0 to LOCK_COLOR).forEach { (offset, color) ->
+            pixels.forEachIndexed { row, line ->
+                line.forEachIndexed { column, pixel ->
+                    if (pixel == '#') context.fill(column + offset, row + offset, column + offset + 1, row + offset + 1, color)
+                }
             }
-            swatch(context, color, left + 2.0f, rowY + 1.0f, ROW_SWATCH_SIZE)
-            drawScaledText(
-                context = context,
-                text = CaracatronColors.displayName(color).copy(),
-                x = left + 9,
-                y = rowY + 1.5,
-                scale = SCALE,
-                shadow = true
-            )
         }
-        context.disableScissor()
-
-        if (colors.size > VISIBLE_ROWS) scroll.render(context, originX, originY, CaracatronColors.icon("scrollbar_slide"), CaracatronColors.part(selected, "scrollbar_track"))
         pose.popPose()
+    }
+
+    /**
+     * Tooltip of the select or the lock under the mouse: the lock's state, or the select's name with the mouse wheel hint
+     * while the color isn't locked.
+     *
+     * @param mouseX Mouse x relative to the Caracatron.
+     * @param mouseY Mouse y relative to the Caracatron.
+     */
+    fun tooltip(mouseX: Double, mouseY: Double): List<Component> {
+        if (isOverLock(mouseX, mouseY)) {
+            val state = if (CaracatronState.colorWheelLocked) "locked" else "unlocked"
+            val lines = mutableListOf<Component>(Component.translatable("text.caraca_customs.caracatron.color_lock.$state"))
+            if (CaracatronState.wheelLocked) {
+                lines += Component.translatable("text.caraca_customs.caracatron.color_lock.forced").withStyle(ChatFormatting.GRAY)
+            }
+            return lines
+        }
+        if (CaracatronState.colorWheelLocked) return listOf(Component.translatable("text.caraca_customs.caracatron.page_select"))
+        return CaracatronPages.wheelTooltip(Component.translatable("option.caraca_customs.caracatron_color"))
     }
 
     /**
@@ -166,24 +192,37 @@ class CaracatronColorSelect(
      */
     fun mouseClicked(mouseX: Double, mouseY: Double): Boolean {
         if (!isOpen) {
+            if (isOverLock(mouseX, mouseY)) {
+                CaracatronState.colorLocked = !CaracatronState.colorLocked
+                return true
+            }
             if (!isOverBox(mouseX, mouseY)) return false
-            open()
+            if (CaracatronState.colorWheelLocked) pageDrawer.open(pages.size, pages.indexOf(shownPage)) else drawer.open(colors.size, colors.indexOf(selected))
             return true
         }
 
-        if (scroll.startDrag(mouseX, mouseY)) return true
-        val color = colors.getOrNull(rowAt(mouseX, mouseY))
+        if (pageDrawer.isOpen) {
+            if (pageDrawer.startDrag(mouseX, mouseY)) return true
+            val page = pages.getOrNull(pageDrawer.rowAt(mouseX, mouseY))
+            pageDrawer.close()
+            if (page != null && page != shownPage) onPage(page)
+            return true
+        }
+
+        if (drawer.startDrag(mouseX, mouseY)) return true
+        val color = colors.getOrNull(drawer.rowAt(mouseX, mouseY))
         if (color != null && color != selected) {
             selected = color
             onSelect(color)
         }
-        isOpen = false
+        drawer.close()
         return true
     }
 
     /**
      * Scrolls the drawer when the mouse is over it. Over the select itself, open or not, the wheel picks the color above
-     * (going up) or below (going down) in the list, going round from the first color to the last and back.
+     * (going up) or below (going down) in the list, going round from the first color to the last and back, unless the
+     * color is locked ([CaracatronState.colorWheelLocked]).
      *
      * @param mouseX Mouse x relative to the Caracatron.
      * @param mouseY Mouse y relative to the Caracatron.
@@ -191,13 +230,11 @@ class CaracatronColorSelect(
      * @return Whether the select or its drawer took the scroll.
      */
     fun mouseScrolled(mouseX: Double, mouseY: Double, amount: Double): Boolean {
-        if (isOverBox(mouseX, mouseY)) {
-            cycle(if (amount > 0) -1 else 1)
+        if (isOverBox(mouseX, mouseY) || isOverLock(mouseX, mouseY)) {
+            if (!CaracatronState.colorWheelLocked) cycle(if (amount > 0) -1 else 1)
             return true
         }
-        if (!isOverDrawer(mouseX, mouseY)) return false
-        scroll.scrollBy(-amount * ROW_HEIGHT)
-        return true
+        return drawer.mouseScrolled(mouseX, mouseY, amount) || pageDrawer.mouseScrolled(mouseX, mouseY, amount)
     }
 
     /**
@@ -220,13 +257,14 @@ class CaracatronColorSelect(
      * @param deltaY Mouse movement since the last drag event.
      * @return Whether the scroll bar is being dragged.
      */
-    fun drag(deltaY: Double): Boolean = isOpen && scroll.drag(deltaY)
+    fun drag(deltaY: Double): Boolean = drawer.drag(deltaY) || pageDrawer.drag(deltaY)
 
     /**
      * Releases the scroll bar.
      */
     fun stopDrag() {
-        scroll.stopDrag()
+        drawer.stopDrag()
+        pageDrawer.stopDrag()
     }
 
     /**
@@ -235,39 +273,26 @@ class CaracatronColorSelect(
      * @param mouseX Mouse x relative to the Caracatron.
      * @param mouseY Mouse y relative to the Caracatron.
      */
-    fun isOver(mouseX: Double, mouseY: Double): Boolean = isOverBox(mouseX, mouseY) || isOverDrawer(mouseX, mouseY)
+    fun isOver(mouseX: Double, mouseY: Double): Boolean {
+        return isOverBox(mouseX, mouseY) || isOverLock(mouseX, mouseY) || drawer.isOver(mouseX, mouseY) || pageDrawer.isOver(mouseX, mouseY)
+    }
 
     /**
-     * Checks if the mouse is over the closed select, the only place its tooltip shows.
+     * Checks if the mouse is over the closed select or its lock, the only places a tooltip shows ([tooltip]).
      *
      * @param mouseX Mouse x relative to the Caracatron.
      * @param mouseY Mouse y relative to the Caracatron.
      */
-    fun showsTooltip(mouseX: Double, mouseY: Double): Boolean = !isOpen && isOverBox(mouseX, mouseY)
-
-    private fun open() {
-        isOpen = true
-        scroll.resize(colors.size * ROW_HEIGHT, rows * ROW_HEIGHT)
-        scroll.reset()
-        scroll.scrollBy(((colors.indexOf(selected) - VISIBLE_ROWS + 1).coerceAtLeast(0) * ROW_HEIGHT).toDouble())
-    }
+    fun showsTooltip(mouseX: Double, mouseY: Double): Boolean = !isOpen && (isOverBox(mouseX, mouseY) || isOverLock(mouseX, mouseY))
 
     private fun isOverBox(mouseX: Double, mouseY: Double): Boolean {
         return mouseX >= boxX && mouseX < boxX + boxWidth && mouseY >= BOX_Y && mouseY < BOX_Y + BOX_HEIGHT
     }
 
-    private fun isOverDrawer(mouseX: Double, mouseY: Double): Boolean {
-        return isOpen && mouseX >= DRAWER_X && mouseX < DRAWER_X + DRAWER_WIDTH && mouseY >= DRAWER_TOP && mouseY < drawerBottom
-    }
+    private val lockX: Int get() = boxX - LOCK_GAP - LOCK_WIDTH
 
-    /**
-     * Index in [colors] of the row under the mouse, or `-1`. The scroll bar column doesn't count as a row.
-     */
-    private fun rowAt(mouseX: Double, mouseY: Double): Int {
-        if (!isOverDrawer(mouseX, mouseY)) return -1
-        if (colors.size > VISIBLE_ROWS && mouseX >= DRAWER_X + DRAWER_WIDTH - 4) return -1
-        val index = ((mouseY - DRAWER_TOP + scroll.offset) / ROW_HEIGHT).toInt()
-        return if (index in colors.indices) index else -1
+    private fun isOverLock(mouseX: Double, mouseY: Double): Boolean {
+        return mouseX >= lockX && mouseX < lockX + LOCK_WIDTH && mouseY >= BOX_Y && mouseY < BOX_Y + BOX_HEIGHT
     }
 
     /**

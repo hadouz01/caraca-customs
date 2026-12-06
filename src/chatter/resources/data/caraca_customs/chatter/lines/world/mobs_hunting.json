@@ -1,0 +1,531 @@
+{
+  "lines": [
+    {
+      "id": "us_01",
+      "text": {
+        "en_us": "{sound}! {mob} coming right at us! Get ready, {trainer}!",
+        "pt_br": "{sound}! {mob} vindo direto pra cima da gente! Se prepara, {trainer}!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now"
+      }
+    },
+    {
+      "id": "us_02",
+      "text": {
+        "en_us": "{sound}! It's after us! Stay behind me, {trainer}, I'll handle it!",
+        "pt_br": "{sound}! Tá vindo atrás da gente! Fica atrás de mim, {trainer}, deixa comigo!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "us_03",
+      "text": {
+        "en_us": "{sound}! It's coming! Let's run! Let's run together! Don't let go of me!",
+        "pt_br": "{sound}! Tá vindo! Vamos correr! Vamos correr juntos! Não me solta!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "us_04",
+      "text": {
+        "en_us": "{sound}! It wants a fight? It found the wrong team! Let's go!",
+        "pt_br": "{sound}! Quer briga? Escolheu o time errado! Vamos!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    },
+    {
+      "id": "us_05",
+      "text": {
+        "en_us": "{sound}... it's coming this way. Let's back off slowly. No need to fight if we can walk away.",
+        "pt_br": "{sound}... tá vindo pra cá. Vamos recuar devagar. Não precisa lutar se dá pra sair andando."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "us_06",
+      "text": {
+        "en_us": "{sound}. Oh, it's coming for us. Wonderful. Exactly what this day needed.",
+        "pt_br": "{sound}. Ah, tá vindo atrás da gente. Maravilha. Exatamente o que faltava hoje."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "us_07",
+      "text": {
+        "en_us": "{sound}. It's coming. I'll stand here. It goes no further.",
+        "pt_br": "{sound}. Tá vindo. Eu fico aqui. Daqui não passa."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "us_08",
+      "text": {
+        "en_us": "{sound}! It's chasing us! Let's lead it into the water and watch it flail! Hehe!",
+        "pt_br": "{sound}! Tá perseguindo a gente! Vamos levar ele pra água e ver ele se debatendo! Hehe!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "us_09",
+      "text": {
+        "en_us": "{sound}! A monster! I'm small but I'm brave! I'll bite it! ...Can you help a little, {trainer}?",
+        "pt_br": "{sound}! Um monstro! Sou pequen{s:o|a|o} mas sou corajos{s:o|a|o}! Vou morder ele! ...Você ajuda um pouquinho, {trainer}?"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "age": "baby",
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "us_10",
+      "text": {
+        "en_us": "{sound_long}! It's coming! It's coming! Into the ball, into the ball! (°ロ°)",
+        "pt_br": "{sound_long}! Tá vindo! Tá vindo! De volta pra pokébola, de volta pra pokébola! (°ロ°)"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "age": "baby",
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "us_11",
+      "text": {
+        "en_us": "{sound_long}. Another one who thinks we're easy prey. Let it learn otherwise.",
+        "pt_br": "{sound_long}. Mais um que acha que a gente é presa fácil. Que aprenda o contrário."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "us_12",
+      "text": {
+        "en_us": "{sound}! Nobody touches {trainer}! You want {trainer}? You go through me first!",
+        "pt_br": "{sound}! Ninguém encosta em {trainer}! Quer {trainer}? Vai ter que passar por mim primeiro!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "us_13",
+      "text": {
+        "en_us": "{sound}... it's looking at us... it's walking at us... why is it always us?",
+        "pt_br": "{sound}... tá olhando pra gente... tá andando pra gente... por que é sempre a gente?"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "us_14",
+      "text": {
+        "en_us": "{sound}. {trainer}, it's after you, not me. ...Fine. I'll help. But I'm keeping count.",
+        "pt_br": "{sound}. {trainer}, tá atrás de você, não de mim. ...Tá bom. Eu ajudo. Mas tô contando."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "us",
+        "mob_seen": "now",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "npc_t_01",
+      "text": {
+        "en_us": "{sound}! That monster is going after someone! Over there, {mob_target}! Watch out!",
+        "pt_br": "{sound}! Aquele monstro tá indo pra cima de alguém! Ali, {mob_target}! Cuidado!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now"
+      }
+    },
+    {
+      "id": "npc_t_02",
+      "text": {
+        "en_us": "{sound}! {mob_target} is in trouble! Let's help, {trainer}! Now!",
+        "pt_br": "{sound}! {mob_target} tá em apuros! Vamos ajudar, {trainer}! Agora!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "npc_t_03",
+      "text": {
+        "en_us": "{sound}... that poor {mob_target}... can we chase the monster away? Please?",
+        "pt_br": "{sound}... coitado de {mob_target}... a gente pode espantar o monstro? Por favor?"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "npc_t_04",
+      "text": {
+        "en_us": "{sound}. The monster went for {mob_target} instead of us. Lucky us. ...Okay, okay, I'll go help.",
+        "pt_br": "{sound}. O monstro foi atrás de {mob_target} em vez da gente. Sorte nossa. ...Tá, tá, eu vou ajudar."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "npc_t_05",
+      "text": {
+        "en_us": "{sound}... it's after {mob_target}... if we help, it might come after us. ...But we should help, right?",
+        "pt_br": "{sound}... tá atrás de {mob_target}... se a gente ajudar, ele pode vir atrás da gente. ...Mas a gente devia ajudar, né?"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "npc_t_06",
+      "text": {
+        "en_us": "{sound}! Hold on, {mob_target}! I'm coming!",
+        "pt_br": "{sound}! Aguenta aí, {mob_target}! Tô indo!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "npc_t_07",
+      "text": {
+        "en_us": "{sound}! A Zombie is going after {mob_target}! Zombie bites are bad news! Hurry!",
+        "pt_br": "{sound}! Um Zumbi tÃ¡ indo atrÃ¡s de {mob_target}! Mordida de Zumbi Ã© problema! RÃ¡pido!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "mob_kind": [
+          "zombie",
+          "zombie_villager",
+          "husk",
+          "drowned"
+        ]
+      }
+    },
+    {
+      "id": "npc_t_08",
+      "text": {
+        "en_us": "{sound}! The monster is chasing {mob_target}! Run, {mob_target}, run! (>_<)",
+        "pt_br": "{sound}! O monstro tá correndo atrás de {mob_target}! Corre, {mob_target}, corre! (>_<)"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "npc",
+        "mob_seen": "now",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "calm_01",
+      "text": {
+        "en_us": "{sound}... good thing that ugly monster isn't after us. Let's keep it that way and walk around it.",
+        "pt_br": "{sound}... ainda bem que aquele monstro feio não tá atrás da gente. Vamos deixar assim e dar a volta."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now"
+      }
+    },
+    {
+      "id": "calm_02",
+      "text": {
+        "en_us": "{sound}! That monster hasn't noticed us yet. I could throw a pebble at it. Just one. ...No? You're no fun.",
+        "pt_br": "{sound}! Aquele monstro ainda não viu a gente. Eu podia jogar uma pedrinha nele. Só uma. ...Não? Você é muito chat{t:o|a|e}."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "calm_03",
+      "text": {
+        "en_us": "{sound}~ That monster is just wandering. Let's be quiet and let it wander somewhere else.",
+        "pt_br": "{sound}~ Aquele monstro tá só vagando. Vamos ficar quietinhos e deixar ele vagar pra outro lugar."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "calm_04",
+      "text": {
+        "en_us": "{sound}... it didn't see us... shhh... tiptoe... tiptoe... (・_・;)",
+        "pt_br": "{sound}... ele não viu a gente... shhh... pé ante pé... pé ante pé... (・_・;)"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "calm_05",
+      "text": {
+        "en_us": "{sound}... that monster doesn't even see me. I'm small and quiet and brave. If it comes, I'm ready. I think.",
+        "pt_br": "{sound}... aquele monstro nem me viu. Sou pequen{s:o|a|o}, quietinh{s:o|a|o} e corajos{s:o|a|o}. Se vier, tô pront{s:o|a|o}. Acho."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "calm_06",
+      "text": {
+        "en_us": "{sound}. It's not even looking at us. Should I give it a reason to? ...Fine, I'll behave.",
+        "pt_br": "{sound}. Nem tá olhando pra gente. Dou um motivo pra ele olhar? ...Tá, eu me comporto."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "calm_07",
+      "text": {
+        "en_us": "{sound}. It's daytime. That one will be smoke soon if it doesn't find some shade.",
+        "pt_br": "{sound}. É de dia. Aquele vai virar fumaça logo se não achar uma sombra."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "mob_kind": [
+          "zombie",
+          "skeleton",
+          "husk",
+          "stray"
+        ],
+        "time": "day",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "calm_08",
+      "text": {
+        "en_us": "{sound}... that tall one is just carrying a block around. Don't look at its eyes and it'll leave us alone.",
+        "pt_br": "{sound}... aquele alto tá só carregando um bloco por aí. Não olha nos olhos dele que ele deixa a gente em paz."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "mob_kind": "enderman"
+      }
+    },
+    {
+      "id": "calm_09",
+      "text": {
+        "en_us": "{sound}. It hasn't noticed us. A fight not started is a fight already won.",
+        "pt_br": "{sound}. Ele não percebeu a gente. Briga que não começa é briga já ganha."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "calm_10",
+      "text": {
+        "en_us": "{sound_long}. Monsters are like storms. {trainer}, most of them pass you by, if you let them.",
+        "pt_br": "{sound_long}. Monstro é que nem tempestade. {trainer}, a maioria passa reto, se você deixar."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_target": "none",
+        "mob_seen": "now",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

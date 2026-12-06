@@ -1,0 +1,185 @@
+{
+  "lines": [
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "The night is finally here! Now I'm wide awake! {sound}~",
+        "pt_br": "A noite finalmente chegou! Agora eu tô bem acordad{s:o|a|e}! {sound}~"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      }
+    },
+    {
+      "id": "night_2",
+      "text": {
+        "en_us": "{sound}! Look at the moon, {trainer}. Isn't it beautiful?",
+        "pt_br": "{sound}! Olha a lua, {trainer}. Não é linda?"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "night_3",
+      "text": {
+        "en_us": "The dark makes hunting so much easier. Not that I'm hunting. Right now. {sound}~",
+        "pt_br": "O escuro facilita muito a caça. Não que eu esteja caçando. Agora. {sound}~"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      }
+    },
+    {
+      "id": "day_1",
+      "text": {
+        "en_us": "Why is the sun so loud, {trainer}? I'm sleepy... {sound}...",
+        "pt_br": "Por que o sol é tão barulhento, {trainer}? Tô com sono... {sound}..."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "day",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "day_2",
+      "text": {
+        "en_us": "{sound}, wake me up when the moon comes back. (yawn)",
+        "pt_br": "{sound}, me acorda quando a lua voltar. (bocejo)"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": [
+          "day",
+          "dawn"
+        ]
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ The night air is perfect. I can see everything!",
+        "pt_br": "{sound}~ O ar da noite tá perfeito. Eu vejo tudo!"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Owls and I agree: night is the best time. {sound}!",
+        "pt_br": "As corujas e eu concordamos: a noite é a melhor hora. {sound}!"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. The moon is my lamp. The stars are my map.",
+        "pt_br": "{sound}. A lua é minha lamparina. As estrelas são meu mapa."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Everyone's asleep but us. Let's explore, {trainer}! {sound_twice}!",
+        "pt_br": "Todo mundo dormindo menos a gente. Vamos explorar, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ I love how quiet the world gets after dark.",
+        "pt_br": "{sound_long}~ Adoro como o mundo fica quieto depois que escurece."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "night"
+      },
+      "tone": [
+        "sweet",
+        "calm"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}... why is everything so bright... my eyes...",
+        "pt_br": "{sound}... por que tá tudo tão claro... meus olhos..."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "I'll just nap in your shadow until nightfall, {trainer}. {sound}...",
+        "pt_br": "Vou só tirar uma soneca na sua sombra até anoitecer, {trainer}. {sound}..."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... day Pokémon are so loud. {trainer}, how do they do it?",
+        "pt_br": "{sound}... Pokémon diurnos são tão barulhentos. {trainer}, como conseguem?"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! The sun's going down! My time is coming!",
+        "pt_br": "{sound}! O sol tá se pondo! Minha hora tá chegando!"
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound_long}... sunrise means bedtime for me. Good night... good morning... whatever.",
+        "pt_br": "{sound_long}... nascer do sol pra mim é hora de dormir. Boa noite... bom dia... sei lá."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "dawn"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

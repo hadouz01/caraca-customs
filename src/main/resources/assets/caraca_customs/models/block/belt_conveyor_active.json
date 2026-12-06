@@ -1,0 +1,447 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "caraca_customs:block/belt_conveyor/metal",
+    "metal": "caraca_customs:block/belt_conveyor/metal",
+    "cap": "caraca_customs:block/belt_conveyor/cap",
+    "light": "caraca_customs:block/belt_conveyor/light",
+    "belt": "caraca_customs:block/belt_conveyor/belt",
+    "belt_active": "caraca_customs:block/belt_conveyor/belt_active"
+  },
+  "elements": [
+    {
+      "name": "body",
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        4,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            4
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            4
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            1,
+            2,
+            15,
+            14
+          ],
+          "texture": "#belt_active"
+        },
+        "down": {
+          "uv": [
+            1,
+            2,
+            15,
+            14
+          ],
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "rail_left",
+      "from": [
+        1,
+        4,
+        2
+      ],
+      "to": [
+        2,
+        7,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            1,
+            14
+          ],
+          "texture": "#metal"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "rail_right",
+      "from": [
+        14,
+        4,
+        2
+      ],
+      "to": [
+        15,
+        7,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            1,
+            14
+          ],
+          "texture": "#metal"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "texture": "#metal"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "cap_sender",
+      "from": [
+        1,
+        0,
+        -1
+      ],
+      "to": [
+        15,
+        10,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            10
+          ],
+          "texture": "#cap"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            1,
+            5,
+            15,
+            8
+          ],
+          "texture": "#metal"
+        },
+        "down": {
+          "uv": [
+            1,
+            5,
+            15,
+            8
+          ],
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "cap_receiver",
+      "from": [
+        1,
+        0,
+        14
+      ],
+      "to": [
+        15,
+        10,
+        17
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            15,
+            10
+          ],
+          "texture": "#cap"
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3,
+            10
+          ],
+          "texture": "#metal"
+        },
+        "up": {
+          "uv": [
+            1,
+            5,
+            15,
+            8
+          ],
+          "texture": "#metal"
+        },
+        "down": {
+          "uv": [
+            1,
+            5,
+            15,
+            8
+          ],
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "light_red",
+      "from": [
+        3,
+        10,
+        0
+      ],
+      "to": [
+        7,
+        11,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#light"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#light"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#light"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#light"
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": "#light"
+        }
+      }
+    },
+    {
+      "name": "light_green",
+      "from": [
+        9,
+        10,
+        0
+      ],
+      "to": [
+        13,
+        11,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#light",
+          "light_emission": 15
+        },
+        "south": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#light",
+          "light_emission": 15
+        },
+        "east": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#light",
+          "light_emission": 15
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#light",
+          "light_emission": 15
+        },
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#light",
+          "light_emission": 15
+        }
+      }
+    }
+  ]
+}

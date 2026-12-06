@@ -1,0 +1,101 @@
+{
+  "category": "crafting",
+  "group": "survival",
+  "tier": "novice",
+  "subject": [
+    "minecraft:cooked_beef",
+    "minecraft:furnace",
+    "minecraft:campfire"
+  ],
+  "order": 3,
+  "title": {
+    "en_us": "Making Food",
+    "pt_br": "Fazendo Comida"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Raw meat and fish from animals become much better food when cooked. Any of these cooks them, no recipe needed:",
+        "pt_br": "Carne e peixe crus dos animais viram comida muito melhor quando cozidos. Qualquer um destes cozinha, sem receita:"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:furnace"
+      ],
+      "text": {
+        "en_us": "Food on top, fuel (coal, wood, planks) at the bottom.",
+        "pt_br": "Comida em cima, combustível (carvão, madeira, tábuas) embaixo."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:smoker"
+      ],
+      "text": {
+        "en_us": "Like the furnace, only for food and twice as fast.",
+        "pt_br": "Como a fornalha, só para comida e duas vezes mais rápido."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:campfire"
+      ],
+      "text": {
+        "en_us": "Right click it with food. Cooks 4 at a time with no fuel, but slowly.",
+        "pt_br": "Clique com o botão direito com a comida. Cozinha 4 de cada vez sem combustível, mas devagar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": [
+        "minecraft:cooked_beef",
+        "minecraft:cooked_porkchop",
+        "minecraft:cooked_chicken",
+        "minecraft:cooked_mutton",
+        "minecraft:cooked_cod",
+        "minecraft:cooked_salmon",
+        "minecraft:baked_potato"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafted food",
+        "pt_br": "Comida de receita"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Wheat from farms turns into bread at the crafting table. Stews, pies and cookies come later, and Cobblemon's Campfire Pot cooks its own dishes.",
+        "pt_br": "O trigo das plantações vira pão na bancada de trabalho. Ensopados, tortas e biscoitos vêm depois, e a Panela para Fogueira do Cobblemon faz pratos próprios."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": [
+        "minecraft:bread",
+        "minecraft:mushroom_stew",
+        "minecraft:pumpkin_pie",
+        "minecraft:cookie"
+      ]
+    }
+  ]
+}

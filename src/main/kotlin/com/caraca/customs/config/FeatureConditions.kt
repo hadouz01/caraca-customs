@@ -13,18 +13,12 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition
 import net.minecraft.world.level.storage.loot.predicates.LootItemConditionType
 
 /**
- * Data conditions tied to a [Feature] toggle, both under the id `caraca_customs:feature_enabled`:
- *
- * ```json
- * { "condition": "caraca_customs:feature_enabled", "feature": "custom_balls" }
- * ```
- *
- * - As a Fabric load condition (`fabric:load_conditions`), it's checked when datapacks load, so recipes follow the
- *   toggle after a datapack reload.
- * - As a loot condition, it's checked every time loot is rolled, so loot follows the toggle right away.
+ * Data conditions tied to a [Feature] toggle, both under the id `caraca_customs:feature_enabled` with a `feature` field.
+ * As a Fabric load condition it's checked when datapacks load (recipes), and as a loot condition every time loot is
+ * rolled, so loot follows the toggle right away.
  *
  * @author hadouz01
- * @since 1.7.0
+ * @since 1.3.1
  */
 object FeatureConditions {
 

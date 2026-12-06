@@ -1,0 +1,14 @@
+{
+  "temperaments": [
+    "sleepy",
+    "playful"
+  ],
+  "sounds": [
+    "Woo",
+    "Wooo",
+    "Per"
+  ],
+  "bodies": [
+    "salamander"
+  ]
+}

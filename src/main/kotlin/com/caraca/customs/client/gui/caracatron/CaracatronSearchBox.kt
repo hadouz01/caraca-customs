@@ -21,17 +21,17 @@ import net.minecraft.network.chat.Style
  * @property placeholder Text shown while the search is empty and unfocused, changed when the page searches something else.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 class CaracatronSearchBox(x: Int, y: Int, width: Int, height: Int, var placeholder: Component) :
     EditBox(Minecraft.getInstance().font, x, y, width, height, placeholder) {
 
-    private companion object {
+    companion object {
         /**
          * Longest search, enough for item ids picked from the drops page (like `cobblemon:black_augurite`). Text past the
          * bar is cut off.
          */
-        const val MAX_LENGTH = 64
+        private const val MAX_LENGTH = 64
     }
 
     private var focusedTime = Util.getMillis()

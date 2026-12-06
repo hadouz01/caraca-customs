@@ -1,0 +1,179 @@
+{
+  "lines": [
+    {
+      "id": "mimikyu_1",
+      "text": {
+        "en_us": "...Do you like my costume, {trainer}? Please say you like it. {sound}.",
+        "pt_br": "...Você gosta da minha fantasia, {trainer}? Por favor, diz que gosta. {sound}."
+      },
+      "when": {
+        "species": "mimikyu"
+      }
+    },
+    {
+      "id": "mimikyu_2",
+      "text": {
+        "en_us": "{sound_twice}... I just want everyone to love me. Like they love Pikachu...",
+        "pt_br": "{sound_twice}... Eu só quero que todo mundo me ame. Como amam o Pikachu..."
+      },
+      "when": {
+        "species": "mimikyu"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mimikyu_3",
+      "text": {
+        "en_us": "{sound_twice}... You never asked what's under the cloth, {trainer}. Thank you.",
+        "pt_br": "{sound_twice}... Você nunca perguntou o que tem debaixo do pano, {trainer}. Obrigad{s:o|a|e}."
+      },
+      "when": {
+        "species": "mimikyu",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mimikyu_4",
+      "text": {
+        "en_us": "{sound_long}... Too much sun... let's walk in the shade, please, {trainer}.",
+        "pt_br": "{sound_long}... Muito sol... vamos andar na sombra, por favor, {trainer}."
+      },
+      "when": {
+        "species": "mimikyu",
+        "time": "day",
+        "weather": "clear",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "riolu_1",
+      "text": {
+        "en_us": "I can see a little bit of your aura, {trainer}! It's warm. {sound}!",
+        "pt_br": "{trainer}, eu consigo ver um pouquinho da sua aura! Ela é quentinha. {sound}!"
+      },
+      "when": {
+        "species": "riolu"
+      }
+    },
+    {
+      "id": "riolu_2",
+      "text": {
+        "en_us": "I'll be a Lucario someday. A strong one. You'll see, {trainer}! {sound_twice}!",
+        "pt_br": "Um dia eu vou ser um Lucario. Um bem forte. Você vai ver, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "species": "riolu"
+      }
+    },
+    {
+      "id": "lucario_1",
+      "text": {
+        "en_us": "{sound_long}... Your aura burns with determination today, {trainer}. Let's use it.",
+        "pt_br": "{sound_long}... Sua aura está ardendo de determinação hoje, {trainer}. Vamos usar isso."
+      },
+      "when": {
+        "species": "lucario"
+      }
+    },
+    {
+      "id": "lucario_2",
+      "text": {
+        "en_us": "{sound}, a worthy opponent is near. I can feel its aura trembling.",
+        "pt_br": "{sound}, um oponente digno está perto. Sinto a aura dele tremendo."
+      },
+      "when": {
+        "species": "lucario"
+      }
+    },
+    {
+      "id": "lucario_3",
+      "text": {
+        "en_us": "{sound}! Our auras have become one, {trainer}. That is the bond of true partners.",
+        "pt_br": "{sound}! Nossas auras se tornaram uma só, {trainer}. Esse é o laço de verdadeiros parceiros."
+      },
+      "when": {
+        "species": "lucario",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "snorlax_1",
+      "text": {
+        "en_us": "{sound}! ...zzz... food... zzz...",
+        "pt_br": "{sound}! ...zzz... comida... zzz..."
+      },
+      "when": {
+        "species": "snorlax"
+      }
+    },
+    {
+      "id": "snorlax_2",
+      "text": {
+        "en_us": "I just woke up. I'm going back to sleep. But first, a snack. {sound}.",
+        "pt_br": "Acabei de acordar. Vou voltar a dormir. Mas antes, um lanchinho. {sound_twice}!"
+      },
+      "when": {
+        "species": "snorlax"
+      }
+    },
+    {
+      "id": "snorlax_3",
+      "text": {
+        "en_us": "My belly is the comfiest bed in the world. Want to try it, {trainer}? {sound_long}~",
+        "pt_br": "Minha barriga é a cama mais confortável do mundo. Quer experimentar, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "species": "snorlax"
+      }
+    },
+    {
+      "id": "gastly_1",
+      "text": {
+        "en_us": "Boo! Hehehe! Did I scare you, {trainer}? I scared you! {sound}!",
+        "pt_br": "Bu! Hehehe! Te assustei, {trainer}? Te assustei! {sound}!"
+      },
+      "when": {
+        "species": "gastly"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "haunter_1",
+      "text": {
+        "en_us": "I could float through that wall and give the Villager on the other side the scare of its life. {trainer}, should I? Hehehe. {sound}.",
+        "pt_br": "Eu podia atravessar aquela parede e dar o maior susto no Aldeão do outro lado. Será que eu vou, {trainer}? Hehehe. {sound}."
+      },
+      "when": {
+        "species": "haunter"
+      }
+    },
+    {
+      "id": "gengar_1",
+      "text": {
+        "en_us": "{sound}! I'm your shadow now, {trainer}. Hehehe... don't look behind you.",
+        "pt_br": "{sound}! Agora eu sou sua sombra, {trainer}. Hehehe... não olha pra trás."
+      },
+      "when": {
+        "species": "gengar"
+      }
+    },
+    {
+      "id": "gengar_2",
+      "text": {
+        "en_us": "The room just got colder, right, {trainer}? That's me. {sound}~",
+        "pt_br": "O lugar ficou mais frio, né, {trainer}? Sou eu. {sound}~"
+      },
+      "when": {
+        "species": "gengar",
+        "time": "night"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "lines": [
+    {
+      "id": "seasoned_meals",
+      "text": {
+        "en_us": "Caraca. Wow. {trainer}, I once had a trainer who seasoned every meal of mine: the pâté, the smoothie, the kibble... Whenever I wanted something, along he went with his ready-made seasoning. I simply loved it. He always had a seasoning packet in that pocket of his. Too bad he released me. He died. {sound_twice}",
+        "pt_br": "Caraca. Uau. {trainer}, tive um treinador meu que me temperava todas as minhas comidas: o patê, a vitamina, a ração... Era eu querer algo e lá vinha ele temperar com seu tempero pronto. Eu simplesmente adorava. Sempre tinha sazon naquele bolso dele. Pena que ele me soltou. Morreu. {sound_twice}"
+      },
+      "chance": 0.02
+    }
+  ]
+}

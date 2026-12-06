@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"package": "com.caraca.customs.mixin.xaero",
+	"plugin": "com.caraca.customs.mixin.plugin.XaeroMinimapMixinPlugin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"XaeroRadarLevelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

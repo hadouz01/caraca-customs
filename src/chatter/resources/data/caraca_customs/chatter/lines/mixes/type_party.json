@@ -1,0 +1,291 @@
+{
+  "lines": [
+    {
+      "id": "tp_fire_water",
+      "text": {
+        "en_us": "{sound}. {mate}, stay over there. Keep your splashing far from my flame, please.",
+        "pt_br": "{sound}. {mate}, fica aí. Deixa seus respingos longe da minha chama, por favor."
+      },
+      "when": {
+        "type": "fire",
+        "mate_type": "water",
+        "mate_out": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tp_water_fire",
+      "text": {
+        "en_us": "{sound}! Hey, {mate}! Want a little water? No? Too bad! Splash! Hehe!",
+        "pt_br": "{sound}! Ei, {mate}! Quer um pouquinho de água? Não? Que pena! Splash! Hehe!"
+      },
+      "when": {
+        "type": "water",
+        "mate_type": "fire",
+        "mate_out": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_grass_fire",
+      "text": {
+        "en_us": "{sound}... {mate}, please watch your sparks near my leaves. Please.",
+        "pt_br": "{sound}... {mate}, por favor cuidado com as faíscas perto das minhas folhas. Por favor."
+      },
+      "when": {
+        "type": "grass",
+        "mate_type": "fire",
+        "mate_out": true
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tp_fire_grass",
+      "text": {
+        "en_us": "{sound}~ Don't worry, {mate}. I keep my flame small when you're near. I'd never burn a friend.",
+        "pt_br": "{sound}~ Fica tranquil{m:o|a|o}, {mate}. Eu deixo minha chama pequena quando você tá perto. Eu nunca queimaria um amigo."
+      },
+      "when": {
+        "type": "fire",
+        "mate_type": "grass",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tp_elec_water",
+      "text": {
+        "en_us": "{sound}! {mate}, if you get wet near me, it's not my fault! Just warning you! Bzzt!",
+        "pt_br": "{sound}! {mate}, se você se molhar perto de mim, não é culpa minha! Só tô avisando! Bzzt!"
+      },
+      "when": {
+        "type": "electric",
+        "mate_type": "water",
+        "mate_out": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_ice_dragon",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon, but even dragons shiver around me. Hehe.",
+        "pt_br": "{sound}. {mate} é dragão, mas até dragão treme perto de mim. Hehe."
+      },
+      "when": {
+        "type": "ice",
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_dragon_dragon",
+      "text": {
+        "en_us": "{sound}. {mate} and me, two dragons on one team. Our trainer has good taste.",
+        "pt_br": "{sound}. {mate} e eu, dois dragões no mesmo time. Nosso treinador tem bom gosto."
+      },
+      "when": {
+        "type": "dragon",
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tp_ghost_normal",
+      "text": {
+        "en_us": "{sound}. {mate} can't touch me even if {m:he|she|it} tries. I tested it. Hehe.",
+        "pt_br": "{sound}. {mate} não encosta em mim nem se tentar. Eu testei. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "mate_type": "normal"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_ghost_ghost",
+      "text": {
+        "en_us": "{sound}. {mate} and I take turns scaring the villagers. {m:He's|She's|It's} better at it. Don't tell {m:him|her|it}.",
+        "pt_br": "{sound}. Eu e {mate} revezamos pra assustar os aldeões. {m:Ele|Ela|Ele} é melhor nisso. Não conta pra {m:ele|ela|ele}."
+      },
+      "when": {
+        "type": "ghost",
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_psy_dark",
+      "text": {
+        "en_us": "{sound}. I can't read {mate}'s mind at all. It's the only quiet head in the team. Peaceful, actually.",
+        "pt_br": "{sound}. Não consigo ler a mente de {mate}. É a única cabeça quieta do time. Que paz, na verdade."
+      },
+      "when": {
+        "type": "psychic",
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tp_fight_fight",
+      "text": {
+        "en_us": "{sound}! Sparring with {mate} later! Winner gets the biggest berry!",
+        "pt_br": "{sound}! Treino com {mate} depois! Quem ganhar fica com a maior frutinha!"
+      },
+      "when": {
+        "type": "fighting",
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tp_bug_flying",
+      "text": {
+        "en_us": "{sound}... {mate} keeps looking at me. Teammate, {mate}. Teammate. Not lunch.",
+        "pt_br": "{sound}... {mate} não para de me olhar. Companheiro de time, {mate}. Companheiro. Não almoço."
+      },
+      "when": {
+        "type": "bug",
+        "mate_type": "flying"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tp_rock_water",
+      "text": {
+        "en_us": "{sound}. {mate}, you dripped on me again. I'm turning to mud over here.",
+        "pt_br": "{sound}. {mate}, você pingou em mim de novo. Tô virando lama aqui."
+      },
+      "when": {
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "mate_type": "water",
+        "mate_out": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tp_fairy_dragon",
+      "text": {
+        "en_us": "{sound}~ {mate} acts tough, but {m:he|she|it} gets nervous when I sparkle. Hehe~",
+        "pt_br": "{sound}~ {mate} se faz de forte, mas fica nervos{m:o|a|o} quando eu brilho. Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tp_steel_fire",
+      "text": {
+        "en_us": "{sound}. {mate} keeps me warm on cold nights. And I keep quiet about the soot. Fair trade.",
+        "pt_br": "{sound}. {mate} me esquenta nas noites frias. E eu fico quiet{s:o|a|e} sobre a fuligem. Troca justa."
+      },
+      "when": {
+        "type": "steel",
+        "mate_type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tp_grass_water",
+      "text": {
+        "en_us": "{sound}~ {mate} always shares water with me. Best teammate a plant could ask for.",
+        "pt_br": "{sound}~ {mate} sempre divide água comigo. Melhor colega que uma planta podia pedir."
+      },
+      "when": {
+        "type": "grass",
+        "mate_type": "water",
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tp_normal_any",
+      "text": {
+        "en_us": "{sound}. {mate} has a fancy element and I don't. ...I'm still the one {trainer} pets first.",
+        "pt_br": "{sound}. {mate} tem elemento chique e eu não. ...Mas sou eu que {trainer} faz carinho primeiro."
+      },
+      "when": {
+        "type": "normal",
+        "mate_type": [
+          "fire",
+          "water",
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tp_same_type",
+      "text": {
+        "en_us": "{sound}! {mate} is a Fire type too! Together we're a bonfire!",
+        "pt_br": "{sound}! {mate} também é tipo Fogo! Juntos a gente é uma fogueira!"
+      },
+      "when": {
+        "type": "fire",
+        "mate_type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tp_water_water",
+      "text": {
+        "en_us": "{sound}! {mate} and I should find a lake! Two Water types, one big lake!",
+        "pt_br": "{sound}! Eu e {mate} devíamos achar um lago! Dois tipos Água, um lago grande!"
+      },
+      "when": {
+        "type": "water",
+        "mate_type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

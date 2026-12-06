@@ -1,0 +1,423 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. Roots don't hurry. They just go deeper every day. I'm growing like that.",
+        "pt_br": "{sound}. Raízes não têm pressa. Só vão mais fundo todo dia. Eu tô crescendo assim."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}~ The trees around here are healthy. I can feel them breathing. It makes me breathe easier too.",
+        "pt_br": "{sound}~ As árvores daqui estão saudáveis. Consigo sentir elas respirando. Me faz respirar melhor também."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Bug types nibble, fire types burn, birds peck. Everyone wants a piece of the plant.",
+        "pt_br": "{sound}. Insetos mordiscam, fogo queima, pássaros bicam. Todo mundo quer um pedaço da planta."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. I drink sun, I drink rain, I drink quiet. A good day is a full day.",
+        "pt_br": "{sound}. Eu bebo sol, bebo chuva, bebo silêncio. Um bom dia é um dia cheio."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. This seed fell from a tree I've never seen. Where did it come from? Let's plant it and find out.",
+        "pt_br": "{sound}. Essa semente caiu de uma árvore que eu nunca vi. De onde ela veio? Vamos plantar e descobrir."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Water and Ground types come at me thinking they're strong. Then they meet my roots.",
+        "pt_br": "{sound}. Tipos Água e Terrestre vêm pra cima de mim achando que são fortes. Aí conhecem minhas raízes."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Pull a weed, it grows back. Cut a branch, it grows back. Plants don't hold grudges. We just grow.",
+        "pt_br": "{sound}. Arranca uma erva, ela volta. Corta um galho, ele volta. Planta não guarda rancor. A gente só cresce."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}~ I made a flower bloom on your boot, {trainer}. Now you're a garden. A walking one.",
+        "pt_br": "{sound}~ Fiz uma flor nascer na sua bota, {trainer}. Agora você é um jardim. Um que anda."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}... someone cut down a whole forest near here. I can still feel where the roots were.",
+        "pt_br": "{sound}... alguém derrubou uma floresta inteira aqui perto. Ainda consigo sentir onde estavam as raízes."
+      },
+      "when": {
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ Plants grow toward the light, {trainer}. I keep turning toward you. I think that says enough.",
+        "pt_br": "{sound}~ As plantas crescem em direção à luz, {trainer}. Eu continuo me virando pra você. Acho que isso já diz tudo."
+      },
+      "when": {
+        "type": "grass",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. You water me with time, {trainer}. That's the best water.",
+        "pt_br": "{sound}. Você me rega com tempo, {trainer}. Essa é a melhor água."
+      },
+      "when": {
+        "type": "grass",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}... plants that nobody looks after start to wilt. Just a thought. Just a little thought.",
+        "pt_br": "{sound}... planta que ninguém cuida começa a murchar. Só um pensamento. Só um pensamentozinho."
+      },
+      "when": {
+        "type": "grass",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I grew this leaf extra big today. To give you shade. Stand under it, {trainer}.",
+        "pt_br": "{sound}~ Fiz essa folha crescer bem grande hoje. Pra te dar sombra. Fica embaixo dela, {trainer}."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. You stepped on the sprouts. Again. They have names, you know. Well, they will.",
+        "pt_br": "{sound}. Você pisou nos brotos. De novo. Eles têm nome, sabia? Bom, vão ter."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I tangled the grass around that Wooloo's legs. It's fine. It rolled. Hehe.",
+        "pt_br": "{sound}. Enrolei o mato nas pernas daquele Wooloo. Tá tudo bem. Ele rolou. Hehe."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Old trees bend in the storm and stand up after. That's all strength is.",
+        "pt_br": "{sound}. Árvores velhas se curvam na tempestade e se levantam depois. Força é só isso."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Sunlight! I'm full of it! I could grow a whole forest before lunch!",
+        "pt_br": "{sound}! Luz do sol! Tô transbordando dela! Dava pra crescer uma floresta inteira antes do almoço!"
+      },
+      "when": {
+        "type": "grass",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. My leaves fall and come back every year. Am I the same plant, or a new one wearing my name?",
+        "pt_br": "{sound}. Minhas folhas caem e voltam todo ano. Eu sou a mesma planta, ou uma nova usando meu nome?"
+      },
+      "when": {
+        "type": "grass",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! A new leaf! On my head! It wasn't there yesterday! Look, {trainer}, look! (≧▽≦)",
+        "pt_br": "{sound}! Uma folha nova! Na minha cabeça! Ontem não tinha! Olha, {trainer}, olha! (≧▽≦)"
+      },
+      "when": {
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've seen saplings I knew grow into giants. Waiting is not wasting time.",
+        "pt_br": "{sound_long}. Já vi mudinhas que eu conhecia virarem gigantes. Esperar não é perder tempo."
+      },
+      "when": {
+        "type": "grass",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}~ Rain on my leaves. Every drop is a little hello. Hello, hello, hello.",
+        "pt_br": "{sound}~ Chuva nas minhas folhas. Cada gota é um oizinho. Oi, oi, oi."
+      },
+      "when": {
+        "type": "grass",
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! Full sun! My whole body is buzzing! Photosynthesis is the best feeling!",
+        "pt_br": "{sound}! Sol forte! Meu corpo inteiro tá vibrando! Fotossíntese é a melhor sensação!"
+      },
+      "when": {
+        "type": "grass",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}... no sun. I'm running low. Wake me up at dawn, {trainer}. Not before.",
+        "pt_br": "{sound}... sem sol. Tô com pouca energia. Me acorda no amanhecer, {trainer}. Não antes."
+      },
+      "when": {
+        "type": "grass",
+        "time": "night"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}... frost on my leaves. They're curling up. Can we find somewhere warmer, {trainer}?",
+        "pt_br": "{sound}... geada nas minhas folhas. Elas tão se encolhendo. A gente pode achar um lugar mais quente, {trainer}?"
+      },
+      "when": {
+        "type": "grass",
+        "climate": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}~ So many trees, all talking through their roots. They're saying we're welcome here.",
+        "pt_br": "{sound}~ Tantas árvores, todas conversando pelas raízes. Estão dizendo que a gente é bem-vind{t:o|a|e} aqui."
+      },
+      "when": {
+        "type": "grass",
+        "biome": [
+          "forest",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Crops nearby. They're growing well. I'll give them a little push when nobody's looking.",
+        "pt_br": "{sound}. Plantação aqui perto. Tá crescendo bem. Vou dar um empurrãozinho nelas quando ninguém tiver olhando."
+      },
+      "when": {
+        "type": "grass",
+        "farm": "crops"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}~ Fresh air, real sky. Thank you, {trainer}. Poké Balls don't have sunlight.",
+        "pt_br": "{sound}~ Ar fresco, céu de verdade. Obrigad{s:o|a|e}, {trainer}. Pokébola não tem luz do sol."
+      },
+      "when": {
+        "type": "grass",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} got tangled in my vines! Plants are patient, and then they win!",
+        "pt_br": "{sound}! {foe} se enroscou nos meus cipós! As plantas são pacientes, e depois vencem!"
+      },
+      "when": {
+        "type": "grass",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} cut through my leaves like they were nothing. They'll grow back. I'll grow back.",
+        "pt_br": "{sound}... {foe} cortou minhas folhas como se não fossem nada. Elas voltam a crescer. Eu também volto."
+      },
+      "when": {
+        "type": "grass",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I'm wilting, {trainer}. Some sun, some water, some rest. Please.",
+        "pt_br": "{sound}... tô murchando, {trainer}. Um pouco de sol, um pouco de água, um pouco de descanso. Por favor."
+      },
+      "when": {
+        "type": "grass",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

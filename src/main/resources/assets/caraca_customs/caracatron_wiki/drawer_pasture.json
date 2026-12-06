@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Pasture",
+    "pt_br": "Pasto"
+  },
+  "subject": ["cobblemon:pasture", "caraca_customs:portable_pasture"],
+  "order": 50
+}

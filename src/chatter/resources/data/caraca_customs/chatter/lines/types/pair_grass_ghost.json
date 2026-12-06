@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound_long}. Some trees hold the spirits of those lost in the forest. I'm one of those trees.",
+        "pt_br": "{sound_long}. Algumas árvores guardam os espíritos de quem se perdeu na floresta. Eu sou uma dessas árvores."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass through me. Water, Grass, Electric and Ground barely touch. The forest protects its own.",
+        "pt_br": "{sound}. Normal e Lutador passam por mim. Água, Planta, Elétrico e Terrestre mal encostam. A floresta protege os seus."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ice, Flying, Ghost and Dark. Five ways to end a haunted tree. I keep track of them all.",
+        "pt_br": "{sound}. Fogo, Gelo, Voador, Fantasma e Sombrio. Cinco jeitos de acabar com uma árvore assombrada. Anoto todos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My branches creak in a voice that isn't the wind. Travelers hear it and walk faster. Good.",
+        "pt_br": "{sound}. Meus galhos rangem numa voz que não é o vento. Os viajantes ouvem e andam mais rápido. Ótimo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I lure people deep into the forest with soft lights. Not you, {trainer}. You I lead out. Hehe.",
+        "pt_br": "{sound}~ Levo as pessoas pro fundo da floresta com luzinhas. Você não, {trainer}. Você eu levo pra fora. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound_long}... a child got lost here once, long ago. I think I remember their name. I think... it was mine.",
+        "pt_br": "{sound_long}... uma criança se perdeu aqui uma vez, faz muito tempo. Acho que lembro o nome dela. Acho que... era o meu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Old stumps, hollow trunks. Places where the forest keeps its ghosts. I visit them. We talk about rain.",
+        "pt_br": "{sound}. Tocos velhos, troncos ocos. Lugares onde a floresta guarda seus fantasmas. Visito eles. A gente conversa sobre chuva."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I moved the path a little to the left. Now the Villagers walk in circles. Hehe. The forest is mine.",
+        "pt_br": "{sound}. Mexi a trilha um pouquinho pra esquerda. Agora os aldeões andam em círculos. Hehe. A floresta é minha."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pumpkins, gourds, hollow logs. Things that look empty but hold something inside. Like me.",
+        "pt_br": "{sound}. Abóboras, cabaças, troncos ocos. Coisas que parecem vazias mas guardam algo dentro. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. I don't need the sun as much as other plants. I feed on other things. Quiet things. Don't ask.",
+        "pt_br": "{sound}. Não preciso tanto de sol quanto outras plantas. Me alimento de outras coisas. Coisas quietas. Não pergunta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. The forest sings to me every night. Lately, I've been humming along. You did that, {trainer}.",
+        "pt_br": "{sound}. A floresta canta pra mim toda noite. Ultimamente, eu tenho cantarolado junto. Foi você que fez isso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Treat me badly and you'll find roots tangled around your boots every morning, {trainer}. Hehe.",
+        "pt_br": "{sound}. Me trata mal e você vai achar raízes enroscadas nas suas botas toda manhã, {trainer}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I kept the forest spirits away from your tent last night. They wanted to visit. I told them you were mine.",
+        "pt_br": "{sound}. Mantive os espíritos da floresta longe da sua barraca ontem. Eles queriam visitar. Eu disse que você tava comigo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Living things walking through my forest. Loud. Careless. Stepping on everything. Hmph.",
+        "pt_br": "{sound}. Os vivos andando pela minha floresta. Barulhentos. Descuidados. Pisando em tudo. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's pumpkin grin at him! He dropped it and ran! Hehe!",
+        "pt_br": "{sound}! Fiz a abóbora do aldeão sorrir pra ele! Ele largou e correu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A wild Pokémon got lost in the dark woods. I lit a little path of ghost lights for it to follow home.",
+        "pt_br": "{sound}. Um Pokémon selvagem se perdeu na mata escura. Acendi um caminhozinho de luzes fantasmas pra ele seguir até em casa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Rustle the leaves! Creak the branches! Whisper through the trunks! The forest is alive tonight! Hehe!",
+        "pt_br": "{sound}! Farfalha as folhas! Range os galhos! Sussurra pelos troncos! A floresta tá viva hoje! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Trees live long. Ghosts linger longer. Will I ever finish growing, {trainer}? Or just keep haunting?",
+        "pt_br": "{sound}. Árvores vivem muito. Fantasmas ficam mais ainda. Será que eu vou terminar de crescer um dia, {trainer}? Ou só continuar assombrando?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night in the forest. My branches glow faintly. The other spirits wake up. It's lively, in a quiet way.",
+        "pt_br": "{sound}~ Noite na floresta. Meus galhos brilham fraquinho. Os outros espíritos acordam. É animado, de um jeito quieto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Too much sun. I feel thin and see-through. Find me some shade, {trainer}. Deep shade.",
+        "pt_br": "{sound}. Sol demais. Me sinto ral{s:o|a|e} e transparente. Me acha uma sombra, {trainer}. Bem funda."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Rain at night. Every drop on my leaves sounds like a whisper. The forest is telling stories.",
+        "pt_br": "{sound}. Chuva à noite. Cada gota nas minhas folhas soa como sussurro. A floresta tá contando histórias."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "weather": "rain",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Dark trees, thick fog, silence. Home. Stay on the path, {trainer}. Not all of my neighbors are friendly.",
+        "pt_br": "{sound}. Árvores escuras, névoa grossa, silêncio. Casa. Fica na trilha, {trainer}. Nem todos os meus vizinhos são simpáticos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "biome": [
+          "dark_forest",
+          "spooky",
+          "swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Lanterns! Little glowing faces in the dark! They look like me when I smile!",
+        "pt_br": "{sound}~ Lanternas! Rostinhos brilhando no escuro! Parecem comigo quando eu sorrio!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "block": "lantern"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Bones and rot walking through my forest. Undignified. A proper ghost stays still and rustles.",
+        "pt_br": "{sound}. Osso e podridão andando pela minha floresta. Sem dignidade. Um fantasma de verdade fica parado e farfalha."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "near": [
+          "skeleton",
+          "zombie"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! The leaves are rustling already. They know I'm here. Hehe.",
+        "pt_br": "{sound}~ Saí! As folhas já tão farfalhando. Elas sabem que eu cheguei. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got lost in my forest. And then lost the fight. Hehe.",
+        "pt_br": "{sound}~ {foe} se perdeu na minha floresta. E depois perdeu a luta. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my branches. The forest will remember that, {foe}. Forests have long memories.",
+        "pt_br": "{sound}... {foe} queimou meus galhos. A floresta vai lembrar disso, {foe}. Floresta tem memória longa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my leaves are falling and my glow is fading, {trainer}. Somewhere dark and damp. Please.",
+        "pt_br": "{sound}... minhas folhas tão caindo e meu brilho tá sumindo, {trainer}. Um lugar escuro e úmido. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} and I haunt the forest together! I rustle, {mate} whispers. The Villagers never come here anymore! Hehe!",
+        "pt_br": "{sound}~ Eu e {mate} assombramos a floresta juntos! Eu farfalho, {mate} sussurra. Os aldeões nunca mais vieram aqui! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound_long}. The forest keeps its lost ones. I kept you instead, {trainer}. Not lost. Found.",
+        "pt_br": "{sound_long}. A floresta guarda os que se perdem. Eu guardei você, {trainer}. Não perdid{t:o|a|e}. Encontrad{t:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

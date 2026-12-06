@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:chest_armor",
+  "order": 21,
+  "title": {
+    "en_us": "Chestplate",
+    "pt_br": "Peitoral"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "8 of the material, filling every slot but the top middle one.",
+        "pt_br": "8 do material, enchendo todos os espaços menos o do meio em cima."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every chestplate the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de peitoral que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

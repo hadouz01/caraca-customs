@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "caraca_customs:block/poke_ball_changer"
+    },
+    "facing=east": {
+      "model": "caraca_customs:block/poke_ball_changer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "caraca_customs:block/poke_ball_changer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "caraca_customs:block/poke_ball_changer",
+      "y": 270
+    }
+  }
+}

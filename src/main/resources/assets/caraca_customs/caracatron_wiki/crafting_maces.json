@@ -1,0 +1,39 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "minecraft:mace",
+    "#c:tools/mace"
+  ],
+  "order": 17,
+  "title": {
+    "en_us": "Mace",
+    "pt_br": "Maça"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A heavy core on top of a breeze rod. Heavy cores are found in the ominous vaults of trial chambers.",
+        "pt_br": "Um núcleo pesado em cima de uma vara de breeze. Núcleos pesados ficam nos cofres sinistros das câmaras de provação."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every mace the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de maça que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

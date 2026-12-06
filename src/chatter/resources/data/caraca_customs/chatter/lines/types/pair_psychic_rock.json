@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A stone that thinks. I've been thinking for a very long time. Slowly. Deeply.",
+        "pt_br": "{sound}. Uma pedra que pensa. Tô pensando faz muito tempo. Devagar. A fundo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Poison, Flying and Psychic barely touch me. Stone mind, stone body.",
+        "pt_br": "{sound}. Normal, Fogo, Veneno, Voador e Psíquico mal me atingem. Mente de pedra, corpo de pedra."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ground, Bug, Ghost, Dark and Steel. Lots of weaknesses. I've had a long time to think about them.",
+        "pt_br": "{sound}. Água, Planta, Terrestre, Inseto, Fantasma, Sombrio e Aço. Muita fraqueza. Tive muito tempo pra pensar nelas."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Stones listen. For thousands of years, they hear everything said near them. I remember all of it.",
+        "pt_br": "{sound_long}. Pedras escutam. Por milhares de anos, ouvem tudo que é dito perto delas. Lembro de tudo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ancient people carved symbols into stones like me. Prayers, warnings, names. I still carry them.",
+        "pt_br": "{sound}. Povos antigos gravavam símbolos em pedras como eu. Preces, avisos, nomes. Ainda carrego."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I floated a pebble around the Villager's head for an hour. He thinks it's a tiny moon! Hehe!",
+        "pt_br": "{sound}~ Fiz uma pedrinha flutuar em volta da cabeça do aldeão por uma hora. Ele acha que é uma luazinha! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Crystals inside me hum when I think hard. Can you hear them, {trainer}? Listen. ...There.",
+        "pt_br": "{sound}. Os cristais dentro de mim zumbem quando eu penso muito. Ouve, {trainer}? Escuta. ...Aí."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I float a little above the ground. Gravity and I have an agreement. It mostly leaves me alone.",
+        "pt_br": "{sound}. Flutuo um pouco acima do chão. A gravidade e eu temos um acordo. Ela quase sempre me deixa em paz."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Old stone, still mind, endless patience. I'm in no hurry. I never have been.",
+        "pt_br": "{sound}. Pedra antiga, mente quieta, paciência sem fim. Não tenho pressa. Nunca tive."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I remember the people who carved me. Their faces, their voices. They're gone. The stone remembers. It's heavy, remembering.",
+        "pt_br": "{sound}... lembro das pessoas que me gravaram. Os rostos, as vozes. Se foram. A pedra lembra. É pesado, lembrar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've heard ten thousand voices, {trainer}. Yours is the one I'll carve deepest.",
+        "pt_br": "{sound}. Já ouvi dez mil vozes, {trainer}. A sua é a que eu vou gravar mais fundo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Stone remembers everything, {trainer}. Every kind word. Every unkind one. Think about that.",
+        "pt_br": "{sound}. Pedra lembra de tudo, {trainer}. Cada palavra gentil. Cada uma que não foi. Pensa nisso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You couldn't sleep. I hummed with my crystals. A low, slow sound. Like the earth breathing. You slept.",
+        "pt_br": "{sound}. Você não conseguia dormir. Zumbi com meus cristais. Um som grave e lento. Tipo a terra respirando. Você dormiu."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone thinks so fast. So loud. Slow down. Think one thought properly. Just one.",
+        "pt_br": "{sound}. Todo mundo pensa tão rápido. Tão alto. Calma. Pensa um pensamento direito. Só um."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's stone path float one block up! He walked under it and didn't notice! Hehe!",
+        "pt_br": "{sound}! Fiz o caminho de pedra do aldeão flutuar um bloco! Ele passou por baixo e nem percebeu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A landslide was about to fall on a path. I held the stones in the air until everyone passed. Then let them go.",
+        "pt_br": "{sound}. Um deslizamento ia cair num caminho. Segurei as pedras no ar até todo mundo passar. Depois soltei."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Float! Spin! Lift that boulder! And that one! Rock juggling! Watch, {trainer}!",
+        "pt_br": "{sound}! Flutua! Gira! Levanta aquele pedregulho! E aquele! Malabarismo de pedra! Olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. A stone that thinks for ten thousand years. What does it learn? That most things pass. And a few things matter.",
+        "pt_br": "{sound_long}. Uma pedra que pensa por dez mil anos. O que ela aprende? Que quase tudo passa. E poucas coisas importam."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Sun on stone. Warm crystals. Clear thoughts. A good day for thinking.",
+        "pt_br": "{sound}~ Sol na pedra. Cristal quentinho. Pensamento claro. Bom dia pra pensar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Slowly wearing me down. Slowly blurring my carvings. I hate rain. Slowly.",
+        "pt_br": "{sound}. Chuva. Me desgastando devagar. Borrando minhas gravuras devagar. Odeio chuva. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. My crystals glow faintly. Old symbols light up. Ancient words, still speaking.",
+        "pt_br": "{sound}. Noite. Meus cristais brilham fraquinho. Símbolos antigos acendem. Palavras antigas, ainda falando."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old mountains. Old stones. They're all thinking slowly. I can hear them. We understand each other.",
+        "pt_br": "{sound}. Montanhas antigas. Pedras antigas. Todas pensando devagar. Consigo ouvir. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "biome": [
+          "mountain",
+          "stony_peaks",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Stone. Silent, but not empty. Every stone has a slow thought inside. This one is thinking about rain.",
+        "pt_br": "{sound}. Pedra. Silenciosa, mas não vazia. Toda pedra tem um pensamento lento dentro. Essa tá pensando na chuva."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Amethyst. Crystals that hum like mine. Distant relatives. Hello, cousins.",
+        "pt_br": "{sound}. Ametista. Cristal que zumbe igual o meu. Parentes distantes. Oi, primos."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "block": "amethyst"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Floating. Thinking. Ready.",
+        "pt_br": "{sound}. Saí. Flutuando. Pensando. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} challenged an ancient mind. Ancient minds don't hurry. And don't lose.",
+        "pt_br": "{sound}. {foe} desafiou uma mente antiga. Mente antiga não tem pressa. E não perde."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} cracked my stone. I'll mend. Slowly. I have time.",
+        "pt_br": "{sound}. {foe} rachou minha pedra. Eu me conserto. Devagar. Tenho tempo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracks in my crystals, {trainer}. Quiet, dry, still. Let me rest a century. ...Or an hour.",
+        "pt_br": "{sound}... rachadura nos cristais, {trainer}. Quieto, seco, parado. Me deixa descansar um século. ...Ou uma hora."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is stone too. But {mate} doesn't think much. Simple. Solid. I envy that sometimes.",
+        "pt_br": "{sound}. {mate} também é pedra. Mas não pensa muito. Simples. Firme. Às vezes tenho inveja disso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I've carried ten thousand years of memories. The newest ones are of you, {trainer}. They're my favorites.",
+        "pt_br": "{sound}. Carrego dez mil anos de memória. As mais novas são de você, {trainer}. São as minhas favoritas."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

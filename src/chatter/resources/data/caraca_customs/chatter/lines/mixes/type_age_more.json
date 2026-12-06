@@ -1,0 +1,489 @@
+{
+  "lines": [
+    {
+      "id": "ta_fire_baby",
+      "text": {
+        "en_us": "{sound}! Look, {trainer}! I made a spark! A real one! Tiny, but real! (≧▽≦)",
+        "pt_br": "{sound}! Olha, {trainer}! Fiz uma faísca! De verdade! Pequenininha, mas de verdade! (≧▽≦)"
+      },
+      "when": {
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_fire_elder",
+      "text": {
+        "en_us": "{sound_long}. When I was young, my flame was wild. Now it's warm. Warm is better.",
+        "pt_br": "{sound_long}. Quando eu era jovem, minha chama era descontrolada. Agora é morna. Morna é melhor."
+      },
+      "when": {
+        "type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_water_baby",
+      "text": {
+        "en_us": "{sound_twice}! Bubbles! I can make bubbles! Pop them, {trainer}! Pop! ٩(◕‿◕)۶",
+        "pt_br": "{sound_twice}! Bolhas! Eu faço bolhas! Estoura, {trainer}! Ploc! ٩(◕‿◕)۶"
+      },
+      "when": {
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_water_elder",
+      "text": {
+        "en_us": "{sound_long}. I've seen rivers change their path. Everything moves, given time.",
+        "pt_br": "{sound_long}. Já vi rio mudar de caminho. Tudo se move, com o tempo."
+      },
+      "when": {
+        "type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_grass_baby",
+      "text": {
+        "en_us": "{sound}! My leaf grew a little today! {trainer}, did you see? Look closer! Closer!",
+        "pt_br": "{sound}! Minha folha cresceu um pouquinho hoje! {trainer}, você viu? Olha mais perto! Mais perto!"
+      },
+      "when": {
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_grass_teen",
+      "text": {
+        "en_us": "{sound}. My vines are longer than last month. Soon nothing will be out of reach.",
+        "pt_br": "{sound}. Meus cipós tão maiores que mês passado. Logo nada vai ficar fora do meu alcance."
+      },
+      "when": {
+        "type": "grass",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_elec_baby",
+      "text": {
+        "en_us": "{sound}! I sneezed and made a spark! Did I scare you, {trainer}? I scared me! (>_<)",
+        "pt_br": "{sound}! Espirrei e saiu faísca! Te assustei, {trainer}? Eu me assustei! (>_<)"
+      },
+      "when": {
+        "type": "electric",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ta_elec_elder",
+      "text": {
+        "en_us": "{sound_long}. Young ones waste their sparks. I learned to save mine for when it matters.",
+        "pt_br": "{sound_long}. Os novos gastam faísca à toa. Eu aprendi a guardar a minha pra quando importa."
+      },
+      "when": {
+        "type": "electric",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_ice_baby",
+      "text": {
+        "en_us": "{sound}! I made a snowflake! Only one! But it's perfect! Look at it before it melts, {trainer}!",
+        "pt_br": "{sound}! Fiz um floco de neve! Só um! Mas é perfeito! Olha antes de derreter, {trainer}!"
+      },
+      "when": {
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_ice_teen",
+      "text": {
+        "en_us": "{sound}. Everyone says I'm cold. I'm not cold. I'm cool. There's a difference.",
+        "pt_br": "{sound}. Todo mundo diz que eu sou fri{s:o|a|e}. Não sou fri{s:o|a|e}. Sou maneir{s:o|a|e}. Tem diferença."
+      },
+      "when": {
+        "type": "ice",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_fight_baby",
+      "text": {
+        "en_us": "{sound}! Hyah! I punched the air! The air lost! I'm so strong!",
+        "pt_br": "{sound}! Hya! Soquei o ar! O ar perdeu! Eu sou muito forte!"
+      },
+      "when": {
+        "type": "fighting",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ta_fight_elder",
+      "text": {
+        "en_us": "{sound_long}. The best fight is the one you never need, {trainer}. Took me many years to learn that.",
+        "pt_br": "{sound_long}. A melhor luta é a que você nunca precisa, {trainer}. Levei muitos anos pra aprender isso."
+      },
+      "when": {
+        "type": "fighting",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_poison_child",
+      "text": {
+        "en_us": "{sound}... the other Pokémon don't want to play with me. They say I'm sticky. Am I sticky, {trainer}?",
+        "pt_br": "{sound}... os outros Pokémon não querem brincar comigo. Dizem que eu grudo. Eu grudo, {trainer}?"
+      },
+      "when": {
+        "type": "poison",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ta_ground_child",
+      "text": {
+        "en_us": "{sound}! I dug the biggest hole ever! Well, for me it's big! Come see!",
+        "pt_br": "{sound}! Cavei o maior buraco de todos! Bom, pra mim é grande! Vem ver!"
+      },
+      "when": {
+        "type": "ground",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_fly_baby",
+      "text": {
+        "en_us": "{sound}! I flapped and my feet left the ground! For one second! I flew! I flew!",
+        "pt_br": "{sound}! Bati as asas e meus pés saíram do chão! Por um segundo! Voei! Voei!"
+      },
+      "when": {
+        "type": "flying",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_fly_elder",
+      "text": {
+        "en_us": "{sound_long}. I've crossed these skies more times than I can count. They still surprise me.",
+        "pt_br": "{sound_long}. Já cruzei esse céu mais vezes do que consigo contar. Ainda me surpreende."
+      },
+      "when": {
+        "type": "flying",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_psy_child",
+      "text": {
+        "en_us": "{sound}! I made a pebble float! It fell on my head after, but it floated!",
+        "pt_br": "{sound}! Fiz uma pedrinha flutuar! Depois caiu na minha cabeça, mas flutuou!"
+      },
+      "when": {
+        "type": "psychic",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_psy_elder",
+      "text": {
+        "en_us": "{sound_long}. I hear so many thoughts now. The kindest ones are always the quietest.",
+        "pt_br": "{sound_long}. Ouço tanto pensamento agora. Os mais gentis são sempre os mais quietos."
+      },
+      "when": {
+        "type": "psychic",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_bug_baby",
+      "text": {
+        "en_us": "{sound}! What's that leaf, {trainer}? Can I eat it? What about this one? And this?",
+        "pt_br": "{sound}! Que folha é essa, {trainer}? Posso comer? E essa? E essa aqui?"
+      },
+      "when": {
+        "type": "bug",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ta_bug_teen",
+      "text": {
+        "en_us": "{sound}. I'm almost ready to change. I can feel it. Next form, here I come.",
+        "pt_br": "{sound}. Tô quase pront{s:o|a|e} pra mudar. Dá pra sentir. Próxima forma, tô chegando."
+      },
+      "when": {
+        "type": "bug",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_rock_child",
+      "text": {
+        "en_us": "{sound}... I tried to roll down the hill and got stuck in the mud. Rocks shouldn't get stuck!",
+        "pt_br": "{sound}... tentei rolar morro abaixo e atolei na lama. Pedra não devia atolar!"
+      },
+      "when": {
+        "type": "rock",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ta_rock_elder",
+      "text": {
+        "en_us": "{sound_long}. Mountains taught me to wait. Nothing hurries a stone.",
+        "pt_br": "{sound_long}. As montanhas me ensinaram a esperar. Nada apressa uma pedra."
+      },
+      "when": {
+        "type": "rock",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_ghost_baby",
+      "text": {
+        "en_us": "{sound}! I hid inside a villager's shadow all day and it never noticed! I'm going to be the best ghost ever, {trainer}!",
+        "pt_br": "{sound}! Eu me escondi na sombra de um aldeão o dia inteiro e ele nem percebeu! Eu vou ser o melhor fantasma de todos, {trainer}!"
+      },
+      "when": {
+        "type": "ghost",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_dragon_child",
+      "text": {
+        "en_us": "{sound}! Rawr! I'm a dragon! A big scary dragon! ...A small scary dragon. Still scary!",
+        "pt_br": "{sound}! Rawr! Eu sou um dragão! Um dragão grande e assustador! ...Pequeno e assustador. Ainda assustador!"
+      },
+      "when": {
+        "type": "dragon",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_dragon_elder",
+      "text": {
+        "en_us": "{sound_long}. Dragons live long. I've had time to learn patience. Most dragons never do.",
+        "pt_br": "{sound_long}. Dragão vive muito. Tive tempo de aprender paciência. A maioria dos dragões nunca aprende."
+      },
+      "when": {
+        "type": "dragon",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_dark_child",
+      "text": {
+        "en_us": "{sound}! I hid in the shadow and you didn't find me, {trainer}! I'm the best hider! Hehe!",
+        "pt_br": "{sound}! {trainer}, me escondi na sombra e você não me achou! Ninguém me acha no esconde-esconde! Hehe!"
+      },
+      "when": {
+        "type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ta_steel_teen",
+      "text": {
+        "en_us": "{sound}. My armor got thicker. Hit me. Go on. ...Don't actually hit me.",
+        "pt_br": "{sound}. Minha armadura engrossou. Me bate. Vai. ...Não bate de verdade."
+      },
+      "when": {
+        "type": "steel",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ta_fairy_baby",
+      "text": {
+        "en_us": "{sound}~ I want to make everyone happy! Even the grumpy ones! Especially the grumpy ones! (◕‿◕✿)",
+        "pt_br": "{sound}~ Quero deixar todo mundo feliz! Até os rabugentos! Principalmente os rabugentos! (◕‿◕✿)"
+      },
+      "when": {
+        "type": "fairy",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ta_fairy_elder",
+      "text": {
+        "en_us": "{sound_long}. The magic of the small things is the one that lasts. A smile, a song, a flower.",
+        "pt_br": "{sound_long}. A magia das coisas pequenas é a que dura. Um sorriso, uma música, uma flor."
+      },
+      "when": {
+        "type": "fairy",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_normal_baby",
+      "text": {
+        "en_us": "{sound}! Everything is new! That stone! That cloud! That bug! Everything!",
+        "pt_br": "{sound}! Tudo é novo! Aquela pedra! Aquela nuvem! Aquele bichinho! Tudo!"
+      },
+      "when": {
+        "type": "normal",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ta_normal_elder",
+      "text": {
+        "en_us": "{sound_long}. No element, no fancy power. Just a long life of paying attention. That's my strength.",
+        "pt_br": "{sound_long}. Sem elemento, sem poder chique. Só uma vida longa prestando atenção. Essa é a minha força."
+      },
+      "when": {
+        "type": "normal",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

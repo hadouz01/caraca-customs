@@ -10,25 +10,19 @@ import net.minecraft.server.packs.resources.ResourceManager
 import org.slf4j.LoggerFactory
 
 /**
- * Loads which species belong to each [SpawnGroup] from `data/caraca_customs/spawn_groups/<group id>.json`:
- *
- * ```json
- * { "species": ["bulbasaur", "pikachu", "othermod:custom_mon"] }
- * ```
- *
- * Species without a namespace are read as `cobblemon:`. Datapacks can override any group file, and the lists are
- * reloaded with `/reload`. A species listed in more than one group keeps the first group in [SpawnGroup] order, and
- * species in no group are never affected by the spawn cap.
+ * Loads which species belong to each [SpawnGroup] from `data/caraca_customs/spawn_groups/<group id>.json`, like
+ * `{ "species": ["bulbasaur", "othermod:custom_mon"] }` (bare names are `cobblemon:`). Datapacks can replace any group,
+ * `/reload` reads them again, and a species in two groups keeps the first one in [SpawnGroup] order.
  *
  * @author hadouz01
- * @since 1.5.0
+ * @since 1.2.0
  */
 object SpawnGroupRegistry : SimpleSynchronousResourceReloadListener {
 
     private const val DIRECTORY = "spawn_groups"
     private const val DEFAULT_NAMESPACE = "cobblemon"
 
-    private val LOGGER = LoggerFactory.getLogger(CaracaCustoms.MOD_ID)
+    private val LOGGER = LoggerFactory.getLogger("caraca_customs/spawn_groups")
 
     @Volatile
     private var groupsBySpecies: Map<ResourceLocation, SpawnGroup> = emptyMap()

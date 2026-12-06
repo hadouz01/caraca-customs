@@ -1,0 +1,542 @@
+{
+  "lines": [
+    {
+      "id": "nn_aff_1",
+      "text": {
+        "en_us": "{sound}~ Hello, {mob}! I hope your day is going well. Mine is, I'm with {trainer}!",
+        "pt_br": "{sound}~ Oi, {mob}! Espero que seu dia esteja bom. O meu tá, tô com {trainer}!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_aff_2",
+      "text": {
+        "en_us": "{sound}~ {mob} looks tired. I'll walk beside {mob} for a bit. Company helps.",
+        "pt_br": "{sound}~ {mob} parece cansado. Vou andar do lado um pouco. Companhia ajuda."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_aff_3",
+      "text": {
+        "en_us": "{sound}~ {mob} is looking at me! I'll do my nicest pose. There. Did it work?",
+        "pt_br": "{sound}~ {mob} tá olhando pra mim! Vou fazer minha pose mais bonita. Pronto. Funcionou?"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "affectionate",
+        "mob_gaze": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_need_1",
+      "text": {
+        "en_us": "{sound}... don't spend too long talking to {mob}, {trainer}. I'm right here too.",
+        "pt_br": "{sound}... não fica muito tempo falando com {mob}, {trainer}. Eu tô aqui também."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nn_need_2",
+      "text": {
+        "en_us": "{sound}... {mob} is a stranger. Stay between us, okay? Please?",
+        "pt_br": "{sound}... {mob} é estranho. Fica entre a gente, tá? Por favor?"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nn_need_3",
+      "text": {
+        "en_us": "{sound}... {mob} is looking at me. Do you think {mob} likes me? Do you like me more?",
+        "pt_br": "{sound}... {mob} tá me olhando. Você acha que {mob} gosta de mim? Você gosta mais?"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "needy",
+        "mob_gaze": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_gen_1",
+      "text": {
+        "en_us": "{sound}. {mob} walks slowly. I'll slow down too, so I don't startle anyone.",
+        "pt_br": "{sound}. {mob} anda devagar. Vou diminuir o passo também, pra não assustar ninguém."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_gen_2",
+      "text": {
+        "en_us": "{sound}~ Let's be polite near {mob}, {trainer}. No running, no shouting.",
+        "pt_br": "{sound}~ Vamos ser educados perto de {mob}, {trainer}. Sem correr, sem gritar."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_gen_3",
+      "text": {
+        "en_us": "{sound}~ A little one. I'll keep my voice soft so I don't scare {mob}.",
+        "pt_br": "{sound}~ Um pequenininho. Vou falar baixinho pra não assustar {mob}."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "gentle",
+        "mob_baby": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nn_ene_1",
+      "text": {
+        "en_us": "{sound}! {mob}! Hi! Hello! Want to race? No? Okay! Bye!",
+        "pt_br": "{sound}! {mob}! Oi! Olá! Quer apostar corrida? Não? Tá bom! Tchau!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nn_ene_2",
+      "text": {
+        "en_us": "{sound}! {mob} looks bored. Let's do something fun in front of {mob}! A spin! A jump!",
+        "pt_br": "{sound}! {mob} parece entediado. Vamos fazer alguma coisa divertida na frente dele! Um giro! Um pulo!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nn_ene_3",
+      "text": {
+        "en_us": "{sound}! {mob} is watching! Time to show off! Watch this, watch this!",
+        "pt_br": "{sound}! {mob} tá olhando! Hora de me exibir! Olha só, olha só!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "energetic",
+        "mob_gaze": true
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nn_tri_1",
+      "text": {
+        "en_us": "{sound}! Let's sneak up on {mob} and see how high {mob} jumps!",
+        "pt_br": "{sound}! Vamos chegar de fininho em {mob} e ver quão alto ele pula!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nn_tri_2",
+      "text": {
+        "en_us": "{sound}. If I stand really still, {mob} will think I'm a statue. Then... surprise!",
+        "pt_br": "{sound}. Se eu ficar bem paradinho, {mob} vai achar que sou estátua. Aí... surpresa!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nn_tri_3",
+      "text": {
+        "en_us": "{sound}. {mob} is staring at me. I'm staring back. First one to blink loses. ...You blinked! Ha!",
+        "pt_br": "{sound}. {mob} tá me encarando. Tô encarando de volta. Quem piscar primeiro perde. ...Piscou! Rá!"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "trickster",
+        "mob_gaze": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nn_gru_1",
+      "text": {
+        "en_us": "{sound}. {mob}. Walking around making noises. Doesn't {mob} have work to do?",
+        "pt_br": "{sound}. {mob}. Andando por aí fazendo barulho. {mob} não tem o que fazer não?"
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nn_gru_2",
+      "text": {
+        "en_us": "{sound}. Big nose, big eyebrow, no manners. That's {mob} for you.",
+        "pt_br": "{sound}. Nariz grande, sobrancelha grande, nenhuma educação. Esse é {mob}."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nn_gru_3",
+      "text": {
+        "en_us": "{sound}. What are you looking at, {mob}? Never seen a Pokémon? Move along.",
+        "pt_br": "{sound}. Tá olhando o quê, {mob}? Nunca viu Pokémon? Segue o caminho."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "grumpy",
+        "mob_gaze": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nn_gru_4",
+      "text": {
+        "en_us": "{sound}. Someone gave {mob} a name. Fancy. Still just hmms and trades.",
+        "pt_br": "{sound}. Alguém deu nome pro {mob}. Que chique. Continua só fazendo hmm e trocando."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "grumpy",
+        "mob_named": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nn_sto_1",
+      "text": {
+        "en_us": "{sound}. {mob}. No threat. Moving on.",
+        "pt_br": "{sound}. {mob}. Sem ameaça. Seguindo."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_sto_2",
+      "text": {
+        "en_us": "{sound}. {mob} keeps a routine. Wake, work, sleep. Discipline. I can respect that.",
+        "pt_br": "{sound}. {mob} tem rotina. Acorda, trabalha, dorme. Disciplina. Respeito isso."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_sto_3",
+      "text": {
+        "en_us": "{sound}. {mob} is watching me. I'll nod. ...Good. {mob} nodded back.",
+        "pt_br": "{sound}. {mob} tá me olhando. Vou acenar com a cabeça. ...Bom. {mob} acenou de volta."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "stoic",
+        "mob_gaze": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_exi_1",
+      "text": {
+        "en_us": "{sound_long}. Does {mob} wonder why {mob} is here, like I do? Probably just about emeralds.",
+        "pt_br": "{sound_long}. Será que {mob} se pergunta por que tá aqui, que nem eu? Provavelmente só pensa em esmeralda."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_exi_2",
+      "text": {
+        "en_us": "{sound_long}. {mob} trades all day. Things for emeralds, emeralds for things. Round and round.",
+        "pt_br": "{sound_long}. {mob} troca o dia todo. Coisa por esmeralda, esmeralda por coisa. Dando voltas."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nn_exi_3",
+      "text": {
+        "en_us": "{sound}. {mob} looked at me and I looked back. For a moment, we were both just... here.",
+        "pt_br": "{sound}. {mob} me olhou e eu olhei de volta. Por um momento, a gente só... tava aqui."
+      },
+      "when": {
+        "mob_kind": [
+          "villager",
+          "npc",
+          "wandering_trader"
+        ],
+        "nature": "existential",
+        "mob_gaze": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nnp_01",
+      "text": {
+        "en_us": "{sound}! An NPC trainer! They always want to battle. Let's go, let's go!",
+        "pt_br": "{sound}! Um treinador NPC! Eles sempre querem batalhar. Vamos, vamos!"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "nature": [
+          "energetic",
+          "trickster"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nnp_02",
+      "text": {
+        "en_us": "{sound}... {mob} might want to battle. Do we have to? Can we just say hi?",
+        "pt_br": "{sound}... {mob} pode querer batalhar. A gente precisa? Não dá só pra dar oi?"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nnp_03",
+      "text": {
+        "en_us": "{sound}. {mob}. Stands there all day waiting for someone to talk to. Get a hobby, {mob}.",
+        "pt_br": "{sound}. {mob}. Fica parado o dia todo esperando alguém falar com ele. Arruma um passatempo, {mob}."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nnp_04",
+      "text": {
+        "en_us": "{sound}. {mob} is a trainer too. Different path, same goal. I'll show respect.",
+        "pt_br": "{sound}. {mob} também é treinador. Caminho diferente, mesmo objetivo. Vou mostrar respeito."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "nature": [
+          "stoic",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nnp_05",
+      "text": {
+        "en_us": "{sound_long}. {mob} says the same words every time. I wonder if {mob} remembers us.",
+        "pt_br": "{sound_long}. {mob} fala as mesmas palavras toda vez. Será que {mob} lembra da gente?"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

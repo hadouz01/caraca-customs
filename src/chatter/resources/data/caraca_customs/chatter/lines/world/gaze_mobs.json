@@ -1,0 +1,2175 @@
+{
+  "lines": [
+    {
+      "id": "gz_villager_1",
+      "text": {
+        "en_us": "{sound}? Hm? Hrrm? ...Hello, Villager. What are you selling today?",
+        "pt_br": "{sound}? Hm? Hrrm? ...Oi, Aldeão. O que você tá vendendo hoje?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "villager"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_villager_2",
+      "text": {
+        "en_us": "{sound}~ You have a kind face, Villager. Big nose, but kind.",
+        "pt_br": "{sound}~ Você tem uma cara boa, Aldeão. Narigudo, mas boa."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "villager"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_villager_3",
+      "text": {
+        "en_us": "{sound}! Hrrm! Hrrm! ...See, {trainer}? I speak Villager now!",
+        "pt_br": "{sound}! Hrrm! Hrrm! ...Viu, {trainer}? Agora eu falo Aldeão!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_villager_4",
+      "text": {
+        "en_us": "{sound}. Go inside, Villager. You'll catch a cold out here.",
+        "pt_br": "{sound}. Entra, Aldeão. Você vai se resfriar aqui fora."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "villager",
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_trader_1",
+      "text": {
+        "en_us": "{sound}. You walk so far with your llamas. Don't your feet hurt?",
+        "pt_br": "{sound}. Você anda tanto com suas lhamas. Seus pés não doem?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wandering_trader"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_trader_2",
+      "text": {
+        "en_us": "{sound}! Got any berries in that bag, trader? Shiny ones?",
+        "pt_br": "{sound}! Tem frutinhas nessa bolsa, mercador? Das brilhantes?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wandering_trader"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_trader_3",
+      "text": {
+        "en_us": "{sound}. Safe travels, trader. The roads are long.",
+        "pt_br": "{sound}. Boa viagem, mercador. As estradas são longas."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wandering_trader"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_llama_1",
+      "text": {
+        "en_us": "{sound}. Don't spit. Please don't spit. I'm just looking.",
+        "pt_br": "{sound}. Não cospe. Por favor não cospe. Só tô olhando."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "llama",
+          "trader_llama"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_llama_2",
+      "text": {
+        "en_us": "{sound}. You carry so much on your back. Are you strong or just patient?",
+        "pt_br": "{sound}. Você carrega tanta coisa nas costas. É forte ou só paciente?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "llama",
+          "trader_llama"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_llama_3",
+      "text": {
+        "en_us": "{sound}! Fluffy neck! Can I touch it? ...It's looking at me funny. Never mind.",
+        "pt_br": "{sound}! Pescoço fofo! Posso tocar? ...Tá me olhando estranho. Deixa pra lá."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "llama",
+          "trader_llama"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_golem_1",
+      "text": {
+        "en_us": "{sound}~ Hello, big iron guardian. Thank you for keeping the village safe.",
+        "pt_br": "{sound}~ Oi, grande guardião de ferro. Obrigad{s:o|a|o} por proteger a vila."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "iron_golem"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_golem_2",
+      "text": {
+        "en_us": "{sound}. Do you sleep, Iron Golem? Do you ever get tired of walking in circles?",
+        "pt_br": "{sound}. Você dorme, Golem de Ferro? Nunca cansa de andar em círculos?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "iron_golem"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_golem_3",
+      "text": {
+        "en_us": "{sound}. Fellow metal one. We should start a club.",
+        "pt_br": "{sound}. Colega de metal. A gente devia montar um clube."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "iron_golem",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "gz_snowgolem_1",
+      "text": {
+        "en_us": "{sound}! A snowman that throws snowballs! Throw one at me! ...Not that hard!",
+        "pt_br": "{sound}! Um boneco de neve que joga bola de neve! Joga uma em mim! ...Não tão forte!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "snow_golem"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_snowgolem_2",
+      "text": {
+        "en_us": "{sound}... don't come closer, little snowman. I'd melt you without meaning to.",
+        "pt_br": "{sound}... não chega perto, bonequinho de neve. Eu te derretia sem querer."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "snow_golem",
+        "type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gz_snowgolem_3",
+      "text": {
+        "en_us": "{sound}. Your head is a pumpkin. Does that feel nice?",
+        "pt_br": "{sound}. Sua cabeça é uma abóbora. É confortável?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "snow_golem"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_creeper_1",
+      "text": {
+        "en_us": "{sound}! Stop looking at me like that! Back off! Shoo!",
+        "pt_br": "{sound}! Para de me olhar assim! Pra trás! Xô!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_creeper_2",
+      "text": {
+        "en_us": "{sound}. I see you, Creeper. Not one step closer.",
+        "pt_br": "{sound}. Tô te vendo, Creeper. Nem um passo a mais."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "creeper"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_creeper_3",
+      "text": {
+        "en_us": "{sound}... why do you always look so sad, Creeper? Is that why you explode?",
+        "pt_br": "{sound}... por que você sempre parece tão triste, Creeper? É por isso que você explode?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "creeper",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gz_zombie_1",
+      "text": {
+        "en_us": "{sound}. Stop groaning at me. Use your words. ...Oh, you don't have any.",
+        "pt_br": "{sound}. Para de gemer pra mim. Usa palavras. ...Ah, você não tem nenhuma."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "zombie",
+          "husk",
+          "drowned",
+          "zombie_villager"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_zombie_2",
+      "text": {
+        "en_us": "{sound}! Come on, then! You're slow and I'm not!",
+        "pt_br": "{sound}! Vem, então! Você é lento e eu não!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "zombie",
+          "husk",
+          "drowned",
+          "zombie_villager"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_zombie_3",
+      "text": {
+        "en_us": "{sound}... you used to be a Villager, didn't you? I'm sorry.",
+        "pt_br": "{sound}... você era um Aldeão, né? Sinto muito."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "zombie_villager",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gz_skeleton_1",
+      "text": {
+        "en_us": "{sound}! Put the bow down! Down!",
+        "pt_br": "{sound}! Abaixa o arco! Abaixa!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_skeleton_2",
+      "text": {
+        "en_us": "{sound}. Bones and a bow. Aim at me if you dare.",
+        "pt_br": "{sound}. Osso e arco. Mira em mim se tiver coragem."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_skeleton_3",
+      "text": {
+        "en_us": "{sound}~ Rattle rattle! Hey, I can rattle too!",
+        "pt_br": "{sound}~ Chocalha, chocalha! Ei, eu também sei chocalhar!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "skeleton",
+          "stray",
+          "bogged"
+        ],
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_spider_1",
+      "text": {
+        "en_us": "{sound}... eight eyes staring at me. Don't blink. Don't move.",
+        "pt_br": "{sound}... oito olhos me encarando. Não pisca. Não se mexe."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_spider_2",
+      "text": {
+        "en_us": "{sound}. You're not a Bug type, spider. Then what are you?",
+        "pt_br": "{sound}. Você não é tipo Inseto, aranha. Então o que você é?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "spider",
+          "cave_spider"
+        ],
+        "type": "bug"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_spider_3",
+      "text": {
+        "en_us": "{sound}. Stop climbing the walls and go away.",
+        "pt_br": "{sound}. Para de subir na parede e vai embora."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_enderman_1",
+      "text": {
+        "en_us": "{sound}... I'm not looking at you. I'm not looking at you. I'm looking at the floor.",
+        "pt_br": "{sound}... não tô olhando pra você. Não tô olhando pra você. Tô olhando pro chão."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "enderman"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_enderman_2",
+      "text": {
+        "en_us": "{sound}. Your mind is all static, tall one. Do you even know where you are?",
+        "pt_br": "{sound}. Sua mente é só chiado, grandão. Você sabe onde tá?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "enderman",
+        "type": "psychic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_enderman_3",
+      "text": {
+        "en_us": "{sound}. Keep your block. I don't want it.",
+        "pt_br": "{sound}. Pode ficar com seu bloco. Não quero."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "enderman"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_witch_1",
+      "text": {
+        "en_us": "{sound}. Don't throw that bottle at me. Whatever it is.",
+        "pt_br": "{sound}. Não joga essa garrafa em mim. Seja o que for."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "witch"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_witch_2",
+      "text": {
+        "en_us": "{sound}. Your potions are weak, witch. Mine are natural.",
+        "pt_br": "{sound}. Suas poções são fracas, bruxa. As minhas são naturais."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "witch",
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "gz_witch_3",
+      "text": {
+        "en_us": "{sound}. What are you mumbling about? Recipes? Curses?",
+        "pt_br": "{sound}. O que você tá resmungando? Receita? Feitiço?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "witch"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_slime_1",
+      "text": {
+        "en_us": "{sound}! Boing! Boing! I can bounce too! Watch!",
+        "pt_br": "{sound}! Boing! Boing! Eu também pulo! Olha!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "slime"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_slime_2",
+      "text": {
+        "en_us": "{sound}. Are you a Ditto in disguise? You can tell me.",
+        "pt_br": "{sound}. Você é um Ditto disfarçado? Pode me contar."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "slime"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_slime_3",
+      "text": {
+        "en_us": "{sound}. Don't bounce on me. I just got clean.",
+        "pt_br": "{sound}. Não pula em mim. Acabei de me limpar."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "slime"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_cow_1",
+      "text": {
+        "en_us": "{sound}~ Moo to you too, cow.",
+        "pt_br": "{sound}~ Mu pra você também, vaca."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cow",
+          "mooshroom"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_cow_2",
+      "text": {
+        "en_us": "{sound}. You chew all day. Is grass really that good?",
+        "pt_br": "{sound}. Você mastiga o dia todo. Grama é tão boa assim?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cow",
+          "mooshroom"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_cow_3",
+      "text": {
+        "en_us": "{sound}. You have mushrooms growing on your back. Doesn't that itch?",
+        "pt_br": "{sound}. Tem cogumelo crescendo nas suas costas. Isso não coça?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "mooshroom"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_pig_1",
+      "text": {
+        "en_us": "{sound}! Oink! ...Did I say it right, pig?",
+        "pt_br": "{sound}! Óinc! ...Falei certo, porco?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "pig"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_pig_2",
+      "text": {
+        "en_us": "{sound}. You love mud so much. What's so great about mud?",
+        "pt_br": "{sound}. Você ama tanto a lama. O que tem de tão bom na lama?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "pig"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_pig_3",
+      "text": {
+        "en_us": "{sound}~ Pink and round and happy. Good for you, pig.",
+        "pt_br": "{sound}~ Rosa, redondo e feliz. Que bom pra você, porco."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "pig"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_sheep_1",
+      "text": {
+        "en_us": "{sound}~ Your wool looks so soft. Can I nap against you?",
+        "pt_br": "{sound}~ Sua lã parece tão macia. Posso cochilar encostad{s:o|a|o} em você?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sheep"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_sheep_2",
+      "text": {
+        "en_us": "{sound}. Baa? Baaa? ...I don't think I'm saying it right.",
+        "pt_br": "{sound}. Mé? Méé? ...Acho que não tô falando certo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sheep"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_sheep_3",
+      "text": {
+        "en_us": "{sound}! Go on, sheep! Over there! Good! I'm a natural herder!",
+        "pt_br": "{sound}! Vai, ovelha! Pra lá! Isso! Eu nasci pra pastorear!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sheep",
+        "body": "canine"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_chicken_1",
+      "text": {
+        "en_us": "{sound}! Bok bok! Hi, chicken! Bok!",
+        "pt_br": "{sound}! Có có! Oi, galinha! Có!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "chicken"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_chicken_2",
+      "text": {
+        "en_us": "{sound}... don't run, chicken. I'm just looking. Very closely.",
+        "pt_br": "{sound}... não corre, galinha. Só tô olhando. Bem de perto."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "chicken",
+        "body": [
+          "bird",
+          "feline",
+          "canine"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_chicken_3",
+      "text": {
+        "en_us": "{sound}. You have wings but you don't fly. Why not?",
+        "pt_br": "{sound}. Você tem asa mas não voa. Por que não?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "chicken"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_horse_1",
+      "text": {
+        "en_us": "{sound}~ You have kind eyes. Can I walk next to you?",
+        "pt_br": "{sound}~ Você tem olhos bondosos. Posso andar do seu lado?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "horse",
+          "donkey",
+          "mule",
+          "camel"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_horse_2",
+      "text": {
+        "en_us": "{sound}. You're so tall. Does the world look small from up there?",
+        "pt_br": "{sound}. Você é tão alto. O mundo parece pequeno daí de cima?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "horse",
+          "donkey",
+          "mule",
+          "camel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_horse_3",
+      "text": {
+        "en_us": "{sound}! Race me! ...Okay, you win before we even start.",
+        "pt_br": "{sound}! Aposta corrida comigo! ...Tá, você ganha antes da gente começar."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "horse",
+          "donkey",
+          "mule",
+          "camel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_cat_1",
+      "text": {
+        "en_us": "{sound}. You're staring at me. I'm staring at you. Who blinks first?",
+        "pt_br": "{sound}. Você tá me encarando. Eu tô te encarando. Quem pisca primeiro?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cat",
+          "ocelot"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_cat_2",
+      "text": {
+        "en_us": "{sound}. Hello, small cousin. We understand each other.",
+        "pt_br": "{sound}. Oi, priminho. A gente se entende."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cat",
+          "ocelot"
+        ],
+        "body": "feline"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_cat_3",
+      "text": {
+        "en_us": "{sound}! Don't look at me like a snack! I'm not a snack!",
+        "pt_br": "{sound}! Não me olha como se eu fosse petisco! Não sou petisco!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cat",
+          "ocelot"
+        ],
+        "body": "rodent"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_wolf_1",
+      "text": {
+        "en_us": "{sound}. You smell like the forest. Are you friendly?",
+        "pt_br": "{sound}. Você tem cheiro de floresta. É amigável?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wolf"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_wolf_2",
+      "text": {
+        "en_us": "{sound}~ A cousin! Sniff sniff. Yes, a cousin!",
+        "pt_br": "{sound}~ Um primo! Fareja, fareja. É, um primo!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wolf",
+        "body": "canine"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_wolf_3",
+      "text": {
+        "en_us": "{sound}. Easy, wolf. We're just passing by.",
+        "pt_br": "{sound}. Calma, lobo. A gente só tá passando."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "wolf"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_fox_1",
+      "text": {
+        "en_us": "{sound}. What's in your mouth, fox? Is it a berry? Can I have it?",
+        "pt_br": "{sound}. O que tem na sua boca, raposa? É fruta? Me dá?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "fox"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_fox_2",
+      "text": {
+        "en_us": "{sound}! Your tail is so fluffy! Mine is... well, mine.",
+        "pt_br": "{sound}! Sua cauda é tão fofa! A minha é... bom, a minha."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "fox"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_fox_3",
+      "text": {
+        "en_us": "{sound}. Sleepy fox. Go on, back to your den.",
+        "pt_br": "{sound}. Raposa sonolenta. Vai, volta pra toca."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "fox"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_rabbit_1",
+      "text": {
+        "en_us": "{sound}! Hop hop! You're fast, little rabbit!",
+        "pt_br": "{sound}! Pula, pula! Você é rápido, coelhinho!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "rabbit"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_rabbit_2",
+      "text": {
+        "en_us": "{sound}~ Don't be scared, rabbit. I won't chase you.",
+        "pt_br": "{sound}~ Não tem medo, coelho. Não vou correr atrás de você."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "rabbit"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_rabbit_3",
+      "text": {
+        "en_us": "{sound}. Your ears are so long. You must hear everything.",
+        "pt_br": "{sound}. Suas orelhas são tão compridas. Você deve ouvir tudo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "rabbit"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_bee_1",
+      "text": {
+        "en_us": "{sound}~ Hello, busy bee. Don't mind me.",
+        "pt_br": "{sound}~ Oi, abelhinha ocupada. Não liga pra mim."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bee"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_bee_2",
+      "text": {
+        "en_us": "{sound}~ Fellow buzzer! Which flower is the sweetest today?",
+        "pt_br": "{sound}~ Colega zumbidora! Qual flor tá mais doce hoje?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bee",
+        "type": "bug"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_bee_3",
+      "text": {
+        "en_us": "{sound}. Please don't sting me. I'm friendly. Very friendly.",
+        "pt_br": "{sound}. Por favor não me pica. Sou amigável. Muito amigável."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bee"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_parrot_1",
+      "text": {
+        "en_us": "{sound}! Say {sound}! Come on! {sound}!",
+        "pt_br": "{sound}! Fala {sound}! Vai! {sound}!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "parrot"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_parrot_2",
+      "text": {
+        "en_us": "{sound}. So many colors on one bird. Who painted you?",
+        "pt_br": "{sound}. Tanta cor num pássaro só. Quem te pintou?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "parrot"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_parrot_3",
+      "text": {
+        "en_us": "{sound}. Nice feathers. Mine are nicer.",
+        "pt_br": "{sound}. Penas bonitas. As minhas são mais."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "parrot",
+        "body": "bird"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "gz_axolotl_1",
+      "text": {
+        "en_us": "{sound}~ You're always smiling. What's your secret?",
+        "pt_br": "{sound}~ Você tá sempre sorrindo. Qual o segredo?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "axolotl"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_axolotl_2",
+      "text": {
+        "en_us": "{sound}! Wanna swim together, little smiler?",
+        "pt_br": "{sound}! Quer nadar junto, sorridente?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "axolotl",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_axolotl_3",
+      "text": {
+        "en_us": "{sound}. Are you a Wooper? A cousin of a Wooper? You look so alike.",
+        "pt_br": "{sound}. Você é um Wooper? Primo de Wooper? Vocês são tão parecidos."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "axolotl"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_frog_1",
+      "text": {
+        "en_us": "{sound}! Ribbit! Ribbit! I'm talking to you, frog!",
+        "pt_br": "{sound}! Croac! Croac! Tô falando com você, sapo!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "frog"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_frog_2",
+      "text": {
+        "en_us": "{sound}. Hello, little cousin. Good flies around here?",
+        "pt_br": "{sound}. Oi, priminho. Tem mosca boa por aqui?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "frog",
+        "body": "frog"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_frog_3",
+      "text": {
+        "en_us": "{sound}. Your tongue is so fast. How do you aim it?",
+        "pt_br": "{sound}. Sua língua é tão rápida. Como você mira?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "frog"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_turtle_1",
+      "text": {
+        "en_us": "{sound}~ Take your time, turtle. The beach will wait.",
+        "pt_br": "{sound}~ Vai no seu tempo, tartaruga. A praia espera."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "turtle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_turtle_2",
+      "text": {
+        "en_us": "{sound}~ A shell like mine! Hello, cousin!",
+        "pt_br": "{sound}~ Um casco que nem o meu! Oi, prima!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "turtle",
+        "body": "turtle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_turtle_3",
+      "text": {
+        "en_us": "{sound}. Do you carry your house everywhere? That's handy.",
+        "pt_br": "{sound}. Você leva sua casa pra todo lado? Que prático."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "turtle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_goat_1",
+      "text": {
+        "en_us": "{sound}. Don't charge at me, goat. I see you lowering your head.",
+        "pt_br": "{sound}. Não vem pra cima de mim, cabra. Tô vendo você abaixando a cabeça."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "goat"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_goat_2",
+      "text": {
+        "en_us": "{sound}. You climb rocks like they're nothing. Teach me?",
+        "pt_br": "{sound}. Você sobe pedra como se não fosse nada. Me ensina?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "goat"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_goat_3",
+      "text": {
+        "en_us": "{sound}! Meeeh! ...Did you understand that, goat?",
+        "pt_br": "{sound}! Mééé! ...Entendeu essa, cabra?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "goat"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_panda_1",
+      "text": {
+        "en_us": "{sound}~ You just eat bamboo and roll around? Best life.",
+        "pt_br": "{sound}~ Você só come bambu e rola por aí? Melhor vida."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "panda"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_panda_2",
+      "text": {
+        "en_us": "{sound}. Black and white and round. Are you a Pancham's big cousin?",
+        "pt_br": "{sound}. Preto, branco e redondo. Você é primo grande do Pancham?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "panda"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_panda_3",
+      "text": {
+        "en_us": "{sound}~ Can I nap next to you, panda? You look comfy.",
+        "pt_br": "{sound}~ Posso cochilar do seu lado, panda? Você parece confortável."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "panda"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_polar_1",
+      "text": {
+        "en_us": "{sound}. Easy, big white bear. We're leaving. Slowly.",
+        "pt_br": "{sound}. Calma, ursão branco. A gente tá indo embora. Devagar."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "polar_bear"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_polar_2",
+      "text": {
+        "en_us": "{sound}. Hello, snowy cousin. Good fishing up here?",
+        "pt_br": "{sound}. Oi, primo da neve. Tem peixe bom aqui em cima?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "polar_bear",
+        "body": "bear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_polar_3",
+      "text": {
+        "en_us": "{sound}. You're so fluffy you can swim in ice water. Impressive.",
+        "pt_br": "{sound}. Você é tão peludo que nada em água gelada. Impressionante."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "polar_bear"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_dolphin_1",
+      "text": {
+        "en_us": "{sound}! A dolphin! Jump again! Higher!",
+        "pt_br": "{sound}! Um golfinho! Pula de novo! Mais alto!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "dolphin"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gz_dolphin_2",
+      "text": {
+        "en_us": "{sound}! Race you through the waves, dolphin!",
+        "pt_br": "{sound}! Aposto corrida nas ondas, golfinho!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "dolphin",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_dolphin_3",
+      "text": {
+        "en_us": "{sound}. You click and whistle. Are you talking to me?",
+        "pt_br": "{sound}. Você estala e assobia. Tá falando comigo?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "dolphin"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_squid_1",
+      "text": {
+        "en_us": "{sound}. So many arms. Do you get tangled?",
+        "pt_br": "{sound}. Tanto braço. Você não se enrosca?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "squid",
+          "glow_squid"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_squid_2",
+      "text": {
+        "en_us": "{sound}~ You glow so softly. Like a little underwater lantern.",
+        "pt_br": "{sound}~ Você brilha tão suave. Que nem uma lanterninha debaixo d'água."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "glow_squid"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_squid_3",
+      "text": {
+        "en_us": "{sound}. Don't ink me. Please.",
+        "pt_br": "{sound}. Não me suja de tinta. Por favor."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "squid",
+          "glow_squid"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_fish_1",
+      "text": {
+        "en_us": "{sound}. Hello, little fish. You don't talk much, do you?",
+        "pt_br": "{sound}. Oi, peixinho. Você não fala muito, né?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cod",
+          "salmon",
+          "tropical_fish",
+          "pufferfish"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_fish_2",
+      "text": {
+        "en_us": "{sound}! It puffed up! Spikes! I'm not touching that!",
+        "pt_br": "{sound}! Ele inchou! Espinho! Não vou encostar nisso!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "pufferfish"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_fish_3",
+      "text": {
+        "en_us": "{sound}... you look delicious, fish. Sorry. It's just true.",
+        "pt_br": "{sound}... você parece delicioso, peixe. Desculpa. É só a verdade."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "cod",
+          "salmon",
+          "tropical_fish",
+          "pufferfish"
+        ],
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "gz_fish_4",
+      "text": {
+        "en_us": "{sound}~ So many colors on such a small fish. You're beautiful.",
+        "pt_br": "{sound}~ Tanta cor num peixe tão pequeno. Você é lindo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "tropical_fish"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_bat_1",
+      "text": {
+        "en_us": "{sound}. Upside down all day. Doesn't your head hurt, bat?",
+        "pt_br": "{sound}. De cabeça pra baixo o dia todo. Sua cabeça não dói, morcego?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bat"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_bat_2",
+      "text": {
+        "en_us": "{sound}! Don't fly in my face!",
+        "pt_br": "{sound}! Não voa na minha cara!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bat"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_bat_3",
+      "text": {
+        "en_us": "{sound}! Are you a Zubat? You're not a Zubat. You're smaller. And fuzzier.",
+        "pt_br": "{sound}! Você é um Zubat? Não é um Zubat. É menor. E mais peludo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "bat"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_allay_1",
+      "text": {
+        "en_us": "{sound}~ Little blue one, your song is lovely.",
+        "pt_br": "{sound}~ Azulzinho, sua música é linda."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "allay"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_allay_2",
+      "text": {
+        "en_us": "{sound}! Can you bring me a berry? You bring things, right?",
+        "pt_br": "{sound}! Você me traz uma fruta? Você traz coisas, né?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "allay"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_allay_3",
+      "text": {
+        "en_us": "{sound}. Do you like music, Allay? You dance when you hear it.",
+        "pt_br": "{sound}. Você gosta de música, Allay? Você dança quando ouve."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "allay"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_sniffer_1",
+      "text": {
+        "en_us": "{sound}. Big friend, what are you sniffing for? Old seeds?",
+        "pt_br": "{sound}. Grandão, o que você tá farejando? Semente antiga?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sniffer"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_sniffer_2",
+      "text": {
+        "en_us": "{sound}! You sniff, I sniff! Let's sniff together!",
+        "pt_br": "{sound}! Você fareja, eu farejo! Vamos farejar junto!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sniffer",
+        "body": "canine"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_sniffer_3",
+      "text": {
+        "en_us": "{sound}~ So slow and gentle. I like you, mossy one.",
+        "pt_br": "{sound}~ Tão lento e gentil. Gosto de você, musgoso."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "sniffer"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_armadillo_1",
+      "text": {
+        "en_us": "{sound}. You roll into a ball when you're scared? Me too, sometimes.",
+        "pt_br": "{sound}. Você vira uma bolinha quando tá com medo? Eu também, às vezes."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "armadillo"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_armadillo_2",
+      "text": {
+        "en_us": "{sound}~ Don't hide, little armored one. I'm friendly.",
+        "pt_br": "{sound}~ Não se esconde, blindadinho. Sou amigável."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "armadillo"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_armadillo_3",
+      "text": {
+        "en_us": "{sound}! You look like a Sandshrew that forgot its claws!",
+        "pt_br": "{sound}! Você parece um Sandshrew que esqueceu as garras!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "armadillo"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_piglin_1",
+      "text": {
+        "en_us": "{sound}. I don't have gold. Please don't be angry.",
+        "pt_br": "{sound}. Não tenho ouro. Por favor não fica bravo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "piglin",
+          "piglin_brute"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_piglin_2",
+      "text": {
+        "en_us": "{sound}. Why do you love gold so much, pig-folk?",
+        "pt_br": "{sound}. Por que você ama tanto ouro, povo porco?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "piglin",
+          "piglin_brute"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_piglin_3",
+      "text": {
+        "en_us": "{sound}. Stop grunting at me. It's rude.",
+        "pt_br": "{sound}. Para de grunhir pra mim. É falta de educação."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "piglin",
+          "piglin_brute"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_hoglin_1",
+      "text": {
+        "en_us": "{sound}! Those tusks! Don't charge! Please!",
+        "pt_br": "{sound}! Essas presas! Não ataca! Por favor!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "hoglin",
+          "zoglin"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_hoglin_2",
+      "text": {
+        "en_us": "{sound}. Big tusks don't scare me. Much.",
+        "pt_br": "{sound}. Presa grande não me assusta. Muito."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "hoglin",
+          "zoglin"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_hoglin_3",
+      "text": {
+        "en_us": "{sound}. You look like a giant Tepig with a bad mood.",
+        "pt_br": "{sound}. Você parece um Tepig gigante de mau humor."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "hoglin",
+          "zoglin"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_strider_1",
+      "text": {
+        "en_us": "{sound}~ You're shivering. Go back in the lava, it's warm.",
+        "pt_br": "{sound}~ Você tá tremendo. Volta pra lava, ela é quentinha."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "strider"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_strider_2",
+      "text": {
+        "en_us": "{sound}~ You understand warm things, strider. We should be friends.",
+        "pt_br": "{sound}~ Você entende de coisa quente, strider. A gente devia ser amigo."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "strider",
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_strider_3",
+      "text": {
+        "en_us": "{sound}. Do your feet ever get too hot?",
+        "pt_br": "{sound}. Seus pés nunca esquentam demais?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "strider"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_ghast_1",
+      "text": {
+        "en_us": "{sound}... why are you crying, big floaty one?",
+        "pt_br": "{sound}... por que você tá chorando, flutuante grandão?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "ghast"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gz_ghast_2",
+      "text": {
+        "en_us": "{sound}! Don't spit fire at us!",
+        "pt_br": "{sound}! Não cospe fogo na gente!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "ghast"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_ghast_3",
+      "text": {
+        "en_us": "{sound}. You're not a real ghost. Real ghosts are quieter.",
+        "pt_br": "{sound}. Você não é fantasma de verdade. Fantasma de verdade é mais quieto."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "ghast",
+        "type": "ghost"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_blaze_1",
+      "text": {
+        "en_us": "{sound}. Spinning fire. Are you a Fire type? You don't seem like one.",
+        "pt_br": "{sound}. Fogo girando. Você é tipo Fogo? Não parece."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "blaze",
+        "type": "fire"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_blaze_2",
+      "text": {
+        "en_us": "{sound}. Don't throw fireballs. Please.",
+        "pt_br": "{sound}. Não joga bola de fogo. Por favor."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "blaze"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_blaze_3",
+      "text": {
+        "en_us": "{sound}! Come here, blaze. I have something to cool you down.",
+        "pt_br": "{sound}! Vem cá, blaze. Tenho uma coisa pra te esfriar."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "blaze",
+        "type": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_magma_1",
+      "text": {
+        "en_us": "{sound}! Bouncy lava cube! Don't bounce on me!",
+        "pt_br": "{sound}! Cubo de lava pulante! Não pula em mim!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "magma_cube"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_magma_2",
+      "text": {
+        "en_us": "{sound}. You're like a slime, but hot. Hot slime.",
+        "pt_br": "{sound}. Você é que nem um slime, só que quente. Slime quente."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "magma_cube"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_magma_3",
+      "text": {
+        "en_us": "{sound}~ Warm and bouncy. You'd make a good pillow. A very hot pillow.",
+        "pt_br": "{sound}~ Quentinho e pulante. Você ia ser um bom travesseiro. Um travesseiro bem quente."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "magma_cube",
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_warden_1",
+      "text": {
+        "en_us": "{sound_short}... ... (it holds its breath and doesn't move a muscle)",
+        "pt_br": "{sound_short}... ... (prende a respiração e não mexe um músculo)"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_warden_2",
+      "text": {
+        "en_us": "{sound_short}... please don't hear me. Please don't hear me.",
+        "pt_br": "{sound_short}... por favor não me escuta. Por favor não me escuta."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_warden_3",
+      "text": {
+        "en_us": "{sound_short}... (it slowly backs away, one silent step at a time)",
+        "pt_br": "{sound_short}... (vai se afastando devagar, um passo silencioso de cada vez)"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_phantom_1",
+      "text": {
+        "en_us": "{sound}! Go away, flying thing! Let us sleep!",
+        "pt_br": "{sound}! Vai embora, coisa voadora! Deixa a gente dormir!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "phantom"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_phantom_2",
+      "text": {
+        "en_us": "{sound}. Your flying is sloppy. Let me show you how.",
+        "pt_br": "{sound}. Seu voo é desajeitado. Deixa eu te mostrar como é."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "phantom",
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "gz_phantom_3",
+      "text": {
+        "en_us": "{sound}. You only show up when nobody sleeps. Typical.",
+        "pt_br": "{sound}. Você só aparece quando ninguém dorme. Típico."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "phantom"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_raider_1",
+      "text": {
+        "en_us": "{sound}! You won't take this village! Not while I'm here!",
+        "pt_br": "{sound}! Você não vai tomar essa vila! Não comigo aqui!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "pillager",
+          "vindicator",
+          "evoker",
+          "ravager"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_raider_2",
+      "text": {
+        "en_us": "{sound}. Those grey faces look so angry. Let's not stand in their way.",
+        "pt_br": "{sound}. Essas caras cinzas parecem tão bravas. Vamos não ficar no caminho."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "pillager",
+          "vindicator",
+          "evoker",
+          "ravager"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gz_raider_3",
+      "text": {
+        "en_us": "{sound}. Why do you always attack villages? They never did anything to you.",
+        "pt_br": "{sound}. Por que vocês sempre atacam vila? Elas nunca fizeram nada pra vocês."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": [
+          "pillager",
+          "vindicator",
+          "evoker"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gz_npc_1",
+      "text": {
+        "en_us": "{sound}. Hello, {mob}. Want to battle? Or just say hi?",
+        "pt_br": "{sound}. Oi, {mob}. Quer batalhar? Ou só dar oi?"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "npc"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gz_npc_2",
+      "text": {
+        "en_us": "{sound}~ Hi, {mob}! Your Pokémon look well cared for.",
+        "pt_br": "{sound}~ Oi, {mob}! Seus Pokémon parecem bem cuidados."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "npc"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_npc_3",
+      "text": {
+        "en_us": "{sound}! {mob}! Let's battle! Right now!",
+        "pt_br": "{sound}! {mob}! Vamos batalhar! Agora!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "npc",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gz_npc_4",
+      "text": {
+        "en_us": "{sound}. {mob} looks like a seasoned trainer. Good to meet you.",
+        "pt_br": "{sound}. {mob} parece um treinador experiente. Prazer em conhecer."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_kind": "npc"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gz_named_1",
+      "text": {
+        "en_us": "{sound}~ Hi, {mob}! You have a name! That means someone loves you.",
+        "pt_br": "{sound}~ Oi, {mob}! Você tem nome! Quer dizer que alguém te ama."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gz_named_2",
+      "text": {
+        "en_us": "{sound}! {mob}! {mob}! Look at me!",
+        "pt_br": "{sound}! {mob}! {mob}! Olha pra mim!"
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gz_named_3",
+      "text": {
+        "en_us": "{sound}. Nice to meet you, {mob}.",
+        "pt_br": "{sound}. Prazer em te conhecer, {mob}."
+      },
+      "when": {
+        "mob_gaze": true,
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

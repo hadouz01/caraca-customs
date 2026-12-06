@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "caraca_customs:gold_furnace"
+    }
+  },
+  "result": {
+    "id": "caraca_customs:diamond_furnace",
+    "count": 1
+  }
+}

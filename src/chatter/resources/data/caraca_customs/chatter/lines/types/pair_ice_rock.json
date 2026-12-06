@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A glacier that walks. Stone wrapped in ice. Ancient and heavy.",
+        "pt_br": "{sound}. Uma geleira que anda. Pedra embrulhada em gelo. Antig{s:o|a|e} e pesad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Flying, Poison and Ice barely touch me. Flying types crash into me and stop.",
+        "pt_br": "{sound}. Normal, Voador, Veneno e Gelo mal me atingem. Voadores batem em mim e param."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting and Steel. Four times the pain. Fire, Water, Grass and Ground too. Lots of weaknesses. I'm used to it.",
+        "pt_br": "{sound}. Lutador e Aço. Quatro vezes a dor. Fogo, Água, Planta e Terrestre também. Muita fraqueza. Tô acostumad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Glaciers carve valleys. Slowly, over thousands of years. I'm patient like a glacier.",
+        "pt_br": "{sound_long}. Geleiras esculpem vales. Devagar, ao longo de milhares de anos. Sou paciente como uma geleira."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Inside my ice there are rocks from the ice age. Older than any village. Older than any trainer.",
+        "pt_br": "{sound}. Dentro do meu gelo tem pedras da era do gelo. Mais velhas que qualquer vila. Mais velhas que qualquer treinador."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I slid down the mountain on my belly! The whole way! I left a ditch behind me! Hehe!",
+        "pt_br": "{sound}~ Escorreguei a montanha inteira de barriga! O caminho todo! Deixei uma vala atrás de mim! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Some crystals in my back are ice. Some are quartz. Even I can't tell which is which anymore.",
+        "pt_br": "{sound}. Alguns cristais nas minhas costas são gelo. Alguns são quartzo. Nem eu sei mais qual é qual."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Sunlight melts my ice and leaves just rock. Then I look ordinary. I hate looking ordinary.",
+        "pt_br": "{sound}. A luz do sol derrete meu gelo e deixa só pedra. Aí eu pareço comum. Odeio parecer comum."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold stone, frozen strength. Hit me and you'll feel it in your bones.",
+        "pt_br": "{sound}. Pedra fria, força congelada. Me bate e você sente nos ossos."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Frost splits rocks over time. Water gets in the cracks and freezes. I am the frost and the rock. I split myself.",
+        "pt_br": "{sound}. A geada racha pedras com o tempo. Água entra nas rachaduras e congela. Eu sou a geada e a pedra. Racho a mim mesm{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. A glacier moves a few steps a year. For you, {trainer}, I'd move faster. I'm trying.",
+        "pt_br": "{sound}. Uma geleira anda uns passos por ano. Por você, {trainer}, eu andaria mais rápido. Tô tentando."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a frozen boulder in a bad mood. Don't stand downhill from me, {trainer}.",
+        "pt_br": "{sound}. Sou um pedregulho congelado de mau humor. Não fica morro abaixo de mim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Hot day. Sit in my shadow. I'm cold all the way through. Better than any shade.",
+        "pt_br": "{sound}. Dia quente. Senta na minha sombra. Sou gelad{s:o|a|e} de ponta a ponta. Melhor que qualquer sombra."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop climbing on me. I'm not a mountain. I'm a glacier. Completely different.",
+        "pt_br": "{sound}. Para de subir em mim. Não sou montanha. Sou geleira. Totalmente diferente."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sat in front of the Villager's door overnight. Frozen solid. He had to use the window! Hehe!",
+        "pt_br": "{sound}! Sentei na frente da porta do aldeão a noite toda. Congelad{s:o|a|e} inteir{s:o|a|e}. Ele teve que usar a janela! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon shelter in the hollows of my ice. They think I'm a cave. I let them.",
+        "pt_br": "{sound}. Pokémon pequenos se abrigam nas cavidades do meu gelo. Acham que eu sou caverna. Deixo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Avalanche! Rolling! Sliding! Crushing! Out of the way, everyone!",
+        "pt_br": "{sound}! Avalanche! Rolando! Escorregando! Esmagando! Sai da frente, pessoal!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. The ice age ended long ago. I'm a piece of it that never left. Maybe I'm waiting for the next one.",
+        "pt_br": "{sound_long}. A era do gelo acabou faz tempo. Sou um pedaço dela que nunca foi embora. Talvez eu esteja esperando a próxima."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow. A new layer on my back. I'm growing. Slowly. Like I like it.",
+        "pt_br": "{sound}~ Neve. Uma camada nova nas minhas costas. Tô crescendo. Devagar. Do jeito que eu gosto."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. My ice is running off and leaving bare stone. I look so plain. Somewhere cold, {trainer}.",
+        "pt_br": "{sound}... quente demais. Meu gelo tá escorrendo e deixando só pedra. Pareço tão sem graça. Um lugar frio, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Frozen peaks. Rock and ice everywhere. This is where I was born.",
+        "pt_br": "{sound}. Picos congelados. Pedra e gelo pra todo lado. Foi aqui que eu nasci."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "biome": [
+          "frozen_peaks",
+          "jagged_peaks",
+          "snowy_slopes"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Underground. Cool and dark. My ice stays solid here. Not bad at all.",
+        "pt_br": "{sound}. Debaixo da terra. Fresco e escuro. Meu gelo fica firme aqui. Nada mal."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Blue ice. Old and dense. Like a cousin. Hello, cousin.",
+        "pt_br": "{sound}. Gelo azul. Antigo e denso. Tipo um primo. Oi, primo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "block": "ice"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Melts my ice. Cracks my stone. I'll stay over here. Far over here.",
+        "pt_br": "{sound}. Fogo. Derrete meu gelo. Racha minha pedra. Vou ficar aqui. Bem aqui longe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Heavy! Cold! Ready!",
+        "pt_br": "{sound}! Saí! Pesad{s:o|a|e}! Gelad{s:o|a|e}! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} hit a glacier. Glaciers don't move for anyone.",
+        "pt_br": "{sound}. {foe} bateu numa geleira. Geleira não sai do lugar por ninguém."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} punched right through my ice. Glaciers break too, I guess. Slowly.",
+        "pt_br": "{sound}... {foe} socou direto pelo meu gelo. Geleiras também quebram, acho. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked all over, {trainer}. Somewhere freezing. Let me refreeze. It'll take a while.",
+        "pt_br": "{sound}... rachad{s:o|a|e} inteir{s:o|a|e}, {trainer}. Um lugar congelante. Me deixa recongelar. Vai demorar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to punch through my ice for training. I'm not a training dummy. ...{mate} is getting better, though.",
+        "pt_br": "{sound}. {mate} vive tentando socar meu gelo pra treinar. Não sou boneco de treino. ...Mas {mate} tá melhorando."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Old ice, old stone, slow steps. I'll be here long after the snow melts, {trainer}. Next to you.",
+        "pt_br": "{sound}. Gelo antigo, pedra antiga, passos lentos. Vou tá aqui muito depois da neve derreter, {trainer}. Do seu lado."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

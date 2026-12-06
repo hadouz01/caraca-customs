@@ -1,0 +1,1003 @@
+{
+  "lines": [
+    {
+      "id": "hw_01",
+      "text": {
+        "en_us": "{sound}. Was that it, {foe}? That didn't even tickle.",
+        "pt_br": "{sound}. Foi só isso, {foe}? Nem fez cócegas."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "weak"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "hw_02",
+      "text": {
+        "en_us": "{sound}. A light hit. {foe} will have to try harder.",
+        "pt_br": "{sound}. Golpe fraquinho. {foe} vai ter que se esforçar mais."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "weak"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hw_03",
+      "text": {
+        "en_us": "{sound}! Ha! {foe} hits like a Magikarp!",
+        "pt_br": "{sound}! Rá! {foe} bate que nem um Magikarp!"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "weak",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hw_04",
+      "text": {
+        "en_us": "{sound}! It didn't hurt! {foe} can't hurt me!",
+        "pt_br": "{sound}! Não doeu! {foe} não consegue me machucar!"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "weak",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hn_01",
+      "text": {
+        "en_us": "{sound}! Okay, {foe}, that one counted. My turn now.",
+        "pt_br": "{sound}! Tá, {foe}, essa contou. Agora é minha vez."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "normal"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hn_02",
+      "text": {
+        "en_us": "{sound}. Ow. {foe} actually hit me. Rude.",
+        "pt_br": "{sound}. Ai. {foe} me acertou mesmo. Que grosseria."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "normal"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hn_03",
+      "text": {
+        "en_us": "{sound}. A solid hit from {foe}. I'm still standing.",
+        "pt_br": "{sound}. Um golpe firme de {foe}. Ainda tô de pé."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "normal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hs_01",
+      "text": {
+        "en_us": "{sound_long}! That one hurt! {foe} hits hard!",
+        "pt_br": "{sound_long}! Essa doeu! {foe} bate forte!"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hs_02",
+      "text": {
+        "en_us": "{sound}! Ugh... that was a big one, {foe}. But I'm not done!",
+        "pt_br": "{sound}! Ugh... essa foi pesada, {foe}. Mas eu não acabei!"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hs_03",
+      "text": {
+        "en_us": "{sound_long}... {foe} hit me so hard... it hurts... (╥﹏╥)",
+        "pt_br": "{sound_long}... {foe} me bateu tão forte... tá doendo... (╥﹏╥)"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hs_04",
+      "text": {
+        "en_us": "{sound}. Heavy. I felt that, {foe}. Noted.",
+        "pt_br": "{sound}. Pesado. Senti essa, {foe}. Anotado."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hs_05",
+      "text": {
+        "en_us": "{sound}! Okay, {foe}. Now I'm angry.",
+        "pt_br": "{sound}! Tá bom, {foe}. Agora eu fiquei brav{s:o|a|o}."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ha_01",
+      "text": {
+        "en_us": "{sound}! Sand in my eyes! That's a cheap trick, {foe}!",
+        "pt_br": "{sound}! Areia nos olhos! Que golpe baixo, {foe}!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_accuracy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ha_02",
+      "text": {
+        "en_us": "{sound}... I can barely see! Where did {foe} go?",
+        "pt_br": "{sound}... mal tô enxergando! Pra onde {foe} foi?"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_accuracy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ha_03",
+      "text": {
+        "en_us": "{sound}. Blurry eyes or not, I'll still find you, {foe}.",
+        "pt_br": "{sound}. Com o olho embaçado ou não, eu te acho, {foe}."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_accuracy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ha_04",
+      "text": {
+        "en_us": "{sound}! Throwing dirt, {foe}? Really? Fight properly!",
+        "pt_br": "{sound}! Jogando terra, {foe}? Sério? Luta direito!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": [
+          "sandattack",
+          "mudslap"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ha_05",
+      "text": {
+        "en_us": "{sound}... smoke everywhere. I can't see {foe} at all. *cough*",
+        "pt_br": "{sound}... fumaça pra todo lado. Não vejo {foe} de jeito nenhum. *cof*"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": "smokescreen"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hk_01",
+      "text": {
+        "en_us": "{sound}... {foe} made me feel weaker. My hits won't land as hard now.",
+        "pt_br": "{sound}... {foe} me deixou mais frac{s:o|a|o}. Meus golpes não vão bater tão forte agora."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_attack"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hk_02",
+      "text": {
+        "en_us": "{sound}. Did {foe} just try to make me go soft? It's working a little. Annoying.",
+        "pt_br": "{sound}. {foe} tentou me amolecer? Tá funcionando um pouco. Irritante."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_attack"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hk_03",
+      "text": {
+        "en_us": "{sound}. Don't give me those eyes, {foe}. It won't work. ...It's working.",
+        "pt_br": "{sound}. Não me olha com essa carinha, {foe}. Não vai funcionar. ...Tá funcionando."
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": [
+          "charm",
+          "babydolleyes"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hk_04",
+      "text": {
+        "en_us": "{sound}. {foe} growled at me. I'm a little less eager to hit now. Smart.",
+        "pt_br": "{sound}. {foe} rosnou pra mim. Tô com menos vontade de bater agora. Esperto."
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": "growl"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hd_01",
+      "text": {
+        "en_us": "{sound}... {foe} broke my guard. Next hit will hurt more.",
+        "pt_br": "{sound}... {foe} quebrou minha guarda. O próximo golpe vai doer mais."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_defense"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hd_02",
+      "text": {
+        "en_us": "{sound}... that stare from {foe}... I feel exposed.",
+        "pt_br": "{sound}... aquele olhar de {foe}... me sinto vulnerável."
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": [
+          "leer",
+          "scaryface"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hd_03",
+      "text": {
+        "en_us": "{sound}! {foe} is wagging its tail at me. It's cute. Wait, my guard dropped!",
+        "pt_br": "{sound}! {foe} tá balançando a cauda pra mim. Fofo. Peraí, minha guarda caiu!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": "tailwhip"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hd_04",
+      "text": {
+        "en_us": "{sound}! That screech! My ears! Stop it, {foe}!",
+        "pt_br": "{sound}! Esse guincho! Meus ouvidos! Para, {foe}!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": "screech"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hp_01",
+      "text": {
+        "en_us": "{sound}... my body feels heavy. {foe} slowed me down.",
+        "pt_br": "{sound}... meu corpo tá pesado. {foe} me deixou lent{s:o|a|o}."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_speed"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hp_02",
+      "text": {
+        "en_us": "{sound}! Sticky threads all over me! Gross, {foe}!",
+        "pt_br": "{sound}! Fio grudento em mim todo! Que nojo, {foe}!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": [
+          "stringshot",
+          "cottonspore"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hp_03",
+      "text": {
+        "en_us": "{sound}. Slowing ME down, {foe}? That's my whole thing!",
+        "pt_br": "{sound}. Me deixar lent{s:o|a|o}, {foe}? Velocidade é a minha marca!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_speed",
+        "speed": "high"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hc_01",
+      "text": {
+        "en_us": "{sound}... my energy feels dull. {foe} sapped it.",
+        "pt_br": "{sound}... minha energia tá fraca. {foe} drenou ela."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_sp_attack"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hc_02",
+      "text": {
+        "en_us": "{sound}. {foe} messed with my focus. I hate that.",
+        "pt_br": "{sound}. {foe} bagunçou minha concentração. Odeio isso."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_sp_attack"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hc_03",
+      "text": {
+        "en_us": "{sound}. Less energy, {trainer}? Then I'll put more heart in it.",
+        "pt_br": "{sound}. Menos energia, {trainer}? Então coloco mais coração."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_sp_attack"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hf_01",
+      "text": {
+        "en_us": "{sound}... I feel open to energy attacks now. Careful, {trainer}.",
+        "pt_br": "{sound}... tô vulnerável a ataque de energia agora. Cuidado, {trainer}."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_sp_defense"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hf_02",
+      "text": {
+        "en_us": "{sound}. {foe} cracked my guard. Clever. Annoying, but clever.",
+        "pt_br": "{sound}. {foe} rachou minha defesa. Esperto. Irritante, mas esperto."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_sp_defense"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hf_03",
+      "text": {
+        "en_us": "{sound}! That noise! It's getting in my head!",
+        "pt_br": "{sound}! Esse barulho! Tá entrando na minha cabeça!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_move": [
+          "fakecry",
+          "metalsound"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "he_01",
+      "text": {
+        "en_us": "{sound}. Now I can't dodge as well. {foe} is making me an easy target.",
+        "pt_br": "{sound}. Agora não consigo desviar tão bem. {foe} tá me deixando um alvo fácil."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_evasion"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "he_02",
+      "text": {
+        "en_us": "{sound}... I feel clumsy. Every move I make, {foe} sees it coming.",
+        "pt_br": "{sound}... tô me sentindo desajeitad{s:o|a|o}. Todo movimento meu, {foe} vê chegando."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_evasion"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "he_03",
+      "text": {
+        "en_us": "{sound}. Fine. If I can't dodge, I'll just hit first.",
+        "pt_br": "{sound}. Tá bom. Se não dá pra desviar, eu bato primeiro."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "lowered_evasion"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "st_psn_1",
+      "text": {
+        "en_us": "{sound}... I feel sick. {foe} poisoned me.",
+        "pt_br": "{sound}... tô passando mal. {foe} me envenenou."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "st_psn_2",
+      "text": {
+        "en_us": "{sound}. Poison. Of course. Thanks, {foe}.",
+        "pt_br": "{sound}. Veneno. Claro. Valeu, {foe}."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "poison"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "st_psn_3",
+      "text": {
+        "en_us": "{sound}. Poison, {trainer}? On me? Nice try.",
+        "pt_br": "{sound}. Veneno, {trainer}? Em mim? Boa tentativa."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "poison",
+        "type": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "st_brn_1",
+      "text": {
+        "en_us": "{sound}! Hot! It burns! {foe} burned me!",
+        "pt_br": "{sound}! Quente! Tá queimando! {foe} me queimou!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "burn"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "st_brn_2",
+      "text": {
+        "en_us": "{sound}. A burn. My hits will be weaker now. Great.",
+        "pt_br": "{sound}. Uma queimadura. Meus golpes vão ficar mais fracos. Ótimo."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "burn"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "st_brn_3",
+      "text": {
+        "en_us": "{sound}. Burned. Me. A Water type. Embarrassing.",
+        "pt_br": "{sound}. Queimad{s:o|a|o}. Eu. Um tipo Água. Que vergonha."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "burn",
+        "type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "st_par_1",
+      "text": {
+        "en_us": "{sound}... I can't move right. My body is all tingly.",
+        "pt_br": "{sound}... não consigo me mexer direito. Meu corpo tá todo formigando."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "paralysis"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "st_par_2",
+      "text": {
+        "en_us": "{sound}! I'm stuck! I can't move my legs!",
+        "pt_br": "{sound}! Travei! Não consigo mexer as pernas!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "paralysis"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "st_par_3",
+      "text": {
+        "en_us": "{sound}. Paralyzed by electricity. Me. Seriously.",
+        "pt_br": "{sound}. Paralisad{s:o|a|o} por eletricidade. Eu. Sério."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "paralysis",
+        "type": "electric"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "st_slp_1",
+      "text": {
+        "en_us": "{sound_long}... so... sleepy... five more... minutes...",
+        "pt_br": "{sound_long}... tanto... sono... mais cinco... minutinhos..."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "sleep"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "st_slp_2",
+      "text": {
+        "en_us": "{sound_long}... {foe} made me... sleepy... can't... keep...",
+        "pt_br": "{sound_long}... {foe} me deu... sono... não consigo... manter..."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "sleep"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "st_slp_3",
+      "text": {
+        "en_us": "{sound_long}~ A nap in the middle of a battle, {trainer}? Don't mind if I do...",
+        "pt_br": "{sound_long}~ Um cochilo no meio da batalha, {trainer}? Se é assim, aceito..."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "sleep",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "st_frz_1",
+      "text": {
+        "en_us": "{sound}... so... cold... I'm frozen...",
+        "pt_br": "{sound}... tanto... frio... tô congelad{s:o|a|o}..."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "freeze"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "st_frz_2",
+      "text": {
+        "en_us": "{sound}! I'm stuck in ice! Get me out!",
+        "pt_br": "{sound}! Tô pres{s:o|a|o} no gelo! Me tira daqui!"
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "freeze"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "st_frz_3",
+      "text": {
+        "en_us": "{sound}. Frozen. A Fire type. Frozen. How.",
+        "pt_br": "{sound}. Congelad{s:o|a|o}. Um tipo Fogo. Congelad{s:o|a|o}. Como."
+      },
+      "when": {
+        "event": "hit",
+        "foe_effect": "freeze",
+        "type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hx_01",
+      "text": {
+        "en_us": "{sound}. {foe} is trying to mess with me. Let's see what else it has.",
+        "pt_br": "{sound}. {foe} tá tentando me atrapalhar. Vamos ver o que mais tem."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "none"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hx_02",
+      "text": {
+        "en_us": "{sound}. No damage, but something feels off. What did {foe} do?",
+        "pt_br": "{sound}. Nenhum dano, mas tem alguma coisa estranha. O que {foe} fez?"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "none"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hx_03",
+      "text": {
+        "en_us": "{sound}. Tricks instead of hits, {foe}? Fight me properly.",
+        "pt_br": "{sound}. Truque em vez de golpe, {foe}? Luta comigo direito."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "none"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mh_super_01",
+      "text": {
+        "en_us": "{sound_long}! That move was made for me! {foe} knows my weakness!",
+        "pt_br": "{sound_long}! Esse golpe foi feito pra mim! {foe} sabe da minha fraqueza!"
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "super"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mh_super_02",
+      "text": {
+        "en_us": "{sound}! Super effective... of course {foe} would pick that one.",
+        "pt_br": "{sound}! Super efetivo... claro que {foe} ia escolher esse."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "super"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mh_super_03",
+      "text": {
+        "en_us": "{sound}. Right where it hurts, {foe}. I'm still here, though.",
+        "pt_br": "{sound}. Bem onde dói, {foe}. Mas eu ainda tô aqui."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "super"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mh_super_04",
+      "text": {
+        "en_us": "{sound_long}... that one really hurt, {trainer}... (╥﹏╥)",
+        "pt_br": "{sound_long}... esse doeu de verdade, {trainer}... (╥﹏╥)"
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "super",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mh_res_01",
+      "text": {
+        "en_us": "{sound}! Wrong type, {foe}. That barely did a thing.",
+        "pt_br": "{sound}! Tipo errado, {foe}. Isso quase não fez nada."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "resisted"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mh_res_02",
+      "text": {
+        "en_us": "{sound}! Ha! Is that move supposed to work on me, {foe}?",
+        "pt_br": "{sound}! Rá! Esse golpe era pra funcionar em mim, {foe}?"
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "resisted"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mh_res_03",
+      "text": {
+        "en_us": "{sound}. Not very effective. {foe} should think again.",
+        "pt_br": "{sound}. Não muito efetivo. {foe} devia repensar."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "resisted"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mh_imm_01",
+      "text": {
+        "en_us": "{sound}. Nothing. That move can't touch me, {foe}.",
+        "pt_br": "{sound}. Nada. Esse golpe não me atinge, {foe}."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "immune"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mh_imm_02",
+      "text": {
+        "en_us": "{sound}! Missed me completely! Try another one, {foe}!",
+        "pt_br": "{sound}! Passou longe! Tenta outro, {foe}!"
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "immune"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mh_imm_03",
+      "text": {
+        "en_us": "{sound}? Did {foe} really just try that on me?",
+        "pt_br": "{sound}? {foe} tentou mesmo isso em mim?"
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "immune"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mh_mix_01",
+      "text": {
+        "en_us": "{sound}! That hurt, and we're behind... but I'm not falling yet, {foe}!",
+        "pt_br": "{sound}! Doeu, e estamos atrás... mas eu ainda não caí, {foe}!"
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong",
+        "battle": "losing"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mh_mix_02",
+      "text": {
+        "en_us": "{sound}. Big hit, {foe}. Still won't save you.",
+        "pt_br": "{sound}. Golpe forte, {foe}. Ainda assim não vai te salvar."
+      },
+      "when": {
+        "event": "hit",
+        "hit": "strong",
+        "battle": "winning"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mh_mix_03",
+      "text": {
+        "en_us": "{sound_long}... {foe} found my weak spot... I can't take much more, {trainer}...",
+        "pt_br": "{sound_long}... {foe} achou meu ponto fraco... não aguento muito mais, {trainer}..."
+      },
+      "when": {
+        "event": "hit",
+        "move_hit": "super",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My mind burns as brightly as my flame. Thoughts like sparks, ideas like fire.",
+        "pt_br": "{sound}. Minha mente queima tão forte quanto minha chama. Pensamentos como faíscas, ideias como fogo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. I can see the future in the flames. Small things. You'll trip over a root in five minutes, {trainer}.",
+        "pt_br": "{sound}. Consigo ver o futuro nas chamas. Coisas pequenas. Você vai tropeçar numa raiz daqui a cinco minutos, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Dark, Ghost, Water, Ground, Rock. So many ways to put out a burning mind.",
+        "pt_br": "{sound}. Sombrio, Fantasma, Água, Terrestre, Pedra. Tantos jeitos de apagar uma mente em chamas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I light candles with a thought. It's very useful. And very dramatic. I like both.",
+        "pt_br": "{sound}. Acendo velas com um pensamento. É muito útil. E muito dramático. Gosto das duas coisas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Fighting types fall to my mind and Steel types melt in my fire. I have an answer for most problems.",
+        "pt_br": "{sound}. Tipos Lutador caem pra minha mente e os Aço derretem no meu fogo. Tenho resposta pra maioria dos problemas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I meditate by the fire. The flames show me things. Some I like. Some I keep to myself.",
+        "pt_br": "{sound}. Medito perto do fogo. As chamas me mostram coisas. Algumas eu gosto. Outras guardo pra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I made the campfire dance in the shape of you, {trainer}. Did you see? It had your hair!",
+        "pt_br": "{sound}~ Fiz a fogueira dançar no seu formato, {trainer}. Viu? Tinha até seu cabelo!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... I saw a sad future in the flames last night. I'm working to change it. Quietly. Don't ask.",
+        "pt_br": "{sound}... vi um futuro triste nas chamas ontem à noite. Tô trabalhando pra mudar. Em silêncio. Não pergunta."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A burning mind is a dangerous thing. I keep mine at a steady, gentle glow. Mostly.",
+        "pt_br": "{sound}. Uma mente em chamas é uma coisa perigosa. Mantenho a minha num brilho firme e gentil. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! I had an idea so bright my tail caught fire! It's fine! It's always on fire!",
+        "pt_br": "{sound}! Tive uma ideia tão brilhante que minha cauda acendeu! Tá tudo bem! Ela tá sempre acesa!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Of all the futures I've seen, the warmest ones always have you in them, {trainer}.",
+        "pt_br": "{sound}~ De todos os futuros que já vi, os mais quentes sempre têm você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I can read your thoughts AND burn your eyebrows. Choose your next thought carefully, {trainer}.",
+        "pt_br": "{sound}. Consigo ler seus pensamentos E queimar suas sobrancelhas. Escolhe bem o próximo pensamento, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You had a cold dream last night. I sent some warmth into it. Did you feel the sun, {trainer}?",
+        "pt_br": "{sound}~ Você teve um sonho frio ontem. Mandei um pouco de calor pra ele. Sentiu o sol, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's thoughts are so loud and so boring. I'm tempted to set a few on fire. Figuratively. Probably.",
+        "pt_br": "{sound}. Os pensamentos de todo mundo são tão altos e tão chatos. Tô com vontade de botar fogo em alguns. No sentido figurado. Provavelmente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's torch flicker every time he thought about emeralds. He's very confused! Hehe!",
+        "pt_br": "{sound}! Fiz a tocha do aldeão piscar toda vez que ele pensava em esmeralda. Ele tá muito confuso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A scared Pokémon was shivering nearby. I sent it warmth and calm at the same time. It fell asleep.",
+        "pt_br": "{sound}. Um Pokémon assustado tava tremendo aqui perto. Mandei calor e calma ao mesmo tempo. Ele dormiu."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! My mind is racing and my flame is roaring! Let's do something! Anything! Everything!",
+        "pt_br": "{sound}! Minha mente tá a mil e minha chama tá rugindo! Vamos fazer alguma coisa! Qualquer coisa! Tudo!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The flames show many futures. But they never show the end of the fire. I wonder why.",
+        "pt_br": "{sound}. As chamas mostram muitos futuros. Mas nunca mostram o fim do fogo. Me pergunto por quê."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain dulls my flame, and my visions go blurry. Like trying to read a page left in the rain.",
+        "pt_br": "{sound}. A chuva enfraquece minha chama, e minhas visões ficam borradas. Como tentar ler papel encharcado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Clear sky, bright sun. My mind and my flame are both sharp today. Ask me anything, {trainer}.",
+        "pt_br": "{sound}~ Céu limpo, sol forte. Minha mente e minha chama tão afiadas hoje. Me pergunta qualquer coisa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night the visions in my flame are clearer. Sit with me, {trainer}. Let's see what tomorrow looks like.",
+        "pt_br": "{sound}. À noite as visões na minha chama ficam mais claras. Senta comigo, {trainer}. Vamos ver como é o amanhã."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old books, old magic. Careful with my flame near the shelves. Knowledge burns too easily.",
+        "pt_br": "{sound}. Livros antigos, magia antiga. Cuidado com minha chama perto das estantes. Conhecimento queima fácil demais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "block": [
+          "enchanting_table",
+          "bookshelf"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ A small flame. Perfect for meditating. Give me a moment, {trainer}. I'll come back with answers.",
+        "pt_br": "{sound}~ Uma chama pequena. Perfeita pra meditar. Me dá um momento, {trainer}. Volto com respostas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "block": [
+          "candle",
+          "campfire"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. So much fire here, and so many angry thoughts. The whole place feels like a bad dream.",
+        "pt_br": "{sound}. Tanto fogo aqui, e tantos pensamentos raivosos. O lugar todo parece um pesadelo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I already saw this moment in the flames. You looked exactly like that.",
+        "pt_br": "{sound}. Saí. Já vi esse momento nas chamas. Você tava exatamente com essa cara."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} never stood a chance. I saw every move in the fire before it happened.",
+        "pt_br": "{sound}! {foe} nunca teve chance. Eu vi cada golpe no fogo antes de acontecer."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} hid from my mind. Then put out my flame. I didn't see that coming. I always see it coming.",
+        "pt_br": "{sound}... {foe} se escondeu da minha mente. Depois apagou minha chama. Não vi isso chegando. Eu sempre vejo chegando."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my flame and my mind are both flickering, {trainer}. Somewhere quiet and warm. Please.",
+        "pt_br": "{sound}... minha chama e minha mente tão as duas piscando, {trainer}. Algum lugar quieto e quente. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. My flames can't show me anything about {mate}. Just smoke. It's unsettling. And a little exciting.",
+        "pt_br": "{sound}. Minhas chamas não mostram nada sobre {mate}. Só fumaça. É perturbador. E um pouco empolgante."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A bright mind and a warm heart. I try to keep both lit. For you, mostly, {trainer}.",
+        "pt_br": "{sound}. Uma mente brilhante e um coração quente. Tento manter os dois acesos. Por você, principalmente, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

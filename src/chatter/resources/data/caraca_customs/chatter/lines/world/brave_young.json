@@ -1,0 +1,250 @@
+{
+  "lines": [
+    {
+      "id": "spooky_01",
+      "text": {
+        "en_us": "{sound}... it's dark here. I don't like it. But I'm not scared. I'm walking in front. Follow me, {trainer}.",
+        "pt_br": "{sound}... tá escuro aqui. Não gosto. Mas não tô com medo. Eu vou na frente. Me segue, {trainer}."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "spooky_02",
+      "text": {
+        "en_us": "{sound}! If something jumps out, I'll jump out back! Bigger!",
+        "pt_br": "{sound}! Se alguma coisa pular em cima da gente, eu pulo de volta! Maior!"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "spooky_03",
+      "text": {
+        "en_us": "{sound}. Those trees have weird faces. Mine is weirder. They should be scared of me.",
+        "pt_br": "{sound}. Essas árvores têm umas caras esquisitas. A minha é mais esquisita. Elas que deviam ter medo de mim."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": "bold"
+      },
+      "tone": [
+        "brave",
+        "proud"
+      ]
+    },
+    {
+      "id": "spooky_04",
+      "text": {
+        "en_us": "{sound}... my legs are shaking a little. That's just the cold. Let's keep going, {trainer}.",
+        "pt_br": "{sound}... minhas pernas tão tremendo um pouquinho. É só o frio. Vamos continuar, {trainer}."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": "brave"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "spooky_05",
+      "text": {
+        "en_us": "{sound}! Ghosts, come out! I'll protect {trainer}! ...Okay, they didn't come out. Good. I mean, too bad.",
+        "pt_br": "{sound}! Fantasmas, apareçam! Eu protejo {trainer}! ...Tá, não apareceram. Ótimo. Quer dizer, que pena."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "spooky_06",
+      "text": {
+        "en_us": "{sound}... it's spooky, but you're here and I'm here, {trainer}. Two is braver than one.",
+        "pt_br": "{sound}... é assustador, mas você tá aqui e eu tô aqui, {trainer}. Dois é mais corajoso que um."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "baby",
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mob_01",
+      "text": {
+        "en_us": "{sound}! A monster! Stand back, {trainer}! I'm small, but I bite hard!",
+        "pt_br": "{sound}! Um monstro! Fica pra trás, {trainer}! Sou pequen{s:o|a|o}, mas mordo forte!"
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "skeleton",
+          "spider",
+          "creeper",
+          "husk",
+          "stray",
+          "drowned"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mob_02",
+      "text": {
+        "en_us": "{sound}. That monster is big and ugly. I'm small and cute and I'm still not moving.",
+        "pt_br": "{sound}. Aquele monstro é grande e feio. Eu sou pequen{s:o|a|o} e fofinh{s:o|a|o} e mesmo assim não saio daqui."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "skeleton",
+          "spider",
+          "creeper",
+          "husk",
+          "stray",
+          "drowned"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": "bold"
+      },
+      "tone": [
+        "brave",
+        "proud"
+      ]
+    },
+    {
+      "id": "mob_03",
+      "text": {
+        "en_us": "{sound}... I'm watching it. It's watching me. I won't blink first.",
+        "pt_br": "{sound}... eu tô olhando pra ele. Ele tá olhando pra mim. Não vou piscar primeiro."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "skeleton",
+          "spider",
+          "creeper",
+          "husk",
+          "stray",
+          "drowned"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "storm_01",
+      "text": {
+        "en_us": "{sound}! BOOM! Ha! I didn't even jump! ...Much.",
+        "pt_br": "{sound}! BUM! Rá! Nem pulei! ...Muito."
+      },
+      "when": {
+        "weather": "thunder",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "storm_02",
+      "text": {
+        "en_us": "{sound}! The sky is roaring! I'll roar back! {sound_long}! Did it hear me, {trainer}?",
+        "pt_br": "{sound}! O céu tá rugindo! Eu rujo de volta! {sound_long}! Será que ele ouviu, {trainer}?"
+      },
+      "when": {
+        "weather": "thunder",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    }
+  ]
+}

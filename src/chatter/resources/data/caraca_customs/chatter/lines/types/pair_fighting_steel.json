@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Steel fists! Iron will! My punches ring like bells!",
+        "pt_br": "{sound}! Punhos de aço! Vontade de ferro! Meus socos tocam feito sino!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Ice, Steel, Bug, Dragon, Dark and Rock barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Gelo, Aço, Inseto, Dragão, Sombrio e Pedra mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Fighting and Ground. Heat softens my steel, fists dent it, the earth shakes it. I watch all three.",
+        "pt_br": "{sound}. Fogo, Lutador e Terrestre. O calor amolece meu aço, o punho amassa, a terra sacode. Fico de olho nos três."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I read auras. Every living thing glows a little. Yours is warm, {trainer}. I like it.",
+        "pt_br": "{sound}. Leio auras. Todo ser vivo brilha um pouco. A sua é quentinha, {trainer}. Gosto dela."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Steel teaches patience. You don't forge a blade in a day. You don't forge a fighter in a day either.",
+        "pt_br": "{sound}. O aço ensina paciência. Não se forja uma lâmina num dia. Nem um lutador."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I punched an anvil and it rang for a whole minute! Did you hear it, {trainer}? Again!",
+        "pt_br": "{sound}! Soquei uma bigorna e ela tocou por um minuto inteiro! Ouviu, {trainer}? De novo!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Justice, discipline, protection. A steel fighter lives by those three. I try every day.",
+        "pt_br": "{sound}. Justiça, disciplina, proteção. Um lutador de aço vive por essas três. Tento todo dia."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I sparred with the iron giant. We both just clanged for an hour. Nobody won. Very loud. Hehe.",
+        "pt_br": "{sound}~ Treinei com o gigante de ferro. A gente só fez clang por uma hora. Ninguém ganhou. Muito barulho. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Steel spikes on my paws, steel in my spine. I stand straight and I fight fair.",
+        "pt_br": "{sound}. Espinho de aço nas patas, aço na espinha. Fico de pé, ret{s:o|a|e}, e luto limpo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Aura tells me who's lying. Who's scared. Who's about to strike. I don't need to read minds. I read light.",
+        "pt_br": "{sound}. A aura me diz quem tá mentindo. Quem tá com medo. Quem vai atacar. Não preciso ler mente. Leio luz."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Your aura and mine have started to look alike, {trainer}. That happens with true partners. I'm proud of it.",
+        "pt_br": "{sound}. Sua aura e a minha começaram a ficar parecidas, {trainer}. Isso acontece com parceiros de verdade. Tenho orgulho disso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Your aura is cloudy today, {trainer}. Mine is sharp. Don't test it.",
+        "pt_br": "{sound}. Sua aura tá nublada hoje, {trainer}. A minha tá afiada. Não testa."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Your aura flickered last night. A bad dream. I sat by you until it was steady again.",
+        "pt_br": "{sound}. Sua aura tremeu ontem à noite. Um pesadelo. Fiquei do seu lado até ela ficar firme de novo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rust spots on my spikes. Rain again. I'm in a terrible mood. Polish. Now.",
+        "pt_br": "{sound}. Manchas de ferrugem nos espinhos. Chuva de novo. Tô num humor terrível. Polimento. Agora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I hid behind the Villager's armor stand and moved its arm when he walked past! He screamed! Hehe!",
+        "pt_br": "{sound}! Me escondi atrás do suporte de armadura do aldeão e mexi o braço quando ele passou! Ele gritou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A scared Pokémon's aura was trembling. I stood next to it and steadied mine. Slowly, its aura calmed too.",
+        "pt_br": "{sound}. A aura de um Pokémon assustado tava tremendo. Fiquei do lado e firmei a minha. Devagar, a dele acalmou também."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Punch! Clang! Kick! Clang! Aura sphere! Boom! Training is the best!",
+        "pt_br": "{sound}! Soco! Clang! Chute! Clang! Esfera de aura! Bum! Treinar é o melhor!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every living thing has an aura. Even the smallest bug. When I see them all at once, the world looks like stars.",
+        "pt_br": "{sound}. Todo ser vivo tem aura. Até o menor inseto. Quando vejo todas de uma vez, o mundo parece um céu estrelado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sun on steel! Bright and strong! Let's train, {trainer}!",
+        "pt_br": "{sound}! Sol no aço! Brilhante e forte! Vamos treinar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust risk. I'll train under a roof today. Or under a tree. Somewhere dry.",
+        "pt_br": "{sound}. Chuva. Risco de ferrugem. Vou treinar debaixo de um teto hoje. Ou de uma árvore. Um lugar seco."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I close my eyes and see every aura around us. Nothing hostile. Sleep, {trainer}.",
+        "pt_br": "{sound}. Noite. Fecho os olhos e vejo cada aura em volta. Nada hostil. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Quiet mountains. Clean air. The auras here are calm. A perfect place to train.",
+        "pt_br": "{sound}~ Montanhas quietas. Ar limpo. As auras aqui são calmas. Lugar perfeito pra treinar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "biome": [
+          "mountain",
+          "peak",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. An iron giant. Steady aura. Protective. A fellow guardian. I respect it.",
+        "pt_br": "{sound}. Um gigante de ferro. Aura firme. Protetora. Um colega guardião. Respeito ele."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! An anvil! Can I punch it? Just once? I love the sound!",
+        "pt_br": "{sound}! Uma bigorna! Posso socar? Só uma vez? Amo o som!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Steel ready! Aura sharp!",
+        "pt_br": "{sound}! Saí! Aço pronto! Aura afiada!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! I saw {foe}'s aura flinch before every move. Read it. Countered it. Won.",
+        "pt_br": "{sound}! Vi a aura de {foe} vacilar antes de cada golpe. Li. Contra-ataquei. Ganhei."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s aura was too strong. Respect. I'll train until mine is stronger.",
+        "pt_br": "{sound}... a aura de {foe} era forte demais. Respeito. Vou treinar até a minha ficar mais forte."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... aura dim, steel dented, {trainer}. Still standing. Let me rest a moment.",
+        "pt_br": "{sound}... aura fraca, aço amassado, {trainer}. Ainda de pé. Me deixa descansar um momento."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Sparring! Your aura is burning bright today! Let's see what you've got!",
+        "pt_br": "{sound}! {mate}! Treino! Sua aura tá queimando forte hoje! Vamos ver o que você tem!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Steel body, true aura, loyal heart. I'll protect you with all three, {trainer}. Always.",
+        "pt_br": "{sound}. Corpo de aço, aura verdadeira, coração leal. Te protejo com os três, {trainer}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

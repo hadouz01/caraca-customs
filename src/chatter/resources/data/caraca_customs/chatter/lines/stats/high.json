@@ -1,0 +1,193 @@
+{
+  "lines": [
+    {
+      "id": "attack_1",
+      "text": {
+        "en_us": "I could break that boulder with one hit. Want to see, {trainer}? {sound}!",
+        "pt_br": "Eu quebro aquela pedra com um golpe só. Quer ver, {trainer}? {sound}!"
+      },
+      "when": {
+        "stat_high": "attack"
+      }
+    },
+    {
+      "id": "attack_2",
+      "text": {
+        "en_us": "I'm strong, but I'd rather use it to protect than to hurt. {sound}~",
+        "pt_br": "Eu sou forte, mas prefiro usar isso pra proteger do que pra machucar. {sound}~"
+      },
+      "when": {
+        "stat_high": "attack",
+        "nature": "gentle"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "attack_3",
+      "text": {
+        "en_us": "{sound}! Anyone bothers us, they meet my fists. Simple.",
+        "pt_br": "{sound}! Quem mexer com a gente vai conhecer meus punhos. Simples."
+      },
+      "when": {
+        "stat_high": "attack",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "attack_4",
+      "text": {
+        "en_us": "I'm super strong! Look, I can lift this stick, {trainer}! And this rock! {sound_twice}!",
+        "pt_br": "Eu sou superfort{s:e|e|e}! Olha, eu levanto esse graveto, {trainer}! E essa pedra! {sound_twice}!"
+      },
+      "when": {
+        "stat_high": "attack",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "attack_5",
+      "text": {
+        "en_us": "Hitting hard is fun. Hitting hard when they don't expect it is MORE fun. {sound_twice}!",
+        "pt_br": "Bater forte é divertido. Bater forte quando eles não esperam é MAIS divertido. {sound_twice}!"
+      },
+      "when": {
+        "stat_high": "attack",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "defense_1",
+      "text": {
+        "en_us": "Go ahead, let anything hit me. I can take it. {sound}.",
+        "pt_br": "{sound_long}... Pode deixar qualquer coisa me acertar. Eu aguento."
+      },
+      "when": {
+        "stat_high": "defense"
+      }
+    },
+    {
+      "id": "defense_2",
+      "text": {
+        "en_us": "Stay behind me, {trainer}. I'm your shield. {sound}~",
+        "pt_br": "Fica atrás de mim, {trainer}. Eu sou seu escudo. {sound}~"
+      },
+      "when": {
+        "stat_high": "defense",
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "defense_3",
+      "text": {
+        "en_us": "{sound}! A wall doesn't brag. It just stands.",
+        "pt_br": "{sound}! Uma muralha não se gaba. Ela só fica de pé."
+      },
+      "when": {
+        "stat_high": "defense",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "sp_attack_1",
+      "text": {
+        "en_us": "I can feel energy gathering in me, like a storm in a bottle. One day it'll become a move nobody's seen. {sound}.",
+        "pt_br": "{sound}, sinto energia se juntando em mim, como uma tempestade numa garrafa. Um dia ela vira um golpe que ninguém nunca viu."
+      },
+      "when": {
+        "stat_high": "sp_attack"
+      }
+    },
+    {
+      "id": "sp_attack_2",
+      "text": {
+        "en_us": "Where does this power come from, {trainer}? From me? Or through me? {sound}.",
+        "pt_br": "De onde vem esse poder, {trainer}? De mim? Ou passa por mim? {sound}."
+      },
+      "when": {
+        "stat_high": "sp_attack",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "sp_attack_3",
+      "text": {
+        "en_us": "I'm so charged up! Let me blast something! Anything! {sound}!",
+        "pt_br": "Eu tô tão carregad{s:o|a|e}! Me deixa explodir alguma coisa! Qualquer coisa! {sound}!"
+      },
+      "when": {
+        "stat_high": "sp_attack",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "sp_defense_1",
+      "text": {
+        "en_us": "Fancy moves don't scare me. They bounce right off. {sound}.",
+        "pt_br": "Golpes chiques não me assustam. Eles quicam em mim. {sound}."
+      },
+      "when": {
+        "stat_high": "sp_defense"
+      }
+    },
+    {
+      "id": "sp_defense_2",
+      "text": {
+        "en_us": "My mind is calm. No storm can shake it. {sound_twice}!",
+        "pt_br": "Minha mente é calma. Nenhuma tempestade abala ela. {sound_twice}!"
+      },
+      "when": {
+        "stat_high": "sp_defense",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hp_1",
+      "text": {
+        "en_us": "I can keep going all day. And all night. {sound}.",
+        "pt_br": "{sound}! Eu aguento o dia todo. E a noite toda."
+      },
+      "when": {
+        "stat_high": "hp"
+      }
+    },
+    {
+      "id": "hp_2",
+      "text": {
+        "en_us": "{sound_twice}... I have lots of energy... I just like saving it. For naps.",
+        "pt_br": "{sound_twice}... Eu tenho muita energia... só gosto de guardar. Pra sonecas."
+      },
+      "when": {
+        "stat_high": "hp",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "hp_3",
+      "text": {
+        "en_us": "If anyone in the team is hurt, they can lean on me. I'm sturdy. {sound}~",
+        "pt_br": "Se alguém do time se machucar, pode se apoiar em mim. Eu sou fort{s:e|e|e}. {sound}~"
+      },
+      "when": {
+        "stat_high": "hp",
+        "nature": "affectionate"
+      }
+    }
+  ]
+}

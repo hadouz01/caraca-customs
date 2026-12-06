@@ -1,0 +1,6 @@
+{
+  "parent": "caraca_customs:item/colourful/model/part",
+  "textures": {
+    "part": "caraca_customs:item/poke_balls/models/colourful/top_black"
+  }
+}

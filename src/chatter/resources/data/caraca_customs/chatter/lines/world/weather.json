@@ -1,0 +1,342 @@
+{
+  "lines": [
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "Rain, rain... I like the sound it makes on the leaves. {sound}.",
+        "pt_br": "Chuva, chuva... gosto do barulho que ela faz nas folhas. {sound_long}~"
+      },
+      "when": {
+        "weather": "rain",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "rain_2",
+      "text": {
+        "en_us": "{sound}, soaked. Everything is soaked. Even my mood.",
+        "pt_br": "{sound}, encharcado. Tudo encharcado. Até meu humor."
+      },
+      "when": {
+        "weather": "rain",
+        "nature": "grumpy",
+        "not_likes": "rain"
+      }
+    },
+    {
+      "id": "rain_3",
+      "text": {
+        "en_us": "Puddles! {trainer}, can I jump in them? Can I? {sound_twice}!",
+        "pt_br": "Poças! {trainer}, posso pular nelas? Posso? {sound_twice}!"
+      },
+      "when": {
+        "weather": "rain",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "thunder_1",
+      "text": {
+        "en_us": "That thunder was loud! {sound}! Are you okay, {trainer}?",
+        "pt_br": "Esse trovão foi alto! {sound}! Você tá bem, {trainer}?"
+      },
+      "when": {
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "thunder_2",
+      "text": {
+        "en_us": "I'm scared of thunder! Hold me, {trainer}! {sound_long}!!",
+        "pt_br": "Eu tenho medo de trovão! Me segura, {trainer}! {sound_long}!!"
+      },
+      "when": {
+        "weather": "thunder",
+        "age": "baby"
+      },
+      "tone": [
+        "scared",
+        "excited"
+      ]
+    },
+    {
+      "id": "snow_1",
+      "text": {
+        "en_us": "Snowflakes! Each one is different, did you know, {trainer}? {sound}~",
+        "pt_br": "Flocos de neve, {trainer}! Cada um é diferente, sabia? {sound}~"
+      },
+      "when": {
+        "weather": "snow",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "clear_1",
+      "text": {
+        "en_us": "Not a cloud in the sky! Let's go somewhere far, {trainer}! {sound}!",
+        "pt_br": "Nenhuma nuvem no céu! Vamos pra algum lugar longe, {trainer}! {sound}!"
+      },
+      "when": {
+        "clouds": "off",
+        "weather": "clear",
+        "time": "day",
+        "nature": "energetic",
+        "not_dislikes": "sun"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! Raindrops on my nose! Hihi! It tickles! (≧◡≦)",
+        "pt_br": "{sound}! Pingos de chuva no meu nariz! Hihi! Faz cócegas! (≧◡≦)"
+      },
+      "when": {
+        "weather": "rain",
+        "age": "baby",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. Rain is the earth's way of remembering it is alive.",
+        "pt_br": "{sound_long}. A chuva é o jeito da terra lembrar que está viva."
+      },
+      "when": {
+        "weather": "rain",
+        "age": "elder",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... my flame is sizzling. Shelter, please. Now.",
+        "pt_br": "{sound}... minha chama tá chiando. Abrigo, por favor. Agora."
+      },
+      "when": {
+        "weather": "rain",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_twice}~ RAIN! The best weather! Let's dance, {trainer}!",
+        "pt_br": "{sound_twice}~ CHUVA! O melhor tempo! Vamos dançar, {trainer}!"
+      },
+      "when": {
+        "weather": "rain",
+        "type": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}... every raindrop traveled so far just to land here.",
+        "pt_br": "{sound}... cada gota de chuva viajou tão longe só pra cair aqui."
+      },
+      "when": {
+        "weather": "rain",
+        "nature": "existential",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}~ Let's share shelter under this tree, {trainer}. Cozy, right?",
+        "pt_br": "{sound}~ Vamos dividir o abrigo debaixo dessa árvore, {trainer}. Aconchegante, né?"
+      },
+      "when": {
+        "weather": "rain",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Rain and my coat do not get along. Shelter, if you please, {trainer}.",
+        "pt_br": "{sound}. Chuva e meu pelo não se dão bem. Abrigo, por gentileza, {trainer}."
+      },
+      "when": {
+        "weather": "rain",
+        "temperament": "elegant",
+        "not_likes": "rain"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}!! Listen to that thunder, {trainer}! It's like the sky is cheering for me!",
+        "pt_br": "{sound}!! Ouve esse trovão, {trainer}! Parece que o céu tá torcendo por mim!"
+      },
+      "when": {
+        "weather": "thunder",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. The storm is loud. My mind is quiet.",
+        "pt_br": "{sound}. A tempestade é barulhenta. Minha mente é quieta."
+      },
+      "when": {
+        "weather": "thunder",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}! One, two, three... BOOM! The lightning was three seconds away!",
+        "pt_br": "{sound}! Um, dois, três... BUM! O raio tava a três segundos!"
+      },
+      "when": {
+        "weather": "thunder",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}... the thunder is scary... don't let go of me, {trainer}...",
+        "pt_br": "{sound}... o trovão dá medo... não me solta, {trainer}..."
+      },
+      "when": {
+        "weather": "thunder",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}~ Snow! It's cold and soft! I want to eat it! {trainer}, can I? (°o°)",
+        "pt_br": "{sound}~ Neve! É gelada e fofinha! Quero comer! {trainer}, posso? (°o°)"
+      },
+      "when": {
+        "weather": "snow",
+        "age": "baby",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}... snowflakes melt on me. I'm a walking heater.",
+        "pt_br": "{sound}... os flocos de neve derretem em mim. Sou um aquecedor ambulante."
+      },
+      "when": {
+        "weather": "snow",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound_long}. Snow covers the world like a blanket. Even the earth must rest.",
+        "pt_br": "{sound_long}. A neve cobre o mundo como um cobertor. Até a terra precisa descansar."
+      },
+      "when": {
+        "weather": "snow",
+        "age": "elder",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}! Snow angels! Snowballs! Snow EVERYTHING!",
+        "pt_br": "{sound}! Anjo de neve! Bola de neve! Neve TUDO!"
+      },
+      "when": {
+        "weather": "snow",
+        "nature": "energetic",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}~ The sun is giving me a warm hug! (*^‿^*)",
+        "pt_br": "{sound}~ O sol tá me dando um abraço quentinho! (*^‿^*)"
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "age": "baby",
+        "not_dislikes": "sun"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. Too sunny. Where's the shade, {trainer}? Why is there never shade?",
+        "pt_br": "{sound}. Sol demais. Cadê a sombra, {trainer}? Por que nunca tem sombra?"
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "nature": "grumpy",
+        "not_likes": "sun"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound}~ No clouds tonight. So many stars!",
+        "pt_br": "{sound}~ Sem nuvens hoje. Quanta estrela!"
+      },
+      "when": {
+        "clouds": "off",
+        "weather": "clear",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}... the sun is too strong. I'm sweating ice cubes.",
+        "pt_br": "{sound}... o sol tá forte demais. Tô suando cubo de gelo."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound}! Blue skies! Happy heart! Let's go, {trainer}!",
+        "pt_br": "{sound}! Céu azul! Coração feliz! Vamos, {trainer}!"
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "temperament": "cheerful",
+        "not_dislikes": "sun"
+      }
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. An empty shell that moves. Nobody's inside. Just me. Whatever \"me\" is.",
+        "pt_br": "{sound}. Uma carapaça vazia que anda. Não tem ninguém dentro. Só eu. Seja lá o que \"eu\" for."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass right through me. Grass and Ground barely touch me. Hard to hit a hollow shell.",
+        "pt_br": "{sound}. Normal e Lutador me atravessam. Planta e Terrestre mal atingem. Difícil acertar uma carapaça oca."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Flying, Rock, Ghost and Dark. Lots of things can break a shell or chase a spirit away.",
+        "pt_br": "{sound}. Fogo, Voador, Pedra, Fantasma e Sombrio. Muita coisa quebra carapaça ou espanta espírito."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Bugs leave their old shells behind when they grow. Sometimes a spirit moves in. That's how I started.",
+        "pt_br": "{sound}. Inseto deixa a carapaça velha pra trás quando cresce. Às vezes um espírito se muda pra dentro. Foi assim que eu comecei."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Look through the crack in my back. There's nothing in there. Don't look too long. Things look back.",
+        "pt_br": "{sound}. Olha pela rachadura nas minhas costas. Não tem nada lá dentro. Não olha demais. Coisas olham de volta."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sat very still in the Villager's garden. He thought I was an old bug shell. Then I turned my head. Hehe.",
+        "pt_br": "{sound}. Fiquei bem parad{s:o|a|e} no jardim do aldeão. Ele achou que eu era uma carapaça velha de inseto. Aí virei a cabeça. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I don't eat. I don't sleep. I don't grow. I just... am. Strange, being a shell.",
+        "pt_br": "{sound}. Não como. Não durmo. Não cresço. Só... existo. Estranho, ser uma carapaça."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Most attacks go right through me. Only a few hurt. But those few hurt a lot. Very unfair system.",
+        "pt_br": "{sound}. A maioria dos ataques me atravessa. Só alguns machucam. Mas esses poucos machucam muito. Sistema muito injusto."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Hollow shell, quiet spirit, a crack that glows. I'm not alive. I'm not gone. I'm something in between.",
+        "pt_br": "{sound}. Carapaça oca, espírito quieto, uma rachadura que brilha. Não tô viv{s:o|a|e}. Não me fui. Sou algo no meio."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I don't remember the bug who wore this shell first. I wonder if it was happy. I hope so.",
+        "pt_br": "{sound}... não lembro do inseto que usou essa carapaça primeiro. Fico pensando se ele era feliz. Espero que sim."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'm hollow, {trainer}. But when you're near, something fills the empty space. I don't know what. I like it.",
+        "pt_br": "{sound}. Sou oc{s:o|a|e}, {trainer}. Mas quando você tá perto, alguma coisa preenche o vazio. Não sei o quê. Gosto."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep this up, {trainer}, and I'll sit at the foot of your bed every night. Just a shell. Staring.",
+        "pt_br": "{sound}. Continua assim, {trainer}, e eu fico no pé da sua cama toda noite. Só uma carapaça. Encarando."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I stood guard by your tent all night. I don't need sleep. Nothing got through. Rest easy, {trainer}.",
+        "pt_br": "{sound}. Fiquei de guarda do lado da sua barraca a noite toda. Não preciso de sono. Nada passou. Descansa tranquil{t:o|a|e}, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop knocking on my shell to see if it's empty. It is. It's still me. Stop.",
+        "pt_br": "{sound}. Para de bater na minha carapaça pra ver se tá vazia. Tá. Ainda sou eu. Para."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I left myself on the Villager's doorstep like a gift. When he bent to pick me up... I said \"boo.\" Hehe.",
+        "pt_br": "{sound}. Me deixei na porta do aldeão feito presente. Quando ele se abaixou pra me recolher... falei \"bu\". Hehe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost spirit was wandering without a home. I showed it an empty shell nearby. It moved in. It's not lost anymore.",
+        "pt_br": "{sound}. Um espírito perdido tava vagando sem casa. Mostrei uma carapaça vazia aqui perto. Ele se mudou. Não tá mais perdido."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Float! Rattle! Spin! Creak! I'm the spookiest shell in the forest! Hehe!",
+        "pt_br": "{sound}! Flutua! Chacoalha! Gira! Range! Sou a carapaça mais assustadora da floresta! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I'm only a shell, what's the spirit inside? Is it me? Or am I just a house for something else?",
+        "pt_br": "{sound}. Se eu sou só uma carapaça, o que é o espírito dentro? Sou eu? Ou sou só uma casa pra outra coisa?"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The glow in my crack gets brighter. Spirits wander. I wander with them. Quietly.",
+        "pt_br": "{sound}~ Noite. O brilho na minha rachadura fica mais forte. Espíritos vagam. Vago com eles. Em silêncio."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun. My shell gets hot. My spirit gets thin. Let's find shade.",
+        "pt_br": "{sound}. Sol forte. Minha carapaça esquenta. Meu espírito afina. Vamos achar sombra."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Only the glow in my crack lights the way. Follow it, {trainer}. Carefully.",
+        "pt_br": "{sound}. Sem lua. Só o brilho da minha rachadura ilumina o caminho. Segue ele, {trainer}. Com cuidado."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old woods. Many empty shells here. Some have spirits. Some are waiting for one.",
+        "pt_br": "{sound}. Mata velha. Muita carapaça vazia aqui. Algumas têm espírito. Outras tão esperando um."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "biome": [
+          "spooky",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Soul sand. So many faces. So many spirits stuck. I wish I had a shell for each of them.",
+        "pt_br": "{sound}. Areia das almas. Tanto rosto. Tanto espírito preso. Queria ter uma carapaça pra cada um."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "block": "soul"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. It burns shells. It scares spirits. Two reasons to stay away. Far away.",
+        "pt_br": "{sound}. Fogo. Queima carapaça. Assusta espírito. Dois motivos pra ficar longe. Bem longe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Hollow. Ready.",
+        "pt_br": "{sound}. Saí. Oc{s:o|a|e}. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe}'s attacks went right through me. Mine didn't go through {foe}.",
+        "pt_br": "{sound}. Os ataques de {foe} passaram direto por mim. Os meus não passaram por {foe}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} found one of my weak spots. There are only a few. {foe} found one. Respect.",
+        "pt_br": "{sound}. {foe} achou um dos meus pontos fracos. São poucos. {foe} achou um. Respeito."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... shell cracking, glow fading, {trainer}. Somewhere quiet. Let me hold together.",
+        "pt_br": "{sound}... carapaça rachando, brilho sumindo, {trainer}. Um lugar quieto. Me deixa me manter inteir{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a living bug. Growing, changing. One day {mate} will shed a shell. I'll keep it safe. Just in case.",
+        "pt_br": "{sound}. {mate} é um inseto vivo. Crescendo, mudando. Um dia {mate} vai trocar de carapaça. Vou guardar. Por via das dúvidas."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ],
+        "mate_type": "bug"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. An empty shell, filled with a spirit, filled with loyalty for you, {trainer}. That's all I am. That's enough.",
+        "pt_br": "{sound}. Uma carapaça vazia, cheia de espírito, cheia de lealdade por você, {trainer}. É tudo que eu sou. Basta."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

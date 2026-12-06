@@ -1,0 +1,521 @@
+{
+  "lines": [
+    {
+      "id": "hm_01",
+      "text": {
+        "en_us": "{sound}~ The light comes through the window in a big square on the floor. I'll lie in it.",
+        "pt_br": "{sound}~ A luz entra pela janela e faz um quadradão no chão. Vou deitar nele."
+      },
+      "when": {
+        "block": "window"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_02",
+      "text": {
+        "en_us": "{sound}. {trainer}, from this window you can see the whole valley. Nice spot.",
+        "pt_br": "{sound}. Dessa janela dá pra ver o vale inteiro, {trainer}. Lugar bom."
+      },
+      "when": {
+        "block": "window"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_03",
+      "text": {
+        "en_us": "{sound}~ The water in the glass sways gently. It's calming to watch.",
+        "pt_br": "{sound}~ A água no vidro balança devagar. Acalma olhar."
+      },
+      "when": {
+        "block": "aquarium"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_04",
+      "text": {
+        "en_us": "{sound}. Does whatever lives in there like the view out here, {trainer}?",
+        "pt_br": "{sound}. Será que quem mora aí dentro gosta da vista daqui de fora, {trainer}?"
+      },
+      "when": {
+        "block": "aquarium"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_05",
+      "text": {
+        "en_us": "{sound}. Stairs. Up or down? {trainer}, you pick.",
+        "pt_br": "{sound}. Escada. Sobe ou desce? {trainer}, você escolhe."
+      },
+      "when": {
+        "block": "stairs"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_06",
+      "text": {
+        "en_us": "{sound}. Where do these stairs go, {trainer}? Something interesting up there?",
+        "pt_br": "{sound}. Pra onde vai essa escada, {trainer}? Tem coisa interessante lá em cima?"
+      },
+      "when": {
+        "block": "stairs"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_07",
+      "text": {
+        "en_us": "{sound}. A door. Inside is safe, outside is adventure.",
+        "pt_br": "{sound}. Uma porta. Dentro é seguro, fora é aventura."
+      },
+      "when": {
+        "block": "door"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_08",
+      "text": {
+        "en_us": "{sound}. Close the door tonight. Monsters walk at night.",
+        "pt_br": "{sound}. Fecha a porta hoje. Monstro anda de noite."
+      },
+      "when": {
+        "block": "door",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hm_09",
+      "text": {
+        "en_us": "{sound}. Your workbench, {trainer}. You always make something good there.",
+        "pt_br": "{sound}. Sua bancada, {trainer}. Você sempre faz alguma coisa boa ali."
+      },
+      "when": {
+        "home": "inside",
+        "block": "crafting_table"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_10",
+      "text": {
+        "en_us": "{sound}. What are you building next, {trainer}? Something for me?",
+        "pt_br": "{sound}. O que você vai construir agora, {trainer}? Alguma coisa pra mim?"
+      },
+      "when": {
+        "home": "inside",
+        "block": "crafting_table"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_11",
+      "text": {
+        "en_us": "{sound}... the letters around that book move by themselves. Spooky.",
+        "pt_br": "{sound}... as letras em volta daquele livro se mexem sozinhas. Sinistro."
+      },
+      "when": {
+        "not_type": "ghost",
+        "block": "enchanting_table"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hm_12",
+      "text": {
+        "en_us": "{sound}. Purple sparkles drift from the shelves to the table. Pretty.",
+        "pt_br": "{sound}. Faísca roxa saindo das estantes pra mesa. Bonito."
+      },
+      "when": {
+        "block": "enchanting_table"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_13",
+      "text": {
+        "en_us": "{sound}. Bubbling bottles. What are you making, {trainer}? It smells weird.",
+        "pt_br": "{sound}. Garrafinha borbulhando. O que você tá fazendo, {trainer}? Tem um cheiro estranho."
+      },
+      "when": {
+        "block": "brewing_stand"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_14",
+      "text": {
+        "en_us": "{sound}. Potions. One of those could heal a scratch. Good to have.",
+        "pt_br": "{sound}. Poções. Uma dessas cura um arranhão. Bom ter."
+      },
+      "when": {
+        "block": "brewing_stand"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_15",
+      "text": {
+        "en_us": "{sound}. A bell. When it rings, everyone in the village runs home.",
+        "pt_br": "{sound}. Um sino. Quando toca, todo mundo da vila corre pra casa."
+      },
+      "when": {
+        "block": "bell"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_16",
+      "text": {
+        "en_us": "{sound}. Golden bell. It catches the light so nicely.",
+        "pt_br": "{sound}. Sino dourado. Pega a luz tão bonito."
+      },
+      "when": {
+        "block": "bell"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_17",
+      "text": {
+        "en_us": "{sound}! Something here makes music! Play a song!",
+        "pt_br": "{sound}! Alguma coisa aqui faz música! Toca uma!"
+      },
+      "when": {
+        "block": "music"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hm_18",
+      "text": {
+        "en_us": "{sound}. Tap it and it makes a note. Tap it again and it changes. Fun.",
+        "pt_br": "{sound}. Bate e sai uma nota. Bate de novo e muda. Divertido."
+      },
+      "when": {
+        "block": "music"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_19",
+      "text": {
+        "en_us": "{sound}. Rails going far away. Where does this track end, {trainer}?",
+        "pt_br": "{sound}. Trilho indo pra longe. Onde esse trilho termina, {trainer}?"
+      },
+      "when": {
+        "block": "rail"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_20",
+      "text": {
+        "en_us": "{sound}. Let's not stand on the tracks, {trainer}. Those carts come fast.",
+        "pt_br": "{sound}. {trainer}, vamos não ficar em cima do trilho. Aqueles carrinhos vêm rápido."
+      },
+      "when": {
+        "block": "rail"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hm_21",
+      "text": {
+        "en_us": "{sound}. A ladder going up. Up where, {trainer}?",
+        "pt_br": "{sound}. Uma escada de mão subindo. Subindo pra onde, {trainer}?"
+      },
+      "when": {
+        "block": "ladder"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_22",
+      "text": {
+        "en_us": "{sound}. You climb, I'll wait at the bottom, {trainer}. Or find my own way up.",
+        "pt_br": "{sound}. Você sobe, eu espero embaixo, {trainer}. Ou acho meu próprio caminho."
+      },
+      "when": {
+        "block": "ladder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_23",
+      "text": {
+        "en_us": "{sound}~ Small lights and little notes. This place feels lived in.",
+        "pt_br": "{sound}~ Luzinha e bilhetinho. Esse lugar parece ter dono."
+      },
+      "when": {
+        "block": [
+          "candle",
+          "sign"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_24",
+      "text": {
+        "en_us": "{sound}. Candles melt so slowly. The light shakes when I breathe on it.",
+        "pt_br": "{sound}. Vela derrete tão devagar. A luz treme quando eu respiro perto."
+      },
+      "when": {
+        "block": "candle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_25",
+      "text": {
+        "en_us": "{sound}. Barrels and pots. Someone keeps supplies here.",
+        "pt_br": "{sound}. Barril e caldeirão. Alguém guarda mantimento aqui."
+      },
+      "when": {
+        "block": [
+          "cauldron",
+          "barrel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_26",
+      "text": {
+        "en_us": "{sound}. Old leaves go in, rich soil comes out. Plants love it.",
+        "pt_br": "{sound}. Folha velha entra, terra boa sai. As plantas adoram."
+      },
+      "when": {
+        "block": "composter"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_27",
+      "text": {
+        "en_us": "{sound}~ Lanterns. Warm light that the monsters don't like.",
+        "pt_br": "{sound}~ Lanternas. Luz quentinha que os monstros não gostam."
+      },
+      "when": {
+        "block": "lantern"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_28",
+      "text": {
+        "en_us": "{sound}. The furnace is warm. Something's cooking or melting in there.",
+        "pt_br": "{sound}. A fornalha tá quente. Tem alguma coisa cozinhando ou derretendo aí."
+      },
+      "when": {
+        "block": "furnace"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_29",
+      "text": {
+        "en_us": "{sound}. So many books. They smell like old paper and dust.",
+        "pt_br": "{sound}. Quanto livro. Cheiro de papel velho e poeira."
+      },
+      "when": {
+        "block": "bookshelf"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_30",
+      "text": {
+        "en_us": "{sound}~ A soft floor! My feet like this.",
+        "pt_br": "{sound}~ Chão macio! Meus pés gostam disso."
+      },
+      "when": {
+        "block": [
+          "carpet",
+          "wool"
+        ],
+        "moves": "walk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_31",
+      "text": {
+        "en_us": "{sound}! I'm going to roll on the carpet! Just once! Okay, twice!",
+        "pt_br": "{sound}! Vou rolar no tapete! Só uma vez! Tá, duas!"
+      },
+      "when": {
+        "block": [
+          "carpet",
+          "wool"
+        ],
+        "moves": "walk"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hm_32",
+      "text": {
+        "en_us": "{sound}. A fence. It keeps the animals in and the monsters out. Mostly.",
+        "pt_br": "{sound}. Uma cerca. Prende os bichos e deixa os monstros de fora. Quase sempre."
+      },
+      "when": {
+        "block": "fence"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_33",
+      "text": {
+        "en_us": "{sound}. Wooden fences. This place is cared for.",
+        "pt_br": "{sound}. Cerca de madeira. Esse lugar é bem cuidado."
+      },
+      "when": {
+        "block": "fence"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_34",
+      "text": {
+        "en_us": "{sound}~ Tilled soil. It smells fresh and alive.",
+        "pt_br": "{sound}~ Terra arada. Cheiro de fresca e viva."
+      },
+      "when": {
+        "block": "farmland"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_35",
+      "text": {
+        "en_us": "{sound}~ A potted plant. Just one plant makes a room feel alive.",
+        "pt_br": "{sound}~ Uma planta no vaso. Uma plantinha só já deixa o cômodo vivo."
+      },
+      "when": {
+        "block": "potted_plant"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_36",
+      "text": {
+        "en_us": "{sound}. Things on the wall. You like making places feel like home, {trainer}.",
+        "pt_br": "{sound}. Coisa na parede. Você gosta de deixar os lugares com cara de casa, {trainer}."
+      },
+      "when": {
+        "home": "inside",
+        "block": [
+          "painting",
+          "item_frame"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_37",
+      "text": {
+        "en_us": "{sound}. Armor on a stand. Do you wear that, {trainer}? It looks heavy.",
+        "pt_br": "{sound}. Armadura num suporte. Você usa isso, {trainer}? Parece pesado."
+      },
+      "when": {
+        "home": "inside",
+        "block": "armor_stand"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_38",
+      "text": {
+        "en_us": "{sound}. Glass. I can see right through it, but I can't walk through. Tricky.",
+        "pt_br": "{sound}. Vidro. Dá pra ver através, mas não dá pra passar. Traiçoeiro."
+      },
+      "when": {
+        "block": "glass"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "lines": [
+    {
+      "id": "ivs_speed_1",
+      "text": {
+        "en_us": "{sound}. I've always been the fastest. In my nest, in the forest, anywhere.",
+        "pt_br": "{sound}. Sempre fui {s:o mais rápido|a mais rápida|o mais rápido}. No ninho, na floresta, em qualquer lugar."
+      },
+      "when": {
+        "iv": "speed_perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivs_speed_2",
+      "text": {
+        "en_us": "{sound}... I was always the last one to arrive. Always.",
+        "pt_br": "{sound}... eu sempre era {s:o último|a última|o último} a chegar. Sempre."
+      },
+      "when": {
+        "iv": "speed_none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivs_atk_1",
+      "text": {
+        "en_us": "{sound}. Nobody my age could push me around. Never.",
+        "pt_br": "{sound}. Ninguém da minha idade me empurrava. Nunca."
+      },
+      "when": {
+        "iv": "attack_perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivs_atk_2",
+      "text": {
+        "en_us": "{sound}... are you sure you want a Pokémon with no physical strength like me, {trainer}?? =[",
+        "pt_br": "{sound}... tem certeza que quer um Pokémon sem força física nenhuma igual eu, {trainer}?? =["
+      },
+      "when": {
+        "iv": "attack_none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivs_hp_1",
+      "text": {
+        "en_us": "{sound}. I never get tired. I was born like this.",
+        "pt_br": "{sound}. Eu nunca canso. Nasci assim."
+      },
+      "when": {
+        "iv": "hp_perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivs_hp_2",
+      "text": {
+        "en_us": "{sound}... I get tired so fast. I always did.",
+        "pt_br": "{sound}... eu canso tão rápido. Sempre foi assim."
+      },
+      "when": {
+        "iv": "hp_none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivs_def_1",
+      "text": {
+        "en_us": "{sound}. Hits just bounce off me. Always have.",
+        "pt_br": "{sound}. Golpe só ricocheteia em mim. Sempre foi assim."
+      },
+      "when": {
+        "iv": "defense_perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivs_spa_1",
+      "text": {
+        "en_us": "{sound}. When I focus my energy, nothing in my family could match it.",
+        "pt_br": "{sound}. Quando eu concentro minha energia, ninguém da família chegava perto."
+      },
+      "when": {
+        "iv": "sp_attack_perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivs_spd_1",
+      "text": {
+        "en_us": "{sound}. Energy attacks barely tickle me. It's just how I was born.",
+        "pt_br": "{sound}. Ataque de energia mal me faz cócegas. É só como eu nasci."
+      },
+      "when": {
+        "iv": "sp_defense_perfect"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

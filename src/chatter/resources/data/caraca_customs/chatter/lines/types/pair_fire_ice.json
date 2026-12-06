@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My body is frozen and my heart is a flame. Every step I take, I'm melting myself a little.",
+        "pt_br": "{sound}. Meu corpo é congelado e meu coração é uma chama. A cada passo que eu dou, me derreto um pouquinho."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire and ice shouldn't be friends. Inside me they made a deal. I don't know the terms.",
+        "pt_br": "{sound}. Fogo e gelo não deviam ser amigos. Dentro de mim eles fizeram um acordo. Não sei os termos."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Rock types are my worst nightmare. Four times the pain. Keep the boulders away, {trainer}.",
+        "pt_br": "{sound}. Tipos Pedra são meu pior pesadelo. Quatro vezes a dor. Mantém as pedras longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Cold breath, warm core. I'm always both shivering and sweating. It's complicated.",
+        "pt_br": "{sound}. Respiração fria, núcleo quente. Eu tô sempre tremendo e suando ao mesmo tempo. É complicado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ice moves barely touch me now. My fire keeps the frost away. Mostly.",
+        "pt_br": "{sound}. Golpes de Gelo mal me atingem agora. Meu fogo mantém a geada longe. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I melt my own icicles and drink them. Warm ice water. My own invention.",
+        "pt_br": "{sound}~ Derreto meus próprios pingentes de gelo e bebo. Água gelada morna. Invenção minha."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... when I'm happy, my flame grows and I melt a little. Being happy costs me something. I pay it anyway.",
+        "pt_br": "{sound}... quando eu fico feliz, minha chama cresce e eu derreto um pouco. Ser feliz me custa alguma coisa. Pago mesmo assim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My breath makes frost in summer and steam in winter. I'm always out of season.",
+        "pt_br": "{sound}. Minha respiração faz geada no verão e vapor no inverno. Eu tô sempre fora de época."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Steam where my two halves touch. That's where I live. In the fog between.",
+        "pt_br": "{sound}. Vapor onde minhas duas metades se tocam. É ali que eu vivo. Na névoa do meio."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Frost on the outside, fire on the inside! Nobody knows which one I'll throw first!",
+        "pt_br": "{sound}! Geada por fora, fogo por dentro! Ninguém sabe qual eu vou lançar primeiro!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're the only one who holds my cold side and smiles, {trainer}. My flame jumps every time.",
+        "pt_br": "{sound}~ Você é a única pessoa que segura meu lado frio e sorri, {trainer}. Minha chama pula toda vez."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold shoulder and a hot temper. Guess which one you're getting today.",
+        "pt_br": "{sound}. Indiferença gelada e gênio quente. Adivinha qual você vai ganhar hoje."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Too hot today? Stand by my icy side. Too cold tonight? Stand by my flame. I've got you either way, {trainer}!",
+        "pt_br": "{sound}~ Muito quente hoje? Fica do meu lado gelado. Muito frio à noite? Fica do lado da chama. Comigo você tá cobert{t:o|a|e} de qualquer jeito, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. I'm melting and freezing at the same time. Don't ask me how I'm doing.",
+        "pt_br": "{sound}. Tô derretendo e congelando ao mesmo tempo. Não me pergunta como eu tô."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's water bucket and then melted it all over his shoes! Hehe!",
+        "pt_br": "{sound}! Congelei o balde de água do aldeão e depois derreti tudo nos sapatos dele! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I melted a little ice for a thirsty wild Pokémon. It was stuck by a frozen pond. Now it drinks.",
+        "pt_br": "{sound}. Derreti um pouco de gelo pra um Pokémon selvagem com sede. Ele tava preso num lago congelado. Agora bebe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm sliding on my own ice and then melting it so it's slippery! Wheee! Wait, I can't stop!",
+        "pt_br": "{sound}! Tô deslizando no meu próprio gelo e derretendo ele pra escorregar! Uhuul! Espera, não consigo parar!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every day my fire melts a little more of me. One day there'll be only flame. Will that still be me?",
+        "pt_br": "{sound}. Todo dia meu fogo derrete um pouco mais de mim. Um dia só vai sobrar chama. Ainda vai ser eu?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow. My icy side loves it. My flame burns brighter against the white. It's beautiful, {trainer}.",
+        "pt_br": "{sound}~ Neve. Meu lado gelado adora. Minha chama brilha mais forte contra o branco. É lindo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "climate": "cold",
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. I'm dripping. Find me some shade before I'm a puddle with a candle in it.",
+        "pt_br": "{sound}... quente demais. Tô pingando. Me acha uma sombra antes de eu virar uma poça com uma vela dentro."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my flame shines through my ice like a lantern. Walk by my light, {trainer}.",
+        "pt_br": "{sound}. À noite minha chama brilha através do meu gelo feito uma lanterna. Anda na minha luz, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Frozen land! My ice is happy and my flame looks amazing here! Best of both worlds!",
+        "pt_br": "{sound}! Terra congelada! Meu gelo tá feliz e minha chama fica incrível aqui! O melhor dos dois mundos!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "biome": [
+          "snowy",
+          "frozen_peaks",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! The Nether! My fire loves it but my ice is screaming! Let's be quick, {trainer}!",
+        "pt_br": "{sound}! O Nether! Meu fogo adora mas meu gelo tá gritando! Vamos ser rápidos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}... lava. Even my fire side says no. Let's go around. Far around.",
+        "pt_br": "{sound}... lava. Até meu lado de fogo diz não. Vamos dar a volta. Bem longe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "block": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Hiss. Sorry, that's me fogging up. Ready.",
+        "pt_br": "{sound}. Saí. Shhh. Desculpa, sou eu embaçando. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} didn't know whether to bring water or fire! Neither worked!",
+        "pt_br": "{sound}! {foe} não sabia se trazia água ou fogo! Nenhum funcionou!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw rocks. Of course. It's always rocks.",
+        "pt_br": "{sound}... {foe} jogou pedras. Claro. É sempre pedra."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my ice is cracking and my flame is low, {trainer}. Somewhere not too hot, not too cold. Please.",
+        "pt_br": "{sound}... meu gelo tá rachando e minha chama tá baixa, {trainer}. Num lugar nem quente nem frio demais. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is nice. {mate} is also made of my biggest weakness. I keep a polite distance.",
+        "pt_br": "{sound}. {mate} é legal. {mate} também é feito da minha maior fraqueza. Mantenho uma distância educada."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Half frost, half flame, all heart. Even if the heart is a little foggy.",
+        "pt_br": "{sound}. Metade geada, metade chama, inteiro coração. Mesmo que o coração seja meio enevoado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

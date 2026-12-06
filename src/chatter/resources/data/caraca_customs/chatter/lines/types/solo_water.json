@@ -1,0 +1,420 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. Water doesn't fight the rock. It just keeps flowing until the rock is gone.",
+        "pt_br": "{sound}. A água não briga com a pedra. Ela só continua correndo até a pedra sumir."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}~ Splash! Hehe. Don't make that face, {trainer}. It's only water. My favorite thing.",
+        "pt_br": "{sound}~ Splash! Hehe. Não faz essa cara, {trainer}. É só água. Minha coisa favorita."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. I can hear a river nearby. I always can. It's like hearing someone call my name.",
+        "pt_br": "{sound}. Consigo ouvir um rio aqui perto. Sempre consigo. É como ouvir alguém chamando meu nome."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Fire types step back when I walk by. I don't even need to try.",
+        "pt_br": "{sound}. Os tipos Fogo dão um passo pra trás quando eu passo. Nem preciso tentar."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Deep water keeps old secrets. Shipwrecks, lost Poké Balls, quiet giants. I want to see all of them.",
+        "pt_br": "{sound}. A água funda guarda segredos antigos. Naufrágios, pokébolas perdidas, gigantes quietos. Quero ver todos."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. A calm sea isn't a weak sea. It's just choosing to be calm. Like me.",
+        "pt_br": "{sound}. Um mar calmo não é um mar fraco. Ele só escolheu ficar calmo. Igual eu."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Electric types make my skin prickle. I keep them in sight, always.",
+        "pt_br": "{sound}. Os tipos Elétrico deixam minha pele arrepiada. Fico sempre de olho neles."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}! Is that a lake? It's a lake! Can I? Just one dive? Just one, {trainer}!",
+        "pt_br": "{sound}! Aquilo é um lago? É um lago! Posso? Só um mergulho? Só um, {trainer}!"
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. My moods come and go like the tide. Don't worry when I'm low. I always come back up.",
+        "pt_br": "{sound}. Meus humores vão e voltam como a maré. Não se preocupa quando eu tô em baixa. Eu sempre volto."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ Rivers always find the sea. I always find you, {trainer}. It's the same thing, really.",
+        "pt_br": "{sound}~ Os rios sempre encontram o mar. Eu sempre encontro você, {trainer}. É a mesma coisa, no fundo."
+      },
+      "when": {
+        "type": "water",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. You're like a good current, {trainer}. I don't have to swim hard when I'm with you.",
+        "pt_br": "{sound}. Você é como uma boa correnteza, {trainer}. Não preciso nadar com força quando tô com você."
+      },
+      "when": {
+        "type": "water",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. You only remember me when there's a river to cross. I'm more than a boat, {trainer}.",
+        "pt_br": "{sound}. Você só lembra de mim quando tem um rio pra atravessar. Eu sou mais que um barco, {trainer}."
+      },
+      "when": {
+        "type": "water",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ It's hot today. Let me cool you down. Just a little mist. There. Feels nice?",
+        "pt_br": "{sound}~ Tá calor hoje. Deixa eu te refrescar. Só uma garoinha. Pronto. Melhor assim?"
+      },
+      "when": {
+        "type": "water",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Keep that up and you'll have a rain cloud following only you all day, {trainer}.",
+        "pt_br": "{sound}. Continua assim e você vai ter uma nuvem de chuva te seguindo o dia inteiro, {trainer}. Só você."
+      },
+      "when": {
+        "type": "water",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I filled your boots with river water. For your feet. They looked thirsty. Hehe!",
+        "pt_br": "{sound}! Enchi suas botas com água do rio. Pros seus pés. Eles pareciam com sede. Hehe!"
+      },
+      "when": {
+        "type": "water",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon drink from the river after we pass. Let's walk softly, so we don't muddy it for them.",
+        "pt_br": "{sound}. Os Pokémon pequenos bebem do rio depois que a gente passa. Vamos andar de leve pra não sujar a água pra eles."
+      },
+      "when": {
+        "type": "water",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! I want to race the waves! All of them! Starting with that one! Go!",
+        "pt_br": "{sound}! Quero apostar corrida com as ondas! Com todas! Começando por aquela! Vai!"
+      },
+      "when": {
+        "type": "water",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. The rain that falls on me today was once an ocean. Maybe I was something else once too.",
+        "pt_br": "{sound}. A chuva que cai em mim hoje já foi um oceano. Talvez eu também já tenha sido outra coisa."
+      },
+      "when": {
+        "type": "water",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! Bubbles! I made bubbles! Pop them, {trainer}! No, wait, let them float! (◕‿◕)",
+        "pt_br": "{sound}! Bolhas! Eu fiz bolhas! Estoura elas, {trainer}! Não, espera, deixa flutuar! (◕‿◕)"
+      },
+      "when": {
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've seen rivers change their beds. Nothing stays where it is. Except the sea. The sea waits.",
+        "pt_br": "{sound_long}. Já vi rios mudarem de leito. Nada fica onde está. Menos o mar. O mar espera."
+      },
+      "when": {
+        "type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}! The sky is sharing its water! I feel twice as strong! Don't go inside yet, {trainer}!",
+        "pt_br": "{sound}! O céu tá dividindo a água dele! Me sinto duas vezes mais forte! Não entra ainda, {trainer}!"
+      },
+      "when": {
+        "type": "water",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}... my skin is drying out. Is there a pond? A puddle? A bucket? Anything, {trainer}?",
+        "pt_br": "{sound}... minha pele tá ressecando. Tem um lago? Uma poça? Um balde? Qualquer coisa, {trainer}?"
+      },
+      "when": {
+        "type": "water",
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. The moon on the water at night. Two moons, {trainer}. One for each of us.",
+        "pt_br": "{sound}. A lua na água à noite. Duas luas, {trainer}. Uma pra cada um de nós."
+      },
+      "when": {
+        "type": "water",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}! The sea! Salt in the air! This is where I belong! Can I go to the horizon? Just to look?",
+        "pt_br": "{sound}! O mar! Sal no ar! É aqui que eu pertenço! Posso ir até o horizonte? Só pra olhar?"
+      },
+      "when": {
+        "type": "water",
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}~ Ahh. Floating. Everything weighs less here. Even my worries.",
+        "pt_br": "{sound}~ Ahh. Boiando. Tudo pesa menos aqui. Até as minhas preocupações."
+      },
+      "when": {
+        "type": "water",
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}... no water anywhere. Even the air is dry. Please don't keep me out too long here, {trainer}.",
+        "pt_br": "{sound}... nenhuma água em lugar nenhum. Até o ar é seco. Por favor, não me deixa muito tempo aqui fora, {trainer}."
+      },
+      "when": {
+        "type": "water",
+        "dimension": "nether"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}~ Out! Is there water around? No? Then I'll be the water around!",
+        "pt_br": "{sound}~ Saí! Tem água por aqui? Não? Então eu vou ser a água por aqui!"
+      },
+      "when": {
+        "type": "water",
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} got washed away! The tide always wins in the end!",
+        "pt_br": "{sound}! A correnteza levou {foe}! A maré sempre vence no fim!"
+      },
+      "when": {
+        "type": "water",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} was like a dam today. I couldn't get through. I'll find another way. Water always does.",
+        "pt_br": "{sound}... {foe} foi como uma represa hoje. Eu não consegui passar. Vou achar outro caminho. A água sempre acha."
+      },
+      "when": {
+        "type": "water",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I feel like a puddle drying in the sun. Please, {trainer}... a little rest.",
+        "pt_br": "{sound}... me sinto uma poça secando no sol. Por favor, {trainer}... um pouco de descanso."
+      },
+      "when": {
+        "type": "water",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

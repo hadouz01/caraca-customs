@@ -1,0 +1,120 @@
+{
+  "lines": [
+    {
+      "id": "slow_won_1",
+      "text": {
+        "en_us": "That {foe} was so slow, I could've taken a nap between hits. {sound}.",
+        "pt_br": "Esse {foe} era tão lento que eu podia tirar uma soneca entre um golpe e outro. {sound_long}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_speed"
+      }
+    },
+    {
+      "id": "slow_won_2",
+      "text": {
+        "en_us": "That {foe} wasn't very fast... I tried not to rush it too much. {sound}~",
+        "pt_br": "Esse {foe} não era muito rápido... tentei não apressar ele demais. {sound}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_speed",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "slow_won_3",
+      "text": {
+        "en_us": "I ran circles around that {foe}! It didn't even see me coming! Hehehe. {sound}.",
+        "pt_br": "Eu dei voltas naquele {foe}! Ele nem me viu chegando! Hehehe. {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_speed",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "slow_lost_1",
+      "text": {
+        "en_us": "I was faster than that {foe} and still lost... how? {sound}...",
+        "pt_br": "Eu era mais rápid{s:o|a|e} que esse {foe} e mesmo assim perdi... como? {sound}..."
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "less_speed"
+      }
+    },
+    {
+      "id": "slow_lost_2",
+      "text": {
+        "en_us": "A slow {foe} beat me. A SLOW one. I'm never living this down. {sound_long}~",
+        "pt_br": "Um {foe} lento me venceu. Um LENTO. Nunca vou superar isso. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "less_speed",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "fast_lost_1",
+      "text": {
+        "en_us": "That {foe} hit me before I could even move... {sound}...",
+        "pt_br": "Esse {foe} me acertou antes de eu conseguir me mexer... {sound}..."
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "more_speed"
+      }
+    },
+    {
+      "id": "fast_lost_2",
+      "text": {
+        "en_us": "I'm supposed to be the fast one! That {foe} took that from me. I want it back. {sound_long}~",
+        "pt_br": "Eu que devia ser {s:o|a|e} rápid{s:o|a|e}! Aquele {foe} tirou isso de mim. Quero de volta. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_speed",
+        "speed": "high"
+      }
+    },
+    {
+      "id": "fast_lost_3",
+      "text": {
+        "en_us": "{foe}, you're on our team now, so teach me how you move so fast. Please? {sound}~",
+        "pt_br": "{foe}, agora você é do nosso time, então me ensina a ser rápido assim. Por favor? {sound}~"
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "more_speed"
+      }
+    },
+    {
+      "id": "fast_won_5",
+      "text": {
+        "en_us": "That {foe} was SO fast! Again! Let's find another one! {sound_twice}!",
+        "pt_br": "Aquele {foe} era MUITO rápido! De novo! Vamos achar outro! {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_speed",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "fast_rem_5",
+      "text": {
+        "en_us": "I'm slow, but I still beat that {foe}. Speed isn't everything, right {trainer}? {sound_twice}!",
+        "pt_br": "Eu sou lent{s:o|a|e}, mas ainda venci aquele {foe}. Velocidade não é tudo, né {trainer}? {sound_twice}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed",
+        "speed": "low"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Sleep and Respawn",
+    "pt_br": "Sono e Respawn"
+  },
+  "subject": ["minecraft:red_bed", "minecraft:white_bed", "minecraft:blue_bed"],
+  "order": 3
+}

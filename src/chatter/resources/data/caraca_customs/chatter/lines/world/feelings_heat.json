@@ -1,0 +1,195 @@
+{
+  "lines": [
+    {
+      "id": "ice_1",
+      "text": {
+        "en_us": "{sound}... I'm dripping. I'm actually dripping. Ice types should never come to a place like this.",
+        "pt_br": "{sound}... tô pingando. Tô literalmente pingando. Tipo Gelo nunca devia vir num lugar desses."
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "ice_2",
+      "text": {
+        "en_us": "{sound_long}... I'm melting! I'm going to be a puddle! Put me back in the ball! (×_×)",
+        "pt_br": "{sound_long}... tô derretendo! Vou virar uma poça! Me bota de volta na pokébola! (×_×)"
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "ice_3",
+      "text": {
+        "en_us": "{sound}. Sun. Sand. Heat. Everything I'm not. Wonderful choice of place, {trainer}.",
+        "pt_br": "{sound}. Sol. Areia. Calor. Tudo que eu não sou. Ótima escolha de lugar, {trainer}."
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "ice",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ice_4",
+      "text": {
+        "en_us": "{sound}... can we go somewhere cold soon? A snowy mountain? A freezer? Your shadow, at least, {trainer}?",
+        "pt_br": "{sound}... a gente pode ir pra um lugar frio logo? Uma montanha de neve? Um freezer? Sua sombra, pelo menos, {trainer}?"
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "ice",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}... my skin is drying out. {trainer}, is there a river? A lake? A bucket? I'll take a bucket.",
+        "pt_br": "{sound}... minha pele tá ressecando. {trainer}, tem um rio? Um lago? Um balde? Aceito um balde."
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "water"
+      }
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "{sound_long}. This dry air steals the water from me with every breath. Let us not linger, {trainer}.",
+        "pt_br": "{sound_long}. Esse ar seco rouba a água de mim a cada respiração. Não vamos demorar aqui, {trainer}."
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "water",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "water_3",
+      "text": {
+        "en_us": "{sound}! I'm fine! I'm totally fine! ...I'm going to jump in the first water I see, okay, {trainer}? Okay!",
+        "pt_br": "{sound}! Tô bem! Tô ótim{s:o|a|o}! ...Vou pular na primeira água que eu ver, tá, {trainer}? Tá!"
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "water",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "water_4",
+      "text": {
+        "en_us": "{sound}... where did all the water go, {trainer}? Who drank it all? Was it the cactus?",
+        "pt_br": "{sound}... cadê a água toda, {trainer}? Quem bebeu tudo? Foi o cacto?"
+      },
+      "when": {
+        "dislikes": "heat",
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}! Now this is my kind of weather! Hot air, hot ground, hot everything!",
+        "pt_br": "{sound}! Agora sim, meu tipo de clima! Ar quente, chão quente, tudo quente!"
+      },
+      "when": {
+        "likes": "heat",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}~ It's too hot for you, isn't it, {trainer}? I'll keep my flame small so I don't make it worse.",
+        "pt_br": "{sound}~ Tá quente demais pra você, né, {trainer}? Vou deixar meu fogo pequeno pra não piorar."
+      },
+      "when": {
+        "likes": "heat",
+        "type": "fire",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound_twice}! Hot hot hot! My flame is so big today! {trainer}, look, it's bigger than my head!",
+        "pt_br": "{sound_twice}! Quente quente quente! Meu fogo tá enorme hoje! {trainer}, olha, tá maior que minha cabeça!"
+      },
+      "when": {
+        "likes": "heat",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. Dry ground, warm stone. I could lie on this sand all day like a Sandile.",
+        "pt_br": "{sound}. Chão seco, pedra morna. Eu deitava nessa areia o dia todo que nem um Sandile."
+      },
+      "when": {
+        "likes": "heat",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "rock_2",
+      "text": {
+        "en_us": "{sound_long}... warm rocks are the best beds. Wake me up when the sun goes down, okay, {trainer}?",
+        "pt_br": "{sound_long}... pedra quentinha é a melhor cama. Me acorda quando o sol se pôr, tá, {trainer}?"
+      },
+      "when": {
+        "likes": "heat",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rock_3",
+      "text": {
+        "en_us": "{sound}! Sand everywhere! If anyone wants to battle here, I've got the home field advantage!",
+        "pt_br": "{sound}! Areia pra todo lado! Se alguém quiser batalhar aqui, eu jogo em casa!"
+      },
+      "when": {
+        "likes": "heat",
+        "type": "ground",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Normal moves can't hit me, and Ghost moves can't either. I'm very hard to touch. In every way.",
+        "pt_br": "{sound}. Golpes Normal não me acertam, e golpes Fantasma também não. Sou muito difícil de tocar. Em todos os sentidos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}~ Half here, half not. You'll never know which half is listening, {trainer}. Hehe.",
+        "pt_br": "{sound}~ Metade aqui, metade não. Você nunca vai saber qual metade tá escutando, {trainer}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. I look plain. Ordinary, even. Then the lights flicker when I walk by. Funny how that works.",
+        "pt_br": "{sound}. Eu pareço comum. Até simples. Aí as luzes piscam quando eu passo. Engraçado, né."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Dark types are the only thing that bothers me. Everything else just slides through.",
+        "pt_br": "{sound}. Os tipos Sombrio são a única coisa que me incomoda. O resto só passa direto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I remember an old home. A family. A fire. I don't remember if they remember me.",
+        "pt_br": "{sound}. Lembro de um lar antigo. Uma família. Uma fogueira. Não lembro se eles lembram de mim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sat in the Villager's chair. He sat on me. He didn't notice. I did. Very cold for him. Hehe.",
+        "pt_br": "{sound}. Sentei na cadeira do aldeão. Ele sentou em mim. Não percebeu. Eu percebi. Bem frio pra ele. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound_long}. I was ordinary once. Then I wasn't. I don't remember the moment it changed.",
+        "pt_br": "{sound_long}. Eu já fui comum. Depois não fui mais. Não lembro o momento em que mudou."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Old houses creak in a language I understand. They're telling stories. Mostly sad ones.",
+        "pt_br": "{sound}. Casas velhas rangem numa língua que eu entendo. Tão contando histórias. A maioria triste."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I'm the kind of ghost that stays for dinner. Quiet. Polite. Slightly see-through.",
+        "pt_br": "{sound}. Eu sou o tipo de fantasma que fica pro jantar. Quiet{s:o|a|e}. Educad{s:o|a|e}. Meio transparente."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}~ Boo! ...No? Not even a little? I'm too normal to be scary. That's my curse.",
+        "pt_br": "{sound}~ Bu! ...Não? Nem um pouquinho? Sou normal demais pra assustar. Essa é minha maldição."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Most people walk through me without noticing. You notice me every time, {trainer}. Every time.",
+        "pt_br": "{sound}. A maioria das pessoas passa por mim sem perceber. Você me percebe toda vez, {trainer}. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Ignoring a ghost doesn't make it go away, {trainer}. It just makes it sadder.",
+        "pt_br": "{sound}. Ignorar um fantasma não faz ele ir embora, {trainer}. Só deixa ele mais triste."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I sat by your bed while you slept. I made sure the cold stayed outside. Even my cold.",
+        "pt_br": "{sound}. Fiquei do lado da sua cama enquanto você dormia. Garanti que o frio ficasse do lado de fora. Até o meu frio."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop waving your arm through me. It's rude. I can feel it. Sort of.",
+        "pt_br": "{sound}. Para de passar o braço por mim. É falta de educação. Eu sinto. Mais ou menos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I rearranged the Villager's flower pots every night. He blames the cat. Hehe!",
+        "pt_br": "{sound}! Reorganizei os vasos de flor do aldeão toda noite. Ele culpa o gato. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Lost spirits wander here. I tell them about you, {trainer}. It helps them feel less alone.",
+        "pt_br": "{sound}. Espíritos perdidos vagam por aqui. Conto pra eles sobre você, {trainer}. Ajuda eles a se sentirem menos sozinhos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Through the fence! Through the door! Through you! Sorry! Through the tree!",
+        "pt_br": "{sound}! Pela cerca! Pela porta! Por você! Desculpa! Pela árvore!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I'm too normal to be a proper ghost and too ghostly to be normal. I live in the in-between. Or don't live.",
+        "pt_br": "{sound}. Sou normal demais pra ser fantasma de verdade e fantasma demais pra ser normal. Vivo no meio. Ou não vivo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Finally I don't look strange. Everyone looks a bit like a ghost in the dark.",
+        "pt_br": "{sound}~ Noite. Finalmente eu não pareço estranh{s:o|a|e}. Todo mundo parece um pouco fantasma no escuro."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Too much sun. I feel thin. Let's walk on the shady side, {trainer}.",
+        "pt_br": "{sound}. Sol demais. Me sinto ral{s:o|a|e}. Vamos andar do lado da sombra, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Lightning flash, and there I am. Then gone. Then there. Hehe. Storms are fun.",
+        "pt_br": "{sound}~ Clarão de raio, e lá estou eu. Depois sumo. Depois apareço. Hehe. Tempestade é divertido."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "weather": "thunder",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. A quiet, misty place. I feel more solid here. Funny, for a ghost.",
+        "pt_br": "{sound}. Um lugar quieto e com névoa. Me sinto mais sólid{s:o|a|e} aqui. Engraçado, pra um fantasma."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Houses with lights in the windows. I used to have one of those. I think.",
+        "pt_br": "{sound}. Casas com luz nas janelas. Eu já tive uma dessas. Acho."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Candles. Someone remembers someone here. That's nice. That's very nice.",
+        "pt_br": "{sound}. Velas. Alguém lembra de alguém aqui. Que bonito. Muito bonito."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "block": [
+          "candle",
+          "soul"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Or am I? Hehe. Yes. I'm out. Mostly.",
+        "pt_br": "{sound}~ Saí! Ou não? Hehe. Sim. Saí. Quase todo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} kept swinging and hitting nothing. Because I was nothing. Hehe.",
+        "pt_br": "{sound}~ {foe} ficou golpeando e acertando nada. Porque eu era nada. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} found the part of me that's solid. Lucky shot. Ghosts don't stay down.",
+        "pt_br": "{sound}. {foe} achou a parte de mim que é sólida. Sorte. Fantasma não fica no chão."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm going see-through, {trainer}. Don't let me fade. Please.",
+        "pt_br": "{sound}... tô ficando transparente, {trainer}. Não me deixa sumir. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} and I play hide and seek in the walls. Nobody wins. Nobody loses. We just laugh.",
+        "pt_br": "{sound}~ Eu e {mate} brincamos de esconde-esconde nas paredes. Ninguém ganha. Ninguém perde. A gente só ri."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A plain ghost for a plain life. Quiet days, long nights, good company. The good company is you, {trainer}.",
+        "pt_br": "{sound}. Um fantasma simples pra uma vida simples. Dias quietos, noites longas, boa companhia. A boa companhia é você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

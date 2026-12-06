@@ -1,0 +1,420 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}! My flame is roaring today! I don't know why! I don't need a reason!",
+        "pt_br": "{sound}! Minha chama tá rugindo hoje! Não sei por quê! Não preciso de motivo!"
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Fire doesn't back down. It either burns bright or goes out. I don't plan on going out.",
+        "pt_br": "{sound}. Fogo não recua. Ou queima forte ou apaga. E eu não pretendo apagar."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Someone stepped on my tail flame earlier. They're lucky I only hissed.",
+        "pt_br": "{sound}. Alguém pisou na chama da minha cauda mais cedo. Teve sorte que eu só chiei."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. A campfire tells the truth, {trainer}. Everyone sits closer when it's lit.",
+        "pt_br": "{sound}. A fogueira fala a verdade, {trainer}. Todo mundo senta mais perto quando ela acende."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. My mood shows in my flame. Right now? Steady. You can relax.",
+        "pt_br": "{sound}. Meu humor aparece na minha chama. Agora? Firme. Pode relaxar."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}! Steel bends, ice melts, grass burns. I don't need to say more.",
+        "pt_br": "{sound}! Aço entorta, gelo derrete, planta queima. Não preciso dizer mais nada."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}... I don't like deep water. It's not fear. My flame just doesn't trust it.",
+        "pt_br": "{sound}... eu não gosto de água funda. Não é medo. Minha chama só não confia nela."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}~ Want warm berries? Hold them up. A little closer. ...Okay, maybe toasted berries.",
+        "pt_br": "{sound}~ Quer frutas quentinhas? Segura elas aqui. Um pouco mais perto. ...Tá, talvez frutas tostadas."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}! Anger is fuel. I just have to aim it at the right thing.",
+        "pt_br": "{sound}! Raiva é combustível. Só preciso mirar na coisa certa."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ My flame was small when you found me, {trainer}. Look at it now. You did that.",
+        "pt_br": "{sound}~ Minha chama era pequena quando você me achou, {trainer}. Olha ela agora. Foi você."
+      },
+      "when": {
+        "type": "fire",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. If you're ever lost in the dark, follow the glow. It'll be me. It will always be me.",
+        "pt_br": "{sound}. Se um dia você se perder no escuro, segue o brilho. Vai ser eu. Sempre vai ser eu."
+      },
+      "when": {
+        "type": "fire",
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. Don't get close, {trainer}. My flame doesn't know you well enough yet. Neither do I.",
+        "pt_br": "{sound}. Não chega perto, {trainer}. Minha chama ainda não te conhece direito. Nem eu."
+      },
+      "when": {
+        "type": "fire",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ Your hands are cold again. Hold them near me. Not touching. Near. There, better?",
+        "pt_br": "{sound}~ Suas mãos tão geladas de novo. Chega elas perto de mim. Sem encostar. Perto. Pronto, melhorou?"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. One more joke about my temper and you'll see my temper.",
+        "pt_br": "{sound}. Mais uma piada sobre o meu temperamento e você vai conhecer o meu temperamento."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I lit the end of that stick and gave it to the Villager. He's still running in circles. Hehe!",
+        "pt_br": "{sound}! Acendi a ponta daquele graveto e dei pro aldeão. Ele ainda tá correndo em círculos. Hehe!"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I keep my flame low when we pass the farms. Fire is a gift. It shouldn't take what isn't offered.",
+        "pt_br": "{sound}. Deixo minha chama baixa quando a gente passa pelas plantações. Fogo é um presente. Não deve tomar o que não foi oferecido."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! I'm so fired up I could run to the volcano and back! Is there a volcano? Let's find one!",
+        "pt_br": "{sound}! Tô tão empolgad{s:o|a|e} que podia correr até o vulcão e voltar! Tem vulcão? Vamos achar um!"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. A flame is never the same flame twice. So which one is me, {trainer}? The one now?",
+        "pt_br": "{sound}. Uma chama nunca é a mesma chama duas vezes. Então qual delas sou eu, {trainer}? A de agora?"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I sneezed and made a puff of smoke! Again! Look! ...Okay, it only works with sneezes. (≧▽≦)",
+        "pt_br": "{sound}! Espirrei e saiu uma fumacinha! De novo! Olha! ...Tá, só funciona com espirro. (≧▽≦)"
+      },
+      "when": {
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Young flames burn everything. Old flames know what's worth burning.",
+        "pt_br": "{sound_long}. Chamas jovens queimam tudo. Chamas velhas sabem o que vale a pena queimar."
+      },
+      "when": {
+        "type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Tsss. Tsss. Every drop. Find a roof, {trainer}, before I lose my temper and my flame.",
+        "pt_br": "{sound}. Tsss. Tsss. Cada gota. Acha um teto, {trainer}, antes que eu perca a paciência e a chama."
+      },
+      "when": {
+        "type": "fire",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! The sun is out! I feel like a second sun! Let's battle something, anything!",
+        "pt_br": "{sound}! O sol saiu! Me sinto um segundo sol! Vamos batalhar com alguma coisa, qualquer coisa!"
+      },
+      "when": {
+        "type": "fire",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. At night I'm the brightest thing for miles. Stay inside my light, {trainer}.",
+        "pt_br": "{sound}. À noite eu sou a coisa mais brilhante por quilômetros. Fica dentro da minha luz, {trainer}."
+      },
+      "when": {
+        "type": "fire",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Snow everywhere. Good. Let it see what a real flame looks like.",
+        "pt_br": "{sound}. Neve pra todo lado. Ótimo. Que ela veja como é uma chama de verdade."
+      },
+      "when": {
+        "type": "fire",
+        "climate": "cold"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}! Lava rivers! Fire in the ground! Hot air! {trainer}, this is a vacation!",
+        "pt_br": "{sound}! Rios de lava! Fogo no chão! Ar quente! {trainer}, isso aqui é férias!"
+      },
+      "when": {
+        "type": "fire",
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Water right there. I'll walk on the far side of you, {trainer}. You're my shield now.",
+        "pt_br": "{sound}. Água bem ali. Vou andar do outro lado de você, {trainer}. Agora você é meu escudo."
+      },
+      "when": {
+        "type": "fire",
+        "block": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! Out and burning! Point me at something, {trainer}!",
+        "pt_br": "{sound}! Fora e queimando! Me aponta pra alguma coisa, {trainer}!"
+      },
+      "when": {
+        "type": "fire",
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} felt the heat! Nobody stands in front of a flame like mine for long!",
+        "pt_br": "{sound}! {foe} sentiu o calor! Ninguém fica muito tempo na frente de uma chama como a minha!"
+      },
+      "when": {
+        "type": "fire",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} put my flame out. For now. Next time I'll burn hotter. That's a promise, not a wish.",
+        "pt_br": "{sound}... {foe} apagou minha chama. Por enquanto. Da próxima vez eu queimo mais forte. É promessa, não desejo."
+      },
+      "when": {
+        "type": "fire",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my flame is so small right now. Don't let it go out, {trainer}. Please.",
+        "pt_br": "{sound}... minha chama tá tão pequena agora. Não deixa ela apagar, {trainer}. Por favor."
+      },
+      "when": {
+        "type": "fire",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

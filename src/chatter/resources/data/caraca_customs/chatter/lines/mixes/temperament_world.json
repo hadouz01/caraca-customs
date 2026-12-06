@@ -1,0 +1,318 @@
+{
+  "lines": [
+    {
+      "id": "sleepy_night_baby_1",
+      "text": {
+        "en_us": "(zzz)... {sound_long}... five more minutes... carry me...",
+        "pt_br": "(zzz)... {sound_long}... mais cinco minutinhos... me carrega..."
+      },
+      "when": {
+        "temperament": "sleepy",
+        "time": "night",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "hungry_low_friend_1",
+      "text": {
+        "en_us": "{sound}! Feed me and maybe I'll like you more, {trainer}. That's how it works.",
+        "pt_br": "{sound}! {trainer}, me alimenta e talvez eu goste mais de você. Funciona assim."
+      },
+      "when": {
+        "temperament": "hungry",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "hungry_high_friend_1",
+      "text": {
+        "en_us": "I'd share my last berry with you, {trainer}. ...Half of it. A small half. {sound}~",
+        "pt_br": "Eu dividiria minha última fruta com você, {trainer}. ...Metade. Uma metade pequena. {sound}~"
+      },
+      "when": {
+        "temperament": "hungry",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "battle_gentle_1",
+      "text": {
+        "en_us": "I love battles, but I always help my opponent up afterwards. That's respect. {sound}.",
+        "pt_br": "Eu amo batalhas, mas sempre ajudo o oponente a levantar depois. Isso é respeito. {sound}."
+      },
+      "when": {
+        "temperament": "battle_eager",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "battle_low_level_1",
+      "text": {
+        "en_us": "I'm weak now, but I'll fight anyone! Anyone! {sound}!",
+        "pt_br": "Eu sou frac{s:o|a|e} agora, mas luto com qualquer um! Qualquer um! {sound}!"
+      },
+      "when": {
+        "temperament": "battle_eager",
+        "level": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "shy_high_friend_1",
+      "text": {
+        "en_us": "With you, I'm not shy at all. Isn't that funny? {sound}~",
+        "pt_br": "Com você eu não sou nem um pouco tímid{s:o|a|e}. Engraçado, né? {sound}~"
+      },
+      "when": {
+        "temperament": "shy",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "proud_gentle_1",
+      "text": {
+        "en_us": "I'm the best, of course. But everyone is the best at something. {sound}.",
+        "pt_br": "Eu sou {s:o|a|e} melhor, é claro. Mas todo mundo é {s:o|a|e} melhor em alguma coisa. {sound}."
+      },
+      "when": {
+        "temperament": "proud",
+        "nature": "gentle"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "nocturnal_dawn_1",
+      "text": {
+        "en_us": "The sun is coming... time for bed. Wake me when it's dark. {sound}...",
+        "pt_br": "O sol tá chegando... hora de dormir. Me acorda quando escurecer. {sound}..."
+      },
+      "when": {
+        "temperament": "nocturnal",
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "playful_rain_1",
+      "text": {
+        "en_us": "Mud slides! Let's go down that hill, {trainer}! {sound_twice}!",
+        "pt_br": "Escorregador de lama! Vamos descer aquele morro, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "playful",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "lonely_needy_1",
+      "text": {
+        "en_us": "{sound}! Being alone was the worst. Please don't ever make me go back to that, {trainer}.",
+        "pt_br": "{sound}! Ficar sozinh{s:o|a|e} era a pior coisa. Por favor, nunca me faz voltar pra isso, {trainer}."
+      },
+      "when": {
+        "temperament": "lonely",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}... rain sounds are the best lullaby... zzz...",
+        "pt_br": "{sound_long}... barulho de chuva é a melhor canção de ninar... zzz..."
+      },
+      "when": {
+        "temperament": "sleepy",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}! Breakfast! Breakfast! Is it breakfast yet, {trainer}?",
+        "pt_br": "{sound}! Café da manhã! Café da manhã! Já é hora do café, {trainer}?"
+      },
+      "when": {
+        "temperament": "hungry",
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound_twice}! Snowball fight! You can't escape, {trainer}! (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+        "pt_br": "{sound_twice}! Guerra de bola de neve! Você não escapa, {trainer}! (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
+      },
+      "when": {
+        "temperament": "playful",
+        "weather": "snow",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}... it's easier to talk when it's dark. Nobody sees me blush.",
+        "pt_br": "{sound}... é mais fácil conversar quando tá escuro. Ninguém me vê corar."
+      },
+      "when": {
+        "temperament": "shy",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Even rain can't dim my magnificence.",
+        "pt_br": "{sound}. Nem a chuva apaga minha magnificência."
+      },
+      "when": {
+        "temperament": "proud",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}! Everything here glows or burns! I have so many questions!",
+        "pt_br": "{sound}! Tudo aqui brilha ou queima! Tenho tantas perguntas!"
+      },
+      "when": {
+        "temperament": "curious",
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Darkness hides threats. {trainer}, stay where I can see you.",
+        "pt_br": "{sound}. A escuridão esconde ameaças. {trainer}, fica onde eu possa te ver."
+      },
+      "when": {
+        "temperament": "protective",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound_long}! The storm and I are the same! Wild and loud!",
+        "pt_br": "{sound_long}! A tempestade e eu somos iguais! Selvagens e barulhentos!"
+      },
+      "when": {
+        "temperament": "fierce",
+        "weather": "thunder",
+        "not_dislikes": "rain"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ The first light is the gentlest. Let's watch it together, {trainer}.",
+        "pt_br": "{sound}~ A primeira luz é a mais suave. Vamos assistir junt{t:o|a|e}s, {trainer}."
+      },
+      "when": {
+        "temperament": "serene",
+        "time": "dawn"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}~ Rain means rainbows later! Yay!",
+        "pt_br": "{sound}~ Chuva quer dizer arco-íris depois! Eba!"
+      },
+      "when": {
+        "temperament": "cheerful",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}... evenings used to be the loneliest time. Not anymore.",
+        "pt_br": "{sound}... o entardecer era a hora mais solitária. Não é mais."
+      },
+      "when": {
+        "temperament": "lonely",
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}. Storm or not, I'm right here with you, {trainer}.",
+        "pt_br": "{sound}. Com tempestade ou não, tô bem aqui com você, {trainer}."
+      },
+      "when": {
+        "temperament": "loyal",
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ Night pranks are the best pranks. Nobody suspects the dark. Hehe.",
+        "pt_br": "{sound}~ Travessura de noite é a melhor. Ninguém desconfia do escuro. Hehe."
+      },
+      "when": {
+        "temperament": "mischievous",
+        "time": "night"
+      },
+      "tone": [
+        "playful",
+        "proud"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}~ Snow is nature's finest decoration. It suits me.",
+        "pt_br": "{sound}~ A neve é a decoração mais fina da natureza. Combina comigo."
+      },
+      "when": {
+        "temperament": "elegant",
+        "weather": "snow",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. The auras here are faint and strange. Something old lives here.",
+        "pt_br": "{sound}. As auras daqui são fracas e estranhas. Algo antigo vive aqui."
+      },
+      "when": {
+        "temperament": "aura",
+        "dimension": "end"
+      }
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. No elements. No tricks. Just muscle and will. The oldest way to fight.",
+        "pt_br": "{sound}. Sem elementos. Sem truques. Só músculo e vontade. O jeito mais antigo de lutar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. I can carry a whole tree. Do I need to? No. Do I want to? Very much.",
+        "pt_br": "{sound}. Eu consigo carregar uma árvore inteira. Preciso? Não. Quero? Muito."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. My strength is simple. Lift, push, hold. Most problems are shaped like those three.",
+        "pt_br": "{sound}. Minha força é simples. Levantar, empurrar, segurar. A maioria dos problemas tem essas três formas."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I don't always know my own strength. So I'm careful with my hugs. Mostly.",
+        "pt_br": "{sound}. Nem sempre sei a força que tenho. Então tomo cuidado com os abraços. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Psychic types mess with my head before I can lay a hit. Fight me with your body, coward.",
+        "pt_br": "{sound}. Os tipos Psíquico mexem com a minha cabeça antes de eu acertar um golpe. Luta com o corpo, covarde."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! Push-ups! Sit-ups! Carrying rocks! Who's training with me today? You are, {trainer}!",
+        "pt_br": "{sound}! Flexões! Abdominais! Carregar pedra! Quem vai treinar comigo hoje? Você, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Ghost types can't touch me with Normal moves. Then again, I can't touch them either. Fair is fair.",
+        "pt_br": "{sound}. Tipos Fantasma não me acertam com golpes Normal. Também, eu não acerto eles. Justo é justo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. A good fighter knows how to hold back. A great one knows when not to.",
+        "pt_br": "{sound}. Um bom lutador sabe se segurar. Um grande lutador sabe quando não segurar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Simple body, honest fists. What you see is what hits you.",
+        "pt_br": "{sound}. Corpo simples, golpes sinceros. O que você vê é o que te acerta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}~ I lifted the Villager's cart while he was looking away. He thinks it floated. Hehe.",
+        "pt_br": "{sound}~ Levantei a carroça do aldeão enquanto ele olhava pro outro lado. Ele acha que ela flutuou. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'd carry you across any mountain, {trainer}. You know that, right? Good. Don't make me prove it.",
+        "pt_br": "{sound}. Eu te carregaria por qualquer montanha, {trainer}. Você sabe, né? Ótimo. Não me faz provar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Want my respect? Train with me at dawn. Every day. Then we'll talk, {trainer}.",
+        "pt_br": "{sound}. Quer meu respeito? Treina comigo no amanhecer. Todo dia. Aí a gente conversa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You look tired. Climb on my back. I'll carry you to camp. No arguing.",
+        "pt_br": "{sound}~ Você parece cansad{t:o|a|e}. Sobe nas minhas costas. Te levo pro acampamento. Sem discussão."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't call me cute. I can lift a boulder. Cute things can't lift boulders.",
+        "pt_br": "{sound}. Não me chama de fof{s:o|a|e}. Eu levanto um pedregulho. Ninguém fofo levanta pedregulho."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I flexed at the Iron Golem. It didn't flex back. I win! Hehe!",
+        "pt_br": "{sound}! Fiz pose de força pro Golem de Ferro. Ele não fez de volta. Ganhei! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Big arms are for holding things up. Roofs, friends, the little ones. Not for hurting.",
+        "pt_br": "{sound}. Braços grandes servem pra segurar as coisas. Telhados, amigos, os pequenos. Não pra machucar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! A hundred laps! A hundred lifts! Then lunch! Then a hundred more!",
+        "pt_br": "{sound}! Cem voltas! Cem levantamentos! Depois almoço! Depois mais cem!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I could break almost anything. Choosing what not to break is the harder strength.",
+        "pt_br": "{sound}. Eu podia quebrar quase tudo. Escolher o que não quebrar é a força mais difícil."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Dawn! The best time to train! The world is quiet and muscles are honest!",
+        "pt_br": "{sound}! Amanhecer! Melhor hora pra treinar! O mundo tá quieto e os músculos são sinceros!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Training in the rain! Heavy fur, slippery ground! Perfect resistance!",
+        "pt_br": "{sound}! Treino na chuva! Pelo pesado, chão escorregadio! Resistência perfeita!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night watch. I'll stand at the edge of camp. Nothing gets past these arms.",
+        "pt_br": "{sound}. Vigia noturna. Vou ficar na beira do acampamento. Nada passa por esses braços."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. That iron giant looks strong. I want an arm-wrestle. Respectfully. Then I win.",
+        "pt_br": "{sound}. Aquele gigante de ferro parece forte. Quero uma queda de braço. Com respeito. Depois eu ganho."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Big trees here. I could carry one home. For firewood. Or for training. Both.",
+        "pt_br": "{sound}. Árvores grandes aqui. Eu podia levar uma pra casa. Pra lenha. Ou pra treinar. As duas coisas."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "biome": [
+          "forest",
+          "taiga"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Workstations. I can't build anything, but I can carry everything you build.",
+        "pt_br": "{sound}. Bancadas de trabalho. Eu não sei construir nada, mas consigo carregar tudo que você constrói."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "block": [
+          "crafting_table",
+          "furnace"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Stretch, flex, ready! Who's first?",
+        "pt_br": "{sound}! Saí! Alonga, contrai, pront{s:o|a|e}! Quem é o primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} met plain strength and lost. Simple works.",
+        "pt_br": "{sound}! {foe} encontrou força pura e perdeu. Simples funciona."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was stronger today. Today. I'll be up at dawn tomorrow.",
+        "pt_br": "{sound}... {foe} foi mais forte hoje. Hoje. Amanhã eu tô de pé no amanhecer."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... sore everywhere. Still standing. Still yours, {trainer}.",
+        "pt_br": "{sound}... dolorid{s:o|a|e} inteir{s:o|a|e}. Ainda de pé. Ainda com você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}, sparring later? Loser does the dishes!",
+        "pt_br": "{sound}! {mate}, treino mais tarde? Quem perder lava a louça!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Strong body, simple heart. That's all I want to be.",
+        "pt_br": "{sound}. Corpo forte, coração simples. É tudo que eu quero ser."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

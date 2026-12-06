@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I live in lamps and machines. When the lights flicker, that's me saying hi. Hehe.",
+        "pt_br": "{sound}~ Eu moro em lâmpadas e máquinas. Quando a luz pisca, sou eu dando oi. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass through me. Electric, Flying, Steel, Bug and Poison barely touch. I'm hard to pin down.",
+        "pt_br": "{sound}. Normal e Lutador passam por mim. Elétrico, Voador, Aço, Inseto e Veneno mal encostam. Sou difícil de segurar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Ghost and Dark types. They ground me, scare me back or see through me. Rude.",
+        "pt_br": "{sound}. Tipos Terrestre, Fantasma e Sombrio. Me aterram, me assustam de volta ou enxergam através de mim. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Old houses with flickering lights. Machines that turn on by themselves. You've seen my work, {trainer}.",
+        "pt_br": "{sound}. Casas velhas com luz piscando. Máquinas que ligam sozinhas. Você já viu meu trabalho, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I slipped into the jukebox and made it play backwards. The Villagers ran! Hehe!",
+        "pt_br": "{sound}~ Entrei na jukebox e fiz ela tocar de trás pra frente. Os aldeões correram! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Electricity is like a spirit. Invisible, restless, always looking for a body. I found lots of them.",
+        "pt_br": "{sound}. Eletricidade é tipo um espírito. Invisível, inquieta, sempre procurando um corpo. Eu achei vários."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Sometimes I sleep inside a lamp. It's warm and bright and nobody bothers me. Until someone turns it off.",
+        "pt_br": "{sound}. Às vezes eu durmo dentro de uma lâmpada. É quentinho e claro e ninguém me incomoda. Até alguém desligar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I made every lantern on the street go out at once. Then on. Then out. Hehe. Light show.",
+        "pt_br": "{sound}. Apaguei todas as lanternas da rua de uma vez. Depois acendi. Depois apaguei. Hehe. Show de luzes."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Half spark, half spirit. I'm what happens when lightning hits a haunted house.",
+        "pt_br": "{sound}. Metade faísca, metade espírito. Sou o que acontece quando um raio cai numa casa assombrada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... some machines feel lonely when nobody uses them. I visit them. We hum together.",
+        "pt_br": "{sound}... algumas máquinas se sentem sozinhas quando ninguém usa. Eu visito. A gente zumbe junto."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I could live inside any machine in the world. I'd rather stay in your Poké Ball, {trainer}. It's the coziest.",
+        "pt_br": "{sound}. Eu podia morar em qualquer máquina do mundo. Prefiro ficar na sua pokébola, {trainer}. É a mais aconchegante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Be mean to me and your lamps will flicker every night, {trainer}. Forever. Hehe.",
+        "pt_br": "{sound}. Seja malvad{t:o|a|e} comigo e suas lâmpadas vão piscar toda noite, {trainer}. Pra sempre. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I sat in your lantern all night so it wouldn't go out. You never sleep well in the dark. I noticed.",
+        "pt_br": "{sound}. Fiquei na sua lanterna a noite toda pra ela não apagar. Você nunca dorme bem no escuro. Eu reparei."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Turn the light off and on one more time and I'll live in your lamp forever, {trainer}.",
+        "pt_br": "{sound}. Liga e desliga a luz mais uma vez e eu vou morar na sua lâmpada pra sempre, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I possessed the Villager's minecart and drove it around the village! He chased it for an hour! Hehe!",
+        "pt_br": "{sound}! Possuí o carrinho de mina do aldeão e passeei pela vila inteira! Ele correu atrás por uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost spirit was trapped in a broken lamp. I helped it out. Now it can rest. I just fixed the wiring.",
+        "pt_br": "{sound}. Um espírito perdido tava preso numa lâmpada quebrada. Ajudei ele a sair. Agora ele pode descansar. Eu só arrumei os fios."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Lamp to lamp! Machine to machine! I'm everywhere at once! Catch me, {trainer}! Hehe!",
+        "pt_br": "{sound}! De lâmpada em lâmpada! De máquina em máquina! Tô em todo lugar ao mesmo tempo! Me alcança, {trainer}! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Am I a ghost that learned electricity, or electricity that learned to haunt? Does it matter? I'm here with you.",
+        "pt_br": "{sound}. Sou um fantasma que aprendeu eletricidade, ou eletricidade que aprendeu a assombrar? Importa? Tô aqui com você."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Lightning at night! Every flash, I'm in a different window! The village is going crazy! Hehe!",
+        "pt_br": "{sound}~ Raio à noite! A cada clarão, eu tô numa janela diferente! A vila tá enlouquecendo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "weather": "thunder",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. It goes right through me. I just hum a little louder. Sparks through a ghost. Strange feeling.",
+        "pt_br": "{sound}. Chuva. A chuva passa por mim. Só zumbo um pouco mais alto. Faísca atravessando fantasma. Sensação estranha."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. Every light is a door for me. I could go anywhere. I'll stay near you, {trainer}.",
+        "pt_br": "{sound}~ Noite. Cada luz é uma porta pra mim. Eu podia ir pra qualquer lugar. Vou ficar perto de você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. A village full of lamps and machines. So many places to hide. Can I, {trainer}? Just a little haunting?",
+        "pt_br": "{sound}. Uma vila cheia de lâmpadas e máquinas. Tanto lugar pra me esconder. Posso, {trainer}? Só uma assombraçãozinha?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Redstone! Lamps! Note blocks! A playground for a ghost like me!",
+        "pt_br": "{sound}! Redstone! Lâmpada! Bloco musical! Um parquinho pra um fantasma como eu!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "block": [
+          "redstone",
+          "music"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Spooky place. No lamps. No machines. Just old ghosts. They don't understand electricity. Old-fashioned.",
+        "pt_br": "{sound}. Lugar sinistro. Sem lâmpada. Sem máquina. Só fantasmas velhos. Eles não entendem eletricidade. Antiquados."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Did the lights just flicker? That was me. Hehe.",
+        "pt_br": "{sound}~ Saí! A luz acabou de piscar? Fui eu. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} couldn't tell where I was. In the air, in the sparks, nowhere! Hehe!",
+        "pt_br": "{sound}~ {foe} não conseguia saber onde eu tava. No ar, nas faíscas, em lugar nenhum! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} grounded me. It's fine. Ghosts and sparks both come back.",
+        "pt_br": "{sound}. {foe} me aterrou. Tudo bem. Fantasma e faísca sempre voltam."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my current is fading, {trainer}. Put me near a lamp. Let me rest in the light.",
+        "pt_br": "{sound}... minha corrente tá sumindo, {trainer}. Me põe perto de uma lâmpada. Me deixa descansar na luz."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} keeps trying to find me in the lamps. I'm always in a different one! Hehe!",
+        "pt_br": "{sound}~ {mate} vive tentando me achar nas lâmpadas. Eu tô sempre numa diferente! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ],
+        "mate_type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. When your lights flicker at night, don't be scared, {trainer}. It's just me, checking on you.",
+        "pt_br": "{sound}. Quando sua luz piscar à noite, não fica com medo, {trainer}. Sou só eu, vendo se você tá bem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "category": "explanation",
+  "group": "furnaces",
+  "tier": "novice",
+  "subject": [
+    "caraca_customs:copper_furnace",
+    "caraca_customs:iron_furnace",
+    "caraca_customs:gold_furnace",
+    "caraca_customs:diamond_furnace",
+    "caraca_customs:nethermond_furnace"
+  ],
+  "order": 62,
+  "title": {
+    "en_us": "Upgraded Furnaces",
+    "pt_br": "Fornalhas Aprimoradas"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/upgraded_furnaces.png",
+      "width": 221,
+      "height": 171
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Five furnaces shaped like a Blast Furnace, with their metal in the color of their material. They cook everything a **{item:minecraft:furnace}** cooks, with the same screen and recipe book, only faster.",
+        "pt_br": "Cinco fornalhas com o formato de um Alto-forno e o metal na cor do seu material. Elas cozinham tudo o que uma **{item:minecraft:furnace}** cozinha, com a mesma tela e o mesmo livro de receitas, só que mais rápido."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": ["caraca_customs:copper_furnace"],
+      "text": {
+        "en_us": "1.5× faster than a Furnace.",
+        "pt_br": "1,5× mais rápida que uma Fornalha."
+      }
+    },
+    {
+      "type": "entry",
+      "items": ["caraca_customs:iron_furnace"],
+      "text": {
+        "en_us": "2× faster.",
+        "pt_br": "2× mais rápida."
+      }
+    },
+    {
+      "type": "entry",
+      "items": ["caraca_customs:gold_furnace"],
+      "text": {
+        "en_us": "3× faster.",
+        "pt_br": "3× mais rápida."
+      }
+    },
+    {
+      "type": "entry",
+      "items": ["caraca_customs:diamond_furnace"],
+      "text": {
+        "en_us": "4.5× faster.",
+        "pt_br": "4,5× mais rápida."
+      }
+    },
+    {
+      "type": "entry",
+      "items": ["caraca_customs:nethermond_furnace"],
+      "text": {
+        "en_us": "8× faster. Resists explosions like netherite, and its item doesn't burn in lava.",
+        "pt_br": "8× mais rápida. Resiste a explosões como a netherita, e o item dela não queima na lava."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Fuel burns just as much faster, so each piece of fuel still cooks as many items as in a Furnace: 8 per coal.",
+        "pt_br": "O combustível queima tão mais rápido quanto ela cozinha, então cada combustível ainda cozinha a mesma quantidade que numa Fornalha: 8 itens por carvão."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafting",
+        "pt_br": "Criação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The furnace of the tier before goes in the middle, with the material above, below, left and right of it. The Copper Furnace starts from a plain Furnace.",
+        "pt_br": "A fornalha do tier anterior vai no meio, com o material em cima, embaixo, à esquerda e à direita dela. A Fornalha de Cobre começa de uma Fornalha comum."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:copper_furnace",
+        "caraca_customs:iron_furnace",
+        "caraca_customs:gold_furnace",
+        "caraca_customs:diamond_furnace",
+        "caraca_customs:nethermond_furnace"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Upgraders",
+        "pt_br": "Aprimoradores"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Already have a furnace full of stuff? Craft an upgrader, the same recipe with a **{item:minecraft:cobblestone}** in the middle, and use it on a placed furnace of the tier before (the Copper one on a plain Furnace). It turns into the next tier right there, keeping its items, its fire and what it was cooking.",
+        "pt_br": "Já tem uma fornalha cheia de coisa? Crie um aprimorador, a mesma receita com um **{item:minecraft:cobblestone}** no meio, e use numa fornalha já colocada do tier anterior (o de Cobre numa Fornalha comum). Ela vira o próximo tier ali mesmo, mantendo os itens, o fogo e o que estava cozinhando."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:copper_furnace_upgrader",
+        "caraca_customs:iron_furnace_upgrader",
+        "caraca_customs:gold_furnace_upgrader",
+        "caraca_customs:diamond_furnace_upgrader",
+        "caraca_customs:nethermond_furnace_upgrader"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Corners",
+        "pt_br": "Cantos"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/upgraded_furnaces_corners.png",
+      "width": 171,
+      "height": 164
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Their eight corners, top and bottom, stick out a bit: two furnaces side by side touch only at the corners. With a shader pack that reads reflective (LabPBR) textures, the metal shines (the upgraders too, all metal) and the fire behind the grate glows.",
+        "pt_br": "Os oito cantos, em cima e embaixo, ficam um pouco para fora: duas fornalhas lado a lado só se encostam pelos cantos. Com um shader pack que lê texturas reflexivas (LabPBR), o metal brilha (os aprimoradores também, todos de metal) e o fogo atrás da grade fica luminoso."
+      }
+    }
+  ]
+}

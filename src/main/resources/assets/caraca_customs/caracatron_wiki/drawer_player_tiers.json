@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Player Tiers",
+    "pt_br": "Tiers de Jogador"
+  },
+  "subject": ["caraca_customs:caracatron_3000"],
+  "order": 5
+}

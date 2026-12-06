@@ -1,0 +1,10 @@
+{
+  "age": "child",
+  "temperaments": [
+    "shy",
+    "curious"
+  ],
+  "groups": [
+    "common_bug"
+  ]
+}

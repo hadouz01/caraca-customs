@@ -1,0 +1,74 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "#minecraft:logs",
+    "minecraft:oak_log"
+  ],
+  "order": 1,
+  "title": {
+    "en_us": "Getting Your First Wood",
+    "pt_br": "Pegando Madeira pela Primeira Vez"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Everything starts with a tree. Walk up to a trunk, look at it and **hold the left mouse button**. No tool needed: your hand breaks it, only slower than an axe.",
+        "pt_br": "Tudo começa numa árvore. Chegue perto de um tronco, olhe para ele e **segure o botão esquerdo do mouse**. Não precisa de ferramenta: a mão quebra, só que mais devagar que um machado."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "items",
+      "items": [
+        "#minecraft:logs"
+      ],
+      "interval": 1000
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:oak_log"
+      ],
+      "title": {
+        "en_us": "Any trunk works",
+        "pt_br": "Qualquer tronco serve"
+      },
+      "text": {
+        "en_us": "Oak, birch, spruce, jungle, acacia, dark oak, cherry, mangrove, or the woods mods add. Get 4 or 5 logs to start.",
+        "pt_br": "Carvalho, bétula, pinheiro, selva, acácia, carvalho escuro, cerejeira, mangue, ou as madeiras que os mods adicionam. Junte 4 ou 5 troncos para começar."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:oak_sapling"
+      ],
+      "title": {
+        "en_us": "Leaves",
+        "pt_br": "Folhas"
+      },
+      "text": {
+        "en_us": "Breaking leaves (or leaving them to decay) can drop saplings, sticks and, from oak and dark oak, apples. Plant the saplings on dirt or grass to grow new trees.",
+        "pt_br": "Quebrar folhas (ou deixar que sumam sozinhas) pode dar mudas, gravetos e, no carvalho e carvalho escuro, maçãs. Plante as mudas em terra ou grama para crescerem novas árvores."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Next step: turn the logs into planks.",
+        "pt_br": "Próximo passo: transformar os troncos em tábuas."
+      }
+    }
+  ]
+}

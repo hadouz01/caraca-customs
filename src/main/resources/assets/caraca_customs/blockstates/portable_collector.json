@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    { "apply": { "model": "caraca_customs:block/portable_collector/frame" } },
+    { "apply": { "model": "caraca_customs:block/portable_collector/front" } },
+    { "apply": { "model": "caraca_customs:block/portable_collector/front", "y": 90 } },
+    { "apply": { "model": "caraca_customs:block/portable_collector/front", "y": 180 } },
+    { "apply": { "model": "caraca_customs:block/portable_collector/front", "y": 270 } }
+  ]
+}

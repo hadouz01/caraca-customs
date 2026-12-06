@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Molten core, stone shell. I'm what's left after a volcano cools on the outside.",
+        "pt_br": "{sound}. Núcleo derretido, casca de pedra. Eu sou o que sobra quando um vulcão esfria por fora."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water. Four times the pain. Ground too. A puddle is a war zone for me.",
+        "pt_br": "{sound}. Água. Quatro vezes a dor. Terrestre também. Uma poça é uma zona de guerra pra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Flying, Bug, Ice, Normal and Poison. All of them bounce off my burning stone.",
+        "pt_br": "{sound}. Fogo, Voador, Inseto, Gelo, Normal e Veneno. Todos ricocheteiam na minha pedra em brasa."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My back glows red when I'm angry. Like a forge. Like lava. Like a bad sign.",
+        "pt_br": "{sound}. Minhas costas brilham vermelhas quando eu fico com raiva. Como uma forja. Como lava. Como mau sinal."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Stone holds heat for hours. So I'm the best heater at camp. Sit next to me tonight.",
+        "pt_br": "{sound}. Pedra guarda calor por horas. Então eu sou o melhor aquecedor do acampamento. Senta do meu lado hoje."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I rolled down the hill and left a trail of smoke! Like a little meteor! Again!",
+        "pt_br": "{sound}! Rolei morro abaixo e deixei um rastro de fumaça! Tipo um meteorozinho! De novo!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Lava cools into stone. Stone melts into lava. I'm both, and I don't know which was first.",
+        "pt_br": "{sound}. Lava esfria e vira pedra. Pedra derrete e vira lava. Eu sou os dois, e não sei qual veio primeiro."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Throw boulders at me? I'll throw them back! Burning!",
+        "pt_br": "{sound}! Me jogar pedras? Eu jogo de volta! Em brasa!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Slow body, hot heart. I don't rush. Volcanoes never rush. Then one day, boom.",
+        "pt_br": "{sound}. Corpo lento, coração quente. Não tenho pressa. Vulcão nunca tem pressa. Aí um dia, bum."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Old stones remember fire. I just never forgot to burn.",
+        "pt_br": "{sound}. Pedras antigas lembram do fogo. Eu só nunca esqueci de queimar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Lean on me tonight, {trainer}. Warm stone, steady heart. Nothing gets past me.",
+        "pt_br": "{sound}. Encosta em mim hoje, {trainer}. Pedra quente, coração firme. Nada passa por mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Hot stone, cold attitude. Don't touch me today, {trainer}. Both will hurt.",
+        "pt_br": "{sound}. Pedra quente, atitude fria. Não encosta em mim hoje, {trainer}. As duas coisas vão doer."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I sat on your sleeping spot all evening so it'd be warm when you lie down. Go on, {trainer}!",
+        "pt_br": "{sound}~ Fiquei sentad{s:o|a|e} no seu lugar de dormir a noite toda pra ficar quentinho quando você deitar. Vai, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Magma temper in a rock body. Push me and I won't move. Push harder and I'll erupt.",
+        "pt_br": "{sound}. Gênio de magma num corpo de pedra. Me empurra e eu não saio do lugar. Empurra mais forte e eu entro em erupção."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I pretended to be a warm rock and a Villager sat on me. Then I rumbled. He flew! Hehe!",
+        "pt_br": "{sound}! Fingi ser uma pedra quentinha e um aldeão sentou em mim. Aí eu ribombei. Ele voou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon huddle around me on cold nights. I keep my heat steady. Never too hot.",
+        "pt_br": "{sound}. Os Pokémon pequenos se juntam em volta de mim nas noites frias. Mantenho o calor firme. Nunca quente demais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm rolling! I'm smoking! I'm unstoppable! Out of the way, everyone!",
+        "pt_br": "{sound}! Tô rolando! Tô soltando fumaça! Sou imparável! Sai da frente, todo mundo!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Stone lasts. Fire fades. I'm both. One day the fire in me will go out, and I'll just be stone. That's all right.",
+        "pt_br": "{sound_long}. Pedra dura. Fogo apaga. Eu sou os dois. Um dia o fogo em mim vai apagar, e eu vou ser só pedra. Tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Hiss! Cracks! Every drop on hot stone hurts! Roof, {trainer}! Now!",
+        "pt_br": "{sound}! Chuva! Shhh! Rachaduras! Cada gota em pedra quente dói! Teto, {trainer}! Agora!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Hot sun, hot stone, hot me! Everything is warm! I love it!",
+        "pt_br": "{sound}! Sol quente, pedra quente, eu quente! Tudo tá quente! Adoro!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Underground. Warm walls, deep rock. I feel like I'm visiting where I was born.",
+        "pt_br": "{sound}. Debaixo da terra. Paredes quentes, rocha funda. Parece que tô visitando onde eu nasci."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Red stone, high peaks, dry heat. This is volcano land. I belong here.",
+        "pt_br": "{sound}. Pedra vermelha, picos altos, calor seco. Isso é terra de vulcão. Eu pertenço aqui."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "biome": [
+          "badlands",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Lava. Family. Warm, slow, glowing. Don't follow me in, {trainer}.",
+        "pt_br": "{sound}~ Lava. Família. Quente, lenta, brilhando. Não me segue, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "block": [
+          "lava",
+          "magma"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Water! Up to my belly! I'm cracking! Pull me out, {trainer}!",
+        "pt_br": "{sound}! Água! Até a barriga! Tô rachando! Me puxa pra fora, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Stone hot, fire ready! Let's crush something!",
+        "pt_br": "{sound}! Saí! Pedra quente, fogo pronto! Vamos esmagar alguma coisa!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit a burning wall and lost! Hehe! Stone and flame!",
+        "pt_br": "{sound}! {foe} bateu numa parede em brasa e perdeu! Hehe! Pedra e chama!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought water. My two weaknesses in one splash. Rotten luck.",
+        "pt_br": "{sound}... {foe} trouxe água. Minhas duas fraquezas num respingo só. Que azar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm cooling down, {trainer}. Cracks everywhere. Somewhere warm and dry, please.",
+        "pt_br": "{sound}... tô esfriando, {trainer}. Rachaduras em todo lugar. Algum lugar quente e seco, por favor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} shook off water near me. Again. I'm going to have nightmares about this.",
+        "pt_br": "{sound}. {mate} se sacudiu perto de mim. De novo. Vou ter pesadelo com isso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Hard outside, burning inside. Don't let the stone fool you, {trainer}. I care. Hotly.",
+        "pt_br": "{sound}. Resistente por fora, queimando por dentro. Não deixa a pedra te enganar, {trainer}. Eu me importo. Com calor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

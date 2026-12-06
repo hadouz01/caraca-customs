@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Painting Poké Balls",
+    "pt_br": "Colorir Pokébolas"
+  },
+  "subject": ["caraca_customs:poke_ball_painter", "caraca_customs:colourful_ball", "caraca_customs:poke_ball_changer"],
+  "order": 20
+}

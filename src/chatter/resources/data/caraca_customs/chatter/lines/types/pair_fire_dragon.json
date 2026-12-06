@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Dragonfire. The oldest and hottest flame there is. The stories are true, {trainer}. All of them.",
+        "pt_br": "{sound}. Fogo de dragão. A chama mais antiga e mais quente que existe. As histórias são verdade, {trainer}. Todas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}! My roar comes out with flames! Want to see? Step back first!",
+        "pt_br": "{sound}! Meu rugido sai com chamas! Quer ver? Dá um passo pra trás primeiro!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Rock, Ground and other dragons. Only three things make a fire dragon flinch.",
+        "pt_br": "{sound}. Pedra, Terrestre e outros dragões. Só três coisas fazem um dragão de fogo recuar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fire, Grass, Bug, Steel and Electric barely touch me, and Fairy dust doesn't put out my flame. Dragon scales and dragon fire.",
+        "pt_br": "{sound}. Fogo, Planta, Inseto, Aço e Elétrico mal me atingem, e o pó das Fadas não apaga minha chama. Escama de dragão e fogo de dragão."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Ancient dragons breathed fire to shape mountains. My flame carries a little of that. I feel it.",
+        "pt_br": "{sound_long}. Dragões antigos cuspiam fogo pra moldar montanhas. Minha chama carrega um pouco disso. Eu sinto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. A hoard of gold? Mine would melt. So I hoard memories instead. They don't melt.",
+        "pt_br": "{sound}. Um tesouro de ouro? O meu ia derreter. Então guardo memórias. Elas não derretem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! The sky is clear! Let me fly and breathe fire into the clouds! Just once! For fun!",
+        "pt_br": "{sound}! O céu tá limpo! Me deixa voar e soprar fogo nas nuvens! Só uma vez! Pela diversão!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My blood boils before a fight. Literally. Feel my scales. They're scalding.",
+        "pt_br": "{sound}. Meu sangue ferve antes de uma luta. Literalmente. Sente minhas escamas. Tão escaldantes."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Fire dragons are what people fear in the dark. I'm on your side. Lucky you, {trainer}.",
+        "pt_br": "{sound}. Dragões de fogo são o que as pessoas temem no escuro. Eu tô do seu lado. Sorte sua, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Big power, small temper. I keep my fire for battle. Outside of it, I'm almost gentle.",
+        "pt_br": "{sound}. Poder grande, gênio pequeno. Guardo meu fogo pra batalha. Fora dela, sou quase gentil."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons choose one rider in their whole life. I don't let you ride me. But I chose you anyway, {trainer}.",
+        "pt_br": "{sound}. Dragões escolhem um parceiro na vida toda. Eu não te deixo montar. Mas te escolhi mesmo assim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A fire dragon doesn't need a trainer. It decides to have one. I'm still deciding, {trainer}.",
+        "pt_br": "{sound}. Um dragão de fogo não precisa de treinador. Ele decide ter um. Ainda tô decidindo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I curled around you and the campfire tonight. Dragonfire keeps the cold away. Don't make it weird.",
+        "pt_br": "{sound}. Me enrolei em volta de você e da fogueira hoje. Fogo de dragão mantém o frio longe. Não faz disso uma coisa estranha."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Annoy a fire dragon. Go on. See what happens. I'll wait. Smoke is already coming out.",
+        "pt_br": "{sound}. Irrita um dragão de fogo. Vai. Vê o que acontece. Eu espero. A fumaça já tá saindo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sneezed near the Villager's haystack. Tiny flame. He put it out. Then I sneezed again! Hehe!",
+        "pt_br": "{sound}! Espirrei perto do monte de feno do aldeão. Uma chaminha. Ele apagou. Aí eu espirrei de novo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Dragonfire can destroy a village in a breath. So I breathe very carefully. Always.",
+        "pt_br": "{sound}. Fogo de dragão destrói uma vila num sopro. Então eu respiro com muito cuidado. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! My fire is roaring! Find me a mountain to melt, {trainer}! Something worthy!",
+        "pt_br": "{sound}! Meu fogo tá rugindo! Me arruma uma montanha pra derreter, {trainer}! Alguma coisa à altura!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Dragons live long. Fires burn out. I wonder which part of me will last longer.",
+        "pt_br": "{sound_long}. Dragões vivem muito. Fogueiras apagam. Me pergunto qual parte de mim vai durar mais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on dragonfire. Hiss and steam. Annoying, not dangerous. Still annoying.",
+        "pt_br": "{sound}. Chuva em fogo de dragão. Chiado e vapor. Irritante, não perigoso. Mas irritante."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sun on my scales, fire in my chest! I am a dragon at full power!",
+        "pt_br": "{sound}! Sol nas escamas, fogo no peito! Sou um dragão com poder total!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my flame lights the whole camp. Nothing comes close to dragonfire. Sleep, {trainer}.",
+        "pt_br": "{sound}. À noite minha chama ilumina o acampamento todo. Nada chega perto de fogo de dragão. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Scorched cliffs and red rock. This looks like a place a fire dragon would rule. It does now.",
+        "pt_br": "{sound}. Penhascos queimados e pedra vermelha. Parece um lugar onde um dragão de fogo reinaria. Agora reina."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "biome": [
+          "badlands",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Gold nearby. I won't hoard it. I'll just look at it. Glowing, because I'm close.",
+        "pt_br": "{sound}. Ouro aqui perto. Não vou guardar. Vou só olhar. Brilhando, porque tô perto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "block": "gold"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Fire everywhere! Lava seas! This place was made for dragons like me!",
+        "pt_br": "{sound}! Fogo pra todo lado! Mares de lava! Esse lugar foi feito pra dragões como eu!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Scales gleaming, flame roaring! Let them see a fire dragon!",
+        "pt_br": "{sound}! Saí! Escamas reluzindo, chama rugindo! Deixa eles verem um dragão de fogo!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} stood before dragonfire. Brave. Foolish. Defeated.",
+        "pt_br": "{sound}! {foe} ficou na frente do fogo de dragão. Teve coragem. Pouco juízo. E perdeu."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} beat a fire dragon. Remember the day, {foe}. I certainly will.",
+        "pt_br": "{sound}... {foe} venceu um dragão de fogo. Lembra desse dia, {foe}. Eu com certeza vou lembrar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... flame low. Scales cracked. Not beaten. A dragon decides when it's beaten.",
+        "pt_br": "{sound}... chama baixa. Escamas rachadas. Não derrotad{s:o|a|e}. Um dragão decide quando foi derrotado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon too. We understand each other. Fire and pride. No words needed.",
+        "pt_br": "{sound}. {mate} também é dragão. A gente se entende. Fogo e orgulho. Sem precisar de palavras."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Fire of the old dragons, burning for you, {trainer}. Be worthy of it.",
+        "pt_br": "{sound}. Fogo dos dragões antigos, queimando por você, {trainer}. Seja dign{t:o|a|e} dele."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

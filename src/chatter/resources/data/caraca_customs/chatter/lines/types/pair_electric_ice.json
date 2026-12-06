@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Freezing sparks! Frosty zaps! I'm a winter storm in a tiny body!",
+        "pt_br": "{sound}! Faísca gelada! Choque congelante! Sou uma tempestade de inverno num corpinho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Flying, Ice and Electric barely touch me. Frosty lightning is hard to stop.",
+        "pt_br": "{sound}. Voador, Gelo e Elétrico mal me atingem. Raio congelado é difícil de parar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Fighting, Ground, Rock and Steel. Five ways to break my ice or ground my sparks. Annoying.",
+        "pt_br": "{sound}. Fogo, Lutador, Terrestre, Pedra e Aço. Cinco jeitos de quebrar meu gelo ou aterrar minhas faíscas. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Frost makes the air crackle. Lightning makes it buzz. When I'm happy, both happen at once.",
+        "pt_br": "{sound}. A geada faz o ar estalar. O raio faz ele zumbir. Quando eu tô feliz, os dois acontecem ao mesmo tempo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Snowstorms with lightning are rare. They're called thundersnow. I'm a thundersnow that walks.",
+        "pt_br": "{sound}. Nevasca com raio é raro. Chamam de trovoada de neve. Eu sou uma trovoada de neve que anda."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I zapped a snowball and it glowed! Want to throw a glowing snowball, {trainer}? It stings a little!",
+        "pt_br": "{sound}~ Dei choque numa bola de neve e ela brilhou! Quer jogar uma bola de neve brilhante, {trainer}? Arde um pouquinho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Cold air carries sparks farther. On frosty nights I can feel every metal thing for miles.",
+        "pt_br": "{sound}. Ar frio leva faísca mais longe. Em noite de geada consigo sentir cada coisa de metal por quilômetros."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! My fur is frozen into spikes AND full of static! Touch it! ...Ow, right? Hehe!",
+        "pt_br": "{sound}! Meu pelo congelou em espetinhos E tá cheio de estática! Encosta! ...Ai, né? Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Ice holds still. Lightning never does. Inside me they argue all day.",
+        "pt_br": "{sound}. O gelo fica parado. O raio nunca. Dentro de mim eles discutem o dia todo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... warm days melt my frost and leave only the sparks. I feel half missing.",
+        "pt_br": "{sound}... dias quentes derretem minha geada e deixam só as faíscas. Me sinto pela metade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ When you smile, my frost sparkles AND my sparks dance! You're my favorite weather, {trainer}!",
+        "pt_br": "{sound}~ Quando você sorri, minha geada brilha E minhas faíscas dançam! Você é meu clima favorito, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold AND shocking. That's my mood today, {trainer}. Keep your distance.",
+        "pt_br": "{sound}. Gelad{s:o|a|e} E chocante. Esse é meu humor hoje, {trainer}. Mantém distância."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hot day? I'll make you a little cold breeze! And a tiny light at night! I'm very useful, {trainer}!",
+        "pt_br": "{sound}~ Dia quente? Faço uma brisinha gelada pra você! E uma luzinha à noite! Sou muito útil, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Freeze or zap. Pick one. Bother me again and you get both.",
+        "pt_br": "{sound}. Congelar ou dar choque. Escolhe um. Me incomoda de novo e você leva os dois."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's doorknob and charged it! He touched it and his hair stood up AND froze! Hehe!",
+        "pt_br": "{sound}! Congelei a maçaneta do aldeão e carreguei ela! Ele encostou e o cabelo dele arrepiou E congelou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost Pokémon was freezing in the snow. I made a little glow so it could find its way. Light without warmth, but it helped.",
+        "pt_br": "{sound}. Um Pokémon perdido tava congelando na neve. Fiz um brilhinho pra ele achar o caminho. Luz sem calor, mas ajudou."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slide on the ice! Zap! Slide! Zap! I'm a frozen lightning bolt! Faster!",
+        "pt_br": "{sound}! Escorrega no gelo! Zap! Escorrega! Zap! Sou um raio congelado! Mais rápido!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning lasts a blink. Ice can last for ages. Which part of me is the real me? The quick one or the slow one?",
+        "pt_br": "{sound}. Raio dura uma piscada. Gelo pode durar eras. Qual parte de mim é o eu de verdade? A rápida ou a lenta?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! And the air is charged! Thundersnow weather! My favorite!",
+        "pt_br": "{sound}! Neve! E o ar tá carregado! Tempo de trovoada de neve! Meu favorito!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Lightning! Free power! If only it were colder, this would be perfect!",
+        "pt_br": "{sound}! Raio! Energia grátis! Se tivesse mais frio, seria perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}... too hot. My frost is gone. I'm just a sparky puddle now. Shade, {trainer}.",
+        "pt_br": "{sound}... quente demais. Minha geada sumiu. Sou só uma poça faiscante agora. Sombra, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Snow and ice everywhere! The cold air makes my sparks so bright! Look!",
+        "pt_br": "{sound}! Neve e gelo pra todo lado! O ar frio deixa minhas faíscas tão brilhantes! Olha!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "biome": [
+          "snowy",
+          "frozen_peaks",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Cold night. My sparks look like little blue stars against the snow. Pretty, right?",
+        "pt_br": "{sound}~ Noite fria. Minhas faíscas parecem estrelinhas azuis contra a neve. Bonito, né?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That thing hums. If I froze it, would it hum colder? Can I try, {trainer}?",
+        "pt_br": "{sound}. Aquilo zumbe. Se eu congelasse, ia zumbir mais frio? Posso tentar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "block": [
+          "lightning_rod",
+          "redstone"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Crackle! Freeze! Bzzt! Ready!",
+        "pt_br": "{sound}! Saí! Estala! Congela! Bzzt! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got frozen AND zapped! A winter storm wins again!",
+        "pt_br": "{sound}! {foe} levou gelo E choque! A tempestade de inverno vence de novo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} melted my frost and grounded my sparks. Two weaknesses at once. Not fair.",
+        "pt_br": "{sound}... {foe} derreteu minha geada e aterrou minhas faíscas. Duas fraquezas de uma vez. Não é justo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... frost melting, sparks fading, {trainer}. Somewhere cold to recharge. Please.",
+        "pt_br": "{sound}... geada derretendo, faísca sumindo, {trainer}. Um lugar frio pra recarregar. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is too warm. My frost hates {mate}. My sparks kind of like {mate}. I'm conflicted.",
+        "pt_br": "{sound}. {mate} é quente demais. Minha geada odeia {mate}. Minhas faíscas meio que gostam. Tô dividid{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}! Frost and spark, chill and thrill! Life is never boring when you're a thundersnow, {trainer}!",
+        "pt_br": "{sound}! Geada e faísca, frio e emoção! A vida nunca é chata quando você é uma trovoada de neve, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ice"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

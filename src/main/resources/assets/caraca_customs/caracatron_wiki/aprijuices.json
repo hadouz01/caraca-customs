@@ -1,0 +1,190 @@
+{
+  "category": "crafting",
+  "group": "apricorns"p
+  "tier": "moderate",
+  "subject": [
+    "cobblemon:aprijuice_red",
+    "cobblemon:aprijuice_yellow",
+    "cobblemon:aprijuice_green",
+    "cobblemon:aprijuice_blue",
+    "cobblemon:aprijuice_pink",
+    "cobblemon:aprijuice_black",
+    "cobblemon:aprijuice_white"
+  ],
+  "order": 2,
+  "title": {
+    "en_us": "Aprijuices",
+    "pt_br": "Azisucos"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Aprijuices** raise the ride stats of a Pokémon you can ride: Acceleration, Skill, Speed, Stamina and Jump. They're cooked in a **{item:cobblemon:campfire_pot_red}** over a lit campfire, and what they boost comes from the **berries** in the three seasoning slots. Hand the finished juice to the Pokémon to drink it.",
+        "pt_br": "Os **azisucos** aumentam os atributos de montaria de um Pokémon que pode ser montado: Aceleração, Habilidade, Velocidade, Resistência e Pulo. Eles são feitos numa **{item:cobblemon:campfire_pot_red}** em cima de uma fogueira acesa, e o que cada um aumenta vem das **frutas** nos três espaços de tempero. Dê o suco pronto ao Pokémon para ele beber."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "The base",
+        "pt_br": "A base"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every color takes one Apricorn of its color, a {item:cobblemon:pep_up_flower} and an {item:cobblemon:energy_root}. The color changes the stats on its own: it gives +2 to one stat and takes 1 from another.",
+        "pt_br": "Toda cor leva uma bolota da própria cor, uma {item:cobblemon:pep_up_flower} e uma {item:cobblemon:energy_root}. A cor já muda os atributos sozinha: dá +2 em um e tira 1 de outro."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:aprijuice_red",
+        "cobblemon:aprijuice_yellow",
+        "cobblemon:aprijuice_green",
+        "cobblemon:aprijuice_blue",
+        "cobblemon:aprijuice_pink",
+        "cobblemon:aprijuice_black",
+        "cobblemon:aprijuice_white"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How berries count",
+        "pt_br": "Como as frutas contam"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Each berry has flavors, and each flavor feeds one stat: Spicy → Acceleration, Dry → Skill, Sweet → Speed, Sour → Stamina, Bitter → Jump. The flavors of the three seasonings are added up and turn into points: 15 gives 1, 35 gives 2, 45 gives 3, 55 gives 4, 75 gives 5 and 105 gives 6. Three strong berries reach the top, and the same berry can fill all three slots.",
+        "pt_br": "Cada fruta tem sabores, e cada sabor alimenta um atributo: Picante → Aceleração, Seco → Habilidade, Doce → Velocidade, Azedo → Resistência, Amargo → Pulo. Os sabores dos três temperos são somados e viram pontos: 15 dá 1, 35 dá 2, 45 dá 3, 55 dá 4, 75 dá 5 e 105 dá 6. Três frutas fortes chegam ao máximo, e a mesma fruta pode ocupar os três espaços."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "The best juice for each stat",
+        "pt_br": "O melhor suco para cada atributo"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The color that gives +2 to the stat, plus three berries with 40 of its flavor each (120, past the 105 needed): +8 in the stat. The berries' leftover flavor adds a little to another stat, and the color's penalty is the only thing lost.",
+        "pt_br": "A cor que dá +2 no atributo, mais três frutas com 40 do sabor dele cada (120, acima dos 105 necessários): +8 no atributo. O sabor que sobra das frutas soma um pouco em outro atributo, e a única perda é a penalidade da cor."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:aprijuice_red",
+        "cobblemon:enigma_berry"
+      ],
+      "title": {
+        "en_us": "Acceleration",
+        "pt_br": "Aceleração"
+      },
+      "text": {
+        "en_us": "Red Aprijuice + 3x {item:cobblemon:enigma_berry}: Acceleration +8, Skill +1, Stamina -1.",
+        "pt_br": "Azisuco vermelho + 3x {item:cobblemon:enigma_berry}: Aceleração +8, Habilidade +1, Resistência -1."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:aprijuice_blue",
+        "cobblemon:micle_berry"
+      ],
+      "title": {
+        "en_us": "Skill",
+        "pt_br": "Habilidade"
+      },
+      "text": {
+        "en_us": "Blue Aprijuice + 3x {item:cobblemon:micle_berry}: Skill +8, Speed +1, Jump -1.",
+        "pt_br": "Azisuco azul + 3x {item:cobblemon:micle_berry}: Habilidade +8, Velocidade +1, Pulo -1."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:aprijuice_pink",
+        "cobblemon:custap_berry"
+      ],
+      "title": {
+        "en_us": "Speed",
+        "pt_br": "Velocidade"
+      },
+      "text": {
+        "en_us": "Pink Aprijuice + 3x {item:cobblemon:custap_berry}: Speed +8, Jump +1, Acceleration -1.",
+        "pt_br": "Azisuco rosa + 3x {item:cobblemon:custap_berry}: Velocidade +8, Pulo +1, Aceleração -1."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:aprijuice_yellow",
+        "cobblemon:rowap_berry"
+      ],
+      "title": {
+        "en_us": "Stamina",
+        "pt_br": "Resistência"
+      },
+      "text": {
+        "en_us": "Yellow Aprijuice + 3x {item:cobblemon:rowap_berry}: Stamina +8, Acceleration +1, Skill -1.",
+        "pt_br": "Azisuco amarelo + 3x {item:cobblemon:rowap_berry}: Resistência +8, Aceleração +1, Habilidade -1."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "cobblemon:aprijuice_green",
+        "cobblemon:jaboca_berry"
+      ],
+      "title": {
+        "en_us": "Jump",
+        "pt_br": "Pulo"
+      },
+      "text": {
+        "en_us": "Green Aprijuice + 3x {item:cobblemon:jaboca_berry}: Jump +8, Stamina +1, Speed -1.",
+        "pt_br": "Azisuco verde + 3x {item:cobblemon:jaboca_berry}: Pulo +8, Resistência +1, Velocidade -1."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Good to know",
+        "pt_br": "Bom saber"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "- The Black Aprijuice has no penalty and no bonus: with the same berries it gives +6 and nothing is taken away.\n- The White Aprijuice takes 2 from every stat, so it's the one to lower a stat you boosted by mistake.\n- Each Pokémon has a limit for every stat, so once it's maxed the juice can't be drunk.\n- The more points a juice has, the better its name: Plain, Tasty and Delicious (8 points or more).",
+        "pt_br": "- O Azisuco preto não tem penalidade nem bônus: com as mesmas frutas ele dá +6 e nada é tirado.\n- O Azisuco branco tira 2 de todos os atributos, então serve para baixar um atributo que você aumentou sem querer.\n- Cada Pokémon tem um limite em cada atributo, então com ele no máximo o suco não pode ser bebido.\n- Quanto mais pontos o suco tem, melhor o nome: Simples, Saboroso e Delicioso (8 pontos ou mais)."
+      }
+    }
+  ]
+}

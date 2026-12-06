@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A steel body that drips venom. Most Steel types are immune to poison. I'm the reason why.",
+        "pt_br": "{sound}. Um corpo de aço que pinga veneno. A maioria dos tipos Aço é imune a veneno. Eu sou o motivo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Flying, Rock, Bug, Dragon, Steel, Fairy, Psychic and Ice barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Voador, Pedra, Inseto, Dragão, Aço, Fada, Psíquico e Gelo mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. Fire too. The earth buries me and heat melts me.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. Fogo também. A terra me enterra e o calor me derrete."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Rusty pipes, leaking barrels, chemical fumes. Places people built and then abandoned. I was born from what they left behind.",
+        "pt_br": "{sound}. Cano enferrujado, barril vazando, fumaça química. Lugares que as pessoas construíram e abandonaram. Nasci do que deixaram pra trás."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. My venom doesn't corrode my steel. My steel doesn't neutralize my venom. We just coexist. Uneasily.",
+        "pt_br": "{sound}. Meu veneno não corrói meu aço. Meu aço não neutraliza meu veneno. A gente só coexiste. Com desconforto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I leaned against the Villager's iron fence. It turned green. He painted it. It turned green again. Hehe.",
+        "pt_br": "{sound}. Me encostei na cerca de ferro do aldeão. Ficou verde. Ele pintou. Ficou verde de novo. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Redstone machines hum like I do. Metal and current. But they don't leak. I envy them a little.",
+        "pt_br": "{sound}. Máquina de redstone zumbe igual eu. Metal e corrente. Mas não vaza. Tenho um pouco de inveja delas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Steel types think they're safe from me. They are. It's very annoying.",
+        "pt_br": "{sound}. Tipos Aço acham que tão seguros de mim. E tão. É muito irritante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold metal, hot venom. A machine that poisons. People keep their distance. Smart people.",
+        "pt_br": "{sound}. Metal frio, veneno quente. Uma máquina que envenena. As pessoas mantêm distância. Gente esperta."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairy types sparkle at me. I drip on them. They stop sparkling. Simple chemistry.",
+        "pt_br": "{sound}. Tipos Fada brilham pra mim. Eu pingo neles. Eles param de brilhar. Química simples."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I sealed every leak in my plates before we walked together today, {trainer}. It took all night. Worth it.",
+        "pt_br": "{sound}. Vedei cada vazamento das minhas placas antes da gente andar junto hoje, {trainer}. Levou a noite toda. Valeu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My seals are loose today, {trainer}. Venom is dripping. Maybe keep a few blocks back. For your sake.",
+        "pt_br": "{sound}. Minhas vedações tão soltas hoje, {trainer}. Tá pingando veneno. Talvez fica uns blocos pra trás. Pro seu bem."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I want to stand guard right next to you. My plates leak. So I stand guard a few steps away. Every night. Same spot.",
+        "pt_br": "{sound}... quero ficar de guarda bem do seu lado. Minhas placas vazam. Então fico de guarda a uns passos. Toda noite. Mesmo lugar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop tapping on my plates. It echoes. And something drips out every time you do it. Your fault.",
+        "pt_br": "{sound}. Para de bater nas minhas placas. Ecoa. E sai alguma coisa pingando toda vez. Culpa sua."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I sat in the Villager's minecart overnight. Now it's green and it smells. He won't ride it anymore. Hehe.",
+        "pt_br": "{sound}. Sentei no carrinho de mina do aldeão a noite toda. Agora tá verde e com cheiro. Ele não anda mais nele. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was stuck under rusty scrap. I lifted it off with my steel claw. Kept my venom sealed the whole time. It was hard.",
+        "pt_br": "{sound}. Um Pokémon tava preso debaixo de sucata enferrujada. Levantei com minha garra de aço. Segurei o veneno o tempo todo. Foi difícil."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Clank! Drip! Clank! Drip! I'm a toxic machine on full power! Out of the way!",
+        "pt_br": "{sound}! Clanc! Pinga! Clanc! Pinga! Sou uma máquina tóxica em potência máxima! Sai da frente!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Steel lasts. Poison spreads. I'll outlast everything and leave a mark everywhere. Is that a legacy or a curse?",
+        "pt_br": "{sound}. Aço dura. Veneno se espalha. Vou durar mais que tudo e deixar marca em todo lugar. Isso é legado ou maldição?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Rust spots. Runoff. Everything I touch drains into the river. Not my fault. Not entirely.",
+        "pt_br": "{sound}. Chuva. Ferrugem. Escorrimento. Tudo que eu toco escorre pro rio. Não é culpa minha. Não totalmente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Dry day. My seals hold. My plates shine. Almost respectable. Almost.",
+        "pt_br": "{sound}. Dia seco. Minhas vedações seguram. Minhas placas brilham. Quase respeitável. Quase."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Underground. Old mines. Abandoned rails. This is where I'm from. I like the quiet.",
+        "pt_br": "{sound}. Debaixo da terra. Mina velha. Trilho abandonado. É daqui que eu venho. Gosto do silêncio."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Rails. Metal paths. Like veins in the ground. I want to follow them. Can we, {trainer}?",
+        "pt_br": "{sound}. Trilhos. Caminhos de metal. Tipo veias no chão. Quero seguir eles. Pode, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "block": [
+          "rail",
+          "metal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A cauldron. Someone mixes things here. Chemicals. Toxins. I feel a strange kinship.",
+        "pt_br": "{sound}. Um caldeirão. Alguém mistura coisas aqui. Química. Toxina. Sinto um parentesco estranho."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "block": [
+          "brewing_stand",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. The iron giant is staring at me. It knows I'm metal. It also knows I leak. It doesn't approve.",
+        "pt_br": "{sound}. O gigante de ferro tá me encarando. Sabe que eu sou metal. Também sabe que eu vazo. Não aprova."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Plates sealed. Mostly. Begin.",
+        "pt_br": "{sound}. Saí. Placas vedadas. Quase todas. Começa."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} hit steel and got venom. Bad trade. Hehe.",
+        "pt_br": "{sound}. {foe} bateu em aço e levou veneno. Troca ruim. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought the ground. Buried my plates. I'll dig out. I always dig out.",
+        "pt_br": "{sound}... {foe} trouxe a terra. Enterrou minhas placas. Vou cavar pra sair. Sempre cavo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... seals broken, plates dented, {trainer}. Throw me something from there. Don't come close.",
+        "pt_br": "{sound}... vedações rompidas, placas amassadas, {trainer}. Me joga alguma coisa daí. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is steel too. Immune to my venom. The only one who can sit right next to me. I like that. A lot.",
+        "pt_br": "{sound}. {mate} também é aço. Imune ao meu veneno. Quem pode sentar bem do meu lado. Gosto disso. Muito."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A leaking, toxic machine that nobody wanted. You did, {trainer}. I'll guard you till I rust away.",
+        "pt_br": "{sound}. Uma máquina tóxica e vazando que ninguém queria. Você quis, {trainer}. Vou te proteger até enferrujar inteir{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Still water reflects everything. So does a still mind. I'm both, most days.",
+        "pt_br": "{sound}. Água parada reflete tudo. Mente parada também. Eu sou as duas, na maioria dos dias."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel, Fighting and Psychic barely touch me. A calm mind is hard to hit.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço, Lutador e Psíquico mal me atingem. Uma mente calma é difícil de acertar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric, Bug, Ghost and Dark. Five things that cloud the water. I don't like cloudy water.",
+        "pt_br": "{sound}. Planta, Elétrico, Inseto, Fantasma e Sombrio. Cinco coisas que turvam a água. Não gosto de água turva."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I think best when I'm floating. The water holds my body so my mind can wander.",
+        "pt_br": "{sound}. Penso melhor quando tô boiando. A água segura meu corpo pra minha mente passear."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Sometimes I stare at the water and forget what I was thinking about. Hours pass. It's very relaxing.",
+        "pt_br": "{sound}. Às vezes eu fico olhando a água e esqueço no que tava pensando. Horas passam. É muito relaxante."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I made the pond ripple in a circle with my mind. The fish think it's magic. It kind of is.",
+        "pt_br": "{sound}~ Fiz o lago ondular em círculo com a mente. Os peixes acham que é magia. Meio que é."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A headache comes and goes. Like waves. I just wait. It always goes.",
+        "pt_br": "{sound}. Uma dor de cabeça vem e vai. Como ondas. Eu só espero. Ela sempre vai embora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Under the sea there are thoughts older than people. Slow ones. Very slow. I like listening to them.",
+        "pt_br": "{sound}. Debaixo do mar tem pensamentos mais velhos que as pessoas. Lentos. Muito lentos. Gosto de ouvir."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Some think I'm slow. I'm just thinking. Deeply. About everything. It takes time.",
+        "pt_br": "{sound}. Alguns acham que eu sou lent{s:o|a|e}. Eu só tô pensando. Profundamente. Em tudo. Leva tempo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I felt a sad thought drifting in the river. Someone upstream is lonely. I wish I could help.",
+        "pt_br": "{sound}... senti um pensamento triste boiando no rio. Alguém rio acima tá sozinho. Queria poder ajudar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts are like a calm lake, {trainer}. I could float in them forever.",
+        "pt_br": "{sound}~ Seus pensamentos são como um lago calmo, {trainer}. Eu podia boiar neles pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Your mind gets choppy when I'm near, {trainer}. Like a storm on the water. I don't like being the storm.",
+        "pt_br": "{sound}. Sua mente fica agitada quando eu tô perto, {trainer}. Como tempestade na água. Não gosto de ser a tempestade."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You were restless last night. I sent you the sound of waves in your sleep. Did you hear it, {trainer}?",
+        "pt_br": "{sound}~ Você tava inquiet{t:o|a|e} ontem à noite. Te mandei o som das ondas enquanto você dormia. Ouviu, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop splashing. It ripples my thoughts. I was almost at the answer. Now it's gone.",
+        "pt_br": "{sound}. Para de espirrar água. Ondula meus pensamentos. Eu tava quase na resposta. Agora sumiu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager think he dropped his emerald in the river. He searched for an hour. It was in his pocket! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão achar que tinha deixado a esmeralda cair no rio. Ele procurou por uma hora. Tava no bolso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A scared Pokémon was thrashing in the water. I sent it calm. It floated. Then swam away.",
+        "pt_br": "{sound}. Um Pokémon assustado tava se debatendo na água. Mandei calma. Ele boiou. Depois foi embora nadando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! My mind is full of ideas! So many! They're splashing around in there! Help me catch one, {trainer}!",
+        "pt_br": "{sound}! Minha mente tá cheia de ideias! Tantas! Tão espirrando lá dentro! Me ajuda a segurar uma, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Water takes the shape of whatever holds it. So does the mind. What holds mine, {trainer}? You, I think.",
+        "pt_br": "{sound}. A água toma a forma do que a segura. A mente também. O que segura a minha, {trainer}? Você, acho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain on the lake. Thousands of little ripples. Thousands of little thoughts. Very peaceful.",
+        "pt_br": "{sound}~ Chuva no lago. Milhares de ondinhas. Milhares de pensamentozinhos. Muito tranquilo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! The storm is in the sky AND in my head! Too loud! Too much! Stay near, {trainer}!",
+        "pt_br": "{sound}! A tempestade tá no céu E na minha cabeça! Barulho demais! Demais! Fica perto, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Full moon on still water. Two moons. My mind feels very clear tonight.",
+        "pt_br": "{sound}. Lua cheia na água parada. Duas luas. Minha mente tá muito clara hoje."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The deep sea. So many slow, old minds down there. I want to listen. Can we stay a while?",
+        "pt_br": "{sound}. O mar profundo. Tantas mentes lentas e antigas lá embaixo. Quero escutar. Podemos ficar um pouco?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Floating. Thinking. Not thinking. Floating. This is perfect, {trainer}.",
+        "pt_br": "{sound}~ Boiando. Pensando. Não pensando. Boiando. Isso é perfeito, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Old books. I can feel the minds that wrote them. Faint. Like ripples from long ago.",
+        "pt_br": "{sound}. Livros antigos. Consigo sentir as mentes que escreveram. Fracas. Como ondas de muito tempo atrás."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I knew you'd call me. I felt it like a ripple.",
+        "pt_br": "{sound}. Saí. Eu sabia que você ia me chamar. Senti como uma ondulação."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} was too loud in the mind. Easy to read, easy to beat.",
+        "pt_br": "{sound}! A mente de {foe} era barulhenta demais. Fácil de ler, fácil de vencer."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was dark water. I couldn't see the bottom. I lost my way.",
+        "pt_br": "{sound}... a mente de {foe} era água escura. Não consegui ver o fundo. Me perdi."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... let me float somewhere quiet, {trainer}. My mind needs to settle.",
+        "pt_br": "{sound}... me deixa boiar num lugar quieto, {trainer}. Minha mente precisa assentar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind is like the bottom of the sea. I can't see anything. It's strangely calming.",
+        "pt_br": "{sound}. A mente de {mate} é como o fundo do mar. Não consigo ver nada. É estranhamente calmante."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Calm water, calm mind. If you're ever lost in your thoughts, {trainer}, float with me.",
+        "pt_br": "{sound}. Água calma, mente calma. Se um dia você se perder nos pensamentos, {trainer}, boia comigo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

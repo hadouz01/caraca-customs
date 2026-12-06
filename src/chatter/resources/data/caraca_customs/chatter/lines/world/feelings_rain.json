@@ -1,0 +1,451 @@
+{
+  "lines": [
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}! Every raindrop on me goes \"tss\". I sound like a campfire someone's putting out.",
+        "pt_br": "{sound}! Cada gota que cai em mim faz \"tss\". Pareço uma fogueira que alguém tá apagando."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound_long}... my flame is getting tiny... is it going to go out, {trainer}? Don't let it go out! (╥﹏╥)",
+        "pt_br": "{sound_long}... meu fogo tá ficando pequenininho... ele vai apagar, {trainer}? Não deixa apagar! (╥﹏╥)"
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound}. Rain. On a Fire type. Whoever planned today's weather owes me an apology.",
+        "pt_br": "{sound}. Chuva. Num tipo Fogo. Quem planejou o clima de hoje me deve desculpas."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fire_4",
+      "text": {
+        "en_us": "{sound}... I'm fine, I'm fine. Just... could we walk under the trees for a bit, {trainer}? The leaves keep the drops off.",
+        "pt_br": "{sound}... Tô bem, tô bem. Só... a gente podia andar debaixo das árvores um pouco, {trainer}? As folhas seguram as gotas."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "fire_5",
+      "text": {
+        "en_us": "{sound_long}. In my youth I'd have steamed the whole valley dry. Now I just ask for a roof. A good roof.",
+        "pt_br": "{sound_long}. Na minha juventude eu teria secado o vale inteiro no vapor. Hoje só peço um telhado. Um bom telhado."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "fire_6",
+      "text": {
+        "en_us": "{sound}. The rain dims my flame and you can't even see how magnificent I am. Unacceptable.",
+        "pt_br": "{sound}. A chuva apaga minha chama e ninguém consegue ver o quanto eu sou magnífic{s:o|a|o}. Inaceitável."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "temperament": "proud"
+      },
+      "tone": [
+        "grumpy",
+        "proud"
+      ]
+    },
+    {
+      "id": "fire_7",
+      "text": {
+        "en_us": "{sound}... can I stay right by your side, {trainer}? It's warm next to you. Warmer than the rain, anyway.",
+        "pt_br": "{sound}... posso ficar bem do seu lado, {trainer}? Do seu lado é quentinho. Mais que na chuva, pelo menos."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fire_8",
+      "text": {
+        "en_us": "{sound}! Nobody battles a Fire type in the rain and calls it fair. Let's wait for the sun, then I'll show them, {trainer}.",
+        "pt_br": "{sound}! Ninguém batalha com um tipo Fogo na chuva e chama isso de justo. Vamos esperar o sol, aí eu mostro pra eles, {trainer}."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fire_9",
+      "text": {
+        "en_us": "{sound}! I'm going to stand next to the Water types and steam them. If I get soaked, everyone gets soaked.",
+        "pt_br": "{sound}! Vou ficar do lado dos tipo Água e soltar vapor neles. Se a chuva me encharca, encharca todo mundo."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "fire_10",
+      "text": {
+        "en_us": "{sound}... smoke is coming off my back. It's not a good kind of smoke. Let's find a cave, {trainer}.",
+        "pt_br": "{sound}... tá saindo fumaça das minhas costas. Não é fumaça boa. {trainer}, vamos achar uma caverna."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "fire",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. Rain turns ground into mud, and mud sticks to me everywhere. Rock and mud don't mix.",
+        "pt_br": "{sound}. Chuva vira o chão em lama, e lama gruda em mim por tudo. Pedra e lama não combinam."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "rock_2",
+      "text": {
+        "en_us": "{sound}! The rain is making me heavy! I'm all soggy! I don't want to be a soggy rock!",
+        "pt_br": "{sound}! A chuva tá me deixando pesad{s:o|a|o}! Tô todo encharcad{s:o|a|o}! Não quero ser uma pedra encharcada!"
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "rock_3",
+      "text": {
+        "en_us": "{sound_long}. Water wears down mountains, given time. I'd rather not give it the chance today.",
+        "pt_br": "{sound_long}. A água gasta montanhas, com o tempo. Prefiro não dar essa chance pra ela hoje."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "rock_4",
+      "text": {
+        "en_us": "{sound}. Every drop of rain is a tiny Water Gun. A thousand tiny Water Guns. On me.",
+        "pt_br": "{sound}. Cada gota de chuva é um Jato d'Água pequenininho. Mil Jatinhos d'Água. Em mim."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": "ground",
+        "not_type": "fire",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "rock_5",
+      "text": {
+        "en_us": "{sound}. I will endure the rain. I would also endure a roof. A roof would be better.",
+        "pt_br": "{sound}. Eu aguento a chuva. Também aguentaria um telhado. Um telhado seria melhor."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "rock_6",
+      "text": {
+        "en_us": "{sound}... I'll just curl up under a ledge until this stops. Wake me when the ground is dry.",
+        "pt_br": "{sound}... vou me enrolar debaixo de uma pedra até isso parar. Me acorda quando o chão secar."
+      },
+      "when": {
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound_twice}~ Rain! It's like the whole world turned into a lake for me!",
+        "pt_br": "{sound_twice}~ Chuva! É como se o mundo inteiro tivesse virado um lago pra mim!"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water"
+      }
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "Look, {trainer}! I can swim in the air now! ...Almost! {sound}! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "Olha, {trainer}! Agora eu nado no ar! ...Quase! {sound}! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "water_3",
+      "text": {
+        "en_us": "{sound}~ The rain is soaking you, {trainer}. Want me to walk ahead? I'm used to it, I don't mind.",
+        "pt_br": "{sound}~ A chuva tá te encharcando, {trainer}. Quer que eu vá na frente? Eu tô acostumad{s:o|a|o}, não ligo."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "water_4",
+      "text": {
+        "en_us": "{sound}! Rain makes my water moves stronger. If anyone wants a battle, now's the time!",
+        "pt_br": "{sound}! A chuva deixa meus golpes de água mais fortes. Se alguém quer batalha, a hora é agora!"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "water_5",
+      "text": {
+        "en_us": "{sound_long}. Rain is old water coming home. I always welcome it.",
+        "pt_br": "{sound_long}. A chuva é água antiga voltando pra casa. Sempre recebo bem."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "water_6",
+      "text": {
+        "en_us": "{sound}! I'm going to splash the Fire types and say it was the rain. Perfect alibi.",
+        "pt_br": "{sound}! Vou molhar os tipo Fogo e dizer que foi a chuva. Álibi perfeito."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "water",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ I can feel my roots drinking. Ahh... every leaf on me is saying thank you, {trainer}.",
+        "pt_br": "{sound}~ Sinto minhas raízes bebendo, {trainer}. Ahh... cada folha minha tá dizendo obrigado."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound}! The rain tickles my leaves! I think I grew a little! Did I grow, {trainer}? Measure me!",
+        "pt_br": "{sound}! A chuva faz cócegas nas minhas folhas! Acho que eu cresci um pouquinho! Cresci, {trainer}? Me mede!"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "grass_3",
+      "text": {
+        "en_us": "{sound}... the same rain that falls on the Oak trees falls on me. We're all drinking from the same sky, {trainer}.",
+        "pt_br": "{sound}... a mesma chuva que cai nos Carvalhos cai em mim. {trainer}, todo mundo bebe do mesmo céu."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "grass",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "grass_4",
+      "text": {
+        "en_us": "{sound_long}... warm soil, soft rain... this is the best nap weather. Let me plant myself for a while.",
+        "pt_br": "{sound_long}... terra morna, chuva fininha... é o melhor clima pra cochilar. Deixa eu me plantar um pouco."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "grass",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "grass_5",
+      "text": {
+        "en_us": "{sound}! Rain now means fat berries later. I'm already thinking about which bush to visit.",
+        "pt_br": "{sound}! Chuva agora quer dizer fruta gordinha depois! Já tô pensando em qual arbusto visitar."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "grass",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "storm_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, did you see that bolt? It's like the sky is showing off its best move! My cheeks are tingling!",
+        "pt_br": "{sound}! {trainer}, viu aquele raio? Parece que o céu tá exibindo o melhor golpe dele! Minhas bochechas tão formigando!"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "electric",
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "storm_2",
+      "text": {
+        "en_us": "{sound_twice}! Every thunder makes my fur stand up! I'm a fluffy ball of sparks! (≧▽≦)",
+        "pt_br": "{sound_twice}! Cada trovão deixa meu pelo em pé! Eu sou uma bolinha fofa de faíscas! (≧▽≦)"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "electric",
+        "weather": "thunder",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "storm_3",
+      "text": {
+        "en_us": "{sound_long}. Storms are where my kind first learned to spark. I listen to them like old songs.",
+        "pt_br": "{sound_long}. As tempestades foram onde minha espécie aprendeu a soltar faísca. Ouço elas como canções antigas."
+      },
+      "when": {
+        "likes": "rain",
+        "type": "electric",
+        "weather": "thunder",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "storm_4",
+      "text": {
+        "en_us": "{sound}! I'm fully charged and the sky keeps giving me more! Point me at an opponent, {trainer}!",
+        "pt_br": "{sound}! Tô com a carga cheia e o céu continua me dando mais! Me aponta um oponente, {trainer}!"
+      },
+      "when": {
+        "likes": "rain",
+        "type": "electric",
+        "weather": "thunder",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      }
+    }
+  ]
+}

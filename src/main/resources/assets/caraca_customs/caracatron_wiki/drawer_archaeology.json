@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Archaeology",
+    "pt_br": "Escavação"
+  },
+  "subject": "minecraft:brush",
+  "order": 60
+}

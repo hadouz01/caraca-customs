@@ -1,0 +1,368 @@
+{
+  "lines": [
+    {
+      "id": "tc_any_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, what's that you're wearing? A {trainer_accessory}? It suits you.",
+        "pt_br": "{sound}. {trainer}, o que é isso que você tá usando? {trainer_accessory}? Combina com você."
+      },
+      "when": {
+        "trainer_accessory": "any"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_any_2",
+      "text": {
+        "en_us": "{sound}. Nice accessory. You have taste, {trainer}.",
+        "pt_br": "{sound}. Belo acessório. Você tem bom gosto, {trainer}."
+      },
+      "when": {
+        "trainer_accessory": "any",
+        "temperament": "elegant"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tc_any_3",
+      "text": {
+        "en_us": "{sound}! Ooh, shiny thing! Can I hold it, {trainer}? ...No? Okay.",
+        "pt_br": "{sound}! Uuh, coisa brilhante! Posso segurar, {trainer}? ...Não? Tá."
+      },
+      "when": {
+        "trainer_accessory": "any"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tc_ring_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, a ring on your finger. Does it do something, or is it just pretty?",
+        "pt_br": "{sound}. {trainer}, um anel no dedo. Ele faz alguma coisa, ou é só bonito?"
+      },
+      "when": {
+        "trainer_accessory": "ring"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_ring_2",
+      "text": {
+        "en_us": "{sound}~ That ring catches the light. Like a tiny star.",
+        "pt_br": "{sound}~ Esse anel pega a luz. Que nem uma estrelinha."
+      },
+      "when": {
+        "trainer_accessory": "ring"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tc_ring_3",
+      "text": {
+        "en_us": "{sound}. Your ring hums with a little magic, {trainer}. I can feel it.",
+        "pt_br": "{sound}. Seu anel zumbe com um pouco de magia, {trainer}. Dá pra sentir."
+      },
+      "when": {
+        "trainer_accessory": "ring",
+        "type": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_neck_1",
+      "text": {
+        "en_us": "{sound}. A necklace. {trainer}, is it a lucky charm?",
+        "pt_br": "{sound}. Um colar. {trainer}, é amuleto da sorte?"
+      },
+      "when": {
+        "trainer_accessory": "necklace"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_neck_2",
+      "text": {
+        "en_us": "{sound}~ It sways when you walk, {trainer}. I like watching it.",
+        "pt_br": "{sound}~ Ele balança quando você anda, {trainer}. Gosto de ficar olhando."
+      },
+      "when": {
+        "trainer_accessory": "necklace"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tc_neck_3",
+      "text": {
+        "en_us": "{sound}! I want to bat at your necklace, {trainer}! Swing, swing!",
+        "pt_br": "{sound}! Quero dar tapinha no seu colar, {trainer}! Balança, balança!"
+      },
+      "when": {
+        "trainer_accessory": "necklace",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tc_hat_1",
+      "text": {
+        "en_us": "{sound}! Nice hat! {trainer}, can I sit on it?",
+        "pt_br": "{sound}! Belo chapéu! {trainer}, posso sentar nele?"
+      },
+      "when": {
+        "trainer_accessory": "hat"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tc_hat_2",
+      "text": {
+        "en_us": "{sound}. A hat keeps the sun out of your eyes, {trainer}. Smart.",
+        "pt_br": "{sound}. Chapéu tira o sol do olho, {trainer}. Esperto."
+      },
+      "when": {
+        "trainer_accessory": "hat"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_hat_3",
+      "text": {
+        "en_us": "{sound}. That hat would make a good nest. Just saying.",
+        "pt_br": "{sound}. Esse chapéu ia ser um bom ninho. Só tô dizendo."
+      },
+      "when": {
+        "trainer_accessory": "hat",
+        "body": "bird"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_cape_1",
+      "text": {
+        "en_us": "{sound}! A cape! It flaps in the wind! {trainer}, you look like a hero!",
+        "pt_br": "{sound}! Uma capa! Balança no vento! {trainer}, parece coisa de herói!"
+      },
+      "when": {
+        "trainer_accessory": "cape"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tc_cape_2",
+      "text": {
+        "en_us": "{sound}. Warm and dramatic. Good choice.",
+        "pt_br": "{sound}. Quente e dramática. Boa escolha."
+      },
+      "when": {
+        "trainer_accessory": "cape"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_cape_3",
+      "text": {
+        "en_us": "{sound}. A cloak. Now you can hide in the shadows with me, {trainer}.",
+        "pt_br": "{sound}. Uma capa. Agora você pode se esconder nas sombras comigo, {trainer}."
+      },
+      "when": {
+        "trainer_accessory": "cape",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tc_belt_1",
+      "text": {
+        "en_us": "{sound}. A belt with pouches. Good for carrying Poké Balls.",
+        "pt_br": "{sound}. Um cinto com bolsinhas. Bom pra carregar Poké Bolas."
+      },
+      "when": {
+        "trainer_accessory": "belt"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_belt_2",
+      "text": {
+        "en_us": "{sound}. What do you keep in all those pouches, {trainer}? Snacks?",
+        "pt_br": "{sound}. O que você guarda nessas bolsinhas, {trainer}? Petisco?"
+      },
+      "when": {
+        "trainer_accessory": "belt"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_belt_3",
+      "text": {
+        "en_us": "{sound}! Your belt pouch smells like berries, {trainer}! Open it!",
+        "pt_br": "{sound}! A bolsinha do seu cinto tem cheiro de fruta, {trainer}! Abre!"
+      },
+      "when": {
+        "trainer_accessory": "belt",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "tc_glove_1",
+      "text": {
+        "en_us": "{sound}. Gloves protect your hands, {trainer}. Good, for a trainer.",
+        "pt_br": "{sound}. Luva protege as mãos, {trainer}. Bom, pra um treinador."
+      },
+      "when": {
+        "trainer_accessory": "glove"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_glove_2",
+      "text": {
+        "en_us": "{sound}. Gloves. Are you training to punch like me, {trainer}?",
+        "pt_br": "{sound}. Luvas. Tá treinando pra socar que nem eu, {trainer}?"
+      },
+      "when": {
+        "trainer_accessory": "glove",
+        "type": "fighting"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tc_glove_3",
+      "text": {
+        "en_us": "{sound}~ Your gloves are soft when you pet me, {trainer}.",
+        "pt_br": "{sound}~ Suas luvas são macias quando você me faz carinho, {trainer}."
+      },
+      "when": {
+        "trainer_accessory": "glove"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tc_back_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, something on your back. Wings? A pack? Both?",
+        "pt_br": "{sound}. {trainer}, alguma coisa nas suas costas. Asa? Mochila? Os dois?"
+      },
+      "when": {
+        "trainer_accessory": "back"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_back_2",
+      "text": {
+        "en_us": "{sound}! Can I ride on your back with that, {trainer}?",
+        "pt_br": "{sound}! Posso andar nas suas costas com isso, {trainer}?"
+      },
+      "when": {
+        "trainer_accessory": "back"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tc_back_3",
+      "text": {
+        "en_us": "{sound}. Carrying more lets us travel farther. Good.",
+        "pt_br": "{sound}. Carregar mais deixa a gente ir mais longe. Bom."
+      },
+      "when": {
+        "trainer_accessory": "back"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tc_glass_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, you look different with those on. Can you see better?",
+        "pt_br": "{sound}. {trainer}, você fica diferente com isso. Enxerga melhor?"
+      },
+      "when": {
+        "trainer_accessory": "glasses"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tc_glass_2",
+      "text": {
+        "en_us": "{sound}! You look so smart, {trainer}! Like a professor!",
+        "pt_br": "{sound}! Você parece tão inteligente, {trainer}! Tem cara de quem estuda Pokémon!"
+      },
+      "when": {
+        "trainer_accessory": "glasses"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tc_glass_3",
+      "text": {
+        "en_us": "{sound}. Protect your eyes, {trainer}. You need them to find me.",
+        "pt_br": "{sound}. Protege os olhos, {trainer}. Você precisa deles pra me achar."
+      },
+      "when": {
+        "trainer_accessory": "glasses"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

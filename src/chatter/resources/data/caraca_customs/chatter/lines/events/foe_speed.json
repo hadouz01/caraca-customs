@@ -1,0 +1,229 @@
+{
+  "lines": [
+    {
+      "id": "fast_1",
+      "text": {
+        "en_us": "Wow, {trainer}, that {foe} was really fast... right? {sound_twice} (ºΔº)",
+        "pt_br": "Meu Deus, {trainer}, esse {foe} era bem rápido... né? {sound_twice} (ºΔº)"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_speed"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fast_2",
+      "text": {
+        "en_us": "That {foe} was fast. But not as fast as me! {sound}!",
+        "pt_br": "Esse {foe} era rápido. Mas não tão rápido quanto eu! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_speed",
+        "speed": "high"
+      }
+    },
+    {
+      "id": "fast_3",
+      "text": {
+        "en_us": "{sound}, speed means nothing against patience. Remember that, {foe}.",
+        "pt_br": "{sound}, velocidade não é nada contra paciência. Lembre disso, {foe}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_speed",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fast_4",
+      "text": {
+        "en_us": "That {foe} moved so fast I got dizzy! But we still won! {sound}~",
+        "pt_br": "Esse {foe} era tão rápido que eu fiquei tont{s:o|a|e}! Mas a gente ganhou! {sound}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_speed",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "remember_1",
+      "text": {
+        "en_us": "{trainer}, remember that {foe} from before? {sound}, it was way too fast! We need to train more! (╯°□°)╯",
+        "pt_br": "Ain {trainer}, lembra daquele {foe} de antes? {sound}, ele era rápido demais! Precisamos treinar mais! (╯°□°)╯"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed"
+      }
+    },
+    {
+      "id": "remember_2",
+      "text": {
+        "en_us": "{sound}! I keep thinking about how fast that {foe} was. I want to be like that.",
+        "pt_br": "{sound}! Fico pensando em como aquele {foe} era rápido. Quero ser assim."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed"
+      }
+    },
+    {
+      "id": "remember_3",
+      "text": {
+        "en_us": "{sound_long}... That {foe} still bugs me. Nobody should be that fast.",
+        "pt_br": "{sound_long}... Aquele {foe} ainda me incomoda. Ninguém devia ser tão rápido."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "remember_4",
+      "text": {
+        "en_us": "Next time I meet a {foe}, I'll be faster. Count on it. {sound}~",
+        "pt_br": "Da próxima vez que eu encontrar um {foe}, vou ser mais rápid{s:o|a|e}. Pode apostar. {sound}~"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Remember that super fast {foe}? Zoom zoom! But I won! (≧▽≦)",
+        "pt_br": "{sound}~ Lembra daquele {foe} rapidão? Zum zum! Mas eu ganhei! (≧▽≦)"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. Swiftness without wisdom is merely haste. That {foe} taught me nothing new.",
+        "pt_br": "{sound_long}. Velocidade sem sabedoria é mera pressa. Aquele {foe} não me ensinou nada novo."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_speed",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! I beat a GIANT {foe}! I'm going to tell everyone!",
+        "pt_br": "{sound}! Eu venci um {foe} GIGANTE! Vou contar pra todo mundo!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "bigger",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. That {foe} hit hard, but I hope it's resting well now.",
+        "pt_br": "{sound}. Aquele {foe} batia forte, mas espero que ele esteja descansando bem agora."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_attack",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_twice}! We beat a way stronger {foe}! I'm still buzzing!",
+        "pt_br": "{sound_twice}! A gente venceu um {foe} muito mais forte! Ainda tô elétric{s:o|a|e}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "higher_level",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. Even that {foe}'s armor couldn't stop me. Naturally.",
+        "pt_br": "{sound}. Nem a armadura daquele {foe} me parou. Naturalmente."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_defense",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. That little {foe} was brave. I hope it found its way home.",
+        "pt_br": "{sound}. Aquele {foe} pequeno era corajoso. Espero que tenha achado o caminho de casa."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "smaller",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}! That {foe} shot lasers! LASERS! And I still won!",
+        "pt_br": "{sound}! Aquele {foe} soltava laser! LASER! E eu ainda ganhei!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_sp_attack",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}... that {foe} took forever to faint. I almost fell asleep first.",
+        "pt_br": "{sound_long}... aquele {foe} demorou uma eternidade pra desmaiar. Quase dormi antes."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_hp",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. That little {foe} will be strong one day. I hope we meet again then.",
+        "pt_br": "{sound}. Aquele {foe} pequeno vai ser forte um dia. Espero encontrar ele de novo."
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "lower_level",
+        "nature": "gentle"
+      }
+    }
+  ]
+}

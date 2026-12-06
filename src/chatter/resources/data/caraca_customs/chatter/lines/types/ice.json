@@ -1,0 +1,239 @@
+{
+  "lines": [
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "Snow! Ice! This is paradise! {sound_twice}~",
+        "pt_br": "Neve! Gelo! Isso aqui é o paraíso! {sound_twice}~"
+      },
+      "when": {
+        "type": "ice",
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "hot_1",
+      "text": {
+        "en_us": "It's too hot... I'm melting... literally... {sound}...",
+        "pt_br": "Tá quente demais... eu tô derretendo... literalmente... {sound}..."
+      },
+      "when": {
+        "type": "ice",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "snow_1",
+      "text": {
+        "en_us": "It's snowing! Let's make a snow Pokémon, {trainer}! {sound}!",
+        "pt_br": "Tá nevando! Vamos fazer um Pokémon de neve, {trainer}! {sound}!"
+      },
+      "when": {
+        "type": "ice",
+        "weather": "snow"
+      }
+    },
+    {
+      "id": "breath_1",
+      "text": {
+        "en_us": "Watch, I can make frost with my breath. {sound}~ Pretty, right, {trainer}?",
+        "pt_br": "Olha, eu faço geada com meu sopro. {sound}~ Bonito, né, {trainer}?"
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "{sound_long}... Nope. No. Absolutely not. Take me out of this oven.",
+        "pt_br": "{sound_long}... Não. Nem pensar. Me tira desse forno."
+      },
+      "when": {
+        "type": "ice",
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Want a cold drink? I can chill it for you, {trainer}. {sound}~",
+        "pt_br": "Quer uma bebida gelada? Eu gelo pra você, {trainer}. {sound}~"
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Ice is beautiful. Every crystal is perfect. Like me. {sound_long}~",
+        "pt_br": "Gelo é lindo. Cada cristal é perfeito. Que nem eu. {sound_long}~"
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I made a tiny ice sculpture. {trainer}, it's you! Kind of.",
+        "pt_br": "{sound}~ Fiz uma esculturinha de gelo. {trainer}, é você! Mais ou menos."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Fire types are my nightmare. Melty nightmare. {sound}...",
+        "pt_br": "Tipo Fogo é meu pesadelo. Pesadelo derretido. {sound}..."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. The colder the wind, the clearer my mind.",
+        "pt_br": "{sound}. Quanto mais frio o vento, mais clara minha mente."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Dragons can't stand my ice. {sound}! That makes me feel powerful.",
+        "pt_br": "Dragões não aguentam meu gelo. {sound}! Isso me faz sentir poderos{s:o|a|e}."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_twice}! Let's slide down that snowy hill! I'll belly-slide first, you follow, {trainer}!",
+        "pt_br": "{sound_twice}! Vamos escorregar naquele morro de neve! Eu vou de barriga primeiro, você vem atrás, {trainer}!"
+      },
+      "when": {
+        "type": "ice",
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "The snow is quiet. I like that. {sound}~",
+        "pt_br": "A neve é quieta. Gosto disso. {sound}~"
+      },
+      "when": {
+        "type": "ice",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. My breath is frosty even in summer. Handy for cold drinks.",
+        "pt_br": "{sound}. Meu hálito é gelado até no verão. Útil pra bebida gelada."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Steel and rock types shrug off my ice. Annoying. {sound}.",
+        "pt_br": "Tipo Aço e Pedra nem ligam pro meu gelo. Irritante. {sound}."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {move:blizzard}! I mean... a small flurry. For now.",
+        "pt_br": "{sound}! {move:blizzard}! Quer dizer... uma garoazinha de neve. Por enquanto."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I'd love to see the northern lights someday. {sound_long}~",
+        "pt_br": "Adoraria ver a aurora boreal um dia. {sound_long}~"
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. Careful, the ground is icy around me, {trainer}. I can't help it.",
+        "pt_br": "{sound}. Cuidado, o chão fica escorregadio perto de mim, {trainer}. Não consigo evitar."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Hot springs, {trainer}? No thanks. I'll wait outside. {sound}.",
+        "pt_br": "Fonte termal, {trainer}? Não, obrigad{s:o|a|e}. Espero lá fora. {sound}."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ Every snowflake I make is different. Just like every friend.",
+        "pt_br": "{sound}~ Cada floco de neve que eu faço é diferente. Igual cada amigo."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Ice is beautiful but fragile. I try to be beautiful and strong. {sound}.",
+        "pt_br": "Gelo é lindo mas frágil. Eu tento ser lind{s:o|a|e} e fort{s:e|e|e}. {sound}."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. Even ice melts a little when you smile at me, {trainer}.",
+        "pt_br": "{sound}. Até o gelo derrete um pouquinho quando você sorri pra mim, {trainer}."
+      },
+      "when": {
+        "type": "ice"
+      }
+    }
+  ]
+}

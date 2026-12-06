@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A warrior's spirit that never stopped fighting. Even after the end. That's what I am.",
+        "pt_br": "{sound}. Um espírito guerreiro que nunca parou de lutar. Nem depois do fim. É isso que eu sou."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal can't touch me. Bug, Rock and Poison barely do. I'm hard to land a hit on.",
+        "pt_br": "{sound}. Normal nem encosta em mim. Inseto, Pedra e Veneno mal me atingem. Sou difícil de acertar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Flying, Psychic, Ghost and Fairy. Things that see through me or float out of reach. Annoying.",
+        "pt_br": "{sound}. Voador, Psíquico, Fantasma e Fada. Coisas que enxergam através de mim ou flutuam fora de alcance. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Old battlefields are full of spirits like me. Fighters who couldn't stop. We still train at night.",
+        "pt_br": "{sound}. Campos de batalha antigos tão cheios de espíritos como eu. Lutadores que não conseguiram parar. Ainda treinamos à noite."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. I don't remember my first fight. Or my last one. I just remember fighting. Forever.",
+        "pt_br": "{sound_long}. Não lembro da minha primeira luta. Nem da última. Só lembro de lutar. Pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I punched through the Villager's wall. My fist went right through. No damage. He screamed anyway. Hehe.",
+        "pt_br": "{sound}~ Soquei a parede do aldeão. Meu punho atravessou. Sem dano. Ele gritou mesmo assim. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A ghost's fist goes through armor. Through shields. Straight to the spirit. That's where I hit.",
+        "pt_br": "{sound}. O punho de um fantasma atravessa armadura. Atravessa escudo. Direto pro espírito. É lá que eu acerto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Normal types can't hit me. Fighting types can't hit me. They get so frustrated. I find it very funny.",
+        "pt_br": "{sound}. Tipos Normal não me acertam. Lutadores não me acertam. Ficam tão frustrados. Acho muito engraçado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Restless spirit, tireless fists. I don't need sleep. I need a good fight.",
+        "pt_br": "{sound}. Espírito inquieto, punho incansável. Não preciso de sono. Preciso de uma boa luta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... sometimes I wonder what I was fighting for back then. I can't remember. I hope it was worth it.",
+        "pt_br": "{sound}... às vezes me pergunto pelo que eu lutava naquela época. Não lembro. Espero que tenha valido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I fought forever with no reason. Now I have one. It's you, {trainer}. That's enough.",
+        "pt_br": "{sound}. Lutei pra sempre sem motivo. Agora tenho um. É você, {trainer}. Basta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You can't hit a ghost, {trainer}. But a ghost can hit you. Remember that before you yell at me.",
+        "pt_br": "{sound}. Você não acerta um fantasma, {trainer}. Mas um fantasma te acerta. Lembra disso antes de gritar comigo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I stood watch over your camp all night. Spirits don't sleep. Nothing got close.",
+        "pt_br": "{sound}. Fiquei de vigia no seu acampamento a noite toda. Espírito não dorme. Nada chegou perto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop flinching every time I appear. I'm a fighter. A dead one, maybe. Still a fighter.",
+        "pt_br": "{sound}. Para de pular toda vez que eu apareço. Sou lutador. Um lutador morto, talvez. Ainda um lutador."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I shadowboxed in front of the Villager's window at midnight! He saw a fist floating in the dark! Hehe!",
+        "pt_br": "{sound}! Fiz sombra-boxe na frente da janela do aldeão à meia-noite! Ele viu um punho flutuando no escuro! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young spirit didn't know it was gone. I sat with it until it understood. Then I showed it how to rest.",
+        "pt_br": "{sound}. Um espírito novo não sabia que tinha partido. Fiquei com ele até entender. Depois mostrei como descansar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Jab through walls! Kick through trees! Nothing can block me! Let's fight!",
+        "pt_br": "{sound}! Jab através da parede! Chute através da árvore! Nada me bloqueia! Vamos lutar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A fighter keeps going until the end. I passed the end and kept going. Is that strength, or is it stubbornness?",
+        "pt_br": "{sound}. Um lutador continua até o fim. Eu passei do fim e continuei. Isso é força ou teimosia?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Night. The old warriors rise. I can hear them training in the dark. I'll join them later.",
+        "pt_br": "{sound}. Noite. Os guerreiros antigos se levantam. Consigo ouvir eles treinando no escuro. Vou me juntar depois."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Full moon. Spirits are strongest tonight. My fists feel heavier. In a good way.",
+        "pt_br": "{sound}. Lua cheia. Os espíritos tão mais fortes hoje. Meus punhos parecem mais pesados. No bom sentido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Bright sun. I feel thin. Faded. A ghost fighter at half strength. Let's find shade.",
+        "pt_br": "{sound}. Sol forte. Me sinto fin{s:o|a|e}. Apagad{s:o|a|e}. Um lutador fantasma pela metade. Vamos achar sombra."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Spooky place. Many spirits here. Some are warriors. They're nodding at me. Respect between the dead.",
+        "pt_br": "{sound}. Lugar sinistro. Muitos espíritos aqui. Alguns são guerreiros. Tão acenando pra mim. Respeito entre os mortos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Undead. Clumsy, slow, no technique. Let me show them how a real dead fighter moves.",
+        "pt_br": "{sound}. Mortos-vivos. Desajeitados, lentos, sem técnica. Me deixa mostrar como um lutador morto de verdade se mexe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "near": [
+          "skeleton",
+          "zombie"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Soul sand. So many faces in it. So many who stopped fighting. I won't stop.",
+        "pt_br": "{sound}. Areia das almas. Tanto rosto nela. Tanta gente que parou de lutar. Eu não vou parar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "block": "soul"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. The spirit of a fighter rises. Begin.",
+        "pt_br": "{sound}. Saí. O espírito de um lutador se levanta. Começa."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} couldn't hit a ghost. The ghost could hit {foe}. Simple.",
+        "pt_br": "{sound}. {foe} não conseguiu acertar um fantasma. O fantasma conseguiu acertar {foe}. Simples."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} saw through me. Respect. I've lost before. I'll fight again. I always do.",
+        "pt_br": "{sound}. {foe} enxergou através de mim. Respeito. Já perdi antes. Vou lutar de novo. Sempre luto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my spirit is thin, {trainer}. Let me rest in the shade. I'll gather myself.",
+        "pt_br": "{sound}... meu espírito tá fraco, {trainer}. Me deixa descansar na sombra. Vou me recompor."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} tries to spar with me. Every punch goes right through me. {mate} gets so angry. Hehe.",
+        "pt_br": "{sound}~ {mate} tenta treinar comigo. Todo soco me atravessa. {mate} fica tão irritad{m:o|a|e}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I fought forever without knowing why. Now I fight for you, {trainer}. Finally, it means something.",
+        "pt_br": "{sound}. Lutei pra sempre sem saber por quê. Agora luto por você, {trainer}. Finalmente, significa alguma coisa."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

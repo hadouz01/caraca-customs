@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:axes",
+  "order": 10,
+  "title": {
+    "en_us": "Axe",
+    "pt_br": "Machado"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "3 of the material in a corner and 2 sticks below the top one.",
+        "pt_br": "3 do material num canto e 2 gravetos abaixo do de cima."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every axe the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de machado que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lines": [
+    {
+      "id": "shy_1",
+      "text": {
+        "en_us": "...Please don't look at me too much. {sound}...",
+        "pt_br": "...Por favor, não me olha muito. {sound}..."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "shy_2",
+      "text": {
+        "en_us": "{sound_twice}... There are a lot of people around... can I hide behind you, {trainer}?",
+        "pt_br": "{sound_twice}... Tem muita gente por aqui... posso me esconder atrás de você, {trainer}?"
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "shy_3",
+      "text": {
+        "en_us": "{sound}! I'm only brave when you're around, {trainer}.",
+        "pt_br": "{sound}! Eu só sou corajos{s:o|a|e} quando você tá por perto, {trainer}."
+      },
+      "when": {
+        "temperament": "shy",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "shy_4",
+      "text": {
+        "en_us": "I wanted to say hi to that Pokémon... but I got nervous. {sound}...",
+        "pt_br": "Eu queria dar oi pra aquele Pokémon... mas fiquei nervos{s:o|a|e}. {sound}..."
+      },
+      "when": {
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}... there are new Pokémon around. Can we wait until they leave, {trainer}?",
+        "pt_br": "{sound}... tem Pokémon novos por aqui. A gente pode esperar eles irem embora, {trainer}?"
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I said hi to a Pokémon. Very quietly. It didn't hear. {sound}... That's okay.",
+        "pt_br": "Dei oi pra um Pokémon. Bem baixinho. Ele não ouviu. {sound}... Tudo bem."
+      },
+      "when": {
+        "temperament": "shy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... I'll stand behind you during the next introduction, okay, {trainer}?",
+        "pt_br": "{sound}... vou ficar atrás de você na próxima apresentação, tá, {trainer}?"
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Crowds make my heart race. Villages are the worst. So many Villagers staring. {sound}...",
+        "pt_br": "Multidão deixa meu coração disparado. Vila é o pior. Tanto Aldeão encarando. {sound}..."
+      },
+      "when": {
+        "temperament": "shy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}... you're easy to talk to, {trainer}. Not many are.",
+        "pt_br": "{sound}... é fácil conversar com você, {trainer}. Não é com muitos."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I made up a little song. I'll sing it... someday. Maybe. {sound}.",
+        "pt_br": "Inventei uma musiquinha. Vou cantar... um dia. Talvez. {sound}."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... did everyone see me trip, {trainer}? Please say no. (⁄ ⁄>⁄ ▽ ⁄<⁄ ⁄)",
+        "pt_br": "{sound}... todo mundo me viu tropeçar, {trainer}? Diz que não. (⁄ ⁄>⁄ ▽ ⁄<⁄ ⁄)"
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I'm braver than I was. Just a little. Every day a little more. {sound}.",
+        "pt_br": "Tô mais corajos{s:o|a|e} do que antes. Só um pouquinho. Cada dia um pouco mais. {sound}."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}... can I hold onto your sleeve, {trainer}? Just for a bit.",
+        "pt_br": "{sound}... posso segurar na sua manga, {trainer}? Só um pouquinho."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Quiet places are my favorite. Like this one, with no Villagers around. Just you, {trainer}. {sound}~",
+        "pt_br": "Lugares quietos são meus favoritos. Que nem esse, sem Aldeão por perto. Só você, {trainer}. {sound}~"
+      },
+      "when": {
+        "temperament": "shy"
+      },
+      "tone": [
+        "sweet",
+        "calm"
+      ]
+    }
+  ]
+}

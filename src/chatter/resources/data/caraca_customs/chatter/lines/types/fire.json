@@ -1,0 +1,274 @@
+{
+  "lines": [
+    {
+      "id": "warm_1",
+      "text": {
+        "en_us": "Cold? Stand next to me, {trainer}. I'm toasty! {sound}~",
+        "pt_br": "Com frio? Fica do meu lado, {trainer}. Eu tô quentinh{s:o|a|e}! {sound}~"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "flame_1",
+      "text": {
+        "en_us": "My flame is burning bright today! I feel unstoppable! {sound}!",
+        "pt_br": "Minha chama tá queimando forte hoje! Me sinto imparável! {sound}!"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "Rain... my flame hates this. {trainer}, can we find a roof? {sound}...",
+        "pt_br": "Chuva... minha chama odeia isso. {trainer}, a gente acha um teto? {sound}..."
+      },
+      "when": {
+        "type": "fire",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      }
+    },
+    {
+      "id": "hot_1",
+      "text": {
+        "en_us": "Ahh, this heat is perfect. I could live here! {sound}~",
+        "pt_br": "Ahh, esse calor é perfeito. Eu moraria aqui! {sound}~"
+      },
+      "when": {
+        "type": "fire",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "This cold is putting my flame to the test... {sound}...",
+        "pt_br": "Esse frio tá testando minha chama... {sound}..."
+      },
+      "when": {
+        "type": "fire",
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "cook_1",
+      "text": {
+        "en_us": "{trainer}, want me to roast some berries? I'm basically a campfire. {sound}.",
+        "pt_br": "{trainer}, quer que eu asse umas frutas? Eu sou praticamente uma fogueira. {sound}."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "This place is amazing! Lava everywhere! {sound_twice}!",
+        "pt_br": "Esse lugar é incrível! Lava pra todo lado! {sound_twice}!"
+      },
+      "when": {
+        "type": "fire",
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Stay away from the dry grass, okay? Just in case. {sound}.",
+        "pt_br": "{sound_long}... Fica longe do mato seco, tá? Só por precaução."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "My insides are warm and cozy. It's like a little campfire. {sound}~",
+        "pt_br": "Por dentro eu tô quentinh{s:o|a|e}. Parece uma fogueirinha. {sound}~"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! My flame flickers when I'm happy. {trainer}, look how it's dancing now!",
+        "pt_br": "{sound}! Minha chama tremula quando tô feliz. {trainer}, olha como ela tá dançando!"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Water types make me sweat. Or steam. Probably steam. {sound}.",
+        "pt_br": "Tipo Água me faz suar. Ou soltar vapor. Provavelmente vapor. {sound}."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ Want me to warm your hands, {trainer}? Careful, not too close.",
+        "pt_br": "{sound}~ Quer que eu esquente suas mãos, {trainer}? Cuidado, não chega muito perto."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I could light a campfire for the whole team tonight. {sound}! Marshmallows, {trainer}?",
+        "pt_br": "Posso acender uma fogueira pro time todo hoje. {sound}! Marshmallow, {trainer}?"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Every fire starts small. So did I.",
+        "pt_br": "{sound}. Todo fogo começa pequeno. Eu também comecei."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "The forest makes me nervous. Too many things that burn. {sound}...",
+        "pt_br": "A floresta me deixa nervos{s:o|a|e}. Coisa demais que pega fogo. {sound}..."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! I'm burning with motivation today! Literally!",
+        "pt_br": "{sound_twice}! Tô pegando fogo de motivação hoje! Literalmente!"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Rock types throw stones at my fire. Rude. {sound}.",
+        "pt_br": "Tipo Pedra joga pedra no meu fogo. Que grosseria. {sound}."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. When my flame is calm, my mind is calm. Right now, both are.",
+        "pt_br": "{sound}. Quando minha chama tá calma, minha mente tá calma. Agora as duas tão."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I toasted a berry by accident. It was delicious! {sound}~ Want one, {trainer}?",
+        "pt_br": "Tostei uma fruta sem querer. Ficou uma delícia! {sound}~ Quer uma, {trainer}?"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! {move:fireblast}! ...Sorry, I was practicing in my head.",
+        "pt_br": "{sound}! {move:fireblast}! ...Desculpa, tava treinando na cabeça."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Sunny days make my flame roar. {sound_long}! Let's battle in the sun, {trainer}!",
+        "pt_br": "Dias de sol fazem minha chama rugir. {sound_long}! Vamos batalhar no sol, {trainer}!"
+      },
+      "when": {
+        "type": "fire",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. Steel and grass types fear me. Ice types fear me most. Hehe.",
+        "pt_br": "{sound}. Tipo Aço e Planta têm medo de mim. Tipo Gelo tem mais ainda. Hehe."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Lava, magma, volcanoes... my dream vacation. {sound}~",
+        "pt_br": "Lava, magma, vulcões... minhas férias dos sonhos. {sound}~"
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. My fire burns brightest when I'm protecting you, {trainer}.",
+        "pt_br": "{sound}. Meu fogo brilha mais forte quando tô te protegendo, {trainer}."
+      },
+      "when": {
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

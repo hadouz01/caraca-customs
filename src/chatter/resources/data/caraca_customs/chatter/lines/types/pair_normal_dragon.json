@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon that doesn't need flames or storms. Just size, scales and stubbornness.",
+        "pt_br": "{sound}. Um dragão que não precisa de chamas nem tempestades. Só tamanho, escamas e teimosia."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Other dragons hoard gold. I hoard naps. Much easier to carry.",
+        "pt_br": "{sound}. Outros dragões guardam ouro. Eu guardo sonecas. Bem mais fácil de carregar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. People expect a dragon to be terrifying. I'm mostly just big and hungry. Disappointing, I know.",
+        "pt_br": "{sound}. As pessoas esperam que um dragão seja aterrorizante. Eu sou mais grande e com fome. Decepcionante, eu sei."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Ice, Fairy, Fighting, other dragons. A lot of things want a piece of a plain dragon.",
+        "pt_br": "{sound}. Gelo, Fada, Lutador, outros dragões. Muita coisa quer um pedaço de um dragão simples."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ghost moves pass through me. Dragons with no ghost problems. Rare, {trainer}. Appreciate it.",
+        "pt_br": "{sound}. Golpes Fantasma passam por mim. Dragão sem problema com fantasma. Raro, {trainer}. Valoriza."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! My roar is plain but loud! Very loud! Want to hear it? Too late! ROAR!",
+        "pt_br": "{sound}! Meu rugido é simples mas alto! Muito alto! Quer ouvir? Tarde demais! ROAR!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. No fancy breath attack. I just lean on things until they move. Works every time.",
+        "pt_br": "{sound}. Nada de sopro chique. Eu só me apoio nas coisas até elas saírem do lugar. Funciona sempre."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I tried to look majestic on that hill. A Wooloo bumped into me and I rolled down. Still majestic.",
+        "pt_br": "{sound}~ Tentei parecer majestos{s:o|a|e} naquele morro. Um Wooloo esbarrou em mim e eu rolei ladeira abaixo. Ainda majestos{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Old dragon blood in a simple body. I don't need to show it. It's there when it counts.",
+        "pt_br": "{sound}. Sangue antigo de dragão num corpo simples. Não preciso mostrar. Tá ali quando importa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! A cave! A big cave! Dragons love caves! Can we go in? Please, {trainer}?",
+        "pt_br": "{sound}! Uma caverna! Uma caverna grande! Dragões adoram caverna! Podemos entrar? Por favor, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons choose who they follow. I chose you, {trainer}. I don't do that lightly.",
+        "pt_br": "{sound}. Dragões escolhem quem seguem. Eu escolhi você, {trainer}. Não faço isso à toa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A dragon is not a horse, {trainer}. Ask nicely. Or don't ask at all.",
+        "pt_br": "{sound}. Um dragão não é um cavalo, {trainer}. Pede com educação. Ou nem pede."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Curl up against my side, {trainer}. Dragon scales stay warm all night. I'll keep still. Promise.",
+        "pt_br": "{sound}~ Se enrola do meu lado, {trainer}. Escama de dragão fica quente a noite toda. Vou ficar parad{s:o|a|e}. Prometo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone wants a flashy dragon. I'm the plain kind. Deal with it.",
+        "pt_br": "{sound}. Todo mundo quer um dragão chamativo. Eu sou do tipo simples. Aceita."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stomped near the Villager's house and his whole shelf shook. He thinks it's an earthquake. Hehe!",
+        "pt_br": "{sound}! Pisei forte perto da casa do aldeão e a estante inteira tremeu. Ele acha que foi terremoto. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Big body, careful steps. The little ones run between my legs and I never step on them. That's a dragon's job too.",
+        "pt_br": "{sound}. Corpo grande, passos cuidadosos. Os pequenos correm entre minhas pernas e eu nunca piso neles. Isso também é trabalho de dragão."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I want to wrestle something huge today! A boulder! A tree! A mountain! Anything!",
+        "pt_br": "{sound}! Quero lutar com algo enorme hoje! Um pedregulho! Uma árvore! Uma montanha! Qualquer coisa!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Am I a dragon who's a little ordinary, or an ordinary Pokémon who's a little dragon? Both, I think. That's fine.",
+        "pt_br": "{sound_long}. Eu sou um dragão um pouco comum, ou um Pokémon comum um pouco dragão? Os dois, acho. Tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Cold air. My scales hate it. Find me a fire and a blanket, {trainer}. A big blanket.",
+        "pt_br": "{sound}. Ar frio. Minhas escamas odeiam. Me acha uma fogueira e um cobertor, {trainer}. Um cobertor grande."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Warm sun on scales. Dragons were made for days like this. Let me lie here a while.",
+        "pt_br": "{sound}~ Sol quente nas escamas. Dragões foram feitos pra dias assim. Me deixa deitar aqui um pouco."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I'll sleep with one eye open. Dragons always do. Rest, {trainer}.",
+        "pt_br": "{sound}. Noite. Vou dormir com um olho aberto. Dragões sempre fazem isso. Descansa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. High cliffs, wide view. Dragons in the old stories always lived somewhere like this.",
+        "pt_br": "{sound}. Penhascos altos, vista larga. Os dragões das histórias antigas sempre moravam num lugar assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "biome": [
+          "mountain",
+          "hill"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Gold nearby. I don't hoard it. But I like looking at it. A little. A lot.",
+        "pt_br": "{sound}. Ouro aqui perto. Eu não guardo. Mas gosto de olhar. Um pouco. Muito."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "block": "gold"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That iron giant is staring at me. Big meets big. Let's see who looks away first.",
+        "pt_br": "{sound}. Aquele gigante de ferro tá me encarando. Grande contra grande. Vamos ver quem desvia o olhar primeiro."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Make room! There's a dragon here!",
+        "pt_br": "{sound}! Saí! Abre espaço! Tem um dragão aqui!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} learned that plain dragons still hit like dragons.",
+        "pt_br": "{sound}! {foe} aprendeu que dragão simples ainda bate como dragão."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} beat a dragon. Fine. Enjoy it. It won't last.",
+        "pt_br": "{sound}... {foe} venceu um dragão. Tá bom. Aproveita. Não vai durar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... even dragons get tired, {trainer}. Let me lie down. Just for a bit.",
+        "pt_br": "{sound}... até dragão cansa, {trainer}. Me deixa deitar. Só um pouco."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} has the flashy dragon look. I have the sturdy one. We make a good pair.",
+        "pt_br": "{sound}. {mate} tem o visual de dragão chamativo. Eu tenho o resistente. A gente faz uma boa dupla."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Not every dragon needs a legend. Some just need a good trainer and a warm spot. I have both.",
+        "pt_br": "{sound}. Nem todo dragão precisa de uma lenda. Alguns só precisam de um bom treinador e de um lugar quente. Eu tenho os dois."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

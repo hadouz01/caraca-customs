@@ -1,0 +1,13 @@
+{
+	"required": false,
+	"package": "com.caraca.customs.mixin.battleextras",
+	"plugin": "com.caraca.customs.mixin.plugin.BattleExtrasMixinPlugin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BattleExtrasCountBallMixin",
+		"BattleExtrasPartyBallMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

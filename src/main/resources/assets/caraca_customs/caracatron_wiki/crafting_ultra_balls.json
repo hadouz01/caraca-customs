@@ -1,0 +1,47 @@
+{
+  "category": "crafting",
+  "group": "ultra_balls",
+  "tier": "moderate",
+  "subject": "ultra_balls",
+  "order": 20,
+  "title": {
+    "en_us": "Crafting Ultra Poké Balls",
+    "pt_br": "Criando Ultra Pokébolas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "An Ultra Poké Ball starts from a Regular Poké Ball of the same color, in the middle, with a **{ultra_material}** on each side and apricorns of its colors on top and at the bottom. Each recipe makes 2.",
+        "pt_br": "Uma Ultra Pokébola começa de uma Pokébola Regular da mesma cor, no meio, com um **{ultra_material}** de cada lado e bolotas das cores dela em cima e embaixo. Cada receita faz 2."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The server can ask for one more item in the empty corners. The grid always shows the recipe of this world.",
+        "pt_br": "O servidor pode pedir mais um item nos cantos vazios. A grade sempre mostra a receita deste mundo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Clay shaped by ancient hands and filled with a restless spirit. I was made to guard. I still do.",
+        "pt_br": "{sound}. Argila moldada por mãos antigas e cheia de um espírito inquieto. Fui feit{s:o|a|e} pra proteger. Ainda protejo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fighting and Electric can't touch me. Poison, Bug and Rock barely do.",
+        "pt_br": "{sound}. Normal, Lutador e Elétrico nem encostam em mim. Veneno, Inseto e Pedra mal atingem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice, Ghost and Dark. Things that wash away clay or unsettle a spirit. I endure them.",
+        "pt_br": "{sound}. Água, Planta, Gelo, Fantasma e Sombrio. Coisas que lavam a argila ou perturbam o espírito. Eu aguento."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Old builders made giants of clay and bound spirits inside. To protect their people. Their people are gone. I'm still guarding.",
+        "pt_br": "{sound_long}. Construtores antigos faziam gigantes de argila e prendiam espíritos dentro. Pra proteger o povo deles. O povo se foi. Eu continuo de guarda."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I don't remember who I was before the clay. Only the order: protect. I've decided it means you now.",
+        "pt_br": "{sound}. Não lembro quem eu era antes da argila. Só da ordem: proteger. Decidi que agora isso significa você."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I stood perfectly still in the Villager's garden. Then my eyes lit up. He hasn't gardened since. Hehe.",
+        "pt_br": "{sound}. Fiquei completamente parad{s:o|a|e} no jardim do aldeão. Aí meus olhos acenderam. Ele não mexeu mais no jardim desde então. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Cracks in my clay let out a little light. My spirit, leaking. It doesn't hurt. It just glows.",
+        "pt_br": "{sound}. As rachaduras da minha argila deixam escapar um pouco de luz. Meu espírito, vazando. Não dói. Só brilha."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Rain. Every drop softens me. Every storm is a slow ending. I hate rain more than anything.",
+        "pt_br": "{sound}. Chuva. Cada gota me amolece. Cada tempestade é um fim lento. Odeio chuva mais que tudo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy body, ancient spirit, silent watch. I don't sleep. I don't tire. I guard.",
+        "pt_br": "{sound}. Corpo pesado, espírito antigo, vigia silenciosa. Não durmo. Não canso. Protejo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... sometimes I feel the old builders' hands on my clay. Like a memory of being made. It's lonely, remembering.",
+        "pt_br": "{sound}... às vezes sinto as mãos dos construtores antigos na minha argila. Como uma lembrança de ser feit{s:o|a|e}. É solitário, lembrar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My makers gave me an order. You gave me a reason, {trainer}. A reason is stronger.",
+        "pt_br": "{sound}. Quem me fez me deu uma ordem. Você me deu um motivo, {trainer}. Motivo é mais forte."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I guard because it's my purpose, {trainer}. Not because I like you. Today, I don't.",
+        "pt_br": "{sound}. Protejo porque é meu propósito, {trainer}. Não porque gosto de você. Hoje, não gosto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I stood by your tent all night, not moving. Something approached at dawn. It saw my eyes and left.",
+        "pt_br": "{sound}. Fiquei do lado da sua barraca a noite toda, sem me mexer. Algo se aproximou no amanhecer. Viu meus olhos e foi embora."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop knocking on my chest. It's hollow, yes. It echoes, yes. It's also me. Stop.",
+        "pt_br": "{sound}. Para de bater no meu peito. É oco, sim. Ecoa, sim. Também sou eu. Para."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I followed the Villager home without making a sound. Every time he turned around, I was a statue. Hehe. He's very nervous now.",
+        "pt_br": "{sound}. Segui o aldeão até em casa sem fazer barulho. Toda vez que ele virava, eu era estátua. Hehe. Ele tá muito nervoso agora."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little spirit was wandering, scared. I let it rest inside a crack in my clay. It's warm in there. It's still there.",
+        "pt_br": "{sound}. Um espiritozinho tava vagando, com medo. Deixei ele descansar numa rachadura da minha argila. É quentinho lá dentro. Ainda tá lá."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! The ancient guardian wakes! March! Stomp! Nothing passes!",
+        "pt_br": "{sound}! O guardião antigo acorda! Marcha! Pisa! Nada passa!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Clay crumbles. Spirits fade. One day both will be gone and only the order will remain. Protect. I hope someone hears it.",
+        "pt_br": "{sound_long}. Argila esfarela. Espírito apaga. Um dia os dois vão sumir e só a ordem vai ficar. Proteger. Espero que alguém escute."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Shelter, {trainer}! Please! My clay!",
+        "pt_br": "{sound}! Chuva! Abrigo, {trainer}! Por favor! Minha argila!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Dry heat. Hard clay. Strong spirit. A good day to stand guard.",
+        "pt_br": "{sound}~ Calor seco. Argila firme. Espírito forte. Bom dia pra ficar de guarda."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. My eyes glow through the cracks. Anything out there sees them and stays away. Sleep, {trainer}.",
+        "pt_br": "{sound}. Noite. Meus olhos brilham pelas rachaduras. O que tiver lá fora vê e fica longe. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old ruins under the sand. My makers lived here. I can feel their footsteps still.",
+        "pt_br": "{sound}. Ruínas antigas debaixo da areia. Quem me fez morava aqui. Ainda sinto os passos deles."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Spooky place. Many spirits. None as old as me. They keep their distance. Respect.",
+        "pt_br": "{sound}. Lugar sinistro. Muitos espíritos. Nenhum tão velho quanto eu. Mantêm distância. Respeito."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Clay. Raw clay. Unshaped. Waiting to become something. Like I once was.",
+        "pt_br": "{sound}. Argila. Argila crua. Sem forma. Esperando virar alguma coisa. Como eu já fui."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. The guardian stands.",
+        "pt_br": "{sound}. Saí. O guardião se ergue."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} challenged an ancient guardian. Ancient guardians don't fall.",
+        "pt_br": "{sound}. {foe} desafiou um guardião antigo. Guardião antigo não cai."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} washed away my clay. I've crumbled before. I'll be reshaped. The spirit remains.",
+        "pt_br": "{sound}. {foe} lavou minha argila. Já esfarelei antes. Vou ser remoldad{s:o|a|e}. O espírito fica."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracks spreading, light leaking, {trainer}. Somewhere dry and dark. Let me settle.",
+        "pt_br": "{sound}... rachadura se espalhando, luz vazando, {trainer}. Um lugar seco e escuro. Me deixa assentar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still step back every time {mate} splashes. Clay remembers rain.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda dou um passo pra trás toda vez que {mate} espirra água. Argila lembra da chuva."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. My makers are dust. Their cities are sand. But I found someone new to guard. You, {trainer}. Always.",
+        "pt_br": "{sound}. Quem me fez virou pó. As cidades viraram areia. Mas achei alguém novo pra proteger. Você, {trainer}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -5,14 +5,26 @@ import com.caraca.customs.config.Feature
 import com.caraca.customs.constants.ExpDivisionMethod
 import com.caraca.customs.constants.ExpShareMethod
 import com.cobblemon.mod.common.Cobblemon
+import com.cobblemon.mod.common.api.Priority
+import com.cobblemon.mod.common.api.events.CobblemonEvents
+import com.cobblemon.mod.common.api.events.battles.BattleEndedEvent
+import com.cobblemon.mod.common.api.events.pokemon.ExperienceGainedEvent
+import com.cobblemon.mod.common.api.events.pokemon.PokemonCapturedEvent
+import com.cobblemon.mod.common.api.pokemon.experience.BattleExperienceSource
 import com.cobblemon.mod.common.api.pokemon.experience.ExperienceCalculator
+import com.cobblemon.mod.common.api.pokemon.experience.SidemodExperienceSource
 import com.cobblemon.mod.common.api.pokemon.stats.EvCalculator
 import com.cobblemon.mod.common.api.pokemon.stats.Stat
 import com.cobblemon.mod.common.api.tags.CobblemonItemTags
+import com.cobblemon.mod.common.battles.BattleRegistry
 import com.cobblemon.mod.common.battles.actor.PlayerBattleActor
 import com.cobblemon.mod.common.battles.pokemon.BattlePokemon
 import com.cobblemon.mod.common.pokemon.Pokemon
+import com.cobblemon.mod.common.pokemon.OriginalTrainerType
+import com.cobblemon.mod.common.pokemon.requirements.LevelRequirement
+import com.cobblemon.mod.common.util.party
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents
+import kotlin.math.pow
 import kotlin.math.roundToInt
 
 /**
@@ -25,8 +37,11 @@ import kotlin.math.roundToInt
  * `ExpShareAllMixin` lets every member reach the calculator, and every slice still goes through Cobblemon's experience
  * event, so the level cap and Cobblemon's battle rules still apply.
  *
+ * A Pokémon captured in a battle also gives its experience to the party, as if it had been defeated (Cobblemon gives
+ * nothing for captures), through the same calculator.
+ *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 object ExpShareAll {
 
@@ -48,6 +63,94 @@ object ExpShareAll {
                 Cobblemon.evYieldCalculator = ExpShareAllEvCalculator(currentEvs)
             }
         }
+        CobblemonEvents.BATTLE_ENDED.subscribe(Priority.NORMAL, ::awardForCaptures)
+        CobblemonEvents.POKEMON_CAPTURED.subscribe(Priority.NORMAL, ::awardForFreeCaptures)
+        CobblemonEvents.EXPERIENCE_GAINED_EVENT_PRE.subscribe(Priority.HIGHEST, ::awardTrainer)
+    }
+
+    /**
+     * Gives the trainer Minecraft experience for the experience a Pokémon that fought earns, `trainerExpRate` points for
+     * each one. Only Pokémon that faced the opponent count, so the benched ones don't pay the trainer again. It listens
+     * before the level cap trims the amount, so a Pokémon at the cap still pays what it would have earned.
+     */
+    private fun awardTrainer(event: ExperienceGainedEvent.Pre) {
+        if (!Feature.EXP_SHARE_ALL.isEnabled || event.experience <= 0) return
+        val source = event.source as? BattleExperienceSource ?: return
+        if (source.facedPokemon.isEmpty()) return
+
+        val player = event.pokemon.getOwnerPlayer() ?: return
+        val points = (event.experience * DynamicConfig.data.defaultExpShareConfig.trainerExpRate).roundToInt()
+        if (points > 0) player.giveExperiencePoints(points)
+    }
+
+    /**
+     * Gives the party the experience of the Pokémon captured in a battle, the same it would give if it had been
+     * defeated. Cobblemon only rewards fainted opponents, and a captured one is still alive, so it gets nothing. The
+     * experience goes through the same calculator and the same event as a victory, so the division, Lucky Egg, Exp. Share
+     * and the level cap work the same way.
+     */
+    private fun awardForCaptures(event: BattleEndedEvent) {
+        if (!event.wasCapture || !Feature.EXP_SHARE_ALL.isEnabled) return
+
+        val captured = event.battle.actors.flatMap { it.pokemonList }.filter { it.gone && it.health > 0 }
+        for (target in captured) {
+            val wildTeamGone = target.actor.pokemonList.all { it.health <= 0 || it.gone }
+            if (!wildTeamGone && !Cobblemon.config.awardExperienceOnBattleLoss) continue
+
+            for (winner in target.actor.getSide().getOppositeSide().actors.filterIsInstance<PlayerBattleActor>()) {
+                for (member in winner.pokemonList.filter { it.health > 0 }) {
+                    val experience = Cobblemon.experienceCalculator.calculate(member, target, 1.0) * DynamicConfig.data.defaultExpShareConfig.captureExpRate
+                    if (experience >= 1) winner.awardExperience(member, experience.roundToInt())
+                }
+            }
+        }
+    }
+
+    /**
+     * Gives the party the experience of a Pokémon captured outside a battle (user rule), `captureExpRate` of what it would
+     * give if it had been defeated: the Pokémon sent out (or the first healthy one) is the one that would have fought, its
+     * experience without a held item is the base, and every other healthy member earns that same base, each one boosted by
+     * its own Lucky Egg. The trainer earns Minecraft experience once, from that base (user rule), like a fighter that wins.
+     * The captured Pokémon doesn't get any, and captures in a battle are left to [awardForCaptures].
+     * The level cap trims it through Cobblemon's experience event.
+     */
+    private fun awardForFreeCaptures(event: PokemonCapturedEvent) {
+        if (!Feature.EXP_SHARE_ALL.isEnabled) return
+        if (BattleRegistry.getBattleByParticipatingPlayer(event.player) != null) return
+        val rate = DynamicConfig.data.defaultExpShareConfig.captureExpRate
+        if (rate <= 0.0f) return
+
+        val members = event.player.party().filter { it.currentHealth > 0 && it !== event.pokemon }
+        val fighter = members.firstOrNull { it.entity != null } ?: members.firstOrNull() ?: return
+        val base = defeatExperience(fighter, event.pokemon, event.player.uuid.toString()) * rate
+        val source = SidemodExperienceSource("caraca_customs")
+        val points = (base * DynamicConfig.data.defaultExpShareConfig.trainerExpRate).roundToInt()
+        if (points > 0) event.player.giveExperiencePoints(points)
+        for (member in members) {
+            val experience = (base * heldItemMultiplier(member)).roundToInt()
+            if (experience > 0) member.addExperienceWithPlayer(event.player, source, experience)
+        }
+    }
+
+    /**
+     * Experience a Pokémon would earn for defeating another one, without a held item boost. It is Cobblemon's standard
+     * formula, which needs a battle to read its values from, so it is written again here for a capture with none.
+     *
+     *  victor Pokémon earning the experience.
+     *  defeated Pokémon that would have been defeated.
+     *  trainerId UUID of the trainer, as text, to tell the Pokémon's original trainer.
+     */
+    private fun defeatExperience(victor: Pokemon, defeated: Pokemon, trainerId: String): Double {
+        val opponentLevel = defeated.level
+        val term1 = defeated.form.baseExperienceYield * opponentLevel / 5.0
+        val term3 = ((2.0 * opponentLevel + 10) / (opponentLevel + victor.level + 10)).pow(2.5)
+        val nonOtBonus = if (victor.originalTrainerType == OriginalTrainerType.PLAYER && victor.originalTrainer == trainerId) 1.0 else 1.5
+        val evolutionMultiplier = if (victor.evolutionProxy.server().any { evolution ->
+            val requirements = evolution.requirements.asSequence()
+            requirements.any { it is LevelRequirement } && requirements.all { it.check(victor) }
+        }) 1.2 else 1.0
+        val affectionMultiplier = if (victor.friendship >= 220) 1.2 else 1.0
+        return (term1 * term3 + 1) * nonOtBonus * evolutionMultiplier * affectionMultiplier * Cobblemon.config.experienceMultiplier
     }
 
     /**
@@ -183,7 +286,7 @@ object ExpShareAll {
  * @property delegate Calculator used for the base experience and whenever Exp. Share All doesn't apply.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 class ExpShareAllCalculator(private val delegate: ExperienceCalculator) : ExperienceCalculator {
 
@@ -200,7 +303,7 @@ class ExpShareAllCalculator(private val delegate: ExperienceCalculator) : Experi
  * @property delegate Calculator used for every Pokémon that faced the opponent or really holds an Exp. Share.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 class ExpShareAllEvCalculator(private val delegate: EvCalculator) : EvCalculator {
 

@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Burning fists! Blazing kicks! I don't fight warm, I fight on fire!",
+        "pt_br": "{sound}! Punhos em chamas! Chutes ardentes! Eu não luto quente, eu luto em chamas!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Steel, Ice, Bug, Grass and Dark. All of them break or burn against me.",
+        "pt_br": "{sound}. Aço, Gelo, Inseto, Planta e Sombrio. Todos quebram ou queimam contra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Psychic, Flying, Water, Ground. My mind is focused, but four types still find a way in.",
+        "pt_br": "{sound}. Psíquico, Voador, Água, Terrestre. Minha mente é focada, mas quatro tipos ainda acham um jeito de entrar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My training warms me up so much that my flame grows with every punch. Hot workout.",
+        "pt_br": "{sound}. Meu treino me esquenta tanto que minha chama cresce a cada soco. Treino quente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}! A true fighter's spirit burns. Mine just burns more literally.",
+        "pt_br": "{sound}! O espírito de um verdadeiro lutador queima. O meu só queima mais literalmente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Fire teaches you control. Too much and you burn out. Too little and you go cold. Same with fighting.",
+        "pt_br": "{sound}. O fogo ensina controle. Demais e você se apaga. De menos e você esfria. Na luta é igual."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! A hundred burning punches before lunch! Count with me, {trainer}! One! Two! Ow, hot! Three!",
+        "pt_br": "{sound}! Cem socos flamejantes antes do almoço! Conta comigo, {trainer}! Um! Dois! Ai, quente! Três!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Every scar on my body was earned. Some are burns. Those were from training too hard.",
+        "pt_br": "{sound}. Cada cicatriz no meu corpo foi conquistada. Algumas são queimaduras. Essas foram de treinar demais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Respect your opponent. Then set the arena on fire. In that order.",
+        "pt_br": "{sound}. Respeita o oponente. Depois põe fogo na arena. Nessa ordem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! When my flame goes high, my fists go fast! Let's see who can keep up!",
+        "pt_br": "{sound}! Quando minha chama sobe, meus punhos ficam rápidos! Vamos ver quem acompanha!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. We trained together, burned together, won together. My fire is your fire now, {trainer}.",
+        "pt_br": "{sound}. A gente treinou junto, queimou junto, venceu junto. Meu fogo agora é seu, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You call that a warm-up, {trainer}? I've sweated more standing still.",
+        "pt_br": "{sound}. Você chama isso de aquecimento, {trainer}? Já suei mais parad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Tired? Sit by me. Fighters share their fire after training. That's the rule. My rule.",
+        "pt_br": "{sound}. Cansad{t:o|a|e}? Senta do meu lado. Lutadores dividem o fogo depois do treino. Essa é a regra. Minha regra."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Hot head, fast fists. Pick your next words carefully, {trainer}.",
+        "pt_br": "{sound}. Cabeça quente, punhos rápidos. Escolhe bem as próximas palavras, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I punched the air so hard next to the Villager that his hat caught a breeze. He's still looking for it! Hehe!",
+        "pt_br": "{sound}! Soquei o ar com tanta força do lado do aldeão que o chapéu dele voou. Ele ainda tá procurando! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A fighter's fire should warm the weak, not burn them. That's what my master taught me.",
+        "pt_br": "{sound}. O fogo de um lutador deve aquecer os fracos, não queimar. Foi isso que meu mestre me ensinou."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Kicks! Punches! Flames! More! Faster! Hotter! Let's GO!",
+        "pt_br": "{sound}! Chutes! Socos! Chamas! Mais! Mais rápido! Mais quente! VAMOS!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I fight to get stronger. My flame burns to get brighter. Both end someday. So I make every round count.",
+        "pt_br": "{sound}. Eu luto pra ficar mais forte. Minha chama queima pra ficar mais brilhante. Os dois acabam um dia. Então faço cada round valer."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunrise training! The sun rises, my flame rises, my spirit rises!",
+        "pt_br": "{sound}! Treino ao nascer do sol! O sol sobe, minha chama sobe, meu espírito sobe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain on my flame. Hiss. I'll train anyway. Fire inside never goes out.",
+        "pt_br": "{sound}. Chuva na minha chama. Shhh. Vou treinar mesmo assim. O fogo de dentro nunca apaga."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night watch. My flame lights the camp and my fists guard it. Sleep, {trainer}.",
+        "pt_br": "{sound}. Vigia da noite. Minha chama ilumina o acampamento e meus punhos guardam. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Rocky ground, hot sun! The perfect dojo! Let's train here, {trainer}!",
+        "pt_br": "{sound}! Chão de pedra, sol quente! O dojô perfeito! Vamos treinar aqui, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "biome": [
+          "mountain",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. That iron giant looks tough. Iron melts, though. Hehe. Just saying.",
+        "pt_br": "{sound}. Aquele gigante de ferro parece forte. Mas ferro derrete. Hehe. Só comentando."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A campfire after training. Sit, stretch, warm up. A fighter's best reward.",
+        "pt_br": "{sound}. Uma fogueira depois do treino. Senta, alonga, esquenta. A melhor recompensa de um lutador."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "block": "campfire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Fists burning! Stance ready! Who wants to go first?",
+        "pt_br": "{sound}! Punhos em chamas! Postura pronta! Quem quer ir primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} took the heat and the hits! Good fight! Bow!",
+        "pt_br": "{sound}! {foe} aguentou o calor e os golpes! Boa luta! Reverência!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} put out my flame today. Tomorrow I train hotter.",
+        "pt_br": "{sound}... {foe} apagou minha chama hoje. Amanhã eu treino mais quente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... flame low, body sore. Still standing, {trainer}. Still burning. Barely.",
+        "pt_br": "{sound}... chama baixa, corpo dolorido. Ainda de pé, {trainer}. Ainda queimando. Por pouco."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Sparring later! Fair warning, my punches are hot!",
+        "pt_br": "{sound}! {mate}! Treino mais tarde! Aviso justo, meus socos são quentes!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Discipline is the fuel. My fire is the result. Never stop training, {trainer}.",
+        "pt_br": "{sound}. Disciplina é o combustível. Meu fogo é o resultado. Nunca para de treinar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

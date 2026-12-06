@@ -1,6 +1,7 @@
 package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.CaracaCustoms
+import com.caraca.customs.client.gui.caracatron.wiki.CaracatronWikiScreen
 import com.cobblemon.mod.common.CobblemonSounds
 import com.cobblemon.mod.common.client.CobblemonClient
 import com.cobblemon.mod.common.client.gui.pokedex.PokedexGUI
@@ -17,12 +18,12 @@ import org.lwjgl.opengl.GL11
 import java.lang.ref.WeakReference
 
 /**
- * Switches between the Caracatron's pages. Caraca, Drops and Materials are the same [CaracatronScreen], the Guide is
- * [CaracatronGuideScreen], and the Pokédex is Cobblemon's own, framed by `PokedexGUIMixin` through [isFramed], [render]
+ * Switches between the Caracatron's pages. Caraca, Drops and Materials are the same [CaracatronScreen], the Wiki is
+ * [CaracatronWikiScreen], and the Pokédex is Cobblemon's own, framed by `PokedexGUIMixin` through [isFramed], [render]
  * and the mouse methods below. A Pokédex opened from the item is never framed.
  *
  * @author hadouz01
- * @since 1.25.0
+ * @since 1.7.4
  */
 object CaracatronPages {
 
@@ -57,7 +58,8 @@ object CaracatronPages {
                 caracatron.showPage(page)
                 if (minecraft.screen !== caracatron) minecraft.setScreen(caracatron)
             }
-            CaracatronPage.GUIDE -> minecraft.setScreen(CaracatronGuideScreen(caracatron))
+            CaracatronPage.WIKI -> minecraft.setScreen(caracatron.wiki)
+            CaracatronPage.NOTES -> minecraft.setScreen(caracatron.notes)
             CaracatronPage.POKEDEX -> openPokedex(caracatron)
         }
     }
@@ -71,11 +73,12 @@ object CaracatronPages {
 
     /**
      * Builds the tooltip of a part that also changes with the mouse wheel (color select, filter bar): its own text, then a
-     * gray line saying the wheel works there too.
+     * gray line saying the wheel works there too, unless the wheel shortcuts are off ([CaracatronState.wheelLocked]).
      *
      * @param text Tooltip text of the part.
      */
     fun wheelTooltip(text: Component): List<Component> {
+        if (CaracatronState.wheelLocked) return listOf(text)
         return listOf(text, Component.translatable("text.caraca_customs.caracatron.wheel_hint").withStyle(ChatFormatting.GRAY))
     }
 
@@ -103,11 +106,13 @@ object CaracatronPages {
     fun colorFolder(screen: Screen): String? = if (isFramed(screen)) pokedexCaracatron?.folder else null
 
     /**
-     * Draws the page navigation and the screen color select over the Caracatron's Pokédex page, in white like on the
-     * other pages, and the color select's tooltip.
+     * Draws the side panel, the page navigation and the screen color select over the Caracatron's Pokédex page, in
+     * white like on the other pages, and their tooltips.
      *
      * Everything the Pokédex drew is flushed and the depth buffer cleared first, so the color select's drawer always
      * covers the Pokédex's right panel, whatever depth its models and texts were drawn at.
+     * The tooltips go [OVERLAY_Z] higher too, or the overlay (like the page name under the color select's tooltip)
+     * would cover them.
      *
      * @param screen Pokédex screen.
      * @param context Current GUI graphics.
@@ -129,19 +134,22 @@ object CaracatronPages {
         RenderSystem.clear(GL11.GL_DEPTH_BUFFER_BIT, Minecraft.ON_OSX)
         context.pose().pushPose()
         context.pose().translate(0.0f, 0.0f, OVERLAY_Z)
+        caracatron.sidePanel.render(context, left, top, x, y)
         navigation.render(context, left, top, x, y)
-        colorSelect.render(context, left, top, x, y, CaracatronPage.POKEDEX.label())
+        colorSelect.render(context, left, top, x, y, CaracatronPage.POKEDEX.label(), CaracatronPage.POKEDEX)
         context.pose().popPose()
         context.flush()
 
-        if (colorSelect.showsTooltip(x, y)) {
-            context.renderComponentTooltip(Minecraft.getInstance().font, wheelTooltip(Component.translatable("option.caraca_customs.caracatron_color")), mouseX, mouseY)
-        }
+        val lines = if (colorSelect.showsTooltip(x, y)) colorSelect.tooltip(x, y) else caracatron.sidePanel.tooltip(x, y) ?: return
+        context.pose().pushPose()
+        context.pose().translate(0.0f, 0.0f, OVERLAY_Z)
+        context.renderComponentTooltip(Minecraft.getInstance().font, lines, mouseX, mouseY)
+        context.pose().popPose()
     }
 
     /**
      * Handles a click on the Caracatron's Pokédex page: the color select first, which takes every click while open, then
-     * the page navigation.
+     * the side panel and the page navigation.
      *
      * @param screen Pokédex screen.
      * @param mouseX Mouse x on screen.
@@ -158,6 +166,7 @@ object CaracatronPages {
             playClick()
             return true
         }
+        if (pokedexCaracatron?.sidePanel?.mouseClicked(x, y) == true) return true
         return pokedexNavigation?.mouseClicked(x, y) == true
     }
 

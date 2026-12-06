@@ -1,0 +1,74 @@
+{
+  "lines": [
+    {
+      "id": "chikorita_1",
+      "text": {
+        "en_us": "My leaf smells sweet today, right, {trainer}? Want to sniff it? {sound}~",
+        "pt_br": "Minha folhinha tá cheirosa hoje, né, {trainer}? Quer cheirar? {sound}~"
+      },
+      "when": {
+        "species": "chikorita"
+      }
+    },
+    {
+      "id": "chikorita_2",
+      "text": {
+        "en_us": "{sound}! I love sunny days! They make my leaf all shiny!",
+        "pt_br": "{sound}! Eu amo dias de sol! Eles deixam minha folhinha brilhante!"
+      },
+      "when": {
+        "species": "chikorita"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "chikorita_3",
+      "text": {
+        "en_us": "I'll protect you with my leaf, {trainer}! Even if it's small! {sound_long}~",
+        "pt_br": "Eu te protejo com minha folhinha, {trainer}! Mesmo ela sendo pequena! {sound_long}~"
+      },
+      "when": {
+        "species": "chikorita",
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "bayleef_1",
+      "text": {
+        "en_us": "The leaves around my neck smell spicy. It wakes everyone up! {sound}.",
+        "pt_br": "As folhas do meu pescoço têm cheiro picante. Acorda todo mundo! {sound}."
+      },
+      "when": {
+        "species": "bayleef"
+      }
+    },
+    {
+      "id": "meganium_1",
+      "text": {
+        "en_us": "My petals can calm any anger. Even yours, {trainer}. {sound}~",
+        "pt_br": "{sound_twice}... Minhas pétalas acalmam qualquer raiva. Até a sua, {trainer}."
+      },
+      "when": {
+        "species": "meganium"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "meganium_2",
+      "text": {
+        "en_us": "{sound_twice}... Plants grow faster when I'm around. Isn't that lovely, {trainer}?",
+        "pt_br": "{sound_twice}... As plantas crescem mais rápido perto de mim. {trainer}, não é lindo?"
+      },
+      "when": {
+        "species": "meganium"
+      }
+    }
+  ]
+}

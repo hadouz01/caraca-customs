@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "caraca_customs:iron_furnace"
+    }
+  },
+  "result": {
+    "id": "caraca_customs:gold_furnace",
+    "count": 1
+  }
+}

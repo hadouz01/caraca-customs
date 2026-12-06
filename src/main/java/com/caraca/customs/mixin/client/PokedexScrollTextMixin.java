@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * its gray text keeps its color on every screen color.
  *
  * @author hadouz01
- * @since 1.30.0
+ * @since 1.7.5
  */
 @Mixin(InfoTextScrollWidget.class)
 public abstract class PokedexScrollTextMixin {

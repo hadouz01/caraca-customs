@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:foot_armor",
+  "order": 23,
+  "title": {
+    "en_us": "Boots",
+    "pt_br": "Botas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "4 of the material, 2 on each side of the bottom two rows.",
+        "pt_br": "4 do material, 2 de cada lado das duas linhas de baixo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every boots the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de bota que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! I fly with the storms! Lightning in my wings! Thunder in my voice!",
+        "pt_br": "{sound}! Voo com as tempestades! Raio nas asas! Trovão na voz!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Flying, Fighting, Grass, Bug and Steel barely touch me. And the ground can't touch me at all.",
+        "pt_br": "{sound}. Voador, Lutador, Planta, Inseto e Aço mal me atingem. E o chão nem encosta."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice and Rock types. One freezes my wings, the other knocks me out of the sky. My two nightmares.",
+        "pt_br": "{sound}. Tipos Gelo e Pedra. Um congela minhas asas, o outro me derruba do céu. Meus dois pesadelos."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Storm clouds feel like home. Dark, loud, crackling. I fly into them while everyone else runs.",
+        "pt_br": "{sound}. Nuvem de tempestade parece casa. Escura, barulhenta, estalando. Eu voo pra dentro enquanto todo mundo corre."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Thunderbirds in the old stories brought the rain. I like to think I'm a small piece of that legend.",
+        "pt_br": "{sound}. Pássaros do trovão nas histórias antigas traziam a chuva. Gosto de pensar que sou um pedacinho dessa lenda."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I flew over the village and made everyone's hair stand up! From up here! Hehe!",
+        "pt_br": "{sound}~ Voei por cima da vila e deixei o cabelo de todo mundo em pé! Daqui de cima! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. When I spread my wings, the air crackles. When I dive, thunder follows. They look up and they're afraid. Good.",
+        "pt_br": "{sound}. Quando abro as asas, o ar estala. Quando mergulho, o trovão vem atrás. Eles olham pra cima e têm medo. Ótimo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Ride the lightning! Surf the storm! Nobody flies like me in bad weather!",
+        "pt_br": "{sound}! Montar no raio! Surfar a tempestade! Ninguém voa como eu em tempo ruim!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I can feel a storm coming a day early. My feathers stand up. Look at them now. Something's coming.",
+        "pt_br": "{sound}. Sinto uma tempestade chegando um dia antes. Minhas penas arrepiam. Olha elas agora. Alguma coisa tá vindo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Clear skies are nice. Peaceful. A little boring. I'm saving my energy for the next storm.",
+        "pt_br": "{sound}. Céu limpo é legal. Tranquilo. Meio chato. Tô guardando energia pra próxima tempestade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I could chase every storm in the world. But I'd rather fly next to you, {trainer}. Even on sunny days.",
+        "pt_br": "{sound}~ Eu podia perseguir todas as tempestades do mundo. Mas prefiro voar do seu lado, {trainer}. Até em dia de sol."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Thunderbirds don't stay where they're not respected. Remember that, {trainer}. The sky is wide.",
+        "pt_br": "{sound}. Pássaro do trovão não fica onde não é respeitado. Lembra disso, {trainer}. O céu é grande."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Storm coming? I'll fly ahead and tell you where to hide. And I'll stay with you till it passes!",
+        "pt_br": "{sound}~ Tempestade chegando? Voo na frente e te digo onde se esconder. E fico com você até passar!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. No wind. No storm. No clouds. Just walking. Like a chicken. I hate this.",
+        "pt_br": "{sound}. Sem vento. Sem tempestade. Sem nuvem. Só andando. Igual galinha. Odeio isso."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I zapped the weathervane on the Villager's roof. It's been spinning for an hour! Hehe!",
+        "pt_br": "{sound}! Dei choque no cata-vento do telhado do aldeão. Tá girando faz uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A flock was caught in the storm. I flew around them, taking the lightning so they could reach the trees.",
+        "pt_br": "{sound}. Um bando ficou preso na tempestade. Voei em volta deles, segurando os raios pra eles chegarem nas árvores."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Faster! Higher! Into the clouds! Through the lightning! Wheee! Bzzt!",
+        "pt_br": "{sound}! Mais rápido! Mais alto! Pras nuvens! Pelo raio! Uhuul! Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning lives a second. I live much longer. But I feel most alive in that one second.",
+        "pt_br": "{sound}. O raio vive um segundo. Eu vivo bem mais. Mas me sinto mais viv{s:o|a|e} naquele único segundo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Thunderstorm! My weather! Let me fly in it, {trainer}! Just for a minute! I'll be careful!",
+        "pt_br": "{sound}! Tempestade! Meu clima! Me deixa voar nela, {trainer}! Só um minutinho! Vou ter cuidado!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain without thunder. Half a storm. Still nice. My feathers crackle in it.",
+        "pt_br": "{sound}. Chuva sem trovão. Meia tempestade. Ainda é bom. Minhas penas estalam nela."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Clear sky. Peaceful. I'll glide and charge in the sun. Ready for the next storm.",
+        "pt_br": "{sound}. Céu limpo. Tranquilo. Vou planar e carregar no sol. Pront{s:o|a|e} pra próxima tempestade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! High peaks! Storms gather up here! This is where thunderbirds nest!",
+        "pt_br": "{sound}! Picos altos! As tempestades se juntam aqui em cima! É aqui que os pássaros do trovão fazem ninho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "biome": [
+          "mountain",
+          "windswept_hills",
+          "peak"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. No sky. No storms. Just rock and silence. My feathers are flat. Let's leave soon.",
+        "pt_br": "{sound}. Sem céu. Sem tempestade. Só pedra e silêncio. Minhas penas tão murchas. Vamos sair logo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A lightning rod. A perch made for me! Can I sit on it during the next storm, {trainer}?",
+        "pt_br": "{sound}. Um para-raios. Um poleiro feito pra mim! Posso sentar nele na próxima tempestade, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "block": "lightning_rod"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings crackling! Sky calling! Let's fly!",
+        "pt_br": "{sound}! Saí! Asas estalando! Céu chamando! Vamos voar!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got struck from above! Thunderbird wins!",
+        "pt_br": "{sound}! {foe} levou um raio lá de cima! Pássaro do trovão vence!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw rocks at a thunderbird. Rocks. I'll be back with the next storm.",
+        "pt_br": "{sound}... {foe} jogou pedra num pássaro do trovão. Pedra. Volto com a próxima tempestade."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings heavy, sparks weak, {trainer}. Let me perch somewhere high and rest.",
+        "pt_br": "{sound}... asas pesadas, faíscas fracas, {trainer}. Me deixa pousar num lugar alto e descansar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}! Race through the clouds! Fair warning, I'm faster when there's lightning! Hehe!",
+        "pt_br": "{sound}~ {mate}! Corrida pelas nuvens! Aviso justo, sou mais rápid{s:o|a|e} quando tem raio! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}! Thunder in my wings, sky in my heart! Fly with me, {trainer}! Into the storm!",
+        "pt_br": "{sound}! Trovão nas asas, céu no coração! Voa comigo, {trainer}! Pra dentro da tempestade!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

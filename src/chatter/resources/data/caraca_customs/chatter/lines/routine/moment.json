@@ -1,0 +1,211 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Not a cloud in sight. Good day to be outside.",
+        "pt_br": "{sound}~ Nenhuma nuvem à vista. Bom dia pra ficar ao ar livre."
+      },
+      "when": {
+        "clouds": "off",
+        "weather": "clear",
+        "not_dislikes": "sun"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}. Rainy day. Puddles everywhere. Watch your step, {trainer}.",
+        "pt_br": "{sound}. Dia de chuva. Poça pra todo lado. Cuidado onde pisa, {trainer}."
+      },
+      "when": {
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Big storm today. Let's not stand under tall trees, {trainer}.",
+        "pt_br": "{sound}! Tempestade grande hoje. {trainer}, melhor não ficar debaixo de árvore alta."
+      },
+      "when": {
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}~ Everything is white. It looks like a whole new world.",
+        "pt_br": "{sound}~ Tá tudo branco. Parece um mundo novinho."
+      },
+      "when": {
+        "weather": "snow",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. The day is just starting. What's the plan, {trainer}?",
+        "pt_br": "{sound}. O dia tá só começando. Qual é o plano, {trainer}?"
+      },
+      "when": {
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}! Middle of the day. {trainer}, snack time, adventure time or both?",
+        "pt_br": "{sound}! Meio do dia. {trainer}, hora do lanche, da aventura ou dos dois?"
+      },
+      "when": {
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}~ It'll be dark soon. Let's find a cozy spot, {trainer}.",
+        "pt_br": "{sound}~ Logo vai escurecer. Vamos achar um cantinho aconchegante, {trainer}."
+      },
+      "when": {
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}. Night already, {trainer}? The day flew by.",
+        "pt_br": "{sound}. Já é noite, {trainer}? O dia passou voando."
+      },
+      "when": {
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. It's chilly here. Got a warm coat, {trainer}?",
+        "pt_br": "{sound}. Tá friozinho aqui. Tem um casaco quente, {trainer}?"
+      },
+      "when": {
+        "climate": "cold",
+        "not_likes": "cold"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}... it's so warm here. Drink some water, okay, {trainer}?",
+        "pt_br": "{sound}... tá tão quente aqui. Bebe água, tá, {trainer}?"
+      },
+      "when": {
+        "climate": "hot",
+        "not_likes": "heat"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ Nice breeze here. Perfect weather for walking.",
+        "pt_br": "{sound}~ Que brisa boa aqui. Tempo perfeito pra caminhar."
+      },
+      "when": {
+        "climate": "mild"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}. This place is dangerous. Let's not stay too long, {trainer}.",
+        "pt_br": "{sound}. Esse lugar é perigoso. {trainer}, melhor não ficar muito tempo."
+      },
+      "when": {
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}... so quiet here. Even my footsteps sound strange.",
+        "pt_br": "{sound}... tão quieto aqui. Até meus passos soam estranhos."
+      },
+      "when": {
+        "dimension": "end"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}. What should we do next, {trainer}? I'm ready for anything.",
+        "pt_br": "{sound}. O que a gente faz agora, {trainer}? Tô pront{s:o|a|e} pra tudo."
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ I like this place. {trainer}, can we build a little house here someday? With a Pasture for the team?",
+        "pt_br": "{sound}~ Gosto desse lugar. {trainer}, a gente pode construir uma casinha aqui um dia? Com um Pasto pro time?"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}! Hey {trainer}! Just checking in. Everything okay?",
+        "pt_br": "{sound}! Ei {trainer}! Só passando pra ver. Tudo bem?"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. It's nice just walking with you, {trainer}. No battles, no rush.",
+        "pt_br": "{sound}. É bom só andar com você, {trainer}. Sem batalha, sem pressa."
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound_twice}~ I smell something interesting nearby. Let's look around, {trainer}!",
+        "pt_br": "{sound_twice}~ Sinto cheiro de algo interessante por perto. {trainer}, vamos dar uma olhada!"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. Thanks for letting me out of the ball. The fresh air is great.",
+        "pt_br": "{sound}. Valeu por me deixar sair da pokébola. O ar fresco é ótimo."
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound}~ Today's a good day. The Apricorns are ripe somewhere, I can feel it.",
+        "pt_br": "{sound}~ Hoje é um bom dia. Tem Bolota madura em algum lugar, dá pra sentir."
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. {trainer}, where are we going next? A new biome, I hope.",
+        "pt_br": "{sound}. {trainer}, pra onde a gente vai agora? Um bioma novo, espero."
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "{sound}! I'm happy. Just wanted to tell you, {trainer}.",
+        "pt_br": "{sound}! Tô feliz. Só queria te contar, {trainer}."
+      }
+    }
+  ]
+}

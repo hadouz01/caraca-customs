@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Toxic fists. Every punch leaves venom behind. Fight me and you'll feel it for days.",
+        "pt_br": "{sound}. Punhos tóxicos. Cada soco deixa veneno. Luta comigo e você sente por dias."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Poison, Bug, Rock, Dark and Grass barely touch me. Fairy types don't scare me either.",
+        "pt_br": "{sound}. Lutador, Veneno, Inseto, Pedra, Sombrio e Planta mal me atingem. Tipos Fada também não me assustam."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Psychic types. Four times the pain. Ground and Flying hurt too. I keep my guard up.",
+        "pt_br": "{sound}. Tipos Psíquico. Quatro vezes a dor. Terrestre e Voador também machucam. Mantenho a guarda alta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I train in toxic swamps. If I can fight while breathing poison, I can fight anywhere.",
+        "pt_br": "{sound}. Treino em pântano tóxico. Se consigo lutar respirando veneno, consigo lutar em qualquer lugar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Some fighters use honor. Some use dirty tricks. I use venom. It's honest. You know what you're getting.",
+        "pt_br": "{sound}. Alguns lutadores usam honra. Outros usam truque sujo. Eu uso veneno. É sincero. Você sabe o que vai levar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I punched a training post and it turned purple. The Villager had to throw it away. Hehe. Oops.",
+        "pt_br": "{sound}. Soquei um poste de treino e ele ficou roxo. O aldeão teve que jogar fora. Hehe. Ops."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! One jab to poison. One hook to finish. That's my whole fighting style. Simple. Deadly.",
+        "pt_br": "{sound}! Um jab pra envenenar. Um gancho pra terminar. Esse é todo o meu estilo de luta. Simples. Mortal."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Nobody wants to spar with me. \"Your fists are toxic.\" Yeah. That's the point.",
+        "pt_br": "{sound}. Ninguém quer treinar comigo. \"Seus punhos são tóxicos.\" É. Essa é a ideia."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Venom in my fists, fire in my spirit. I don't fight clean. I fight to win.",
+        "pt_br": "{sound}. Veneno nos punhos, fogo no espírito. Não luto limpo. Luto pra vencer."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairy types think they're safe from fighters. Not from toxic ones. Hehe.",
+        "pt_br": "{sound}. Tipos Fada acham que tão seguros de lutadores. Não dos tóxicos. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I keep my fists clean around you, {trainer}. Venom off. Every time. It takes effort. You're worth it.",
+        "pt_br": "{sound}. Mantenho meus punhos limpos perto de você, {trainer}. Veneno desligado. Toda vez. Dá trabalho. Você vale."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. One more order and you'll find out what a toxic punch feels like, {trainer}. Just one.",
+        "pt_br": "{sound}. Mais uma ordem e você descobre como é um soco tóxico, {trainer}. Só um."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wish I could pat your shoulder like the other fighters do. My paws would leave poison. So I just nod. You understand, right?",
+        "pt_br": "{sound}... queria poder bater no seu ombro igual os outros lutadores. Minhas patas deixariam veneno. Então só aceno com a cabeça. Você entende, né?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't touch me. Don't spar with me. Don't even stand downwind. I'm not in the mood.",
+        "pt_br": "{sound}. Não encosta em mim. Não treina comigo. Nem fica na direção do vento. Não tô no clima."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I left a purple pawprint on the Villager's door. He's been scrubbing it all morning. It's not coming off. Hehe.",
+        "pt_br": "{sound}. Deixei uma marca de pata roxa na porta do aldeão. Ele tá esfregando a manhã toda. Não sai. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young Pokémon wanted to learn to fight. I taught it from a distance. Never touched it once. Safety first.",
+        "pt_br": "{sound}. Um Pokémon novinho quis aprender a lutar. Ensinei de longe. Nunca encostei. Segurança em primeiro lugar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Jab! Hook! Venom! Uppercut! More venom! Who wants to go a round?",
+        "pt_br": "{sound}! Jab! Gancho! Veneno! Uppercut! Mais veneno! Quem quer um round?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fighters build. Poison breaks down. I'm both. Am I making myself stronger or wearing myself away?",
+        "pt_br": "{sound}. Lutadores constroem. Veneno destrói. Eu sou os dois. Tô me fortalecendo ou me desgastando?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. My venom washes into the puddles. Training in the rain is a mess. Don't step in those, {trainer}.",
+        "pt_br": "{sound}. Chuva. Meu veneno escorre pras poças. Treinar na chuva é uma bagunça. Não pisa nelas, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sun! Dry ground! Perfect for training! My venom stays where I put it!",
+        "pt_br": "{sound}! Sol! Chão seco! Perfeito pra treinar! Meu veneno fica onde eu coloco!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. My fists glow faintly purple. Fight me in the dark and you'll see them coming. Too late.",
+        "pt_br": "{sound}. Noite. Meus punhos brilham roxo fraquinho. Luta comigo no escuro e você vê eles chegando. Tarde demais."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Toxic swamp! Training ground! Breathing poison makes me stronger!",
+        "pt_br": "{sound}! Pântano tóxico! Campo de treino! Respirar veneno me deixa mais forte!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. An iron giant. Poison doesn't work on iron. Fists do. A fair fight, then.",
+        "pt_br": "{sound}. Um gigante de ferro. Veneno não funciona em ferro. Punho funciona. Uma luta justa, então."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. I'll keep my fists to myself. Villagers don't heal well from venom.",
+        "pt_br": "{sound}. Uma vila. Vou guardar meus punhos pra mim. Aldeão não se recupera bem de veneno."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Toxic fists! Who's first?",
+        "pt_br": "{sound}! Saí! Punhos tóxicos! Quem é o primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} took a venom jab and a knockout hook. Classic combo!",
+        "pt_br": "{sound}! {foe} levou um jab de veneno e um gancho de nocaute. Combo clássico!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} saw every punch coming. Psychic, probably. I hate fighting minds.",
+        "pt_br": "{sound}... {foe} viu cada soco chegando. Psíquico, provavelmente. Odeio lutar contra mente."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... still standing, {trainer}. Throw me a Potion. From there. Don't come close.",
+        "pt_br": "{sound}... ainda de pé, {trainer}. Me joga uma Poção. Daí. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is the only one brave enough to spar with me. Respect. I keep my venom off for {mate}.",
+        "pt_br": "{sound}. {mate} é {m:o único|a única|o único} que tem coragem de treinar comigo. Respeito. Desligo meu veneno por {mate}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Toxic fists, fighting heart, loyal to the end. Stand behind me, {trainer}. Not too close.",
+        "pt_br": "{sound}. Punhos tóxicos, coração de lutador, leal até o fim. Fica atrás de mim, {trainer}. Não muito perto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

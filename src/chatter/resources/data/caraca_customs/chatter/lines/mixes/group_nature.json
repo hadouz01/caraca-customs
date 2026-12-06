@@ -1,0 +1,304 @@
+{
+  "lines": [
+    {
+      "id": "gn_star_aff",
+      "text": {
+        "en_us": "{sound}~ You picked me out of three, {trainer}. I think about that a lot. Thank you.",
+        "pt_br": "{sound}~ Você me escolheu entre três, {trainer}. Penso muito nisso. Obrigad{s:o|a|e}."
+      },
+      "when": {
+        "species_group": "starter",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gn_star_gru",
+      "text": {
+        "en_us": "{sound}. Yes, yes, I was your first, {trainer}. Doesn't mean you get to boss me around.",
+        "pt_br": "{sound}. Sim, sim, fui {s:o primeiro|a primeira|o primeiro}. {trainer}, não quer dizer que você pode mandar em mim."
+      },
+      "when": {
+        "species_group": "starter",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gn_star_ene",
+      "text": {
+        "en_us": "{sound}! First partner, best partner! Let's beat every gym in the region, {trainer}!",
+        "pt_br": "{sound}! Primeiro parceiro, melhor parceiro! Vamos vencer cada ginásio da região, {trainer}!"
+      },
+      "when": {
+        "species_group": "starter",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gn_star_need",
+      "text": {
+        "en_us": "{sound}... you have so many Pokémon now, {trainer}. Do you still remember who was first?",
+        "pt_br": "{sound}... você tem tanto Pokémon agora, {trainer}. Ainda lembra quem foi o primeiro?"
+      },
+      "when": {
+        "species_group": "starter",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gn_star_exi",
+      "text": {
+        "en_us": "{sound_long}. {trainer}, if you'd picked one of the other two, where would I be now? Strange thought.",
+        "pt_br": "{sound_long}. {trainer}, se você tivesse escolhido um dos outros dois, onde eu estaria agora? Pensamento estranho."
+      },
+      "when": {
+        "species_group": "starter",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gn_pseudo_gru",
+      "text": {
+        "en_us": "{sound}. I'm one of the strongest lines there is. Act like it, {trainer}.",
+        "pt_br": "{sound}. Sou de uma das linhagens mais fortes que existem. Age de acordo, {trainer}."
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "gn_pseudo_gen",
+      "text": {
+        "en_us": "{sound}. All this power, and what I want most is a quiet afternoon with you, {trainer}.",
+        "pt_br": "{sound}. Todo esse poder, e o que eu mais quero é uma tarde tranquila com você, {trainer}."
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gn_pseudo_tri",
+      "text": {
+        "en_us": "{sound}. Watch the wild Pokémon run when I yawn. Hehe. Every time.",
+        "pt_br": "{sound}. Olha os selvagens fugindo quando eu bocejo. Hehe. Toda vez."
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gn_pseudo_need",
+      "text": {
+        "en_us": "{sound}... I'm big and scary to everyone. But to you I just want to be, {trainer}... cuddly. Okay?",
+        "pt_br": "{sound}... sou grande e {s:assustador|assustadora|assustador} pra todo mundo. Mas pra você só quero ser, {trainer}... fofinh{s:o|a|e}. Tá?"
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "nature": "needy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gn_bird_ene",
+      "text": {
+        "en_us": "{sound}! Chirp! Chirp! The morning breeze is perfect! Let's go, let's go, {trainer}!",
+        "pt_br": "{sound}! Piu! Piu! A brisa da manhã tá perfeita! Vamos, vamos, {trainer}!"
+      },
+      "when": {
+        "species_group": "common_bird",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gn_bird_gru",
+      "text": {
+        "en_us": "{sound}. People see birds like me every day and never look twice. Their loss.",
+        "pt_br": "{sound}. Gente vê pássaro que nem eu todo dia e nem olha duas vezes. Azar deles."
+      },
+      "when": {
+        "species_group": "common_bird",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gn_bird_sto",
+      "text": {
+        "en_us": "{sound}. I watch the routes from the branches. Nothing escapes a bird's eye.",
+        "pt_br": "{sound}. Vigio as rotas dos galhos. Nada escapa de olho de pássaro."
+      },
+      "when": {
+        "species_group": "common_bird",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gn_rod_tri",
+      "text": {
+        "en_us": "{sound}! I dug under the fence and back. Nobody saw. Rodent skills! Hehe!",
+        "pt_br": "{sound}! Cavei por baixo da cerca e voltei. Ninguém viu. Habilidade de roedor! Hehe!"
+      },
+      "when": {
+        "species_group": "common_rodent",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gn_rod_need",
+      "text": {
+        "en_us": "{sound}... you won't release me for something rarer, right, {trainer}? I'm common, but I'm yours.",
+        "pt_br": "{sound}... você não vai me soltar por algo mais raro, né, {trainer}? Sou comum, mas sou {s:seu|sua|seu}."
+      },
+      "when": {
+        "species_group": "common_rodent",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gn_rod_aff",
+      "text": {
+        "en_us": "{sound}~ I saved the best seed for you, {trainer}. ...I already ate half. The other half is yours!",
+        "pt_br": "{sound}~ Guardei a melhor semente pra você, {trainer}. ...Já comi metade. A outra metade é sua!"
+      },
+      "when": {
+        "species_group": "common_rodent",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gn_bug_gen",
+      "text": {
+        "en_us": "{sound}. Slow changes, quiet changes. That's how bugs like me grow. No rush.",
+        "pt_br": "{sound}. Mudança devagar, mudança quieta. É assim que inseto que nem eu cresce. Sem pressa."
+      },
+      "when": {
+        "species_group": "common_bug",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gn_bug_ene",
+      "text": {
+        "en_us": "{sound}! When I evolve I'll be the fastest, prettiest, strongest bug in the forest!",
+        "pt_br": "{sound}! Quando eu evoluir vou ser o inseto mais rápido, bonito e forte da floresta!"
+      },
+      "when": {
+        "species_group": "common_bug",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gn_fossil_gru",
+      "text": {
+        "en_us": "{sound}. Millions of years asleep, and I wake up to this noise. Unbelievable.",
+        "pt_br": "{sound}. Milhões de anos dormindo, e eu acordo com esse barulho. Inacreditável."
+      },
+      "when": {
+        "species_group": "fossil",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "gn_fossil_aff",
+      "text": {
+        "en_us": "{sound}~ You brought me back from the stone, {trainer}. I'll walk this new world with you.",
+        "pt_br": "{sound}~ Você me trouxe de volta da pedra, {trainer}. Vou andar nesse mundo novo com você."
+      },
+      "when": {
+        "species_group": "fossil",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gn_legend_gen",
+      "text": {
+        "en_us": "{sound}. Many seek my power. {trainer}, you just wanted my company. That's why I stay.",
+        "pt_br": "{sound}. Muitos buscam meu poder. {trainer}, você só quis minha companhia. É por isso que eu fico."
+      },
+      "when": {
+        "species_group": [
+          "legendary",
+          "mythical"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gn_legend_tri",
+      "text": {
+        "en_us": "{sound}. Ancient and mighty, they say. Also very good at hide and seek. Hehe.",
+        "pt_br": "{sound}. Antigo e poderoso, dizem. Também muito bom de esconde-esconde. Hehe."
+      },
+      "when": {
+        "species_group": [
+          "legendary",
+          "mythical"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

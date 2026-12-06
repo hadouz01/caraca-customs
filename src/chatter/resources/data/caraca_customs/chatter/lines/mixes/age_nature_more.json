@@ -1,0 +1,312 @@
+{
+  "lines": [
+    {
+      "id": "an_baby_aff",
+      "text": {
+        "en_us": "{sound}~ I love you this much, {trainer}! ...My body is small, so imagine it bigger! (づ｡◕‿‿◕｡)づ",
+        "pt_br": "{sound}~ Eu gosto de você desse tantão, {trainer}! ...Meu corpo é pequeno, então imagina maior! (づ｡◕‿‿◕｡)づ"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "an_baby_tri",
+      "text": {
+        "en_us": "{sound}! I hid a pebble in your boot, {trainer}! Hehe! Now you'll walk funny! (≧▽≦)",
+        "pt_br": "{sound}! Escondi uma pedrinha na sua bota, {trainer}! Hehe! Agora você vai andar engraçado! (≧▽≦)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "an_baby_gru",
+      "text": {
+        "en_us": "{sound}! No! I don't want to walk! I want a nap! Hmph! (｀へ´)",
+        "pt_br": "{sound}! Não! Não quero andar! Quero cochilar! Hunf! (｀へ´)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "an_baby_sto",
+      "text": {
+        "en_us": "{sound}. I'm little, but I don't cry. Not even when I trip. ...Almost never.",
+        "pt_br": "{sound}. Sou pequen{s:o|a|e}, mas não choro. Nem quando tropeço. ...Quase nunca."
+      },
+      "when": {
+        "age": "baby",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "an_baby_exi",
+      "text": {
+        "en_us": "{sound}... where was I before I hatched? Was I somewhere? Do you know, {trainer}?",
+        "pt_br": "{sound}... onde eu tava antes de sair do ovo? Eu tava em algum lugar? Você sabe, {trainer}?"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "an_child_need",
+      "text": {
+        "en_us": "{sound}... can I walk right next to you, {trainer}? Like, touching your boot? Just in case?",
+        "pt_br": "{sound}... posso andar bem do seu lado, {trainer}? Tipo, encostando na sua bota? Só por garantia?"
+      },
+      "when": {
+        "age": "child",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "an_child_ene",
+      "text": {
+        "en_us": "{sound}! What's next? What's next? Let's explore that cave, {trainer}! And that hill! And everything!",
+        "pt_br": "{sound}! E agora? E agora? Vamos explorar aquela caverna, {trainer}! E aquele morro! E tudo!"
+      },
+      "when": {
+        "age": "child",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "an_child_gen",
+      "text": {
+        "en_us": "{sound}~ I found a beetle on its back and turned it over. It walked away happy. I'm happy too.",
+        "pt_br": "{sound}~ Achei um besourinho de barriga pra cima e desvirei. Ele foi embora feliz. Eu também tô."
+      },
+      "when": {
+        "age": "child",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "an_child_gru",
+      "text": {
+        "en_us": "{sound}. I'm not small. I'm compact. There's a difference.",
+        "pt_br": "{sound}. Não sou pequen{s:o|a|e}. Sou compact{s:o|a|e}. Tem diferença."
+      },
+      "when": {
+        "age": "child",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "an_teen_aff",
+      "text": {
+        "en_us": "{sound}~ I'm getting bigger, but I still want to be close to you, {trainer}. Is that weird?",
+        "pt_br": "{sound}~ Tô ficando maior, mas ainda quero ficar perto de você, {trainer}. É estranho?"
+      },
+      "when": {
+        "age": "teen",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "an_teen_tri",
+      "text": {
+        "en_us": "{sound}. I'm too old for silly tricks. ...Says who, {trainer}? Watch this!",
+        "pt_br": "{sound}. Tô grand{s:o|a|e} demais pra brincadeira boba. ...Quem disse, {trainer}? Olha só!"
+      },
+      "when": {
+        "age": "teen",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "an_teen_gru",
+      "text": {
+        "en_us": "{sound}. Nobody understands me. Not the team, not the wild ones. Maybe you do, {trainer}. A little.",
+        "pt_br": "{sound}. Ninguém me entende. Nem o time, nem os selvagens. Talvez você, {trainer}. Um pouco."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "an_teen_exi",
+      "text": {
+        "en_us": "{sound_long}. I'm not who I was, and not who I'll be. Right in between. Strange place to stand.",
+        "pt_br": "{sound_long}. Não sou quem eu era, nem quem vou ser. Bem no meio. Lugar estranho de ficar."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "an_teen_sto",
+      "text": {
+        "en_us": "{sound}. Stronger every day. No need to talk about it. Just keep training.",
+        "pt_br": "{sound}. Mais forte a cada dia. Não precisa falar disso. Só continuar treinando."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "an_adult_aff",
+      "text": {
+        "en_us": "{sound}~ I'm all grown up now, {trainer}. But I'll always be your little {self} at heart.",
+        "pt_br": "{sound}~ Já cresci, {trainer}. Mas no coração sempre vou ser {s:seu|sua|seu} {self} pequenininh{s:o|a|o}."
+      },
+      "when": {
+        "age": "adult",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "an_adult_tri",
+      "text": {
+        "en_us": "{sound}. Grown Pokémon don't play pranks. That's why nobody suspects me. Hehe.",
+        "pt_br": "{sound}. Pokémon adulto não faz pegadinha. É por isso que ninguém desconfia de mim. Hehe."
+      },
+      "when": {
+        "age": "adult",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "an_adult_need",
+      "text": {
+        "en_us": "{sound}... I'm big now. But I still don't like being alone. Is that okay, {trainer}?",
+        "pt_br": "{sound}... sou grande agora. Mas ainda não gosto de ficar sozinh{s:o|a|e}. Tudo bem, {trainer}?"
+      },
+      "when": {
+        "age": "adult",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "an_adult_ene",
+      "text": {
+        "en_us": "{sound}! Fully evolved and full of energy! Let's go further than ever today, {trainer}!",
+        "pt_br": "{sound}! Evoluíd{s:o|a|e} e cheio de energia! {trainer}, vamos mais longe que nunca hoje!"
+      },
+      "when": {
+        "age": "adult",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "an_elder_tri",
+      "text": {
+        "en_us": "{sound_long}. Old doesn't mean boring. I've played tricks on three generations of trainers. You're the fourth, {trainer}.",
+        "pt_br": "{sound_long}. Velho não quer dizer chato. Já preguei peça em três gerações de treinadores. Você é a quarta, {trainer}."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "an_elder_need",
+      "text": {
+        "en_us": "{sound_long}. I've seen many trainers come and go. Please be the one who stays, {trainer}.",
+        "pt_br": "{sound_long}. Já vi muito treinador ir e vir. Por favor, seja quem fica, {trainer}."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "an_elder_ene",
+      "text": {
+        "en_us": "{sound_long}! Old bones, young spirit! Race you to that tree, {trainer}! ...Give me a head start.",
+        "pt_br": "{sound_long}! Ossos velhos, espírito jovem! Aposto corrida até aquela árvore, {trainer}! ...Me dá uma vantagem."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "an_elder_gru",
+      "text": {
+        "en_us": "{sound_long}. Young ones these days. Always rushing. Back in my time, we walked. Slowly.",
+        "pt_br": "{sound_long}. Os jovens de hoje. Sempre com pressa. No meu tempo, a gente andava. Devagar."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

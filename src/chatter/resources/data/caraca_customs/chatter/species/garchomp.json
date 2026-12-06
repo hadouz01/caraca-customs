@@ -1,0 +1,15 @@
+{
+  "temperaments": [
+    "proud",
+    "battle_eager",
+    "fierce"
+  ],
+  "sounds": [
+    "Gar",
+    "Garr",
+    "Chomp"
+  ],
+  "groups": [
+    "pseudo_legendary"
+  ]
+}

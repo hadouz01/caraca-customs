@@ -1,0 +1,54 @@
+{
+  "category": "explanation",
+  "group": "sleeping",
+  "tier": "novice",
+  "subject": "#minecraft:beds",
+  "order": 1,
+  "title": {
+    "en_us": "How to Sleep",
+    "pt_br": "Como Dormir"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Right click a bed** at night or during a thunderstorm to lie down. When you wake up it's morning, and the rain is gone.",
+        "pt_br": "**Clique com o botão direito numa cama** à noite ou durante uma tempestade para deitar. Quando você acorda já é de manhã, e a chuva passou."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "When you can't sleep",
+        "pt_br": "Quando não dá para dormir"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **During the day**, unless it's storming.\n• **Monsters nearby:** deal with them or block them off first.\n• **On a server**, by default everyone has to be in bed at the same time.\n• **In the Nether or the End** the bed explodes. Never try it there.",
+        "pt_br": "• **De dia**, a não ser que esteja em tempestade.\n• **Monstros por perto:** dê um jeito neles ou bloqueie o caminho antes.\n• **Num servidor**, por padrão todo mundo precisa estar na cama ao mesmo tempo.\n• **No Nether ou no End** a cama explode. Nunca tente lá."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:phantom_membrane"
+      ],
+      "title": {
+        "en_us": "Phantoms",
+        "pt_br": "Phantoms"
+      },
+      "text": {
+        "en_us": "After 3 nights without sleeping, flying Phantoms start attacking you at night. Sleeping once makes them stop coming.",
+        "pt_br": "Depois de 3 noites sem dormir, Phantoms voadores começam a te atacar à noite. Dormir uma vez faz eles pararem de vir."
+      }
+    }
+  ]
+}

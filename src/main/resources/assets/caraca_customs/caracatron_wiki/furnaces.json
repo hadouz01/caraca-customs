@@ -1,0 +1,84 @@
+{
+  "category": "explanation",
+  "group": "furnaces",
+  "tier": "novice",
+  "subject": [
+    "minecraft:furnace",
+    "minecraft:smoker",
+    "minecraft:blast_furnace"
+  ],
+  "order": 60,
+  "title": {
+    "en_us": "Furnaces",
+    "pt_br": "Fornalhas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Put the item on top, fuel at the bottom and take the result on the right. Taking it out also gives experience.",
+        "pt_br": "Coloque o item em cima, o combustível embaixo e pegue o resultado à direita. Tirar o resultado também dá experiência."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:furnace"
+      ],
+      "text": {
+        "en_us": "Cooks and smelts anything: food, ores, sand into glass, clay into bricks. 10 seconds per item.",
+        "pt_br": "Cozinha e funde qualquer coisa: comida, minérios, areia em vidro, argila em tijolo. 10 segundos por item."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:smoker"
+      ],
+      "text": {
+        "en_us": "Only food, twice as fast. It's the workstation of butcher villagers.",
+        "pt_br": "Só comida, duas vezes mais rápido. É a estação de trabalho dos aldeões açougueiros."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:blast_furnace"
+      ],
+      "text": {
+        "en_us": "Only ores, raw metals and metal tools and armor (which turn into nuggets), twice as fast. It's the workstation of armorer villagers.",
+        "pt_br": "Só minérios, metais brutos e ferramentas e armaduras de metal (que viram pepitas), duas vezes mais rápido. É a estação de trabalho dos aldeões armeiros."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Fuel",
+        "pt_br": "Combustível"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A piece of coal or charcoal smelts 8 items, a bucket of lava 100, a blaze rod 12 and a plank 1.5. The smoker and the blast furnace burn fuel twice as fast, so the same fuel smelts half as many items in them.",
+        "pt_br": "Um carvão ou carvão vegetal funde 8 itens, um balde de lava 100, uma vara de blaze 12 e uma tábua 1,5. O defumador e o alto-forno queimam combustível duas vezes mais rápido, então o mesmo combustível funde metade dos itens neles."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A **{item:minecraft:campfire}** also cooks food, 4 at a time and without fuel, but slowly.",
+        "pt_br": "Uma **{item:minecraft:campfire}** também cozinha comida, 4 de cada vez e sem combustível, mas devagar."
+      }
+    }
+  ]
+}

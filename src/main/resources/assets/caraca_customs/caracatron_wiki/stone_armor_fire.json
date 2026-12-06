@@ -1,0 +1,91 @@
+{
+  "category": "explanation",
+  "group": "stone_armor",
+  "tier": "advanced",
+  "subject": "caraca_customs:fire_stone_chestplate",
+  "order": 10,
+  "title": {
+    "en_us": "Fire Stone Armor",
+    "pt_br": "Armadura de Pedra de Fogo"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/stone_armor_fire.png",
+      "width": 240,
+      "height": 52
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Effects",
+        "pt_br": "Efeitos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **No damage from fire or lava**: you can swim in lava and walk through fire.\n• **Clear sight in lava**: under lava you see as far as on land, with no orange fog.\n• **Furnaces burn without fuel**: furnaces, smokers and blast furnaces right around you (the 8 blocks next to you and the one you stand on) keep cooking while they have something in them.\n• **Burning hits**: your melee and bow hits set the target on fire for 4 seconds.",
+        "pt_br": "• **Sem dano de fogo ou lava**: dá para nadar na lava e atravessar o fogo.\n• **Visão clara na lava**: embaixo da lava você enxerga tão longe quanto em terra firme, sem a névoa laranja.\n• **Fornalhas sem combustível**: fornalhas, defumadores e altos-fornos logo ao seu redor (os 8 blocos em volta e o que você pisa) continuam cozinhando enquanto tiverem algo dentro.\n• **Golpes em chamas**: seus golpes corpo a corpo e de arco incendeiam o alvo por 4 segundos."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Two pieces** of the set turn every effect on, and every set also gives **5 more hearts** (10 health). **Any piece** lights the place up like a **{item:minecraft:torch}**, and **four pieces**, even from different sets, shine as bright as the **{item:caraca_customs:caracatron_3000}**. It protects like netherite. It **never breaks**: at its last point of durability it stops protecting and gives no effects until it's repaired on an **{item:minecraft:anvil}** with **{item:minecraft:netherite_ingot}** (each one brings back a third, so 3 make it like new).",
+        "pt_br": "**Duas peças** do conjunto ligam todos os efeitos, e todo conjunto também dá **5 corações a mais** (10 de vida). **Qualquer peça** ilumina como uma **{item:minecraft:torch}**, e **quatro peças**, mesmo de conjuntos diferentes, brilham tanto quanto o **{item:caraca_customs:caracatron_3000}**. Ela protege como netherita. Ela **nunca quebra**: no último ponto de durabilidade para de proteger e não dá efeito nenhum até ser consertada numa **{item:minecraft:anvil}** com **{item:minecraft:netherite_ingot}** (cada um recupera um terço, então 3 a deixam nova)."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Tip: the items you drop in lava still burn, only you are safe.",
+        "pt_br": "Dica: os itens que você derruba na lava ainda queimam, só você fica a salvo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafting",
+        "pt_br": "Criação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A netherite piece and **2× {item:cobblemon:fire_stone}** on a **{item:minecraft:smithing_table}**, with no template.",
+        "pt_br": "Uma peça de netherita e **2× {item:cobblemon:fire_stone}** numa **{item:minecraft:smithing_table}**, sem molde."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "crafting",
+      "layout": "smithing",
+      "show_name": true,
+      "grid": [
+        ["minecraft:netherite_helmet", "minecraft:netherite_chestplate", "minecraft:netherite_leggings", "minecraft:netherite_boots"],
+        "cobblemon:fire_stone"
+      ],
+      "result": [
+        "caraca_customs:fire_stone_helmet",
+        "caraca_customs:fire_stone_chestplate",
+        "caraca_customs:fire_stone_leggings",
+        "caraca_customs:fire_stone_boots"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "tools",
+  "order": 8,
+  "title": {
+    "en_us": "Tools",
+    "pt_br": "Ferramentas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every tool comes in wood, stone, iron, gold and diamond, and diamond tools can become netherite. Better materials work faster and last longer; gold is the fastest of all, but breaks very soon. Tools added by mods, like bronze ones, show up in their recipe guides too.",
+        "pt_br": "Toda ferramenta existe em madeira, pedra, ferro, ouro e diamante, e as de diamante podem virar netherite. Materiais melhores trabalham mais rápido e duram mais; o ouro é o mais rápido de todos, mas quebra muito cedo. Ferramentas de mods, como as de bronze, também aparecem nos guias de receita."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:pickaxes"
+      ],
+      "title": {
+        "en_us": "Pickaxe",
+        "pt_br": "Picareta"
+      },
+      "text": {
+        "en_us": "Stone, ores and metal blocks. Stone ones mine iron, iron ones mine diamonds, and diamond ones mine obsidian.",
+        "pt_br": "Pedra, minérios e blocos de metal. As de pedra mineram ferro, as de ferro mineram diamante e as de diamante mineram obsidiana."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:axes"
+      ],
+      "title": {
+        "en_us": "Axe",
+        "pt_br": "Machado"
+      },
+      "text": {
+        "en_us": "Wood, and strips logs with a right click. It's also a strong weapon that disables shields.",
+        "pt_br": "Madeira, e descasca toras com o botão direito. Também é uma arma forte que desativa escudos."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:shovels"
+      ],
+      "title": {
+        "en_us": "Shovel",
+        "pt_br": "Pá"
+      },
+      "text": {
+        "en_us": "Dirt, sand, gravel and snow. A right click on grass turns it into a path.",
+        "pt_br": "Terra, areia, cascalho e neve. Um clique direito na grama vira um caminho."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:hoes"
+      ],
+      "title": {
+        "en_us": "Hoe",
+        "pt_br": "Enxada"
+      },
+      "text": {
+        "en_us": "Turns dirt into farmland with a right click, and breaks leaves, hay and sculk fast.",
+        "pt_br": "Transforma terra em terra arada com o botão direito, e quebra folhas, feno e sculk rápido."
+      }
+    }
+  ]
+}

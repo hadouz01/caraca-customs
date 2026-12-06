@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"package": "com.caraca.customs.mixin.mobmon",
+	"plugin": "com.caraca.customs.mixin.plugin.MobmonMixinPlugin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MobmonLevelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

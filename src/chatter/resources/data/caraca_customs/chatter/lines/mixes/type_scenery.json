@@ -1,0 +1,370 @@
+{
+  "lines": [
+    {
+      "id": "tsc_fire_crops",
+      "text": {
+        "en_us": "{sound}... there are fields nearby. I'll keep my flame tiny. Tiny tiny.",
+        "pt_br": "{sound}... tem plantação aqui perto. Vou deixar minha chama minúscula. Minúscula mesmo."
+      },
+      "when": {
+        "type": "fire",
+        "farm": "crops"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_grass_crops",
+      "text": {
+        "en_us": "{sound}~ I can feel the crops nearby growing. They're happy. I'm happy too!",
+        "pt_br": "{sound}~ Consigo sentir a plantação aqui perto crescendo. Ela tá feliz. Eu também!"
+      },
+      "when": {
+        "type": "grass",
+        "farm": "crops"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tsc_water_crops",
+      "text": {
+        "en_us": "{sound}! A field nearby! I could water the whole thing in a minute! {trainer}, want me to?",
+        "pt_br": "{sound}! Um campo aqui perto! Eu regava tudo num minuto! {trainer}, quer que eu regue?"
+      },
+      "when": {
+        "type": "water",
+        "farm": "crops"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_bug_crops",
+      "text": {
+        "en_us": "{sound}! A field full of young leaves! ...I'll just look. Farmers get angry.",
+        "pt_br": "{sound}! Um campo cheio de folha nova! ...Vou só olhar. Fazendeiro fica bravo."
+      },
+      "when": {
+        "type": "bug",
+        "farm": "crops"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_ground_farm",
+      "text": {
+        "en_us": "{sound}. Tilled soil nearby. Soft, loose, warm. Best kind of dirt there is.",
+        "pt_br": "{sound}. Terra arada aqui perto. Macia, solta, quente. O melhor tipo de terra que existe."
+      },
+      "when": {
+        "type": "ground",
+        "farm": [
+          "farmland",
+          "crops"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsc_ice_crops",
+      "text": {
+        "en_us": "{sound}... if I get too close to those crops, they'll get frost. I'll stay on the path.",
+        "pt_br": "{sound}... se eu chegar muito perto daquela plantação, ela vai pegar geada. Vou ficar no caminho."
+      },
+      "when": {
+        "type": "ice",
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tsc_poison_crops",
+      "text": {
+        "en_us": "{sound}... I shouldn't walk through the fields. My steps leave poison. Farmers wouldn't like that.",
+        "pt_br": "{sound}... não devia andar pelos campos. Meus passos deixam veneno. Fazendeiro não ia gostar."
+      },
+      "when": {
+        "type": "poison",
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tsc_fly_crops",
+      "text": {
+        "en_us": "{sound}! A wheat field! From above it looks like a golden carpet!",
+        "pt_br": "{sound}! Um trigal! Lá de cima parece um tapete dourado!"
+      },
+      "when": {
+        "type": "flying",
+        "farm": "wheat"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_fire_lava",
+      "text": {
+        "en_us": "{sound}! Lava! Warm, glowing, beautiful! {trainer}, can I go closer? Just a little?",
+        "pt_br": "{sound}! Lava! Quente, brilhante, linda! {trainer}, posso chegar mais perto? Só um pouco?"
+      },
+      "when": {
+        "type": "fire",
+        "block": "lava"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_water_lava",
+      "text": {
+        "en_us": "{sound}! Lava! Careful, {trainer}! If I touch that, I'll turn into steam!",
+        "pt_br": "{sound}! Lava! Cuidado, {trainer}! Se eu encostar nisso, viro vapor!"
+      },
+      "when": {
+        "type": "water",
+        "block": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_ice_lava",
+      "text": {
+        "en_us": "{sound}... lava. I can feel myself melting from here. Let's go, {trainer}. Now.",
+        "pt_br": "{sound}... lava. Sinto que tô derretendo daqui. Vamos, {trainer}. Agora."
+      },
+      "when": {
+        "type": "ice",
+        "block": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_rock_lava",
+      "text": {
+        "en_us": "{sound}. Lava is just melted stone. In a way, it's family. Very hot family.",
+        "pt_br": "{sound}. Lava é só pedra derretida. De certa forma, é família. Família bem quente."
+      },
+      "when": {
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "block": "lava"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsc_grass_lava",
+      "text": {
+        "en_us": "{sound}... that heat! My leaves are curling up! Get me away from it, {trainer}!",
+        "pt_br": "{sound}... que calor! Minhas folhas tão enrolando! Me tira daqui, {trainer}!"
+      },
+      "when": {
+        "type": [
+          "grass",
+          "bug"
+        ],
+        "block": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_fire_water",
+      "text": {
+        "en_us": "{sound}. Water nearby. I'll walk on the far side. Don't splash, {trainer}. Please.",
+        "pt_br": "{sound}. Água aqui perto. Vou pelo lado de lá. Não espirra, {trainer}. Por favor."
+      },
+      "when": {
+        "type": "fire",
+        "block": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tsc_water_water",
+      "text": {
+        "en_us": "{sound}! Water right there! {trainer}, can I jump in? Just a quick swim!",
+        "pt_br": "{sound}! Água bem ali! {trainer}, posso pular? Só um mergulho rápido!"
+      },
+      "when": {
+        "type": "water",
+        "block": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_elec_water",
+      "text": {
+        "en_us": "{sound}! Water! If I fall in, everything in it gets zapped. Let's keep away, {trainer}.",
+        "pt_br": "{sound}! Água! Se eu cair, tudo dentro leva choque. Vamos ficar longe, {trainer}."
+      },
+      "when": {
+        "type": "electric",
+        "block": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_ground_water",
+      "text": {
+        "en_us": "{sound}... water right next to us. One slip and I'll turn to mud. Careful steps, {trainer}.",
+        "pt_br": "{sound}... água bem do lado. Um escorregão e eu viro lama. Passo cuidadoso, {trainer}."
+      },
+      "when": {
+        "type": [
+          "ground",
+          "rock"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tsc_grass_flowers",
+      "text": {
+        "en_us": "{sound}~ Flowers! They smell like sunshine. {trainer}, can we stop for a moment?",
+        "pt_br": "{sound}~ Flores! Têm cheiro de sol. {trainer}, dá pra parar um pouquinho?"
+      },
+      "when": {
+        "type": [
+          "grass",
+          "fairy",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tsc_steel_ore",
+      "text": {
+        "en_us": "{sound}. Metal nearby. I can feel it humming. Like hearing a relative far away.",
+        "pt_br": "{sound}. Metal aqui perto. Sinto ele zumbindo. Como ouvir um parente de longe."
+      },
+      "when": {
+        "type": "steel",
+        "block": [
+          "ore",
+          "metal",
+          "copper"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsc_fire_snow",
+      "text": {
+        "en_us": "{sound}. Snow and ice around. Every step makes a puddle. Look what you made me do, {trainer}.",
+        "pt_br": "{sound}. Neve e gelo em volta. Cada passo vira poça. Olha o que você me fez fazer, {trainer}."
+      },
+      "when": {
+        "type": "fire",
+        "block": [
+          "snow",
+          "ice"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tsc_ice_snow",
+      "text": {
+        "en_us": "{sound}! Snow and ice right here! I feel stronger already!",
+        "pt_br": "{sound}! Neve e gelo bem aqui! Já me sinto mais forte!"
+      },
+      "when": {
+        "type": "ice",
+        "block": [
+          "snow",
+          "ice"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsc_elec_rod",
+      "text": {
+        "en_us": "{sound}! I can feel that block hum with power. Can I touch it, {trainer}? Zap it? Just once?",
+        "pt_br": "{sound}! Sinto aquele bloco zumbindo de energia. Posso encostar, {trainer}? Dar um choque? Só uma vez?"
+      },
+      "when": {
+        "type": "electric",
+        "block": [
+          "lightning_rod",
+          "redstone"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsc_ghost_soul",
+      "text": {
+        "en_us": "{sound}. Blue fire. Soul fire. It feels like old friends are watching. Comforting.",
+        "pt_br": "{sound}. Fogo azul. Fogo das almas. Parece que velhos amigos tão olhando. Reconfortante."
+      },
+      "when": {
+        "type": "ghost",
+        "block": "soul"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsc_dark_dark",
+      "text": {
+        "en_us": "{sound}. Deep and dark. {trainer}, the deeper we go, the better I feel.",
+        "pt_br": "{sound}. Fundo e escuro. {trainer}, quanto mais fundo, melhor eu me sinto."
+      },
+      "when": {
+        "type": "dark",
+        "sky": "covered",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

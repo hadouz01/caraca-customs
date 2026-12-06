@@ -1,0 +1,20 @@
+{
+  "normal": {"calm": 1.1},
+  "fire": {"excited": 1.4, "brave": 1.3, "calm": 0.7, "sad": 0.7, "scared": 0.7},
+  "water": {"calm": 1.3, "playful": 1.2, "grumpy": 0.7},
+  "grass": {"calm": 1.4, "sweet": 1.2, "grumpy": 0.7, "excited": 0.8},
+  "electric": {"excited": 1.5, "playful": 1.2, "calm": 0.6},
+  "ice": {"calm": 1.4, "sweet": 0.5, "excited": 0.6, "playful": 0.8},
+  "fighting": {"brave": 1.6, "proud": 1.3, "scared": 0.3, "sweet": 0.5},
+  "poison": {"sweet": 0.3, "grumpy": 1.3, "playful": 1.1, "sad": 1.2},
+  "ground": {"calm": 1.3, "excited": 0.7, "sweet": 0.7},
+  "flying": {"excited": 1.2, "proud": 1.2, "grumpy": 0.8},
+  "psychic": {"curious": 1.4, "calm": 1.4, "excited": 0.6, "playful": 0.7},
+  "bug": {"curious": 1.4, "scared": 1.2, "proud": 0.7},
+  "rock": {"calm": 1.5, "excited": 0.6, "scared": 0.5, "sweet": 0.6},
+  "ghost": {"playful": 1.4, "sad": 1.2, "scared": 0.3, "sweet": 0.4, "excited": 0.6},
+  "dragon": {"proud": 1.6, "brave": 1.3, "scared": 0.3, "sweet": 0.4},
+  "dark": {"sweet": 0.0, "excited": 0.4, "scared": 0.3, "playful": 0.8, "grumpy": 1.3, "calm": 1.3, "proud": 1.2},
+  "steel": {"calm": 1.3, "proud": 1.2, "sweet": 0.5, "scared": 0.4},
+  "fairy": {"sweet": 1.5, "playful": 1.3, "grumpy": 0.5}
+}

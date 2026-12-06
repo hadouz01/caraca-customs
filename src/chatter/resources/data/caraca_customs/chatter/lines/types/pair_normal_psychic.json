@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My tail has its own mind. Literally. Sometimes we disagree. It's very awkward.",
+        "pt_br": "{sound}. Minha cauda tem mente própria. Literalmente. Às vezes a gente discorda. É muito constrangedor."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. A plain body with a strange mind. People only notice the body. Their mistake.",
+        "pt_br": "{sound}. Um corpo comum com uma mente estranha. As pessoas só reparam no corpo. Erro delas."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. I sense things before they happen. Small things. Like you about to sneeze. Bless you, {trainer}.",
+        "pt_br": "{sound}. Eu sinto as coisas antes de acontecerem. Coisas pequenas. Tipo você prestes a espirrar. Saúde, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Dark types block my mind and Bug types bite. Two kinds of rude.",
+        "pt_br": "{sound}. Os tipos Sombrio bloqueiam minha mente e os Inseto mordem. Dois tipos de grosseria."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ghost moves can't touch me. Neither can tricks I've already seen coming.",
+        "pt_br": "{sound}. Golpes Fantasma não me atingem. Nem truques que eu já vi chegando."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I knew you'd laugh at that. I knew before I said it. Still worth it. Hehe.",
+        "pt_br": "{sound}~ Eu sabia que você ia rir disso. Sabia antes de falar. Valeu a pena mesmo assim. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I stand still for hours, listening to thoughts drift by. Some are funny. Most are about food.",
+        "pt_br": "{sound}. Fico parad{s:o|a|e} por horas, ouvindo pensamentos passarem. Alguns são engraçados. A maioria é sobre comida."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Someone nearby is thinking very hard about a lost item. Should we help them look, {trainer}?",
+        "pt_br": "{sound}. Alguém aqui perto tá pensando muito num objeto perdido. Vamos ajudar a procurar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Normal on the outside. Very not normal on the inside. That's the fun part.",
+        "pt_br": "{sound}. Normal por fora. Nada normal por dentro. Essa é a parte divertida."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... my head buzzes when too many people are around. Can we find a quiet spot?",
+        "pt_br": "{sound}... minha cabeça zumbe quando tem muita gente em volta. Dá pra achar um lugar quieto?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts are like a warm blanket, {trainer}. I stay near you so I can feel them.",
+        "pt_br": "{sound}~ Seus pensamentos são como um cobertor quentinho, {trainer}. Fico perto de você pra sentir eles."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I heard what you thought when I lost earlier. I'll pretend I didn't. This time.",
+        "pt_br": "{sound}. Ouvi o que você pensou quando eu perdi agora há pouco. Vou fingir que não ouvi. Dessa vez."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You were worried this morning. I sent you a calm thought. Did it arrive? I hope it did.",
+        "pt_br": "{sound}~ Você tava preocupad{t:o|a|e} hoje de manhã. Te mandei um pensamento calmo. Chegou? Espero que sim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Two minds in one body and neither of them wants to talk to you right now.",
+        "pt_br": "{sound}. Duas mentes num corpo só e nenhuma delas quer conversar com você agora."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager hear a \"hrrm\" from the empty room. He's still checking. Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão ouvir um \"hmm\" do quarto vazio. Ele ainda tá conferindo. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. That wild Pokémon is lost and scared. I'm showing it the way home in its head. Give me a minute.",
+        "pt_br": "{sound}. Aquele Pokémon selvagem tá perdido e com medo. Tô mostrando o caminho de casa na cabeça dele. Me dá um minuto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I can feel everyone's excitement and it's making me MORE excited! It's a loop! Help!",
+        "pt_br": "{sound}! Sinto a empolgação de todo mundo e isso tá me deixando MAIS empolgad{s:o|a|e}! É um ciclo! Socorro!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If my tail thinks and I think, which one of us is really me? We've argued about it for years.",
+        "pt_br": "{sound}. Se minha cauda pensa e eu penso, qual de nós é eu de verdade? A gente discute isso faz anos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Everyone's dreaming. The dreams leak out and float around. One just walked past us, {trainer}.",
+        "pt_br": "{sound}. Todo mundo tá sonhando. Os sonhos vazam e ficam flutuando. Um acabou de passar pela gente, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! The storm is so loud inside my head! Stay close, {trainer}! Your thoughts are quieter!",
+        "pt_br": "{sound}! A tempestade é tão barulhenta dentro da minha cabeça! Fica perto, {trainer}! Seus pensamentos são mais quietos!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Clear sky, clear mind. Days like this I can hear the trees thinking. Very slowly.",
+        "pt_br": "{sound}~ Céu limpo, mente limpa. Em dias assim consigo ouvir as árvores pensando. Bem devagar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. That Villager is thinking about bread. Again. He thinks about bread a lot. Hehe.",
+        "pt_br": "{sound}. Aquele aldeão tá pensando em pão. De novo. Ele pensa muito em pão. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Books! I can almost feel the words humming. Read me one later, {trainer}?",
+        "pt_br": "{sound}. Livros! Quase sinto as palavras zumbindo. Lê um pra mim depois, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Full moon. My mind feels wide open tonight. Ask me something, {trainer}. Anything.",
+        "pt_br": "{sound}. Lua cheia. Minha mente tá escancarada hoje. Me pergunta alguma coisa, {trainer}. Qualquer coisa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I already knew. You thought my name before you said it.",
+        "pt_br": "{sound}. Saí. Eu já sabia. Você pensou no meu nome antes de falar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} kept thinking about the next move. I was already there.",
+        "pt_br": "{sound}! {foe} ficava pensando no próximo golpe. Eu já tava lá."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was too fast for me. Or too empty. I couldn't read a thing.",
+        "pt_br": "{sound}... a mente de {foe} foi rápida demais pra mim. Ou vazia demais. Não consegui ler nada."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... both my minds are tired, {trainer}. Even my tail. Let's rest.",
+        "pt_br": "{sound}... minhas duas mentes tão cansadas, {trainer}. Até a cauda. Vamos descansar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. I can't hear {mate} at all. Total silence. It's weird. Kind of peaceful, actually.",
+        "pt_br": "{sound}. Não consigo ouvir {mate} nada. Silêncio total. É estranho. Meio tranquilo, na verdade."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Plain face, busy mind, quiet heart. I'm doing fine, {trainer}. You can stop worrying.",
+        "pt_br": "{sound}. Cara simples, mente ocupada, coração quieto. Tô bem, {trainer}. Pode parar de se preocupar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

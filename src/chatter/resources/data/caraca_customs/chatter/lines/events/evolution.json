@@ -1,0 +1,77 @@
+{
+  "lines": [
+    {
+      "id": "near_1",
+      "text": {
+        "en_us": "My whole body feels a bit achy... Am I about to grow, {trainer}? {sound}~ ( ・ω・)?",
+        "pt_br": "Meu corpinho tá todo dolorido... Será que eu tô perto de crescer mais, {trainer}? {sound}~ ( ・ω・)?"
+      },
+      "when": {
+        "event": "near_evolution"
+      }
+    },
+    {
+      "id": "near_2",
+      "text": {
+        "en_us": "I feel something changing inside me, {trainer}. Something powerful. {sound_long}~",
+        "pt_br": "Sinto algo mudando dentro de mim, {trainer}. Algo poderoso. {sound_long}~"
+      },
+      "when": {
+        "event": "near_evolution"
+      }
+    },
+    {
+      "id": "near_3",
+      "text": {
+        "en_us": "I'm close to becoming a {next}. I can feel it. {sound}.",
+        "pt_br": "{sound}! Tô perto de virar {next}. Dá pra sentir."
+      },
+      "when": {
+        "event": "near_evolution",
+        "age": [
+          "teen",
+          "adult"
+        ]
+      }
+    },
+    {
+      "id": "near_4",
+      "text": {
+        "en_us": "Do you think I'll look cool as a {next}? Will you still like me? {sound}...",
+        "pt_br": "Você acha que eu vou ficar legal como {next}? Você ainda vai gostar de mim? {sound}..."
+      },
+      "when": {
+        "event": "near_evolution",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "near_5",
+      "text": {
+        "en_us": "{trainer}, if I evolve, am I still me? Or am I someone new? {sound}~",
+        "pt_br": "{trainer}, se eu evoluir, eu ainda sou eu? Ou viro outra pessoa? {sound}~"
+      },
+      "when": {
+        "event": "near_evolution",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "near_6",
+      "text": {
+        "en_us": "Just a few more battles and BOOM, new me! {sound_twice}!!",
+        "pt_br": "Só mais umas batalhas e BUM, eu nov{s:o|a|e}! {sound_twice}!!"
+      },
+      "when": {
+        "event": "near_evolution",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

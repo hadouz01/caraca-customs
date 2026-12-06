@@ -1,0 +1,247 @@
+{
+  "lines": [
+    {
+      "id": "wind_1",
+      "text": {
+        "en_us": "Feel that wind, {trainer}? Perfect for flying. {sound}~",
+        "pt_br": "Sente esse vento, {trainer}? Perfeito pra voar. {sound}~"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "sky_1",
+      "text": {
+        "en_us": "The sky is so wide today. I want to touch the clouds! {sound}!",
+        "pt_br": "O céu tá tão grande hoje. Quero tocar as nuvens! {sound}!"
+      },
+      "when": {
+        "type": "flying",
+        "clouds": "on",
+        "sky": "open",
+        "not_weather": "thunder"
+      }
+    },
+    {
+      "id": "view_1",
+      "text": {
+        "en_us": "From up high, everything looks so small. Even you, {trainer}! {sound_twice}!",
+        "pt_br": "Lá do alto tudo parece tão pequeno. Até você, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, flying in this weather? No thanks. My feathers are soaked.",
+        "pt_br": "{sound}! {trainer}, voar nesse tempo? Não, obrigad{s:o|a|e}. Minhas penas tão encharcadas."
+      },
+      "when": {
+        "type": "flying",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      }
+    },
+    {
+      "id": "cave_1",
+      "text": {
+        "en_us": "No sky here... I feel trapped. {sound}...",
+        "pt_br": "Sem céu aqui... me sinto pres{s:o|a|e}. {sound}..."
+      },
+      "when": {
+        "type": "flying",
+        "dimension": "nether"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I spotted three wild Pokémon from up there. Want to know where, {trainer}? {sound}!",
+        "pt_br": "Avistei três Pokémon selvagens lá de cima. Quer saber onde, {trainer}? {sound}!"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "My feathers need preening. Give me a minute, {trainer}. {sound}.",
+        "pt_br": "Minhas penas precisam de um ajeitado. Me dá um minuto, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ The air up high tastes different. Cleaner. Freer.",
+        "pt_br": "{sound}~ O ar lá no alto tem outro gosto. Mais limpo. Mais livre."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Electric, ice and rock types ground me. Painfully. {sound}...",
+        "pt_br": "Tipo Elétrico, Gelo e Pedra me derrubam. Dolorosamente. {sound}..."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! I saw our route from above! We're going the right way, {trainer}!",
+        "pt_br": "{sound}! Vi nosso caminho lá de cima! A gente tá indo certo, {trainer}!"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Bug and grass types can't escape me in the sky. {sound}. Hehe.",
+        "pt_br": "Tipo Inseto e Planta não escapam de mim no céu. {sound}. Hehe."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ Riding the warm air currents is like floating in a dream.",
+        "pt_br": "{sound_long}~ Pegar as correntes de ar quente é como flutuar num sonho."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I lost a feather. It's a gift now. For you, {trainer}. {sound}~",
+        "pt_br": "Perdi uma pena. Agora é presente. Pra você, {trainer}. {sound}~"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. A storm is coming from the west. I can feel it in my wings.",
+        "pt_br": "{sound}. Vem uma tempestade do oeste. Sinto nas asas."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Trees are just perches with leaves. {sound}! Every tree is my chair.",
+        "pt_br": "Árvores são só poleiros com folhas. {sound}! Toda árvore é minha cadeira."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {move:aerialace} never misses. Like me. Never. Mostly.",
+        "pt_br": "{sound}! {move:aerialace} nunca erra. Que nem eu. Nunca. Quase."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I wish you could fly with me, {trainer}. You'd love it up there. {sound}~",
+        "pt_br": "Queria que você pudesse voar comigo, {trainer}. Você ia amar lá em cima. {sound}~"
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. Caves make me nervous. No sky. Just ceiling.",
+        "pt_br": "{sound}. Caverna me deixa nervos{s:o|a|e}. Sem céu. Só teto."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Ground types can't touch me. {sound_twice}! Their earthquakes tickle.",
+        "pt_br": "Tipo Terra não me atinge. {sound_twice}! Os terremotos deles fazem cócegas."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ Morning wind is the best for stretching my wings.",
+        "pt_br": "{sound}~ O vento da manhã é o melhor pra esticar as asas."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I can spot a berry bush from a mile away. {sound}! Follow me, {trainer}!",
+        "pt_br": "Eu vejo uma moita de fruta a quilômetros de distância. {sound}! Me segue, {trainer}!"
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. No matter how high I fly, I always come back to you, {trainer}.",
+        "pt_br": "{sound}. Não importa o quão alto eu voe, sempre volto pra você, {trainer}."
+      },
+      "when": {
+        "type": "flying"
+      }
+    }
+  ]
+}

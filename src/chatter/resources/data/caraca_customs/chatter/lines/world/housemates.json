@@ -1,0 +1,136 @@
+{
+  "lines": [
+    {
+      "id": "hm_01",
+      "text": {
+        "en_us": "{sound}~ We share this home with {housemate}. And {housemate_pokemon} too! The more, the merrier.",
+        "pt_br": "{sound}~ A gente divide essa casa com {housemate}. E com {housemate_pokemon} também! Quanto mais, melhor."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hm_02",
+      "text": {
+        "en_us": "{sound}. {housemate}'s bed is right here too. We're all one big family, I guess.",
+        "pt_br": "{sound}. A cama de {housemate} também é aqui. Acho que somos uma família grande."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hm_03",
+      "text": {
+        "en_us": "{sound}! I'm going to wake {housemate_pokemon} up! ...Gently. Mostly gently.",
+        "pt_br": "{sound}! Vou acordar {housemate_pokemon}! ...Com carinho. Quase com carinho."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hm_04",
+      "text": {
+        "en_us": "{sound}. {housemate_pokemon} keeps sleeping in my spot. We need to talk.",
+        "pt_br": "{sound}. {housemate_pokemon} vive dormindo no meu cantinho. A gente precisa conversar."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hm_05",
+      "text": {
+        "en_us": "{sound_long}. A home with two trainers has twice the warmth. {housemate} keeps a good house.",
+        "pt_br": "{sound_long}. Casa com dois treinadores tem o dobro de calor. {housemate} cuida bem da casa."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hm_06",
+      "text": {
+        "en_us": "{sound}... you still love me more than {housemate_pokemon}, right? Right?",
+        "pt_br": "{sound}... você ainda gosta mais de mim que de {housemate_pokemon}, né? Né?"
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hm_07",
+      "text": {
+        "en_us": "{sound_twice}! {housemate_pokemon} lives with us! I have a friend at home! (≧◡≦)",
+        "pt_br": "{sound_twice}! {housemate_pokemon} mora com a gente! Tenho um amigo em casa! (≧◡≦)"
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hm_08",
+      "text": {
+        "en_us": "{sound}. If {housemate} cooks, does that mean double dinner? Asking for me.",
+        "pt_br": "{sound}. Se {housemate} cozinha, quer dizer janta dupla? Perguntando por mim."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "hm_09",
+      "text": {
+        "en_us": "{sound}. I watch over {housemate} too. Anyone in this house is under my protection.",
+        "pt_br": "{sound}. Eu cuido de {housemate} também. Quem mora nessa casa tá sob minha proteção."
+      },
+      "when": {
+        "home": "inside",
+        "housemate": true,
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

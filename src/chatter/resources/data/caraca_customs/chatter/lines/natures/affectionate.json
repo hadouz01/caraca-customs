@@ -1,0 +1,473 @@
+{
+  "lines": [
+    {
+      "id": "hug_1",
+      "text": {
+        "en_us": "Can I have a hug, {trainer}? Just one. Okay, two. {sound}~",
+        "pt_br": "Me dá um abraço, {trainer}? Só um. Tá, dois. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "care_1",
+      "text": {
+        "en_us": "{sound}, did you eat today, {trainer}? You need to take care of yourself too.",
+        "pt_br": "{sound}, você comeu hoje, {trainer}? Você também precisa se cuidar."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "care_2",
+      "text": {
+        "en_us": "{trainer}, here, I saved the shady spot under the Oak for you. {sound}~",
+        "pt_br": "Toma, guardei o lugar na sombra do Carvalho pra você, {trainer}. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "team_1",
+      "text": {
+        "en_us": "I like everyone in our team, {trainer}. Even the grumpy ones. Especially the grumpy ones. {sound_long}~",
+        "pt_br": "Eu gosto de todo mundo do nosso time, {trainer}. Até dos rabugentos. Principalmente dos rabugentos. {sound_long}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "smile_1",
+      "text": {
+        "en_us": "When you smile, I feel warm all over, {trainer}. {sound}. (◕‿◕)",
+        "pt_br": "Quando você sorri, eu fico quentinh{s:o|a|e} por dentro, {trainer}. {sound}. (◕‿◕)"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "{trainer}, I already told you I love you lots, right? {sound_long}~",
+        "pt_br": "Já disse que eu te amo muitinho, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "love_2",
+      "text": {
+        "en_us": "If you ever feel lonely, remember I'm right here, {trainer}. Always. {sound}.",
+        "pt_br": "Se um dia você se sentir sozinh{t:o|a|e}, lembra que eu tô bem aqui, {trainer}. Sempre. {sound}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tired_1",
+      "text": {
+        "en_us": "You look tired. Want to sit with me for a while? {sound_twice}!",
+        "pt_br": "Você parece cansad{t:o|a|e}. Quer sentar comigo um pouquinho? {sound_twice}!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "gift_1",
+      "text": {
+        "en_us": "I found a pretty flower! It's for you, {trainer}! {sound}!",
+        "pt_br": "Achei uma flor bonita! É pra você, {trainer}! {sound}!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I like walking next to you, {trainer}. It's my favorite place. {sound}~",
+        "pt_br": "Gosto de andar do seu lado, {trainer}. É meu lugar favorito. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Everyone in our team is special. {trainer}, did you tell them that today? {sound_long}~",
+        "pt_br": "Todo mundo do nosso time é especial. {trainer}, você disse isso pra eles hoje? {sound_long}~"
+      },
+      "when": {
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "If you're sad, I'll stay close until you smile, {trainer}. Deal? {sound}.",
+        "pt_br": "{sound_long}... Se você ficar triste, eu fico pertinho até você sorrir, {trainer}. Combinado?"
+      },
+      "when": {
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "I saved you the best berry, {trainer}. Don't tell the others. {sound}~",
+        "pt_br": "Guardei a melhor fruta pra você, {trainer}. Não conta pros outros. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Did you sleep well, {trainer}? I dreamed about you! (´｡• ᵕ •｡`) ♡",
+        "pt_br": "{sound}~ Dormiu bem? Sonhei com você, {trainer}! (´｡• ᵕ •｡`) ♡"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I'll walk right beside you on the tricky parts, {trainer}. {sound}. That's what friends do.",
+        "pt_br": "Eu ando bem do seu lado nas partes difíceis, {trainer}. {sound}. É isso que amigos fazem."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! {trainer}, you have a leaf in your hair. Let me get it. There! Perfect.",
+        "pt_br": "{sound}! {trainer}, tem uma folha no seu cabelo. Deixa eu tirar. Pronto! Perfeito."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Everyone deserves a hug today. Even that grumpy Pokémon over there. {sound}~",
+        "pt_br": "Todo mundo merece um abraço hoje. Até aquele Pokémon rabugento ali. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ I like the sound of your footsteps, {trainer}. They mean you're near.",
+        "pt_br": "{sound_long}~ Gosto do barulho dos seus passos, {trainer}. Quer dizer que você tá perto."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{trainer}, if you're cold, I'll snuggle close. I'm warmer than any campfire! (っ´▽｀)っ {sound}~",
+        "pt_br": "{trainer}, se você tiver com frio, eu chego pertinho. Sou mais quentinh{s:o|a|e} que qualquer fogueira! (っ´▽｀)っ {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I told the other Pokémon how amazing you are, {trainer}. They agreed.",
+        "pt_br": "{sound}. Contei pros outros Pokémon como você é incrível, {trainer}. Eles concordaram."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "You work so hard, {trainer}. Let me take care of you a little. {sound}~",
+        "pt_br": "Você se esforça tanto, {trainer}. Deixa eu cuidar de você um pouquinho. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}~ Can we watch the clouds together, {trainer}? Just a minute?",
+        "pt_br": "{sound_twice}~ A gente pode ver as nuvens junto, {trainer}? Só um minutinho?"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark",
+        "clouds": "on",
+        "sky": "open",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I picked the sweetest berry for you, {trainer}. I only bit it a little. {sound}~",
+        "pt_br": "Escolhi a fruta mais doce pra você, {trainer}. Só mordi um pouquinho. {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. When the team is happy, I'm happy. And right now, I'm VERY happy.",
+        "pt_br": "{sound}. Quando o time tá feliz, eu fico feliz. E agora eu tô MUITO feliz."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{trainer}, your voice makes me feel safe. Keep talking to me, okay? {sound}~",
+        "pt_br": "{trainer}, sua voz me faz sentir segur{s:o|a|e}. Continua falando comigo, tá? {sound}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ I'll always cheer for you, {trainer}. Loudest in the whole crowd!",
+        "pt_br": "{sound}~ Eu sempre vou torcer por você, {trainer}. A torcida mais alta de todas!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Did someone make you sad, {trainer}? Point at them. I'll give them a stern look. {sound}.",
+        "pt_br": "Alguém te deixou triste, {trainer}? Aponta. Vou dar uma olhada séria pra eles. {sound}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}~ Being with you is like sunshine after rain, {trainer}. (◡‿◡✿)",
+        "pt_br": "{sound_long}~ Estar com você é como sol depois da chuva, {trainer}. (◡‿◡✿)"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "I want to remember today forever. {sound}. Let's make lots of days like this, {trainer}.",
+        "pt_br": "Quero lembrar de hoje pra sempre. {sound}. Vamos ter muitos dias assim, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}! Group hug! Everyone come here! Yes, you too, {trainer}!",
+        "pt_br": "{sound}! Abraço em grupo! Todo mundo aqui! Sim, você também, {trainer}!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "I made you a little nest of leaves to sit on, {trainer}. {sound}~ Try it!",
+        "pt_br": "Fiz um ninhozinho de folhas pra você sentar, {trainer}. {sound}~ Experimenta!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. You smiled at me earlier and I've been happy ever since, {trainer}.",
+        "pt_br": "{sound}. Você sorriu pra mim mais cedo e eu tô feliz desde então, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "Let's look after each other forever, okay, {trainer}? {sound_twice}~",
+        "pt_br": "Vamos cuidar um do outro pra sempre, tá, {trainer}? {sound_twice}~"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}~ The new Pokémon on the team seems shy. I'll make it feel welcome.",
+        "pt_br": "{sound}~ O Pokémon novo do time parece tímido. Vou fazer ele se sentir bem-vindo."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "Even when we lose, I'm glad I fought next to you, {trainer}. {sound}.",
+        "pt_br": "Mesmo quando a gente perde, fico feliz de ter lutado do seu lado, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound_long}~ You're warm, the sun is warm, my heart is warm, {trainer}. Perfect day.",
+        "pt_br": "{sound_long}~ Você tá quentinh{t:o|a|e}, o sol tá quentinho, meu coração tá quentinho, {trainer}. Dia perfeito."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "I like to sit close when you're thinking, {trainer}. It helps, right? {sound}.",
+        "pt_br": "{trainer}, gosto de sentar pertinho quando você tá pensando. Ajuda, né? {sound}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}~ Thank you for being you, {trainer}. ♡",
+        "pt_br": "{sound}~ Obrigad{s:o|a|e} por ser você, {trainer}. ♡"
+      },
+      "when": {
+        "nature": "affectionate",
+        "not_type": "dark"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

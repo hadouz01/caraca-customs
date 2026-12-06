@@ -1,0 +1,173 @@
+{
+  "lines": [
+    {
+      "id": "lugia_1",
+      "text": {
+        "en_us": "The seas grow restless when I am away from them. I will return when the time is right. {sound}~",
+        "pt_br": "Os mares ficam inquietos quando estou longe. Voltarei quando chegar a hora. {sound}~"
+      },
+      "when": {
+        "species": "lugia"
+      }
+    },
+    {
+      "id": "lugia_2",
+      "text": {
+        "en_us": "{sound}, a single flap of my wings could stir a storm for forty days. I fly gently for you, {trainer}.",
+        "pt_br": "{sound}, um bater das minhas asas poderia agitar uma tempestade por quarenta dias. Voo com cuidado por você, {trainer}."
+      },
+      "when": {
+        "species": "lugia"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "lugia_3",
+      "text": {
+        "en_us": "I sleep in the depths so the world may stay calm. Remember that, {trainer}. {sound_long}~",
+        "pt_br": "Durmo nas profundezas para que o mundo fique calmo. Lembre-se disso, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "species": "lugia"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "lugia_4",
+      "text": {
+        "en_us": "{sound_long}... This storm is not mine. But I can feel its heartbeat.",
+        "pt_br": "{sound_long}... Esta tempestade não é minha. Mas sinto o coração dela batendo."
+      },
+      "when": {
+        "species": "lugia",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      }
+    },
+    {
+      "id": "lugia_5",
+      "text": {
+        "en_us": "You remind me of the songs sailors used to sing for me, {trainer}. Kind, and brave. {sound_long}~",
+        "pt_br": "Você me lembra das canções que os marinheiros cantavam pra mim, {trainer}. Gentil, e corajos{t:o|a|e}. {sound_long}~"
+      },
+      "when": {
+        "species": "lugia",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "hooh_1",
+      "text": {
+        "en_us": "{sound}, my feathers hold every color of the rainbow. Each one is a blessing.",
+        "pt_br": "{sound}, minhas penas guardam todas as cores do arco-íris. Cada uma é uma bênção."
+      },
+      "when": {
+        "species": "hooh"
+      }
+    },
+    {
+      "id": "hooh_2",
+      "text": {
+        "en_us": "I only appear to those with pure hearts. You should be proud, {trainer}. {sound}~",
+        "pt_br": "Só apareço para quem tem o coração puro. Você deveria se orgulhar, {trainer}. {sound}~"
+      },
+      "when": {
+        "species": "hooh"
+      }
+    },
+    {
+      "id": "hooh_3",
+      "text": {
+        "en_us": "{sound}, the sun and I are old friends. Today, it shines for you, {trainer}.",
+        "pt_br": "{sound}, o sol e eu somos velhos amigos. Hoje, ele brilha por você, {trainer}."
+      },
+      "when": {
+        "species": "hooh",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "hooh_4",
+      "text": {
+        "en_us": "Even from ashes, life returns. Never forget that. {sound}~",
+        "pt_br": "Até das cinzas, a vida retorna. Nunca se esqueça disso. {sound}~"
+      },
+      "when": {
+        "species": "hooh"
+      }
+    },
+    {
+      "id": "hooh_5",
+      "text": {
+        "en_us": "{sound}, should you ever fall, {trainer}, I will lift you up. That is my promise.",
+        "pt_br": "{sound}, se um dia você cair, {trainer}, eu te levanto. Essa é minha promessa."
+      },
+      "when": {
+        "species": "hooh",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "ray_1",
+      "text": {
+        "en_us": "I watch over the skies above the clouds. Few things up here dare to challenge me. {sound_twice}!",
+        "pt_br": "Eu vigio os céus acima das nuvens. Poucas coisas lá em cima ousam me desafiar. {sound_twice}!"
+      },
+      "when": {
+        "species": "rayquaza"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ray_2",
+      "text": {
+        "en_us": "{sound_twice}... When the land and sea quarrel, I am the one who silences them.",
+        "pt_br": "{sound_twice}... Quando a terra e o mar brigam, sou eu quem os silencia."
+      },
+      "when": {
+        "species": "rayquaza"
+      }
+    },
+    {
+      "id": "ray_3",
+      "text": {
+        "en_us": "I have lived for millions of years, feeding on the air itself. Your snacks are, {trainer}... interesting. {sound_twice}!",
+        "pt_br": "Vivo há milhões de anos me alimentando do próprio ar. Seus petiscos são, {trainer}... interessantes. {sound_twice}!"
+      },
+      "when": {
+        "species": "rayquaza"
+      }
+    },
+    {
+      "id": "ray_4",
+      "text": {
+        "en_us": "{sound_twice}... This sky is dead and empty. I do not like it here.",
+        "pt_br": "{sound_twice}... Este céu é morto e vazio. Não gosto daqui."
+      },
+      "when": {
+        "species": "rayquaza",
+        "dimension": "end"
+      }
+    },
+    {
+      "id": "ray_5",
+      "text": {
+        "en_us": "Climb on, {trainer}. Let me show you the ozone layer. Few humans have seen it. {sound_twice}!",
+        "pt_br": "Suba, {trainer}. Deixe-me mostrar a camada de ozônio. Poucos humanos a viram. {sound_twice}!"
+      },
+      "when": {
+        "species": "rayquaza",
+        "friendship": "high"
+      }
+    }
+  ]
+}

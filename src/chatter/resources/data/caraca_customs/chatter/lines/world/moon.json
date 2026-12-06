@@ -1,0 +1,191 @@
+{
+  "lines": [
+    {
+      "id": "mf_01",
+      "text": {
+        "en_us": "{sound}~ Full moon tonight. Everything looks silver. Even you, {trainer}.",
+        "pt_br": "{sound}~ Lua cheia hoje. Tudo parece prateado. Até você, {trainer}."
+      },
+      "when": {
+        "moon": "full",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mf_02",
+      "text": {
+        "en_us": "{sound_long}! A full moon! I can't help it! Awooo!",
+        "pt_br": "{sound_long}! Lua cheia! Não consigo segurar! Auuuu!"
+      },
+      "when": {
+        "moon": "full",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear",
+        "body": "canine"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mf_03",
+      "text": {
+        "en_us": "{sound}~ The full moon makes my power feel brighter. Like it's filling me up.",
+        "pt_br": "{sound}~ A lua cheia deixa meu poder mais forte. Parece que tá me enchendo."
+      },
+      "when": {
+        "moon": "full",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear",
+        "type": [
+          "fairy",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mf_04",
+      "text": {
+        "en_us": "{sound_long}. Full moons bring the strange ones out of the forests. Clefairy dance under them, they say.",
+        "pt_br": "{sound_long}. Lua cheia traz os estranhos pra fora da floresta. Dizem que os Clefairy dançam embaixo dela."
+      },
+      "when": {
+        "moon": "full",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "mw_01",
+      "text": {
+        "en_us": "{sound}... no moon tonight. It's so dark I can't see my own paws.",
+        "pt_br": "{sound}... sem lua hoje. Tá tão escuro que não vejo nem minhas patas."
+      },
+      "when": {
+        "moon": "new",
+        "time": "night",
+        "sky": "open",
+        "not_likes": "dark"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mw_02",
+      "text": {
+        "en_us": "{sound}. A moonless night. The best kind. No one sees us coming.",
+        "pt_br": "{sound}. Noite sem lua. A melhor que existe. Ninguém vê a gente chegando."
+      },
+      "when": {
+        "moon": "new",
+        "time": "night",
+        "sky": "open",
+        "type": [
+          "dark",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mw_03",
+      "text": {
+        "en_us": "{sound}~ No moon means more stars. {trainer}, look, there are thousands of them.",
+        "pt_br": "{sound}~ Sem lua quer dizer mais estrelas. {trainer}, olha, tem milhares."
+      },
+      "when": {
+        "moon": "new",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mx_01",
+      "text": {
+        "en_us": "{sound}. The moon is a little rounder than last night. It's growing, like us.",
+        "pt_br": "{sound}. A lua tá um pouco mais redonda que ontem. Tá crescendo, que nem a gente."
+      },
+      "when": {
+        "moon": "waxing",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mx_02",
+      "text": {
+        "en_us": "{sound}! Someone took a bite of the moon! Who did it, {trainer}?! ...It's growing back? Oh.",
+        "pt_br": "{sound}! Alguém deu uma mordida na lua! Quem foi, {trainer}?! ...Ela tá crescendo de volta? Ah."
+      },
+      "when": {
+        "moon": "waxing",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "my_01",
+      "text": {
+        "en_us": "{sound}. The moon is getting thinner each night. It always comes back, though.",
+        "pt_br": "{sound}. A lua tá ficando mais fininha a cada noite. Mas ela sempre volta."
+      },
+      "when": {
+        "moon": "waning",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "my_02",
+      "text": {
+        "en_us": "{sound}... where does the missing part of the moon go, {trainer}? Somewhere, someone has a lot of moon.",
+        "pt_br": "{sound}... pra onde vai o pedaço que falta da lua, {trainer}? Em algum lugar, alguém tem lua de sobra."
+      },
+      "when": {
+        "moon": "waning",
+        "time": "night",
+        "sky": "open",
+        "weather": "clear",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

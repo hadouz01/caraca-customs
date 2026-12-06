@@ -1,0 +1,181 @@
+{
+  "lines": [
+    {
+      "id": "ln_low_ene",
+      "text": {
+        "en_us": "{sound}! Low level, high spirit! Every battle is a chance to grow!",
+        "pt_br": "{sound}! Nível baixo, ânimo alto! Toda batalha é chance de crescer!"
+      },
+      "when": {
+        "level": "low",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ln_low_need",
+      "text": {
+        "en_us": "{sound}... I'm still weak. Don't send me against anything big, okay, {trainer}? Stay with me?",
+        "pt_br": "{sound}... ainda sou frac{s:o|a|e}. {trainer}, não me manda contra nada grande, tá? Fica comigo?"
+      },
+      "when": {
+        "level": "low",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ln_low_gru",
+      "text": {
+        "en_us": "{sound}. Yes, I'm low level. No, I don't want to talk about it.",
+        "pt_br": "{sound}. Sim, meu nível é baixo. Não, não quero falar disso."
+      },
+      "when": {
+        "level": "low",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ln_low_sto",
+      "text": {
+        "en_us": "{sound}. Weak today. Stronger tomorrow. That's the path.",
+        "pt_br": "{sound}. Frac{s:o|a|e} hoje. Mais forte amanhã. Esse é o caminho."
+      },
+      "when": {
+        "level": "low",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_mid_tri",
+      "text": {
+        "en_us": "{sound}. Strong enough to win, weak enough that nobody expects it. Perfect level for tricks.",
+        "pt_br": "{sound}. Forte o bastante pra ganhar, frac{s:o|a|o} o bastante pra ninguém esperar. Nível perfeito pra truque."
+      },
+      "when": {
+        "level": "mid",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ln_mid_exi",
+      "text": {
+        "en_us": "{sound_long}. Not a beginner anymore, not a master yet. I think the middle is where most of life happens.",
+        "pt_br": "{sound_long}. Nem iniciante mais, nem mestre ainda. Acho que o meio é onde a maior parte da vida acontece."
+      },
+      "when": {
+        "level": "mid",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_high_aff",
+      "text": {
+        "en_us": "{sound}~ All these levels, all these battles. I did it all so I could protect you, {trainer}.",
+        "pt_br": "{sound}~ Todos esses níveis, todas essas batalhas. Fiz tudo isso pra poder te proteger, {trainer}."
+      },
+      "when": {
+        "level": [
+          "high",
+          "top"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ln_high_gru",
+      "text": {
+        "en_us": "{sound}. I've beaten more Pokémon than I can count. Don't waste my time with weaklings, {trainer}.",
+        "pt_br": "{sound}. Já venci mais Pokémon do que consigo contar. {trainer}, não perde meu tempo com fracote."
+      },
+      "when": {
+        "level": [
+          "high",
+          "top"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ln_high_gen",
+      "text": {
+        "en_us": "{sound}. Being strong means I can go easy on the little ones. That's the best part.",
+        "pt_br": "{sound}. Ser forte quer dizer que posso pegar leve com os pequenos. Essa é a melhor parte."
+      },
+      "when": {
+        "level": [
+          "high",
+          "top"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_top_ene",
+      "text": {
+        "en_us": "{sound}! I'm so strong now! But I still want to battle! Always! Who's next, {trainer}?",
+        "pt_br": "{sound}! Tô tão forte agora! Mas ainda quero batalhar! Sempre! Quem é o próximo, {trainer}?"
+      },
+      "when": {
+        "level": "top",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ln_top_exi",
+      "text": {
+        "en_us": "{sound_long}. I reached the top. {trainer}, and now? Maybe the climb was the point all along.",
+        "pt_br": "{sound_long}. Cheguei no topo. {trainer}, e agora? Talvez a subida fosse o objetivo o tempo todo."
+      },
+      "when": {
+        "level": "top",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ln_top_need",
+      "text": {
+        "en_us": "{sound}~ I'm one of the strongest Pokémon around. And I still want you to tell me I did well, {trainer}.",
+        "pt_br": "{sound}~ Sou um dos Pokémon mais fortes por aqui. E ainda quero que você diga que fui bem, {trainer}."
+      },
+      "when": {
+        "level": "top",
+        "nature": "needy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

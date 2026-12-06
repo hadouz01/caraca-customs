@@ -1,0 +1,295 @@
+{
+  "lines": [
+    {
+      "id": "h_01",
+      "text": {
+        "en_us": "{sound}! All healed up! I feel brand new!",
+        "pt_br": "{sound}! Totalmente curad{s:o|a|e}! Me sinto nov{s:o|a|e} em folha!"
+      },
+      "when": {
+        "event": "sent_out_healed"
+      }
+    },
+    {
+      "id": "h_02",
+      "text": {
+        "en_us": "{sound}~ Thanks for patching me up, {trainer}.",
+        "pt_br": "{sound}~ Valeu por cuidar de mim, {trainer}."
+      },
+      "when": {
+        "event": "sent_out_healed"
+      }
+    },
+    {
+      "id": "h_03",
+      "text": {
+        "en_us": "{sound}. No more aches. Ready for anything.",
+        "pt_br": "{sound}. Sem mais dorzinha. Pront{s:o|a|e} pra tudo."
+      },
+      "when": {
+        "event": "sent_out_healed"
+      }
+    },
+    {
+      "id": "h_04",
+      "text": {
+        "en_us": "{sound}~ The ouchie is gone! All better! Thank you, {trainer}! (◕ᴗ◕✿)",
+        "pt_br": "{sound}~ O dodói sumiu, {trainer}! Sarou! Obrigad{s:o|a|e}! (◕ᴗ◕✿)"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "h_05",
+      "text": {
+        "en_us": "{sound}! That medicine tasted funny... but I feel super good now! (*^▽^*)",
+        "pt_br": "{sound}! Aquele remédio tinha um gosto engraçado... mas agora tô superbem! (*^▽^*)"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "h_06",
+      "text": {
+        "en_us": "{sound}! I'm fully charged! Let's go battle something, {trainer}!",
+        "pt_br": "{sound}! Tô com a energia cheia! Vamos batalhar com alguma coisa, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "h_07",
+      "text": {
+        "en_us": "{sound}. Okay, that potion helped. A lot. Thanks.",
+        "pt_br": "{sound}. Tá, aquela poção ajudou. Muito. Valeu."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "h_08",
+      "text": {
+        "en_us": "{sound}. Healed and ready. Let's not waste it, {trainer}.",
+        "pt_br": "{sound}. Curad{s:o|a|e} e pront{s:o|a|e}. Vamos aproveitar, {trainer}."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "h_09",
+      "text": {
+        "en_us": "{sound_long}. Restored. Even an old body is grateful for a little care.",
+        "pt_br": "{sound_long}. Restaurad{s:o|a|e}. Até um corpo velho agradece um pouco de cuidado."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "h_10",
+      "text": {
+        "en_us": "{sound}~ You took care of me, {trainer}! I love you so much! ♡",
+        "pt_br": "{sound}~ Você cuidou de mim, {trainer}! Eu te amo tanto! ♡"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "not_type": "dark",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "h_11",
+      "text": {
+        "en_us": "{sound}... you healed me, {trainer}. That means you care, right? Right? (つ﹏⊂)",
+        "pt_br": "{sound}... você me curou, {trainer}. Quer dizer que você se importa, né? Né? (つ﹏⊂)"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "h_12",
+      "text": {
+        "en_us": "{sound}. Thank you for healing me, {trainer}. I'll do my best to deserve it.",
+        "pt_br": "{sound}. Obrigad{s:o|a|e} por me curar, {trainer}. Vou dar o meu melhor pra merecer."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "h_13",
+      "text": {
+        "en_us": "{sound_twice}! FULL HEALTH! Let's go, let's go, let's go, {trainer}!",
+        "pt_br": "{sound_twice}! VIDA CHEIA! {trainer}, vamos, vamos, vamos!"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "h_14",
+      "text": {
+        "en_us": "{sound}~ Healed up? Perfect. Now I can get into trouble again. Hehe.",
+        "pt_br": "{sound}~ Curad{s:o|a|e}? Perfeito. Agora posso me meter em confusão de novo. Hehe."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "h_15",
+      "text": {
+        "en_us": "{sound}. Took you long enough to heal me, {trainer}. ...Thanks, I guess.",
+        "pt_br": "{sound}. Demorou pra me curar, hein, {trainer}. ...Valeu, acho."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "h_16",
+      "text": {
+        "en_us": "{sound}. Wounds closed. Back to work.",
+        "pt_br": "{sound}. Feridas fechadas. De volta ao trabalho."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "h_17",
+      "text": {
+        "en_us": "{sound}... the pain is gone. Was it ever really there, {trainer}?",
+        "pt_br": "{sound}... a dor sumiu. Será que ela existiu mesmo, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "h_18",
+      "text": {
+        "en_us": "{sound}! Healed! Now I just need a snack to be perfect.",
+        "pt_br": "{sound}! Curad{s:o|a|e}! Agora só falta um lanchinho pra ficar perfeit{s:o|a|e}."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "h_19",
+      "text": {
+        "en_us": "{sound}! Fully healed! Rematch time! Where's that last opponent, {trainer}?",
+        "pt_br": "{sound}! Totalmente curad{s:o|a|e}! Hora da revanche! Cadê aquele último oponente, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "h_20",
+      "text": {
+        "en_us": "{sound_long}~ Healed and rested... best nap ever.",
+        "pt_br": "{sound_long}~ Curad{s:o|a|e} e descansad{s:o|a|e}... melhor soneca de todas."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "h_21",
+      "text": {
+        "en_us": "{sound}~ You always take good care of me, {trainer}. Thank you.",
+        "pt_br": "{sound}~ Você sempre cuida bem de mim, {trainer}. Obrigad{s:o|a|e}."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "h_22",
+      "text": {
+        "en_us": "{sound}. {trainer}, you healed me. ...I'll remember that.",
+        "pt_br": "{sound}. {trainer}, você me curou. ...Vou lembrar disso."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "h_23",
+      "text": {
+        "en_us": "{sound}~ My leaves are green and perky again!",
+        "pt_br": "{sound}~ Minhas folhas tão verdinhas e animadas de novo!"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "h_24",
+      "text": {
+        "en_us": "{sound}! My flame is burning bright again!",
+        "pt_br": "{sound}! Minha chama tá queimando forte de novo!"
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "h_25",
+      "text": {
+        "en_us": "{sound}. Dents repaired. Shiny again.",
+        "pt_br": "{sound}. Amassados consertados. Brilhando de novo."
+      },
+      "when": {
+        "event": "sent_out_healed",
+        "type": "steel"
+      }
+    }
+  ]
+}

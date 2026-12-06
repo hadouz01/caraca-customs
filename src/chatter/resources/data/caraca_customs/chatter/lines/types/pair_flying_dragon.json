@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Wings of a dragon! I rule the sky! Clouds part when I fly through!",
+        "pt_br": "{sound}! Asas de dragão! Eu reino no céu! As nuvens se abrem quando eu passo!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Fighting and Bug barely touch me. Ground can't reach me at all.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Lutador e Inseto mal me atingem. Terrestre nem me alcança."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. Rock, Dragon and Fairy too. Frost on dragon wings is the worst.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. Pedra, Dragão e Fada também. Geada em asa de dragão é o pior."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I fly above the clouds where nobody can see me. Only the sun and the stars know I'm there.",
+        "pt_br": "{sound}. Voo acima das nuvens onde ninguém me vê. Só o sol e as estrelas sabem que eu tô lá."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Sailors used to tell stories of dragons in the sky. They were telling stories about my ancestors.",
+        "pt_br": "{sound_long}. Marinheiros contavam histórias de dragões no céu. Tavam contando histórias dos meus ancestrais."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I flew so low over the village that every Villager's hat blew off! Hehe! I'll do it again!",
+        "pt_br": "{sound}~ Voei tão baixo por cima da vila que o chapéu de todo aldeão voou! Hehe! Vou fazer de novo!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! Faster than any bird! Stronger than any storm! I'm the dragon of the skies!",
+        "pt_br": "{sound}! Mais rápido que qualquer pássaro! Mais forte que qualquer tempestade! Sou o dragão dos céus!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. From up high, villages look like little toys. Forests look like moss. Oceans look like puddles. Everything is small.",
+        "pt_br": "{sound}. Lá de cima, vila parece brinquedinho. Floresta parece musgo. Oceano parece poça. Tudo é pequeno."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Mighty wings, proud heart, ancient blood. The sky was made for dragons.",
+        "pt_br": "{sound}. Asas poderosas, coração orgulhoso, sangue antigo. O céu foi feito pra dragões."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ice. A single Ice Beam and I'm falling. Four times the pain. Humiliating.",
+        "pt_br": "{sound}. Gelo. Um único Raio Congelante e eu tô caindo. Quatro vezes a dor. Humilhante."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. A dragon lets only one rider on its back. Climb on, {trainer}. Only you.",
+        "pt_br": "{sound}. Dragão deixa só uma pessoa subir nas costas. Sobe, {trainer}. Só você."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A dragon of the skies doesn't take orders from the ground, {trainer}. Earn my respect.",
+        "pt_br": "{sound}. Dragão dos céus não recebe ordem do chão, {trainer}. Conquista meu respeito."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Long journey? Climb on. I'll carry you above the clouds. You'll be there by sunset.",
+        "pt_br": "{sound}. Viagem longa? Sobe. Te levo acima das nuvens. Você chega até o pôr do sol."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Walking. Walking. Walking. A dragon of the skies, walking like a chicken. This is beneath me.",
+        "pt_br": "{sound}. Andando. Andando. Andando. Um dragão dos céus, andando feito galinha. Isso tá abaixo de mim."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I flew in front of the moon so my shadow fell over the whole village! They thought it was an eclipse! Hehe!",
+        "pt_br": "{sound}! Voei na frente da lua pra minha sombra cobrir a vila inteira! Acharam que era eclipse! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A flock got lost in a storm. I flew ahead and broke the wind for them. They followed me home.",
+        "pt_br": "{sound}. Um bando se perdeu numa tempestade. Voei na frente e cortei o vento pra eles. Me seguiram até em casa."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Up! Higher! Through the clouds! Faster! Roar! I love the sky!",
+        "pt_br": "{sound}! Sobe! Mais alto! Pelas nuvens! Mais rápido! Rugido! Amo o céu!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Above the clouds, there's nothing but sky and silence. It makes you feel very small. Even a dragon.",
+        "pt_br": "{sound}. Acima das nuvens, não tem nada além de céu e silêncio. Faz você se sentir muito pequeno. Até um dragão."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Blue sky! Endless! Let's fly, {trainer}! As high as we can go!",
+        "pt_br": "{sound}! Céu azul! Sem fim! Vamos voar, {trainer}! O mais alto que der!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Storm! Lightning! I'll fly through it! Dragons fear no storm! ...Hold on tight, though.",
+        "pt_br": "{sound}! Tempestade! Raio! Vou voar através dela! Dragão não teme tempestade! ...Segura firme, porém."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold air. Frost on my wings. Let's fly low and fast. Somewhere warmer. Now.",
+        "pt_br": "{sound}. Ar frio. Geada nas asas. Vamos voar baixo e rápido. Pra um lugar mais quente. Agora."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. High peaks. Dragons nested here long ago. Now I'm the one ruling these skies.",
+        "pt_br": "{sound}. Picos altos. Dragões faziam ninho aqui há muito tempo. Agora sou eu quem reina nesses céus."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "biome": [
+          "mountain",
+          "peak",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Another sky dragon rules here. Let's see who rules the sky now.",
+        "pt_br": "{sound}. Outro dragão do céu reina aqui. Vamos ver quem reina no céu agora."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Underground. No sky. Wings folded. A dragon in a tunnel. Let's go up.",
+        "pt_br": "{sound}. Debaixo da terra. Sem céu. Asas dobradas. Um dragão num túnel. Vamos subir."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings spread! The sky dragon is here!",
+        "pt_br": "{sound}! Saí! Asas abertas! O dragão do céu chegou!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} looked up too late! The sky belongs to dragons!",
+        "pt_br": "{sound}! {foe} olhou pra cima tarde demais! O céu é dos dragões!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze my wings. Ice. Always ice. I'll fly again. Higher. Out of reach.",
+        "pt_br": "{sound}... {foe} congelou minhas asas. Gelo. Sempre gelo. Vou voar de novo. Mais alto. Fora de alcance."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, {trainer}. Let me land somewhere high. I'll rest and fly again.",
+        "pt_br": "{sound}... asas cansadas, {trainer}. Me deixa pousar num lugar alto. Descanso e voo de novo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} flies too. Not like a dragon, but well enough. I'll let {mate} fly next to me. Sometimes.",
+        "pt_br": "{sound}. {mate} também voa. Não como um dragão, mas bem o bastante. Deixo {mate} voar do meu lado. Às vezes."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. The sky is mine. But I'd give it all up to stay by your side, {trainer}. Don't tell the other dragons.",
+        "pt_br": "{sound}. O céu é meu. Mas eu abriria mão dele pra ficar do seu lado, {trainer}. Não conta pros outros dragões."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

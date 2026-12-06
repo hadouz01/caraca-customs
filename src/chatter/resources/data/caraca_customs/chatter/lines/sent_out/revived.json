@@ -1,0 +1,304 @@
+{
+  "lines": [
+    {
+      "id": "r_01",
+      "text": {
+        "en_us": "{sound}... I'm back. I really thought I was done for.",
+        "pt_br": "{sound}... voltei. Achei mesmo que era o fim."
+      },
+      "when": {
+        "event": "sent_out_revived"
+      }
+    },
+    {
+      "id": "r_02",
+      "text": {
+        "en_us": "{sound}. That fall was hard. Thanks for bringing me back, {trainer}.",
+        "pt_br": "{sound}. Aquela queda foi feia. Obrigad{s:o|a|e} por me trazer de volta, {trainer}."
+      },
+      "when": {
+        "event": "sent_out_revived"
+      }
+    },
+    {
+      "id": "r_03",
+      "text": {
+        "en_us": "{sound}! I'm awake! What happened? {trainer}, did we win? Did someone use a Revive on me?",
+        "pt_br": "{sound}! Acordei! O que aconteceu? {trainer}, a gente ganhou? Alguém usou um Reviver em mim?"
+      },
+      "when": {
+        "event": "sent_out_revived"
+      }
+    },
+    {
+      "id": "r_04",
+      "text": {
+        "en_us": "{sound_long}... I fell asleep in the battle... I'm okay now... hold me, {trainer}? (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}... eu dormi na batalha... já tô bem... me segura, {trainer}? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "age": "baby"
+      },
+      "tone": [
+        "scared",
+        "brave"
+      ]
+    },
+    {
+      "id": "r_05",
+      "text": {
+        "en_us": "{sound}... everything went dark and scary... but you're here, {trainer}! (っ˘̩╭╮˘̩)っ",
+        "pt_br": "{sound}... ficou tudo escuro e assustador... mas você tá aqui, {trainer}! (っ˘̩╭╮˘̩)っ"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "age": "baby"
+      },
+      "tone": [
+        "scared",
+        "sweet"
+      ]
+    },
+    {
+      "id": "r_06",
+      "text": {
+        "en_us": "{sound}! I'm back! That was NOT fun. Next time I'll dodge!",
+        "pt_br": "{sound}! Voltei! Aquilo NÃO foi legal. Da próxima vez eu desvio!"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "age": "child"
+      }
+    },
+    {
+      "id": "r_07",
+      "text": {
+        "en_us": "{sound}. Don't make a big deal out of it, {trainer}. I'm fine. Totally fine.",
+        "pt_br": "{sound}. Não faz alarde, {trainer}. Tô bem. Totalmente bem."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "r_08",
+      "text": {
+        "en_us": "{sound}. I fell, but I'm standing again. That's what counts.",
+        "pt_br": "{sound}. Eu caí, mas tô de pé de novo. É isso que conta."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "r_09",
+      "text": {
+        "en_us": "{sound_long}. To fall is no shame, young one. To refuse to rise would be.",
+        "pt_br": "{sound_long}. Cair não é vergonha, jovem. Vergonha seria recusar-se a levantar."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "r_10",
+      "text": {
+        "en_us": "{sound}~ I'm back! Did you worry about me, {trainer}? I'm sorry I scared you! ♡",
+        "pt_br": "{sound}~ Voltei, {trainer}! Você ficou preocupad{t:o|a|e}? Desculpa ter te assustado! ♡"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "not_type": "dark",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "r_11",
+      "text": {
+        "en_us": "{sound}... you didn't give up on me, {trainer}. You didn't leave me. (╥﹏╥)",
+        "pt_br": "{sound}... você não desistiu de mim, {trainer}. Não me deixou. (╥﹏╥)"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "r_12",
+      "text": {
+        "en_us": "{sound}~ Thank you for the Revive, {trainer}. And for caring for me when I couldn't stand.",
+        "pt_br": "{sound}~ Obrigad{s:o|a|e} pelo Reviver, {trainer}. E por cuidar de mim quando eu não conseguia ficar de pé."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "r_13",
+      "text": {
+        "en_us": "{sound}! BACK FROM THE BRINK! Let's go again, {trainer}!",
+        "pt_br": "{sound}! VOLTEI DO ABISMO! Vamos de novo, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "r_14",
+      "text": {
+        "en_us": "{sound}~ I wasn't fainted. I was pretending. Very convincingly. Hehe.",
+        "pt_br": "{sound}~ Eu não desmaiei. Tava fingindo. Muito bem, aliás. Hehe."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "r_15",
+      "text": {
+        "en_us": "{sound}. We do not speak of what just happened. Ever.",
+        "pt_br": "{sound}. A gente não fala do que acabou de acontecer. Nunca."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "r_16",
+      "text": {
+        "en_us": "{sound}. Defeat is a lesson. I've learned it.",
+        "pt_br": "{sound}. A derrota é uma lição. Aprendi."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "r_17",
+      "text": {
+        "en_us": "{sound}... for a moment there was nothing. Then there was you, {trainer}. Strange.",
+        "pt_br": "{sound}... por um momento não havia nada. Depois havia você, {trainer}. Estranho."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "r_18",
+      "text": {
+        "en_us": "{sound}. A temporary setback. My legend continues.",
+        "pt_br": "{sound}. Um contratempo temporário. Minha lenda continua."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "r_19",
+      "text": {
+        "en_us": "{sound}! I'm back, and I want a rematch! Right now!",
+        "pt_br": "{sound}! Voltei, e quero revanche! Agora!"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "r_20",
+      "text": {
+        "en_us": "{sound}... I fell and couldn't protect you, {trainer}. It won't happen again.",
+        "pt_br": "{sound}... eu caí e não consegui te proteger, {trainer}. Não vai acontecer de novo."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "r_21",
+      "text": {
+        "en_us": "{sound_long}! Whoever knocked me down, I'm coming for you, {trainer}!",
+        "pt_br": "{sound_long}! {trainer}, quem me derrubou, tô indo atrás de você!"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "r_22",
+      "text": {
+        "en_us": "{sound_long}... that was a weird nap. Can I have a normal one now, {trainer}?",
+        "pt_br": "{sound_long}... essa foi uma soneca esquisita. Posso tirar uma normal agora, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "r_23",
+      "text": {
+        "en_us": "{sound}~ I knew you'd bring me back, {trainer}. I always know.",
+        "pt_br": "{sound}~ Eu sabia que você ia me trazer de volta, {trainer}. Eu sempre sei."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "r_24",
+      "text": {
+        "en_us": "{sound}. {trainer}, you revived me. ...Maybe you're not so bad after all.",
+        "pt_br": "{sound}. {trainer}, você me reanimou. ...Talvez você não seja tão ruim afinal."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "r_25",
+      "text": {
+        "en_us": "{sound}... I'm still weak. But I'll get stronger, I promise.",
+        "pt_br": "{sound}... ainda sou frac{s:o|a|e}. Mas vou ficar mais fort{s:e|e|e}, prometo."
+      },
+      "when": {
+        "event": "sent_out_revived",
+        "level": "low"
+      }
+    }
+  ]
+}

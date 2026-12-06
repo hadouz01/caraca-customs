@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon of the old forests. When the first trees grew, my kind was already guarding them.",
+        "pt_br": "{sound}. Um dragão das florestas antigas. Quando as primeiras árvores cresceram, minha espécie já protegia elas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric and Ground barely bother me. Ancient scales, deep roots.",
+        "pt_br": "{sound}. Água, Planta, Elétrico e Terrestre mal me incomodam. Escamas antigas, raízes profundas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. Frost kills leaves and slows dragons. Double trouble.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. A geada mata folhas e deixa dragões lentos. Problema em dobro."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fruit grows on my neck. Sweet and heavy. The little Pokémon love it. I let them have some.",
+        "pt_br": "{sound}. Fruta cresce no meu pescoço. Doce e pesada. Os Pokémon pequenos adoram. Deixo eles comerem um pouco."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Tropical sun, warm rain, tall trees. Dragons of the jungle live slow and long.",
+        "pt_br": "{sound_long}. Sol tropical, chuva morna, árvores altas. Dragões da selva vivem devagar e por muito tempo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I shook my neck and a fruit fell on a Villager's head. He thinks it fell from the sky! Hehe~",
+        "pt_br": "{sound}~ Sacudi o pescoço e uma fruta caiu na cabeça de um aldeão. Ele acha que caiu do céu! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! A forest dragon's roar shakes the leaves for miles! Want to hear? Cover your ears!",
+        "pt_br": "{sound}! O rugido de um dragão da floresta sacode as folhas por quilômetros! Quer ouvir? Tapa os ouvidos!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Big body, gentle steps. I walk through the forest without breaking a single branch. Practice.",
+        "pt_br": "{sound}. Corpo grande, passos gentis. Ando pela floresta sem quebrar um galho. Prática."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Some dragons breathe fire. I breathe life. Seeds sprout where I exhale. Much nicer.",
+        "pt_br": "{sound}. Alguns dragões cospem fogo. Eu sopro vida. Sementes brotam onde eu respiro. Bem mais legal."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. A dragon guards treasure. My treasure is the forest. Every tree, every flower, every bug. Mine to protect.",
+        "pt_br": "{sound}. Um dragão guarda tesouro. Meu tesouro é a floresta. Cada árvore, cada flor, cada inseto. Meus pra proteger."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I've guarded forests for a long time. Now I guard you too, {trainer}. You're my favorite tree. Don't tell the others.",
+        "pt_br": "{sound}~ Protejo florestas faz muito tempo. Agora protejo você também, {trainer}. Você é minha árvore favorita. Não conta pras outras."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A forest dragon doesn't follow just anyone. Earn my trust, {trainer}. Like a tree earns its height. Slowly.",
+        "pt_br": "{sound}. Um dragão da floresta não segue qualquer um. Conquista minha confiança, {trainer}. Como uma árvore conquista a altura. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Here, {trainer}. The ripest fruit from my neck. I saved it just for you. Sweet, right?",
+        "pt_br": "{sound}~ Toma, {trainer}. A fruta mais madura do meu pescoço. Guardei só pra você. Doce, né?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop picking my fruit without asking. A dragon's neck is not a market stall.",
+        "pt_br": "{sound}. Para de colher minha fruta sem pedir. Pescoço de dragão não é barraca de feira."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood very still in the jungle and the Villager thought I was a palm tree! He tried to climb me! Hehe!",
+        "pt_br": "{sound}! Fiquei bem parad{s:o|a|e} na selva e o aldeão achou que eu era um coqueiro! Ele tentou subir em mim! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon sleep under my wings in the rain. I don't move until it stops. That's what guardians do.",
+        "pt_br": "{sound}. Pokémon pequenos dormem debaixo das minhas asas na chuva. Não me mexo até parar. É isso que guardiões fazem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Let me fly over the canopy! Leaves rushing past! The jungle from above! Come on, {trainer}!",
+        "pt_br": "{sound}! Me deixa voar por cima das copas! Folhas passando rápido! A selva vista de cima! Vem, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Forests grow, burn and grow again. Dragons watch it all. I've seen this forest reborn three times.",
+        "pt_br": "{sound_long}. Florestas crescem, queimam e crescem de novo. Dragões veem tudo. Já vi essa floresta renascer três vezes."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Warm rain. The jungle drinks. My leaves drink. My scales shine. Perfect.",
+        "pt_br": "{sound}~ Chuva morna. A selva bebe. Minhas folhas bebem. Minhas escamas brilham. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. My leaves are curling and my blood is slowing. Somewhere tropical, {trainer}. Please.",
+        "pt_br": "{sound}. Frio. Minhas folhas tão enrolando e meu sangue tá ficando lento. Algum lugar tropical, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night in the jungle. Sounds everywhere. I'll watch over the camp. Nothing comes near a forest dragon.",
+        "pt_br": "{sound}. Noite na selva. Barulho pra todo lado. Vou vigiar o acampamento. Nada chega perto de um dragão da floresta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! The jungle! Tall trees, warm air, fruit everywhere! This is where my kind belongs!",
+        "pt_br": "{sound}! A selva! Árvores altas, ar morno, fruta pra todo lado! É aqui que minha espécie pertence!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "biome": [
+          "jungle",
+          "bamboo_jungle",
+          "sparse_jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Flowers. They bloom faster when I breathe near them. Watch. ...See?",
+        "pt_br": "{sound}~ Flores. Desabrocham mais rápido quando eu respiro perto. Olha. ...Viu?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Crops. Small, but well kept. I'll breathe on them a little. The farmer won't know why they grew so well.",
+        "pt_br": "{sound}. Plantação. Pequena, mas bem cuidada. Vou soprar nela um pouco. O fazendeiro não vai saber por que cresceu tão bem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The forest dragon is here! Leaves, rise!",
+        "pt_br": "{sound}! Saí! O dragão da floresta chegou! Folhas, de pé!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} challenged the guardian of the forest! And lost! The forest wins!",
+        "pt_br": "{sound}! {foe} desafiou o guardião da floresta! E perdeu! A floresta vence!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought ice. Leaves frozen, scales stiff. I'll thaw. And I'll remember.",
+        "pt_br": "{sound}... {foe} trouxe gelo. Folhas congeladas, escamas travadas. Vou descongelar. E vou lembrar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... even guardians get tired, {trainer}. Let me rest under the trees.",
+        "pt_br": "{sound}... até guardião cansa, {trainer}. Me deixa descansar debaixo das árvores."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} rules the sky or the sea. I rule the forest. Every dragon has a kingdom.",
+        "pt_br": "{sound}. {mate} reina no céu ou no mar. Eu reino na floresta. Todo dragão tem um reino."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound_long}. Old as the forest, gentle as spring, strong as a dragon. Grow with me, {trainer}.",
+        "pt_br": "{sound_long}. Antig{s:o|a|e} como a floresta, gentil como a primavera, forte como um dragão. Cresce comigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

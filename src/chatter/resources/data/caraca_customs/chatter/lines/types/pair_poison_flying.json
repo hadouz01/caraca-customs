@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I fly over the caves at night. My fangs drip venom. The dark belongs to me.",
+        "pt_br": "{sound}. Voo pelas cavernas à noite. Minhas presas pingam veneno. O escuro é meu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass, Fighting, Bug and Fairy barely touch me. Ground can't reach me at all.",
+        "pt_br": "{sound}. Planta, Lutador, Inseto e Fada mal me atingem. Terrestre nem me alcança."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ice, Psychic and Rock. Things that knock me out of the sky or into a stupor. I keep my distance.",
+        "pt_br": "{sound}. Elétrico, Gelo, Psíquico e Pedra. Coisas que me derrubam do céu ou me deixam tont{s:o|a|e}. Mantenho distância."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I don't need light. I hear the walls. I hear your heartbeat, {trainer}. It's a little fast right now.",
+        "pt_br": "{sound}. Não preciso de luz. Ouço as paredes. Ouço seu coração, {trainer}. Tá um pouco acelerado agora."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Bats and venom. Old stories made us monsters. They weren't completely wrong.",
+        "pt_br": "{sound}. Morcego e veneno. Histórias antigas fizeram da gente monstros. Não tavam totalmente erradas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I flew through the Villager's window at midnight and out the other side. He's still screaming. Hehe.",
+        "pt_br": "{sound}. Voei pela janela do aldeão à meia-noite e saí pela outra. Ele ainda tá gritando. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Upside down, the world makes more sense. Everyone else is the one hanging wrong.",
+        "pt_br": "{sound}. De cabeça pra baixo, o mundo faz mais sentido. Todo mundo é que tá pendurado errado."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Sunlight. Too bright. Too warm. I'll be in your shadow, {trainer}. Don't move too fast.",
+        "pt_br": "{sound}. Luz do sol. Clara demais. Quente demais. Vou ficar na sua sombra, {trainer}. Não anda muito rápido."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Silent wings, sharp fangs, toxic bite. Night flyers like me don't make noise. We just arrive.",
+        "pt_br": "{sound}. Asa silenciosa, presa afiada, mordida tóxica. Voador noturno como eu não faz barulho. Só chega."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Bug types and Grass types run from my shadow. They know what a toxic bite means.",
+        "pt_br": "{sound}. Tipos Inseto e Planta fogem da minha sombra. Sabem o que significa uma mordida tóxica."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I hang upside down next to your bed every night, {trainer}. Watching. Guarding. It's my way. Don't be scared.",
+        "pt_br": "{sound}. Fico de cabeça pra baixo do lado da sua cama toda noite, {trainer}. Olhando. Vigiando. É meu jeito. Não tem medo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My fangs are sharp tonight. My mood is sharper. Keep your distance, {trainer}.",
+        "pt_br": "{sound}. Minhas presas tão afiadas hoje. Meu humor tá mais. Mantém distância, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I want to land on your shoulder like other flyers do. But my fangs drip. So I fly circles above you instead. Close as I can get.",
+        "pt_br": "{sound}... quero pousar no seu ombro igual os outros voadores. Mas minhas presas pingam. Então voo em círculos em cima de você. O mais perto que eu consigo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Day. Light everywhere. Everyone's awake and loud. This is the worst time of day. I'm going to sleep. Upside down.",
+        "pt_br": "{sound}. Dia. Luz pra todo lado. Todo mundo acordado e barulhento. Pior hora do dia. Vou dormir. De cabeça pra baixo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hung from the Villager's doorframe all night. He opened the door in the morning. Face to face. Hehe.",
+        "pt_br": "{sound}. Fiquei pendurad{s:o|a|e} no batente da porta do aldeão a noite toda. Ele abriu de manhã. Cara a cara. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little one fell out of its nest in the cave. I guided it back with my calls. Never touched it. My fangs stayed shut.",
+        "pt_br": "{sound}. Um pequeno caiu do ninho na caverna. Guiei ele de volta com meus chamados. Nunca encostei. Minhas presas ficaram fechadas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Swoop! Dive! Screech! Night flight! Can't see me! Can't catch me!",
+        "pt_br": "{sound}! Mergulha! Rasante! Guincho! Voo noturno! Não me veem! Não me alcançam!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I live in the dark, feed in the dark, rest in the dark. Is the light worse, or am I just afraid of being seen?",
+        "pt_br": "{sound}. Vivo no escuro, como no escuro, descanso no escuro. A luz é pior, ou só tenho medo de ser vist{s:o|a|e}?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My hours. The sky is mine now. Stay close, {trainer}. I'll fly ahead.",
+        "pt_br": "{sound}~ Noite. Minhas horas. O céu é meu agora. Fica perto, {trainer}. Voo na frente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sky. Burning sun. I'm going in the Poké Ball until dark. Wake me at dusk, {trainer}.",
+        "pt_br": "{sound}. Céu claro. Sol queimando. Vou pra pokébola até escurecer. Me acorda no anoitecer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Total dark. Other flyers are blind now. I'm not.",
+        "pt_br": "{sound}. Sem lua. Escuro total. Os outros voadores tão cegos agora. Eu não."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ A cave. Dark, cool, echoing. Home. I could hang here forever.",
+        "pt_br": "{sound}~ Uma caverna. Escura, fresca, com eco. Casa. Eu podia ficar pendurad{s:o|a|e} aqui pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Dark woods and swamp mist. Perfect hunting ground. Bugs everywhere. Hehe.",
+        "pt_br": "{sound}. Mata escura e névoa de pântano. Território de caça perfeito. Inseto pra todo lado. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "biome": [
+          "swamp",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A torch. Bright, hot, everything I avoid. Can we put it out, {trainer}? Or move away from it?",
+        "pt_br": "{sound}. Uma tocha. Clara, quente, tudo que eu evito. Dá pra apagar, {trainer}? Ou sair de perto?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "block": [
+          "torch",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Wings spread. Fangs ready. Let's hunt.",
+        "pt_br": "{sound}. Saí. Asas abertas. Presas prontas. Vamos caçar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} never heard me coming. Silent wings, toxic bite. Done.",
+        "pt_br": "{sound}. {foe} nunca me ouviu chegando. Asa silenciosa, mordida tóxica. Pronto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} knocked me out of the air. I'll come back. At night. When {foe} can't see.",
+        "pt_br": "{sound}... {foe} me derrubou do ar. Vou voltar. À noite. Quando {foe} não enxergar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings torn, fangs dry, {trainer}. Somewhere dark to hang and rest. Please.",
+        "pt_br": "{sound}... asas rasgadas, presas secas, {trainer}. Um lugar escuro pra me pendurar e descansar. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} likes the dark like me. We stay up all night together. Quiet company. The best kind.",
+        "pt_br": "{sound}. {mate} gosta do escuro igual eu. A gente passa a noite acordad{s:o|a|e} junto. Companhia quieta. A melhor."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Creature of the night, toxic and silent. I'll watch over you in the dark, {trainer}. Every night.",
+        "pt_br": "{sound}. Criatura da noite, tóxica e silenciosa. Vou te vigiar no escuro, {trainer}. Toda noite."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

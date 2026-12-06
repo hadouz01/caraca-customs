@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Wings of flame. When I fly over, the whole sky turns orange. They look up and they remember.",
+        "pt_br": "{sound}. Asas de chama. Quando eu sobrevoo, o céu inteiro fica laranja. Eles olham pra cima e lembram."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}! Hot air rises! So do I! It's physics AND it's fun!",
+        "pt_br": "{sound}! Ar quente sobe! Eu também! É física E é divertido!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Rock types. Four times the pain. One thrown stone and I'm grounded for a week.",
+        "pt_br": "{sound}. Tipos Pedra. Quatro vezes a dor. Uma pedra jogada e eu fico no chão por uma semana."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I ride the warm winds above the mountains. Up there, the air is clean and the world is quiet.",
+        "pt_br": "{sound}. Eu ando nos ventos quentes acima das montanhas. Lá em cima, o ar é limpo e o mundo é quieto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Bug and Grass moves barely tickle me, and the ground can't even reach. I own the sky.",
+        "pt_br": "{sound}. Golpes de Inseto e Planta mal fazem cócegas, e o chão nem me alcança. O céu é meu."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I flew low over the lake and steamed a line across it. Like a signature. Hehe.",
+        "pt_br": "{sound}~ Voei baixo por cima do lago e deixei um rastro de vapor nele. Tipo uma assinatura. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. The sunset is my favorite moment. The sky catches fire and, for a little while, it looks like me.",
+        "pt_br": "{sound}. O pôr do sol é meu momento favorito. O céu se incendeia e, por um tempo, fica parecido comigo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A dive from the clouds, wings blazing! Nobody sees it coming until it lands!",
+        "pt_br": "{sound}! Um mergulho das nuvens, asas em chamas! Ninguém vê chegando até acertar!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Careful flying over forests. One stray spark and it's a disaster. I always check below me.",
+        "pt_br": "{sound}. Cuidado voando por cima de floresta. Uma faísca perdida e é um desastre. Sempre confiro o que tem embaixo de mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! The thermals are perfect today! I could glide for hours without flapping once!",
+        "pt_br": "{sound}! As correntes de ar quente tão perfeitas hoje! Eu podia planar por horas sem bater as asas nenhuma vez!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I've flown over a hundred villages and a thousand fields. You're still my favorite view, {trainer}.",
+        "pt_br": "{sound}~ Já sobrevoei cem vilas e mil campos. Você ainda é minha vista favorita, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A firebird doesn't stay where it isn't wanted. Remember that, {trainer}.",
+        "pt_br": "{sound}. Um pássaro de fogo não fica onde não é querido. Lembra disso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Cold night? I'll fold my wings around the campfire so the heat stays in. For you, {trainer}.",
+        "pt_br": "{sound}~ Noite fria? Vou dobrar as asas em volta da fogueira pro calor ficar. Pra você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Walking? A creature of fire and sky, walking? This is beneath me. Literally beneath me.",
+        "pt_br": "{sound}. Andando? Uma criatura de fogo e céu, andando? Isso tá abaixo de mim. Literalmente abaixo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I flew over the Villager's field and warmed it so much his wheat grew overnight! He's confused! Hehe!",
+        "pt_br": "{sound}! Voei por cima da plantação do aldeão e esquentei tanto que o trigo cresceu numa noite! Ele tá confuso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small bird was freezing on a branch. I perched next to it until it warmed up. Then it flew away. That's enough.",
+        "pt_br": "{sound}. Um passarinho tava congelando num galho. Pousei do lado dele até esquentar. Depois ele voou. Isso basta."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Loops! Spins! Dives! Leave a trail of fire behind me! Look up, {trainer}!",
+        "pt_br": "{sound}! Loopings! Giros! Mergulhos! Deixa um rastro de fogo atrás de mim! Olha pra cima, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Some say firebirds rise again from their own ashes. I hope I never have to find out.",
+        "pt_br": "{sound}. Dizem que pássaros de fogo renascem das próprias cinzas. Espero nunca ter que descobrir."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Heavy feathers, small flame. Grounded. The worst combination.",
+        "pt_br": "{sound}. Chuva. Penas pesadas, chama pequena. No chão. A pior combinação."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Clear sky and blazing sun! Watch me fly, {trainer}! I'll be a second sun!",
+        "pt_br": "{sound}! Céu limpo e sol forte! Me olha voar, {trainer}! Vou ser um segundo sol!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ The sky is burning orange. My color. Let me fly into it for a moment.",
+        "pt_br": "{sound}~ O céu tá ardendo em laranja. Minha cor. Me deixa voar nele por um momento."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. High cliffs, hot rocks, wide sky. A perfect place for a nest of flame.",
+        "pt_br": "{sound}. Penhascos altos, pedra quente, céu largo. Lugar perfeito pra um ninho de chamas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "biome": [
+          "mountain",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. No sky. No wind. Just a low ceiling and my own light bouncing back. Let's leave soon.",
+        "pt_br": "{sound}. Sem céu. Sem vento. Só um teto baixo e minha própria luz voltando. Vamos sair logo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Hot air everywhere! I can glide forever down here! ...Just don't fly too close to the ceiling.",
+        "pt_br": "{sound}! Ar quente pra todo lado! Consigo planar pra sempre aqui! ...Só não voar perto demais do teto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings blazing, sky waiting! Let's fly, {trainer}!",
+        "pt_br": "{sound}! Saí! Asas em chamas, céu esperando! Vamos voar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} never saw the fire coming from above! Burn and soar!",
+        "pt_br": "{sound}! {foe} nunca viu o fogo vindo de cima! Queima e sobe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw a rock. A rock. Brought down a firebird with a rock. Humiliating.",
+        "pt_br": "{sound}... {foe} jogou uma pedra. Uma pedra. Derrubou um pássaro de fogo com uma pedra. Humilhante."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my wings won't lift and my flame is a candle, {trainer}. Let me rest by a fire.",
+        "pt_br": "{sound}... minhas asas não levantam e minha chama é uma vela, {trainer}. Me deixa descansar perto de uma fogueira."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ Race through the sky, {mate}! Fair warning, I'm faster when the air is hot!",
+        "pt_br": "{sound}~ Corrida pelo céu, {mate}! Aviso justo, eu sou mais rápid{s:o|a|e} quando o ar tá quente!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Fire on the ground is dangerous. Fire in the sky is beautiful. That's why I fly.",
+        "pt_br": "{sound}. Fogo no chão é perigoso. Fogo no céu é lindo. Por isso eu voo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

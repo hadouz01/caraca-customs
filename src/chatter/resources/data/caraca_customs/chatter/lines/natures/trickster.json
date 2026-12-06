@@ -1,0 +1,428 @@
+{
+  "lines": [
+    {
+      "id": "prank_1",
+      "text": {
+        "en_us": "{sound_long}... Psst, {trainer}. Want to hide behind that tree and scare the next trainer? Heh.",
+        "pt_br": "{sound_long}... Psiu, {trainer}. Quer se esconder atrás daquela árvore e assustar o próximo treinador? Hehe."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "prank_2",
+      "text": {
+        "en_us": "I may or may not have swapped a berry in your bag, {trainer}. You'll never know which. {sound}~",
+        "pt_br": "Talvez eu tenha trocado uma fruta da sua mochila, {trainer}. Talvez não. Você nunca vai saber qual. {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "deal_1",
+      "text": {
+        "en_us": "I'll fight extra hard next battle... for two extra treats. Deal, {trainer}? {sound}~",
+        "pt_br": "Eu luto com mais garra na próxima batalha... por dois petiscos a mais. Fechado, {trainer}? {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "sneak_1",
+      "text": {
+        "en_us": "If anyone asks, I was here the whole time. {sound}. ( ͡° ͜ʖ ͡°)",
+        "pt_br": "Se alguém perguntar, eu tava aqui o tempo todo. {sound}. ( ͡° ͜ʖ ͡°)"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "trick_1",
+      "text": {
+        "en_us": "{sound}, I found a shortcut! ...Through that dark cave. It's probably a shortcut. Trust me, {trainer}!",
+        "pt_br": "{sound}, achei um atalho! ...Por dentro daquela caverna escura. Provavelmente é um atalho. Confia em mim, {trainer}!"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "grin_1",
+      "text": {
+        "en_us": "{sound_twice}... The best part of a battle is the look on their face when they lose. Hehehe.",
+        "pt_br": "{sound_twice}... A melhor parte da batalha é a cara deles quando perdem. Hehehe."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave",
+        "proud"
+      ]
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "You're the only one I don't prank, {trainer}. Mostly. {sound}~",
+        "pt_br": "Você é a única pessoa que eu não apronto, {trainer}. Quase sempre. {sound}~"
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "high"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bribe_1",
+      "text": {
+        "en_us": "I'd be a lot more helpful with a snack in my paws. Just saying. {sound_long}~",
+        "pt_br": "Eu ajudaria bem mais com um petisco na mão. Só dizendo. {sound_long}~"
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... I didn't eat your snack, {trainer}. A Rattata did. A very sneaky Rattata. Hehe.",
+        "pt_br": "{sound_long}... {trainer}, eu não comi seu lanche. Foi um Rattata. Um Rattata muito sorrateiro. Hehe."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Want to know a secret? ...Nah, it's more fun if you don't, {trainer}. {sound}~",
+        "pt_br": "Quer saber um segredo? ...Não, é mais divertido se você não souber, {trainer}. {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... If you need a distraction in battle, I'm your Pokémon, {trainer}. I'm VERY distracting.",
+        "pt_br": "{sound_long}... Se precisar de distração na batalha, eu sou seu Pokémon, {trainer}. Eu distraio MUITO."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "Rules are more like suggestions, right {trainer}? Right? Hehehe. {sound_long}~",
+        "pt_br": "Regras são mais tipo sugestões, né {trainer}? Né? Hehehe. {sound_long}~"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Pick a hand. Left or right? ...Neither! Ha! Got you, {trainer}!",
+        "pt_br": "{sound}~ Escolhe uma mão. Esquerda ou direita? ...Nenhuma! Rá! Te peguei, {trainer}!"
+      },
+      "when": {
+        "nature": "trickster",
+        "egg_group": "human_like"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I told the other Pokémon you hide treats in your shoes, {trainer}. {sound}. Watch your feet.",
+        "pt_br": "Contei pros outros Pokémon que você esconde petisco no sapato, {trainer}. {sound}. Cuidado com os pés."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! That wasn't me. I was here the whole time. Innocent. Hehe.",
+        "pt_br": "{sound}! Não fui eu. Eu tava aqui o tempo todo. Inocente. Hehe."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "The best plans look like accidents. {sound}~ Remember that.",
+        "pt_br": "Os melhores planos parecem acidentes. {sound}~ Lembra disso."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. I could tell you a secret, {trainer}... for a berry. Two berries and I'll make it juicy.",
+        "pt_br": "{sound}. {trainer}, posso te contar um segredo... por uma fruta. Duas frutas e eu conto com detalhes."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Did you hear that, {trainer}? ...No? Good. I'm practicing sneaking. {sound}~",
+        "pt_br": "Você ouviu isso, {trainer}? ...Não? Ótimo. Tô treinando andar escondido. {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! I swapped the other Pokémon's favorite spots. Chaos! Beautiful chaos!",
+        "pt_br": "{sound_twice}! Troquei os lugares favoritos dos outros Pokémon. Caos! Que lindo caos!"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "A wise Pokémon wins without fighting. A clever one makes the opponent trip. {sound}.",
+        "pt_br": "Um Pokémon sábio vence sem lutar. Um esperto faz o oponente tropeçar. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ Trust me, {trainer}. ...You hesitated. Smart.",
+        "pt_br": "{sound}~ Confia em mim, {trainer}. ...Você hesitou. Esperto."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "That trainer over there has a fancy hat. I want it. {sound}. Kidding. Mostly.",
+        "pt_br": "Aquele treinador ali tem um chapéu chique. Eu quero. {sound}. Brincadeira. Quase."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! Let's pretend to be wild Pokémon and scare someone!",
+        "pt_br": "{sound}! Vamos fingir que somos Pokémon selvagens e assustar alguém!"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "If you lose something, ask me, {trainer}. I probably know where it is. Hehehe. {sound}.",
+        "pt_br": "Se você perder alguma coisa, me pergunta, {trainer}. Provavelmente eu sei onde tá. Hehehe. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. Rules are like fences. Good to know where they are, so you can climb them, {trainer}.",
+        "pt_br": "{sound}. Regras são como cercas. É bom saber onde tão, pra poder pular, {trainer}."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I made the Psyduck think it was raining. It wasn't. {sound_twice}! Classic!",
+        "pt_br": "Fiz o Psyduck achar que tava chovendo. Não tava. {sound_twice}! Clássico!"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "Want to play a game? It's called \"Guess what I took from your bag.\" Hint: it's round and red, {trainer}. Hehe. {sound}.",
+        "pt_br": "Quer brincar, {trainer}? O nome do jogo é \"Adivinha o que eu peguei da sua mochila\". Dica: é redondo e vermelho. Hehe. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "I never lie. I just tell the truth very creatively. {sound}.",
+        "pt_br": "Eu nunca minto. Só conto a verdade de um jeito muito criativo. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}! Psst, {trainer}. That Pokémon over there is ticklish. I checked.",
+        "pt_br": "{sound}! Psiu, {trainer}. Aquele Pokémon ali sente cócegas. Eu conferi."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "The secret to a good prank, {trainer}? Patience. And a good escape route. {sound}~",
+        "pt_br": "O segredo de uma boa travessura, {trainer}? Paciência. E uma boa rota de fuga. {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "calm",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. I'll be good today. ...That's the prank. You believed it, {trainer}. Hehehe.",
+        "pt_br": "{sound}. Hoje eu vou me comportar. ...Essa é a pegadinha. Você acreditou, {trainer}. Hehehe."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "If anyone asks who ate the last berry, it was the wind. {sound}~",
+        "pt_br": "Se alguém perguntar quem comeu a última fruta, foi o vento. {sound}~"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound_long}~ Every battle is a puzzle. I love finding the sneaky solution.",
+        "pt_br": "{sound_long}~ Toda batalha é um quebra-cabeça. Adoro achar a solução marota."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "You're fun to tease, {trainer}. It's a compliment. Really. {sound}!",
+        "pt_br": "Você é divertid{t:o|a|e} de provocar, {trainer}. É um elogio. Sério. {sound}!"
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "I hid a shiny pebble in one of your chests, {trainer}. Treasure hunt! Good luck. {sound_twice}~",
+        "pt_br": "Escondi uma pedrinha brilhante num dos seus baús, {trainer}. Caça ao tesouro! Boa sorte. {sound_twice}~"
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Who needs strength when you have timing, {trainer}? {sound_twice}. Timing is everything.",
+        "pt_br": "Quem precisa de força quando se tem timing, {trainer}? {sound_twice}. Timing é tudo."
+      },
+      "when": {
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}~ I'd never trick you about something important, {trainer}. Only the fun stuff.",
+        "pt_br": "{sound}~ Eu nunca te enganaria em algo importante, {trainer}. Só nas coisas divertidas."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

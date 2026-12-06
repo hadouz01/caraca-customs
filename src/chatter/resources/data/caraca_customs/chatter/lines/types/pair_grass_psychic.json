@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Plants feel things. Most people don't know that. I'm the plant that can tell you about it.",
+        "pt_br": "{sound}. Plantas sentem coisas. A maioria das pessoas não sabe. Eu sou a planta que pode te contar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Ground, Fighting and Psychic barely touch me. A calm mind with deep roots.",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Terrestre, Lutador e Psíquico mal me atingem. Mente calma com raízes profundas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug types. Four times the pain. They eat my leaves and their thoughts are just \"eat, eat, eat\".",
+        "pt_br": "{sound}. Tipos Inseto. Quatro vezes a dor. Comem minhas folhas e o pensamento deles é só \"come, come, come\"."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I can hear the trees think. Very slowly. One thought per season. They're mostly about sunlight.",
+        "pt_br": "{sound}. Consigo ouvir as árvores pensando. Bem devagar. Um pensamento por estação. A maioria é sobre sol."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Roots connect every tree in this forest. They talk through them. I listen in sometimes. Gossip, mostly.",
+        "pt_br": "{sound}. As raízes ligam todas as árvores dessa floresta. Elas conversam por ali. Às vezes escuto. Fofoca, quase tudo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I made a seed float in the air and spin. Just because. The Villagers think it's a miracle. Hehe.",
+        "pt_br": "{sound}~ Fiz uma semente flutuar no ar e girar. Só porque sim. Os aldeões acham que é milagre. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Meditation is easy for a plant. Sit still, breathe slowly, feel the sun. I've been doing it my whole life.",
+        "pt_br": "{sound}. Meditar é fácil pra uma planta. Fica parad{s:o|a|e}, respira devagar, sente o sol. Faço isso a vida toda."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... a forest was cut down near here. I can still hear the echo of what the trees were thinking. It's very sad.",
+        "pt_br": "{sound}... uma floresta foi cortada aqui perto. Ainda consigo ouvir o eco do que as árvores pensavam. É muito triste."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. My flower opens when I'm thinking hard. Right now it's wide open. Something big is on my mind.",
+        "pt_br": "{sound}. Minha flor abre quando eu tô pensando muito. Agora tá escancarada. Tem uma coisa grande na minha cabeça."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fighting types fall to my mind, Water types to my leaves. I have an answer for brute force.",
+        "pt_br": "{sound}. Tipos Lutador caem pra minha mente, Água pras minhas folhas. Tenho resposta pra força bruta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts feel like sunlight to me, {trainer}. Warm and bright. I grow better near you.",
+        "pt_br": "{sound}~ Seus pensamentos parecem luz do sol pra mim, {trainer}. Quentes e claros. Eu cresço melhor perto de você."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I can feel what you think when you look at me. A plant. Just a plant. I'm more than that, {trainer}.",
+        "pt_br": "{sound}. Sinto o que você pensa quando olha pra mim. Uma planta. Só uma planta. Sou mais que isso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You had a bad day. I made a little flower bloom in your thoughts. Feel it, {trainer}?",
+        "pt_br": "{sound}~ Você teve um dia ruim. Fiz uma florzinha desabrochar nos seus pensamentos. Sente, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Bugs everywhere. Chewing. Thinking about chewing. I can hear every single one. Make it stop.",
+        "pt_br": "{sound}. Inseto pra todo lado. Mastigando. Pensando em mastigar. Ouço cada um. Faz parar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's carrots float out of the ground one by one! He thinks the garden is haunted! Hehe!",
+        "pt_br": "{sound}! Fiz as cenouras do aldeão saírem flutuando da terra uma por uma! Ele acha que a horta é assombrada! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A sick tree was crying slowly. I sent it calm and some of my strength. It'll take a season, but it'll heal.",
+        "pt_br": "{sound}. Uma árvore doente tava chorando devagar. Mandei calma e um pouco da minha força. Vai levar uma estação, mas vai sarar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! My thoughts are blooming like flowers! So many ideas! Every leaf is an idea!",
+        "pt_br": "{sound}! Meus pensamentos tão desabrochando feito flores! Tanta ideia! Cada folha é uma ideia!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Do plants dream? I think they do. About rain, mostly. I dream about rain too. And about you, {trainer}.",
+        "pt_br": "{sound}. Plantas sonham? Acho que sim. Com chuva, principalmente. Eu também sonho com chuva. E com você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. Every plant in the forest is thinking \"thank you\" at the same time. It's beautiful to hear.",
+        "pt_br": "{sound}~ Chuva. Toda planta da floresta tá pensando \"obrigada\" ao mesmo tempo. É lindo de ouvir."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sunshine! My mind is clear and my leaves are buzzing! Ask me anything, {trainer}!",
+        "pt_br": "{sound}! Sol! Minha mente tá clara e minhas folhas tão vibrando! Me pergunta qualquer coisa, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night the plants dream together. Slow, green dreams. I'm joining them. Goodnight, {trainer}.",
+        "pt_br": "{sound}. À noite as plantas sonham juntas. Sonhos lentos e verdes. Vou me juntar a elas. Boa noite, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old trees here. Very old. Their thoughts are so slow and so deep. I could listen for days.",
+        "pt_br": "{sound}. Árvores antigas aqui. Muito antigas. Os pensamentos delas são tão lentos e tão profundos. Eu podia escutar por dias."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "biome": [
+          "forest",
+          "old_growth_pine_taiga",
+          "old_growth_spruce_taiga",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Flowers. They're thinking about bees. All of them. Only about bees. It's adorable.",
+        "pt_br": "{sound}~ Flores. Tão pensando em abelhas. Todas. Só em abelhas. É adorável."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Crops. Young plants, all thinking the same thing at once: \"grow, grow, grow\". Very focused. I respect it.",
+        "pt_br": "{sound}. Plantação. Plantas jovens, todas pensando a mesma coisa ao mesmo tempo: \"cresce, cresce, cresce\". Muito focadas. Respeito."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. The grass here is thinking about the sun. So am I now.",
+        "pt_br": "{sound}~ Saí. A grama aqui tá pensando no sol. Eu também, agora."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} thought only with muscles. I thought with roots and mind. Easy.",
+        "pt_br": "{sound}! {foe} pensou só com os músculos. Eu pensei com raiz e mente. Fácil."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was just \"chew, chew, chew\". I couldn't reason with that. Ow.",
+        "pt_br": "{sound}... a mente de {foe} era só \"mastiga, mastiga, mastiga\". Não deu pra argumentar com isso. Ai."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my leaves are drooping and my mind is foggy, {trainer}. Sun and quiet, please.",
+        "pt_br": "{sound}... minhas folhas tão caídas e minha mente tá nublada, {trainer}. Sol e silêncio, por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}'s thoughts are so green and calm. I like sitting next to {mate}. It's like a quiet garden.",
+        "pt_br": "{sound}~ Os pensamentos de {mate} são tão verdes e calmos. Gosto de sentar do lado de {mate}. É tipo um jardim quieto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ],
+        "mate_type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Deep roots, open mind, patient heart. Grow with me, {trainer}. Slowly. Like the trees.",
+        "pt_br": "{sound}. Raízes fundas, mente aberta, coração paciente. Cresce comigo, {trainer}. Devagar. Como as árvores."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

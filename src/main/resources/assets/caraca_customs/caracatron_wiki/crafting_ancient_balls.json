@@ -1,0 +1,47 @@
+{
+  "category": "crafting",
+  "group": "regular_balls",
+  "tier": "basic",
+  "subject": "ancient_balls",
+  "order": 30,
+  "title": {
+    "en_us": "Crafting Ancient Poké Balls",
+    "pt_br": "Criando Pokébolas Antigas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Ancient Poké Balls take an apricorn on top and one at the bottom, a **{item:cobblemon:tumblestone}** on each side and one **{regular_material}** in the middle. The top apricorn picks the first color, the bottom one the second. Each recipe makes 4.",
+        "pt_br": "As Pokébolas Antigas levam uma bolota em cima e uma embaixo, uma **{item:cobblemon:tumblestone}** de cada lado e um **{regular_material}** no meio. A bolota de cima escolhe a primeira cor, a de baixo a segunda. Cada receita faz 4."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "They catch just like the Regular Poké Balls of the same color.",
+        "pt_br": "Elas capturam igual às Pokébolas Regulares da mesma cor."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

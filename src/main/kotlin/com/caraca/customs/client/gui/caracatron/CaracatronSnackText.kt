@@ -5,10 +5,9 @@ import com.caraca.customs.network.CaracatronSnackSeasoning
 import com.caraca.customs.network.CaracatronSpawnInfoPayload
 import com.cobblemon.mod.common.api.pokemon.stats.Stats
 import com.cobblemon.mod.common.api.types.ElementalTypes
-import com.cobblemon.mod.common.pokemon.Species
+import com.cobblemon.mod.common.pokemon.FormData
 import net.minecraft.ChatFormatting
 import net.minecraft.client.gui.Font
-import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
@@ -20,7 +19,7 @@ import net.minecraft.util.FormattedCharSequence
  * their icon, and a seasoning matching the same kind of effect twice (like both egg groups) takes a single line.
  *
  * @author hadouz01
- * @since 1.15.0
+ * @since 1.7.1
  */
 object CaracatronSnackText {
 
@@ -45,7 +44,7 @@ object CaracatronSnackText {
      * Builds and wraps the snack tab lines.
      *
      * @param info Spawn pool and Poké Snack data of the selected species.
-     * @param species Selected species, used to pick the recommended seasonings.
+     * @param form Form of the selected slot, used to pick the recommended seasonings.
      * @param hovered Item name under the mouse, drawn in [linkColor].
      * @param linkColor RGB color of the hovered item name.
      * @param font Font used to wrap the lines.
@@ -54,7 +53,7 @@ object CaracatronSnackText {
      */
     fun lines(
         info: CaracatronSpawnInfoPayload,
-        species: Species,
+        form: FormData,
         hovered: ResourceLocation?,
         linkColor: Int,
         font: Font,
@@ -63,17 +62,17 @@ object CaracatronSnackText {
         val out = CaracatronInfoLines(font, width)
         val herdOnly = info.entries.all { it.isHerd }
         val seasonings = info.snackSeasonings.filter { !herdOnly || it.effect == RARITY }
-        val recommended = if (info.entries.isEmpty()) emptyList() else recommended(info, species, seasonings)
+        val recommended = if (info.entries.isEmpty()) emptyList() else recommended(info, form, seasonings)
         fun name(item: ResourceLocation) = hoverableName(item, hovered, linkColor)
 
         if (recommended.isNotEmpty()) {
-            title(out, tr("recommended"))
+            out.title(tr("recommended"))
             recommended.forEach { group -> itemLine(out, group.first().item, name(group.first().item).withStyle(ChatFormatting.BOLD)) }
             out.space()
         }
 
         val side = List(MAX_SEASONINGS) { recommended.getOrNull(it)?.first()?.item }
-        recipe(out, itemName(POKE_SNACK).copy(), info.snackRecipe, side, POKE_SNACK)
+        recipe(out, CaracatronInfoLines.itemName(POKE_SNACK).copy(), info.snackRecipe, side, POKE_SNACK)
         recipe(out, tr("bait_title"), info.baitRecipe, side, POKE_BAIT)
 
         if (info.entries.isEmpty()) {
@@ -84,7 +83,7 @@ object CaracatronSnackText {
         if (seasonings.isEmpty()) {
             out.add(tr("none"))
         } else {
-            title(out, tr("seasonings"))
+            out.title(tr("seasonings"))
             seasonings.groupBy { it.item to it.effect }.forEach { (key, group) ->
                 itemLine(out, key.first, seasoningLine(name(key.first), key.second, group))
             }
@@ -107,13 +106,12 @@ object CaracatronSnackText {
      */
     private fun recipe(out: CaracatronInfoLines, title: MutableComponent, recipe: CaracatronRecipe?, side: List<ResourceLocation?>, result: ResourceLocation) {
         if (recipe == null) return
-        title(out, title)
-        title(out, tr("recipe"))
-        out.grid(CaracatronRecipeGrid(recipe.width, recipe.grid, side = side, result = result, resultCount = recipe.count))
+        out.title(title)
+        out.title(tr("recipe", CaracatronItemSourceText.stationName(recipe.type)))
+        out.grid(CaracatronRecipeGrid(recipe.width, recipe.grid, side = side, result = result, resultCount = recipe.count, alternatives = recipe.alternatives))
         out.space()
     }
 
-    private fun title(out: CaracatronInfoLines, text: MutableComponent) = out.add(text.withStyle(ChatFormatting.BOLD), CaracatronSpawnText.TITLE_COLOR)
 
     /**
      * Adds a line after an item's icon, centered on the icon when it fits in one line.
@@ -134,28 +132,20 @@ object CaracatronSnackText {
     }
 
     /**
-     * Picks the best three seasonings for a Poké Snack aimed at the species, following how Cobblemon combines them:
-     *
-     * - A type seasoning, preferring the species' primary type. Only the first type seasoning of a snack counts, so one is
-     *   enough.
-     * - An egg group seasoning. Only the first matching one counts, and it multiplies the type one.
-     * - The last slot goes to an EV seasoning (the stat the species yields the most), which leaves only the species that
-     *   yield that EV, or to the strongest rarity seasoning when the species has no common spawn, since those flatten the
-     *   rarity buckets in favor of rarer spawns. Rarity seasonings are never picked for species with common spawns, as
-     *   they'd make those spawns rarer.
-     *
-     * Free slots, when a kind is missing, go to the remaining options in the same order.
+     * Picks the best three seasonings for a Poké Snack aimed at the species, following how Cobblemon combines them: a type
+     * one (primary type first), an egg group one, then an EV one, or the strongest rarity one when the species has no
+     * common spawn (never for common ones, which it would make rarer). Free slots go to what's left, in that order.
      *
      * @return Each picked seasoning as its rows, in the order they should be shown.
      */
-    private fun recommended(info: CaracatronSpawnInfoPayload, species: Species, seasonings: List<CaracatronSnackSeasoning>): List<List<CaracatronSnackSeasoning>> {
+    private fun recommended(info: CaracatronSpawnInfoPayload, form: FormData, seasonings: List<CaracatronSnackSeasoning>): List<List<CaracatronSnackSeasoning>> {
         val groups = seasonings.groupBy { it.item to it.effect }.values
         fun ofEffect(effect: String) = groups.filter { it.first().effect == effect }
 
-        val primaryType = species.primaryType.name
+        val primaryType = form.primaryType.name
         val type = ofEffect(TYPING).minByOrNull { group -> if (group.any { it.target.equals(primaryType, ignoreCase = true) }) 0 else 1 }
         val eggGroup = ofEffect(EGG_GROUP).maxByOrNull { it.size }
-        val ev = ofEffect(EV).maxByOrNull { group -> group.maxOf { species.standardForm.evYield[Stats.getStat(it.target)] ?: 0 } }
+        val ev = ofEffect(EV).maxByOrNull { group -> group.maxOf { form.evYield[Stats.getStat(it.target)] ?: 0 } }
         val rareOnly = info.entries.none { it.bucket == COMMON }
         val rarity = if (rareOnly) ofEffect(RARITY).maxByOrNull { group -> group.maxOf { it.value } } else null
 
@@ -166,7 +156,7 @@ object CaracatronSnackText {
 
     private fun seasoningLine(item: MutableComponent, effect: String, group: List<CaracatronSnackSeasoning>): Component {
         val name = item.withStyle(ChatFormatting.BOLD)
-        val value = CaracatronSpawnText.number(group.maxOf { it.value })
+        val value = CaracatronSpawnText.number(group.maxOf { it.value }.toDouble())
         val line = when (effect) {
             TYPING -> tr("type", name, CaracatronSpawnText.join(group.map { typeName(it.target) }), value)
             EGG_GROUP -> tr("egg_group", name, CaracatronSpawnText.join(group.map { eggGroupName(it.target) }), value)
@@ -176,7 +166,6 @@ object CaracatronSnackText {
         return line
     }
 
-    private fun itemName(id: ResourceLocation): Component = BuiltInRegistries.ITEM.get(id).description
 
     /**
      * Names an item and marks it with its identifier as the style's insertion ([ITEM_INSERTION] prefixed), so the screen
@@ -184,7 +173,7 @@ object CaracatronSnackText {
      * page when clicked. The hovered item takes the link color.
      */
     private fun hoverableName(id: ResourceLocation, hovered: ResourceLocation?, linkColor: Int): MutableComponent {
-        val name = itemName(id).copy().withStyle { it.withInsertion("$ITEM_INSERTION$id") }
+        val name = CaracatronInfoLines.itemName(id).copy().withStyle { it.withInsertion("$ITEM_INSERTION$id") }
         return if (id == hovered) name.withStyle { it.withColor(linkColor).withUnderlined(true) } else name
     }
 

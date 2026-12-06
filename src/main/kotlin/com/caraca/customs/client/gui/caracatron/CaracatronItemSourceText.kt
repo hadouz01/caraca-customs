@@ -12,7 +12,7 @@ import net.minecraft.resources.ResourceLocation
  * are neither just say they're found in the world.
  *
  * @author hadouz01
- * @since 1.23.0
+ * @since 1.7.4
  */
 object CaracatronItemSourceText {
 
@@ -40,13 +40,13 @@ object CaracatronItemSourceText {
 
         if (source.mutations.isNotEmpty()) {
             lines += tr("mutations")
-            lines += source.mutations.map { (first, second) -> indented(tr("mutation", itemName(first), itemName(second))) }
+            lines += source.mutations.map { (first, second) -> indented(tr("mutation", CaracatronInfoLines.itemName(first), CaracatronInfoLines.itemName(second))) }
         }
 
         source.recipes.firstOrNull()?.let { recipe ->
             lines += tr("recipe", stationName(recipe.type))
             recipe.ingredients.forEach {
-                lines += indented(Component.translatable("text.caraca_customs.caracatron.snack.ingredient", it.count, itemName(it.item)))
+                lines += indented(Component.translatable("text.caraca_customs.caracatron.snack.ingredient", it.count, CaracatronInfoLines.itemName(it.item)))
             }
         }
 
@@ -56,14 +56,16 @@ object CaracatronItemSourceText {
 
     /**
      * Names the station a recipe type is made at, like "Crafting Table" for `minecraft:crafting`, or a readable version
-     * of the type when there's no translation.
+     * of the type when there's no translation. Stations made of two items ([CaracatronCombinations]) carry their insertion,
+     * so hovering them on the info panel shows how they're put together.
      */
     internal fun stationName(recipeType: String): Component {
         val id = ResourceLocation.tryParse(recipeType) ?: return Component.literal(recipeType)
-        return Component.translatableWithFallback("$KEY.station.${id.namespace}.${id.path}", CaracatronSpawnText.readable(id.path))
+        val name = Component.translatableWithFallback("$KEY.station.${id.namespace}.${id.path}", CaracatronSpawnText.readable(id.path))
+        if (CaracatronCombinations.of(recipeType) == null) return name
+        return name.withStyle { it.withInsertion(CaracatronCombinations.INSERTION + recipeType) }
     }
 
-    private fun itemName(id: ResourceLocation): Component = BuiltInRegistries.ITEM.get(id).description
 
     private fun indented(line: Component): Component = Component.literal(INDENT).append(line)
 

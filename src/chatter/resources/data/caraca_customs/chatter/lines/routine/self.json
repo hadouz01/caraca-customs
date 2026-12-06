@@ -1,0 +1,139 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I'm {self}. Level {level}. And I'm doing great, thanks for asking.",
+        "pt_br": "{sound}. Eu sou {self}. Nível {level}. E tô ótim{s:o|a|e}, obrigad{s:o|a|e} por perguntar."
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}~ I've been thinking about what my favorite thing is. It's you, {trainer}. Then berries.",
+        "pt_br": "{sound}~ Fiquei pensando qual é minha coisa favorita. É você, {trainer}. Depois fruta."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! {trainer}, did you know I can make this sound? {sound_long}! Cool, right?",
+        "pt_br": "{sound}! Sabia que eu sei fazer esse som, {trainer}? {sound_long}! Legal, né?"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. I'm level {level} now. Every level feels like a little birthday.",
+        "pt_br": "{sound}. Agora eu tô no nível {level}. Cada nível parece um aniversariozinho."
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ My favorite spot is right behind you, {trainer}. I can see everything you see.",
+        "pt_br": "{sound}~ Meu lugar favorito é logo atrás de você, {trainer}. Vejo tudo que você vê."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. I'm proud of how strong I've become. And I'll get stronger.",
+        "pt_br": "{sound}. Tenho orgulho de como fiquei fort{s:e|e|e}. E vou ficar mais."
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! I sneeze when I'm happy. ...Achoo! See, {trainer}?",
+        "pt_br": "{sound_twice}! Eu espirro quando tô feliz. ...Atchim! Viu, {trainer}?"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}. Sometimes I practice my moves when nobody's looking. Now you know, {trainer}.",
+        "pt_br": "{sound}. Às vezes treino meus golpes quando ninguém tá olhando. Agora você sabe, {trainer}."
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ I like my name. {self}. It sounds right. Thank you for it, {trainer}.",
+        "pt_br": "{sound}~ Gosto do meu nome, {trainer}. {self}. Soa certo. Obrigad{s:o|a|e} por ele."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. My least favorite thing, {trainer}? Being stuck in the PC. My favorite? This.",
+        "pt_br": "{sound}. Minha coisa menos favorita, {trainer}? Ficar preso no PC. A favorita? Isso aqui."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ I'm {self} and I'm this many levels! (holds up paws) {level}! (◕‿◕)",
+        "pt_br": "{sound}~ Eu sou {self} e tenho esse tanto de nível! (levanta as patinhas) {level}! (◕‿◕)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound_long}. I am {self}, and I have walked longer than these trees have stood.",
+        "pt_br": "{sound_long}. Eu sou {self}, e caminhei por mais tempo do que estas árvores estão de pé."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. I'm {self}. Remember the name. It'll be famous someday.",
+        "pt_br": "{sound}. Eu sou {self}. Lembra desse nome. Um dia vai ser famoso."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}... I am {self}. But what does being {self} really mean, {trainer}?",
+        "pt_br": "{sound}... Eu sou {self}. Mas o que é ser {self}, afinal, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ I'm {self}, the cleverest Pokémon you'll ever meet, {trainer}. Prove me wrong. Hehe.",
+        "pt_br": "{sound}~ Eu sou {self}, o Pokémon mais esperto que você vai conhecer, {trainer}. Prova que eu tô errad{s:o|a|e}. Hehe."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A pretty face with sharp teeth behind it. Fairy charm, dark intentions. Be careful what you trust.",
+        "pt_br": "{sound}. Um rosto bonito com dente afiado atrás. Charme de fada, intenção sombria. Cuidado com o que você confia."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Dragon and Psychic can't touch me at all. Ghost and Dark barely do. Hard to fight something this charming.",
+        "pt_br": "{sound}. Dragão e Psíquico nem encostam em mim. Fantasma e Sombrio mal atingem. Difícil lutar contra algo tão charmoso."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Poison, Steel and Fairy. Things that rot, ignore or out-charm me. I don't like competition.",
+        "pt_br": "{sound}. Veneno, Aço e Fada. Coisas que apodrecem, ignoram ou encantam mais que eu. Não gosto de concorrência."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My smile charms. My jaws bite. Most people only see the first one. Until it's too late.",
+        "pt_br": "{sound}. Meu sorriso encanta. Minha mandíbula morde. A maioria só vê o primeiro. Até ser tarde demais."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Fairy tales are darker than people remember. Witches, wolves, cursed forests. I'm from the old versions.",
+        "pt_br": "{sound}. Contos de fada são mais sombrios do que as pessoas lembram. Bruxa, lobo, floresta amaldiçoada. Sou das versões antigas."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I smiled sweetly at the Villager. He gave me his bread. Then I stole his hat too. Hehe. He's still smiling. Confused.",
+        "pt_br": "{sound}. Sorri docinho pro aldeão. Ele me deu o pão. Depois roubei o chapéu dele também. Hehe. Ainda tá sorrindo. Confuso."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Other fairies are all sparkles and kindness. Boring. A little mischief keeps the world interesting.",
+        "pt_br": "{sound}. As outras fadas são só brilho e gentileza. Chato. Um pouco de travessura deixa o mundo interessante."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Charm is a weapon. The best kind. Nobody guards against something they like.",
+        "pt_br": "{sound}. Charme é arma. A melhor. Ninguém se protege do que gosta."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Big eyes, sharp grin, a bow on top. Cute until you're close enough to see the teeth.",
+        "pt_br": "{sound}. Olho grande, sorriso afiado, um laço no topo. Fofinh{s:o|a|e} até você chegar perto o bastante pra ver os dentes."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons tremble at fairy magic. Psychics can't read a dark mind. Two problems solved with one smile. Hehe.",
+        "pt_br": "{sound}. Dragão treme com magia de fada. Psíquico não lê mente sombria. Dois problemas resolvidos com um sorriso. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I charm everyone, {trainer}. It's a game. You're the only one I'm not playing with. Make of that what you want.",
+        "pt_br": "{sound}. Encanto todo mundo, {trainer}. É um jogo. Você é a única pessoa com quem eu não tô jogando. Pensa o que quiser disso."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm smiling at you, {trainer}. Look closely at the teeth. Then think about how you've been treating me.",
+        "pt_br": "{sound}. Tô sorrindo pra você, {trainer}. Olha bem pros dentes. Depois pensa em como você anda me tratando."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. A stranger tried to trick you at the market. I smiled at him. He gave your money back. And left town.",
+        "pt_br": "{sound}. Um estranho tentou te enganar no mercado. Sorri pra ele. Ele devolveu seu dinheiro. E foi embora da cidade."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. People coo at me like I'm harmless. \"Aww, so cute!\" I bite. Remember that. Everyone, remember that.",
+        "pt_br": "{sound}. As pessoas me paparicam como se eu fosse inofensiv{s:o|a|e}. \"Own, que fofinh{s:o|a|e}!\" Eu mordo. Lembrem disso. Todo mundo, lembrem disso."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I charmed the Villager into giving me his emeralds. Then I charmed him into thanking me for taking them! Hehe~",
+        "pt_br": "{sound}~ Encantei o aldeão pra me dar as esmeraldas. Depois encantei ele pra me agradecer por levar! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A bully was tormenting a small Pokémon. I charmed the bully into apologizing. Then into leaving. Forever.",
+        "pt_br": "{sound}. Um valentão tava atormentando um Pokémon pequeno. Encantei o valentão pra pedir desculpa. Depois pra ir embora. Pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Wink! Smile! Snap! Wink! Charm offensive! Nobody's safe! Hehe!",
+        "pt_br": "{sound}! Pisca! Sorri! Nhac! Pisca! Ofensiva de charme! Ninguém tá a salvo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every fairy tale has a lesson. Mine is simple. Pretty isn't the same as kind. And kind isn't the same as weak.",
+        "pt_br": "{sound}. Todo conto de fada tem uma lição. A minha é simples. Bonito não é o mesmo que gentil. E gentil não é o mesmo que fraco."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The fairy tales get darker. My favorite chapters.",
+        "pt_br": "{sound}~ Noite. Os contos de fada ficam mais sombrios. Meus capítulos favoritos."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sunny day. Everyone out and about. So many people to charm. Hehe~",
+        "pt_br": "{sound}~ Dia de sol. Todo mundo na rua. Tanta gente pra encantar. Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Full moon. In the old stories, this is when the forest wakes up. Stay close, {trainer}. Not every story ends well.",
+        "pt_br": "{sound}. Lua cheia. Nas histórias antigas, é quando a floresta acorda. Fica perto, {trainer}. Nem toda história acaba bem."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Dark woods. Twisted trees. Straight out of an old fairy tale. I feel right at home.",
+        "pt_br": "{sound}~ Mata escura. Árvore retorcida. Saída direto de um conto de fada antigo. Me sinto em casa."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "biome": [
+          "dark_forest",
+          "spooky"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Trusting faces. Open doors. So much to charm. I'll behave. Mostly. Hehe.",
+        "pt_br": "{sound}. Uma vila. Rosto confiante. Porta aberta. Tanto pra encantar. Vou me comportar. Quase. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Cake! I'll charm someone into giving me a slice. Or I'll just take it. Whichever is faster. Hehe~",
+        "pt_br": "{sound}~ Bolo! Vou encantar alguém pra me dar uma fatia. Ou só levo. O que for mais rápido. Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Look at my smile. ...Now look at my teeth.",
+        "pt_br": "{sound}~ Saí! Olha meu sorriso. ...Agora olha meus dentes."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} fell for my smile. Then fell for real. Hehe~",
+        "pt_br": "{sound}~ {foe} caiu no meu sorriso. Depois caiu de verdade. Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was steel. Can't charm metal. Can't bite it either. Ugh.",
+        "pt_br": "{sound}... {foe} era de aço. Não dá pra encantar metal. Nem morder. Argh."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... smile tired, {trainer}. Something sweet. A dark corner. Leave me be a while.",
+        "pt_br": "{sound}... sorriso cansado, {trainer}. Alguma coisa doce. Um canto escuro. Me deixa quiet{s:o|a|e} um pouco."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is all sparkles and kindness. I'm teaching {mate} a little mischief. {mate} is a slow learner. Hehe.",
+        "pt_br": "{sound}. {mate} é só brilho e gentileza. Tô ensinando um pouco de travessura pra {mate}. {mate} aprende devagar. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I charm, I trick, I bite. With everyone else, it's a game. With you, {trainer}, it's real. Don't tell anyone.",
+        "pt_br": "{sound}. Encanto, engano, mordo. Com todo mundo, é um jogo. Com você, {trainer}, é de verdade. Não conta pra ninguém."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

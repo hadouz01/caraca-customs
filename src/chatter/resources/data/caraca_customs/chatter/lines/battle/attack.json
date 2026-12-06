@@ -1,0 +1,175 @@
+{
+  "lines": [
+    {
+      "id": "strong_won_1",
+      "text": {
+        "en_us": "That {foe} hit really hard... but I'm still standing! {sound}!",
+        "pt_br": "Esse {foe} batia muito forte... mas eu continuo de pé! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_attack"
+      }
+    },
+    {
+      "id": "strong_won_2",
+      "text": {
+        "en_us": "Ow ow ow... that {foe} punches hard! But we won! {sound_long}~",
+        "pt_br": "Ai ai ai... esse {foe} bate forte! Mas a gente ganhou! {sound_long}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_attack",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "strong_won_3",
+      "text": {
+        "en_us": "{foe} hits hard. A strong blow is only dangerous if it lands where it matters. {sound_long}~",
+        "pt_br": "{foe} bate forte. Um golpe forte só é perigoso se acerta onde importa. {sound_long}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_attack",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "strong_won_4",
+      "text": {
+        "en_us": "Now THAT was a real hit! That {foe} gets it! {sound}!",
+        "pt_br": "Isso sim foi um golpe de verdade! Esse {foe} sabe das coisas! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_attack",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "strong_rem_1",
+      "text": {
+        "en_us": "My side still hurts from that {foe}'s attacks. Worth it, though. {sound_twice}!",
+        "pt_br": "Meu lado ainda dói dos golpes daquele {foe}. Mas valeu a pena. {sound_twice}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_attack"
+      }
+    },
+    {
+      "id": "strong_rem_2",
+      "text": {
+        "en_us": "Remember that {foe}? It hit with everything and I didn't even budge. {sound}.",
+        "pt_br": "Lembra daquele {foe}? Ele bateu com tudo e eu nem me mexi. {sound_long}~"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_attack",
+        "stat_high": "defense"
+      }
+    },
+    {
+      "id": "strong_lost_1",
+      "text": {
+        "en_us": "That {foe} was just too strong... I couldn't take it. {sound}...",
+        "pt_br": "Aquele {foe} era forte demais... eu não aguentei. {sound}..."
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "more_attack"
+      }
+    },
+    {
+      "id": "strong_lost_2",
+      "text": {
+        "en_us": "That {foe} hits hard. So will I, next time. {sound}.",
+        "pt_br": "Aquele {foe} bate forte. Da próxima vez, eu também vou bater. {sound}."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_attack",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "strong_lost_3",
+      "text": {
+        "en_us": "{sound_twice}... {foe} was too strong. I got hit so hard... will you stay with me a bit, {trainer}?",
+        "pt_br": "{sound_twice}... {foe} era forte demais. Levei uma pancada tão forte... fica comigo um pouquinho, {trainer}?"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_attack",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "strong_lost_4",
+      "text": {
+        "en_us": "{sound_long}... {foe}, with that strength on our side now, we'll be unstoppable. Just don't hit me again.",
+        "pt_br": "{sound_long}... {foe}, com essa força do nosso lado agora, vamos ser imparáveis. Só não me bate de novo."
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "more_attack"
+      }
+    },
+    {
+      "id": "weak_won_1",
+      "text": {
+        "en_us": "That {foe}'s hits tickled. Was it even trying? {sound}.",
+        "pt_br": "Os golpes desse {foe} fizeram cócegas. Ele tava tentando mesmo? {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_attack"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "weak_won_2",
+      "text": {
+        "en_us": "{sound_twice}... That {foe} wasn't very strong. I hope I didn't hurt it too much.",
+        "pt_br": "{sound_twice}... Aquele {foe} não era muito forte. Espero não ter machucado demais."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_attack",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "weak_won_3",
+      "text": {
+        "en_us": "My attacks are stronger than that {foe}'s. By a lot. {sound}!",
+        "pt_br": "Meus ataques são mais fortes que os desse {foe}. Muito mais. {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_attack",
+        "stat_high": "attack"
+      }
+    },
+    {
+      "id": "weak_lost_1",
+      "text": {
+        "en_us": "{sound_long}... {foe} beat me... Its hits weren't even strong... it just kept going. How did I lose?",
+        "pt_br": "{sound_long}... {foe} me venceu... Os golpes dele nem eram fortes... ele só não parava. Como eu perdi?"
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "less_attack"
+      }
+    }
+  ]
+}

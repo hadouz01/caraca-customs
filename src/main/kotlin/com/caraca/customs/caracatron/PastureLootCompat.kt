@@ -1,6 +1,5 @@
 package com.caraca.customs.caracatron
 
-import com.caraca.CaracaCustoms
 import com.caraca.customs.network.CaracatronPastureLoot
 import com.google.gson.JsonParser
 import net.fabricmc.loader.api.FabricLoader
@@ -13,7 +12,7 @@ import java.nio.file.Files
  * has no API and the file is tiny, so it's read again on every request to catch edits made while the server runs.
  *
  * @author hadouz01
- * @since 1.26.0
+ * @since 1.7.5
  */
 object PastureLootCompat {
 
@@ -22,7 +21,7 @@ object PastureLootCompat {
     private const val BLACKLIST_KEY = "item_blacklist"
     private const val CHANCE_KEY = "drop_chance_per_minute"
 
-    private val LOGGER = LoggerFactory.getLogger(CaracaCustoms.MOD_ID)
+    private val LOGGER = LoggerFactory.getLogger("caraca_customs/pasture_loot")
 
     /**
      * Reads Pasture Loot's settings.

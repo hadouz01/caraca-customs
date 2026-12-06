@@ -1,0 +1,279 @@
+{
+  "lines": [
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "{sound}! Every raindrop is like a pebble falling on my wings! {trainer}, can I hide under that leaf?",
+        "pt_br": "{sound}! Cada gota de chuva parece uma pedrinha caindo nas minhas asas! {trainer}, posso me esconder debaixo daquela folha?"
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "bug",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "rain_2",
+      "text": {
+        "en_us": "{sound}. Soaked feathers are heavy feathers. I'll walk today. Don't laugh, {trainer}.",
+        "pt_br": "{sound}. Pena encharcada é pena pesada. Hoje eu vou andando. Não ri, {trainer}."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "flying",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "rain_3",
+      "text": {
+        "en_us": "{sound}. The rain is washing my poison off. I'll be extra careful around you until it's back, {trainer}.",
+        "pt_br": "{sound}. A chuva tá lavando meu veneno. Vou tomar cuidado dobrado perto de você até ele voltar, {trainer}."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "poison"
+      }
+    },
+    {
+      "id": "rain_4",
+      "text": {
+        "en_us": "{sound_twice}! Mud! Mud everywhere! I'm going to roll in it! ...And then you'll give me a bath, right, {trainer}?",
+        "pt_br": "{sound_twice}! Lama! Lama pra todo lado! Vou rolar nela! ...E aí você me dá banho, né, {trainer}?"
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "normal",
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "rain_5",
+      "text": {
+        "en_us": "{sound}~ After rain, there are rainbows. I'll be waiting for this one. It's going to be pretty.",
+        "pt_br": "{sound}~ Depois da chuva vem arco-íris. Vou ficar esperando esse. Vai ser bonito."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "rain_6",
+      "text": {
+        "en_us": "{sound}. I sensed this rain an hour ago. I should have said something. Sorry, {trainer}.",
+        "pt_br": "{sound}. Eu senti essa chuva faz uma hora. Devia ter falado. Desculpa, {trainer}."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "psychic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "rain_7",
+      "text": {
+        "en_us": "{sound}. Rain on steel. If I squeak later, it's not me. It's the rust. Hopefully not.",
+        "pt_br": "{sound}. Chuva no aço. Se eu ranger depois, não sou eu. É a ferrugem. Tomara que não."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "steel",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "rain_8",
+      "text": {
+        "en_us": "{sound}! Training in the rain builds character! Hi-yah! ...Slipped. Character built.",
+        "pt_br": "{sound}! Treinar na chuva fortalece o caráter! Hi-yah! ...Escorreguei. Caráter fortalecido."
+      },
+      "when": {
+        "weather": "rain",
+        "sky": "open",
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "thunder_1",
+      "text": {
+        "en_us": "{sound}! Lightning! No flying today, {trainer}. The sky is full of angry Zapdos-sized sparks.",
+        "pt_br": "{sound}! Relâmpago! Nada de voar hoje, {trainer}. O céu tá cheio de faísca brava do tamanho de um Zapdos."
+      },
+      "when": {
+        "weather": "thunder",
+        "sky": "open",
+        "type": "flying",
+        "not_type": "electric"
+      }
+    },
+    {
+      "id": "thunder_2",
+      "text": {
+        "en_us": "{sound}... I know what water does with lightning. Let's stay away from the lake until the storm stops, {trainer}.",
+        "pt_br": "{sound}... eu sei o que a água faz com raio. {trainer}, vamos ficar longe do lago até a tempestade passar."
+      },
+      "when": {
+        "weather": "thunder",
+        "sky": "open",
+        "type": "water",
+        "not_type": [
+          "ground",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "thunder_3",
+      "text": {
+        "en_us": "{sound}. Lightning can't hurt me. Electric attacks just sink into the ground. Stand behind me, {trainer}.",
+        "pt_br": "{sound}. Raio não me machuca. Ataque elétrico só some no chão. Fica atrás de mim, {trainer}."
+      },
+      "when": {
+        "weather": "thunder",
+        "sky": "open",
+        "type": "ground"
+      }
+    },
+    {
+      "id": "thunder_4",
+      "text": {
+        "en_us": "{sound}! I'm made of metal and it's a thunderstorm! Let's not walk on the hilltops, please, {trainer}!",
+        "pt_br": "{sound}! Eu sou feito de metal e tá caindo tempestade! Não vamos andar no topo dos morros, por favor, {trainer}!"
+      },
+      "when": {
+        "weather": "thunder",
+        "sky": "open",
+        "type": "steel",
+        "not_type": "ground"
+      }
+    },
+    {
+      "id": "snow_1",
+      "text": {
+        "en_us": "{sound}... the puddles are freezing over. Brr. I prefer my water liquid, thank you.",
+        "pt_br": "{sound}... as poças tão congelando. Brr. Prefiro minha água líquida, obrigad{s:o|a|e}."
+      },
+      "when": {
+        "weather": "snow",
+        "type": "water",
+        "not_type": "ice"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "snow_2",
+      "text": {
+        "en_us": "{sound}. Cold steel sticks to snow. I keep leaving footprints that look like little stamps.",
+        "pt_br": "{sound}. Aço gelado gruda na neve. Fico deixando pegada que parece carimbo."
+      },
+      "when": {
+        "weather": "snow",
+        "type": "steel"
+      }
+    },
+    {
+      "id": "snow_3",
+      "text": {
+        "en_us": "{sound}! My footprints in the snow! Look, they follow me everywhere, {trainer}!",
+        "pt_br": "{sound}! Minhas pegadas na neve! Olha, elas me seguem pra todo lado, {trainer}!"
+      },
+      "when": {
+        "weather": "snow",
+        "type": "normal",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "snow_4",
+      "text": {
+        "en_us": "{sound}~ Every snowflake falls a different way. {trainer}, if you listen close, you can almost hear them.",
+        "pt_br": "{sound}~ Cada floco de neve cai de um jeito, {trainer}. Se escutar com atenção, quase dá pra ouvir eles."
+      },
+      "when": {
+        "weather": "snow",
+        "type": [
+          "fairy",
+          "psychic"
+        ],
+        "not_type": "ice"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound}. A clear night. Moonlight and long shadows. My favorite kind of hour.",
+        "pt_br": "{sound}. Noite limpa. Luz da lua e sombras compridas. Meu tipo de hora favorito."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "night",
+        "sky": "open",
+        "type": [
+          "dark",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "night_2",
+      "text": {
+        "en_us": "{sound}~ Clear sky, bright moon. I can feel my power rising. Let's walk a bit longer tonight, {trainer}.",
+        "pt_br": "{sound}~ Céu limpo, lua brilhante. Sinto meu poder subindo. Vamos andar mais um pouco hoje, {trainer}."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "night",
+        "sky": "open",
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "night_3",
+      "text": {
+        "en_us": "{sound}... my leaves fold up at night. I'm still awake. Just... folded.",
+        "pt_br": "{sound}... minhas folhas se fecham à noite. Ainda tô acordad{s:o|a|o}. Só... fechadinh{s:o|a|o}."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "night",
+        "sky": "open",
+        "type": "grass",
+        "not_type": [
+          "dark",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "night_4",
+      "text": {
+        "en_us": "{sound}. The stars are clear tonight. My mind feels just as clear. I could read the whole sky.",
+        "pt_br": "{sound}. As estrelas tão nítidas hoje. Minha mente tá igualzinha. Eu lia o céu inteiro."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "night",
+        "sky": "open",
+        "type": "psychic"
+      }
+    }
+  ]
+}

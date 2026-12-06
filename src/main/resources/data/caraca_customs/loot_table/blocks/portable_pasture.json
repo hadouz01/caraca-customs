@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "caraca_customs:portable_pasture"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "caraca_customs:portable_pasture",
+          "properties": {
+            "part": "bottom"
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "caraca_customs:blocks/portable_pasture"
+}

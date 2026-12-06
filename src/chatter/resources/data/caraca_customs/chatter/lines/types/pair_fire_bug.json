@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! A bug that burns! Moths fly to the flame, but I AM the flame!",
+        "pt_br": "{sound}! Um inseto que queima! As mariposas voam pra chama, mas eu SOU a chama!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Rock types. Four times the pain. One pebble and my wings are done.",
+        "pt_br": "{sound}. Tipos Pedra. Quatro vezes a dor. Uma pedrinha e minhas asas já eram."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Bug, Steel and Fairy. My fire and my bite handle them all.",
+        "pt_br": "{sound}. Planta, Inseto, Aço e Fada. Meu fogo e minha mordida dão conta de todos."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My wings scatter glowing scales when I flap. Like little embers. Don't breathe them in, {trainer}.",
+        "pt_br": "{sound}. Minhas asas espalham escamas brilhantes quando eu bato. Tipo brasinhas. Não respira elas, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Small body, big heat. People underestimate small things that burn. Once.",
+        "pt_br": "{sound}. Corpo pequeno, calor grande. As pessoas subestimam coisas pequenas que queimam. Uma vez."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A light over there! I need to fly to it! ...Wait. It's my own reflection. Again.",
+        "pt_br": "{sound}! Uma luz ali! Preciso voar até ela! ...Espera. É meu próprio reflexo. De novo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I spun a cocoon once and it caught fire. Turns out I'm a toasty kind of bug.",
+        "pt_br": "{sound}~ Uma vez fiz um casulo e ele acendeu. Parece que eu sou um inseto do tipo quentinho."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. When I spread my wings in battle, the air shimmers with heat. That's my warning. Most ignore it.",
+        "pt_br": "{sound}. Quando eu abro as asas numa batalha, o ar tremula de calor. Esse é meu aviso. A maioria ignora."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Bugs fear fire. I am fire. So bugs fear me. And I'm a bug. It's confusing for everyone.",
+        "pt_br": "{sound}. Insetos temem fogo. Eu sou fogo. Então insetos me temem. E eu sou um inseto. É confuso pra todo mundo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I can't land on flowers without scorching them. The nectar is right there. So close.",
+        "pt_br": "{sound}... não consigo pousar nas flores sem queimar. O néctar tá bem ali. Tão perto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I flutter around your head at night so you always have a little light, {trainer}. Like a firefly. Just for you.",
+        "pt_br": "{sound}~ Fico voando em volta da sua cabeça à noite pra você ter sempre uma luzinha, {trainer}. Tipo um vaga-lume. Só pra você."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Swat me again and you'll learn what a burning bug feels like. On your hand.",
+        "pt_br": "{sound}. Me dá mais um tapa e você vai aprender como é um inseto em chamas. Na sua mão."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll sit on your shoulder and keep you warm. Just don't move too fast! I'm small and toasty!",
+        "pt_br": "{sound}~ Vou sentar no seu ombro e te deixar quentinh{t:o|a|e}. Só não se mexe rápido! Sou pequen{s:o|a|e} e quentinh{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone thinks bugs are pests. I'm a pest that bites AND burns. Think again.",
+        "pt_br": "{sound}. Todo mundo acha que inseto é praga. Eu sou uma praga que morde E queima. Pensa de novo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sat on the Villager's candle and pretended to be the flame. He tried to blow me out! Hehe!",
+        "pt_br": "{sound}! Sentei na vela do aldeão e fingi que era a chama. Ele tentou me apagar com um sopro! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Other bugs are drawn to my light. I dim it when they come close. I don't want them hurt.",
+        "pt_br": "{sound}. Outros insetos são atraídos pela minha luz. Diminuo quando eles chegam perto. Não quero que se machuquem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Buzz! Flap! Glow! I'm a tiny sun with wings! Chase me, {trainer}!",
+        "pt_br": "{sound}! Bzz! Bate! Brilha! Sou um solzinho com asas! Corre atrás de mim, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Moths die chasing light. I was born carrying it. Maybe that's a gift. Maybe it's a warning.",
+        "pt_br": "{sound}. Mariposas morrem perseguindo a luz. Eu nasci carregando ela. Talvez seja um presente. Talvez seja um aviso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! My wings get heavy and my flame goes out! Hide me, {trainer}!",
+        "pt_br": "{sound}! Chuva! Minhas asas ficam pesadas e minha chama apaga! Me esconde, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sunshine on my wings! I'm sparkling and burning! Best day for a bug!",
+        "pt_br": "{sound}! Sol nas asas! Tô brilhando e queimando! Melhor dia pra um inseto!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ At night I glow like a firefly. A big, warm firefly. Follow my light, {trainer}.",
+        "pt_br": "{sound}~ À noite eu brilho igual vaga-lume. Um vaga-lume grande e quente. Segue minha luz, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Lots of trees. I'll fly carefully. One spark in the wrong place and this forest is gone.",
+        "pt_br": "{sound}. Muita árvore. Vou voar com cuidado. Uma faísca no lugar errado e essa floresta some."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "biome": [
+          "forest",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Flowers. I want them so badly. But they'd burn. I'll just look.",
+        "pt_br": "{sound}. Flores. Quero tanto. Mas elas iam queimar. Vou só olhar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! A light! I'm going! I know it's not alive, but I'm going! Bugs can't help it!",
+        "pt_br": "{sound}! Uma luz! Tô indo! Sei que não é viva, mas tô indo! Inseto não consegue evitar!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "block": [
+          "torch",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings warm, flame lit! Ready to sting and scorch!",
+        "pt_br": "{sound}! Saí! Asas quentes, chama acesa! Pront{s:o|a|e} pra picar e queimar!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} thought a bug couldn't burn that hot! Hehe! Surprise!",
+        "pt_br": "{sound}! {foe} achou que um inseto não podia queimar tão quente! Hehe! Surpresa!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw rocks at a fire bug. Smart. Mean, but smart.",
+        "pt_br": "{sound}... {foe} jogou pedra num inseto de fogo. Esperto. Malvado, mas esperto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my glow is barely a spark, {trainer}. Hold me close to the fire. Please.",
+        "pt_br": "{sound}... meu brilho mal é uma faísca, {trainer}. Me segura perto do fogo. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. I keep my wings folded near {mate}. Fire and {mate} don't mix. I'd never forgive myself.",
+        "pt_br": "{sound}. Mantenho as asas fechadas perto de {mate}. Fogo e {mate} não combinam. Eu nunca me perdoaria."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ],
+        "mate_type": [
+          "bug",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A little bug, a little flame. Together we're something nobody expects.",
+        "pt_br": "{sound}. Um insetinho, uma chaminha. Juntos somos algo que ninguém espera."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

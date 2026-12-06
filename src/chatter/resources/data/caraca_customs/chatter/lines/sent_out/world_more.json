@@ -1,0 +1,404 @@
+{
+  "lines": [
+    {
+      "id": "so_th_01",
+      "text": {
+        "en_us": "{sound}! Thunder! You let me out in a storm, {trainer}?! Find shelter!",
+        "pt_br": "{sound}! Trovão! Você me soltou numa tempestade, {trainer}?! Acha um abrigo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "thunder",
+        "not_type": "electric"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "so_th_02",
+      "text": {
+        "en_us": "{sound}. Lightning over the hills. Let's stay away from tall trees, {trainer}.",
+        "pt_br": "{sound}. Raio em cima dos morros. {trainer}, vamos ficar longe de árvore alta."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "thunder"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "so_sn_01",
+      "text": {
+        "en_us": "{sound}! It's snowing! Everything is soft and white!",
+        "pt_br": "{sound}! Tá nevando! Tá tudo fofinho e branco!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "snow",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_sn_02",
+      "text": {
+        "en_us": "{sound}~ Snowflakes on my head as soon as I came out. Hello, snow.",
+        "pt_br": "{sound}~ Floco de neve na cabeça assim que saí. Oi, neve."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_rn_01",
+      "text": {
+        "en_us": "{sound}. Rain. That's okay. The air smells good.",
+        "pt_br": "{sound}. Chuva. Tudo bem. O ar tá com um cheiro bom."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_rn_02",
+      "text": {
+        "en_us": "{sound}. Out in the rain. Let's find a tree with thick leaves, {trainer}.",
+        "pt_br": "{sound}. Fora da pokébola na chuva. Vamos achar uma árvore de folha grossa, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "rain",
+        "not_likes": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "so_cl_01",
+      "text": {
+        "en_us": "{sound}! Clear sky! Good day to be out of the ball!",
+        "pt_br": "{sound}! Céu limpo! Bom dia pra estar fora da pokébola!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_cl_02",
+      "text": {
+        "en_us": "{sound}~ Warm and bright. Thanks for letting me out, {trainer}.",
+        "pt_br": "{sound}~ Quentinho e claro. Obrigad{s:o|a|o} por me soltar, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_nt_01",
+      "text": {
+        "en_us": "{sound}. Out at night. I'll keep my eyes open for monsters.",
+        "pt_br": "{sound}. Fora da pokébola de noite. Vou ficar de olho nos monstros."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "so_nt_02",
+      "text": {
+        "en_us": "{sound}~ Stars above us. It's nice out here at night, too.",
+        "pt_br": "{sound}~ Estrela em cima da gente. É bom aqui fora de noite também."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_dw_01",
+      "text": {
+        "en_us": "{sound}~ Out just in time for the sunrise. Good morning, {trainer}.",
+        "pt_br": "{sound}~ Saí bem na hora do nascer do sol. Bom dia, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_dw_02",
+      "text": {
+        "en_us": "{sound}! Early morning! The best time to start walking!",
+        "pt_br": "{sound}! Manhã cedinho! Melhor hora pra começar a andar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "dawn"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_dk_01",
+      "text": {
+        "en_us": "{sound}~ The sky is orange. The day is almost done.",
+        "pt_br": "{sound}~ O céu tá laranja. O dia tá quase acabando."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_dk_02",
+      "text": {
+        "en_us": "{sound}. Getting dark. {trainer}, where are we sleeping tonight?",
+        "pt_br": "{sound}. Tá escurecendo. {trainer}, onde a gente vai dormir hoje?"
+      },
+      "when": {
+        "event": "sent_out",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "time": "dusk"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "so_pl_01",
+      "text": {
+        "en_us": "{sound}~ Trees! Shade, moss, and birds. I like it.",
+        "pt_br": "{sound}~ Árvores! Sombra, musgo e passarinho. Gostei."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "forest",
+          "dark_forest",
+          "birch_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_pl_02",
+      "text": {
+        "en_us": "{sound}. Sand everywhere. The wind keeps drawing lines in it.",
+        "pt_br": "{sound}. Areia pra todo lado. O vento fica desenhando linhas nela."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "so_pl_03",
+      "text": {
+        "en_us": "{sound}! A village! People, animals, gardens! Let's look around, {trainer}!",
+        "pt_br": "{sound}! Uma vila! Gente, bicho, horta! {trainer}, vamos dar uma olhada!"
+      },
+      "when": {
+        "event": "sent_out",
+        "near": "village"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_pl_04",
+      "text": {
+        "en_us": "{sound}. Stone walls, cool air, echoes. A cave. Lead the way.",
+        "pt_br": "{sound}. Parede de pedra, ar fresco, eco. Uma caverna. Vai na frente."
+      },
+      "when": {
+        "event": "sent_out",
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "so_pl_05",
+      "text": {
+        "en_us": "{sound}! The view from up here! Look how small everything is, {trainer}!",
+        "pt_br": "{sound}! A vista daqui de cima! Olha como tudo fica pequeno, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "mountain",
+          "hill",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_pl_06",
+      "text": {
+        "en_us": "{sound}~ Open fields. Soft grass. A nice place to stretch.",
+        "pt_br": "{sound}~ Campo aberto. Grama macia. Lugar bom pra se espreguiçar."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_pl_07",
+      "text": {
+        "en_us": "{sound}~ Pine needles under my feet. The forest smells clean.",
+        "pt_br": "{sound}~ Folha de pinheiro embaixo de mim. A floresta tem cheiro de limpo."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "taiga",
+          "snowy_taiga",
+          "old_growth_spruce_taiga"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "so_pl_08",
+      "text": {
+        "en_us": "{sound}! Pink trees! A petal just landed on me!",
+        "pt_br": "{sound}! Árvore rosa! Uma pétala caiu em mim!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "so_pl_09",
+      "text": {
+        "en_us": "{sound}... hot, red, loud. Why here, {trainer}?",
+        "pt_br": "{sound}... quente, vermelho, barulhento. Por que aqui, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dimension": "nether",
+        "not_likes": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "so_pl_10",
+      "text": {
+        "en_us": "{sound}... where's the sky, {trainer}? There's nothing up there. Just dark.",
+        "pt_br": "{sound}... cadê o céu, {trainer}? Não tem nada lá em cima. Só escuro."
+      },
+      "when": {
+        "event": "sent_out",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "so_cm_01",
+      "text": {
+        "en_us": "{sound}. Hot out here. Shade first, adventure later.",
+        "pt_br": "{sound}. Quente aqui fora. Primeiro sombra, depois aventura."
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "hot",
+        "not_likes": "heat"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "so_cm_02",
+      "text": {
+        "en_us": "{sound}. Brrr. Cold. Let's keep moving so we stay warm, {trainer}.",
+        "pt_br": "{sound}. Brrr. Frio. {trainer}, vamos continuar andando pra esquentar."
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "cold",
+        "not_likes": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

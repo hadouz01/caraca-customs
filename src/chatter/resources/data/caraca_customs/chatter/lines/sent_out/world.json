@@ -1,0 +1,302 @@
+{
+  "lines": [
+    {
+      "id": "w_01",
+      "text": {
+        "en_us": "{sound}~ Ahh, sunshine! Good to be out!",
+        "pt_br": "{sound}~ Ahh, sol! Que bom sair!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "clear",
+        "time": "day",
+        "not_dislikes": "sun"
+      }
+    },
+    {
+      "id": "w_02",
+      "text": {
+        "en_us": "{sound}... it's raining out here. {trainer}, you could've warned me.",
+        "pt_br": "{sound}... tá chovendo aqui fora. {trainer}, podia ter avisado."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "rain",
+        "not_likes": "rain"
+      }
+    },
+    {
+      "id": "w_03",
+      "text": {
+        "en_us": "{sound}! Whoa, a storm! Stay close, {trainer}!",
+        "pt_br": "{sound}! Opa, uma tempestade! Fica perto, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "thunder"
+      }
+    },
+    {
+      "id": "w_04",
+      "text": {
+        "en_us": "{sound}~ Snow! Everything's all white and sparkly!",
+        "pt_br": "{sound}~ Neve! Tá tudo branquinho e brilhando!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "snow",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "w_05",
+      "text": {
+        "en_us": "{sound}. It's dark out here. {trainer}, good thing I'm with you.",
+        "pt_br": "{sound}. Tá escuro aqui fora. {trainer}, ainda bem que tô com você."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "night"
+      }
+    },
+    {
+      "id": "w_06",
+      "text": {
+        "en_us": "{sound_long}~ Morning already, {trainer}? The air smells fresh.",
+        "pt_br": "{sound_long}~ Já é de manhã, {trainer}? O ar tá com cheiro fresco."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "w_07",
+      "text": {
+        "en_us": "{sound}~ Look at that sky! Perfect timing to come out.",
+        "pt_br": "{sound}~ Olha esse céu! Hora perfeita pra sair."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "w_08",
+      "text": {
+        "en_us": "{sound}! Brr! Cold! Couldn't you pick a warmer place to call me, {trainer}?",
+        "pt_br": "{sound}! Brr! Frio! {trainer}, não dava pra me chamar num lugar mais quente?"
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "cold",
+        "not_likes": "cold"
+      }
+    },
+    {
+      "id": "w_09",
+      "text": {
+        "en_us": "{sound}... it's so hot out here. Is there any shade, {trainer}?",
+        "pt_br": "{sound}... tá tão quente aqui fora. Tem alguma sombra, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "hot",
+        "not_likes": "heat"
+      }
+    },
+    {
+      "id": "w_10",
+      "text": {
+        "en_us": "{sound}! Where are we, {trainer}?! It's red and hot and scary!",
+        "pt_br": "{sound}! Onde a gente tá, {trainer}?! É vermelho, quente e assustador!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dimension": "nether",
+        "not_likes": "nether"
+      }
+    },
+    {
+      "id": "w_11",
+      "text": {
+        "en_us": "{sound}... this place is so quiet... and so strange.",
+        "pt_br": "{sound}... esse lugar é tão quieto... e tão estranho."
+      },
+      "when": {
+        "event": "sent_out",
+        "dimension": "end"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "w_12",
+      "text": {
+        "en_us": "{sound}! Fresh air! Finally! It smells like grass and adventure out here.",
+        "pt_br": "{sound}! Ar fresco! Até que enfim! Aqui fora tem cheiro de grama e aventura."
+      },
+      "when": {
+        "event": "sent_out"
+      }
+    },
+    {
+      "id": "w_13",
+      "text": {
+        "en_us": "{sound}~ Oh, I like this place. What biome is this, {trainer}?",
+        "pt_br": "{sound}~ Ah, gostei daqui. Que bioma é esse, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out"
+      }
+    },
+    {
+      "id": "w_14",
+      "text": {
+        "en_us": "{sound}. Let me take a look around. ...No Creepers. Okay, looks safe.",
+        "pt_br": "{sound}. Deixa eu dar uma olhada. ...Nenhum Creeper. Tá, parece seguro."
+      },
+      "when": {
+        "event": "sent_out"
+      }
+    },
+    {
+      "id": "w_15",
+      "text": {
+        "en_us": "{sound_twice}~ Rain! You let me out in the rain, {trainer}! Best trainer ever!",
+        "pt_br": "{sound_twice}~ Chuva! Você me soltou na chuva, {trainer}! Melhor treinador do mundo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "water",
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "w_16",
+      "text": {
+        "en_us": "{sound}... rain, {trainer}? Why rain? Can I go back in?",
+        "pt_br": "{sound}... chuva, {trainer}? Por que chuva? Posso voltar pra pokébola?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fire",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "w_17",
+      "text": {
+        "en_us": "{sound}~ Sunlight on my leaves! I'm already feeling better!",
+        "pt_br": "{sound}~ Sol nas minhas folhas! Já tô me sentindo melhor!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "grass",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "w_18",
+      "text": {
+        "en_us": "{sound_twice}! Cold air! I'm home!",
+        "pt_br": "{sound_twice}! Ar gelado! Tô em casa!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ice",
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "w_19",
+      "text": {
+        "en_us": "{sound}... it's too hot! I'll melt! Put me back!",
+        "pt_br": "{sound}... tá quente demais! Vou derreter! Me guarda de volta!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ice",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "w_20",
+      "text": {
+        "en_us": "{sound}~ Hehehe... the night is perfect. Thanks for letting me out.",
+        "pt_br": "{sound}~ Hehehe... a noite tá perfeita. Valeu por me soltar."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ghost",
+        "time": "night"
+      }
+    },
+    {
+      "id": "w_21",
+      "text": {
+        "en_us": "{sound}... too bright... you know I like the dark, right, {trainer}?",
+        "pt_br": "{sound}... claro demais... você sabe que eu gosto do escuro, né, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ghost",
+        "time": "day"
+      }
+    },
+    {
+      "id": "w_22",
+      "text": {
+        "en_us": "{sound}! Open sky! I want to fly right now!",
+        "pt_br": "{sound}! Céu aberto! Quero voar agora mesmo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "flying",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "w_23",
+      "text": {
+        "en_us": "{sound}!! A storm! My cheeks are tingling!",
+        "pt_br": "{sound}!! Tempestade! Minhas bochechas tão formigando!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "w_24",
+      "text": {
+        "en_us": "{sound}. Solid ground under my feet. That's how I like it.",
+        "pt_br": "{sound}. Chão firme debaixo dos pés. Do jeito que eu gosto."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "w_25",
+      "text": {
+        "en_us": "{sound}~ So many flowers here! And leaves! And bugs to talk to!",
+        "pt_br": "{sound}~ Quanta flor aqui! E folha! E inseto pra conversar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "bug"
+      }
+    }
+  ]
+}

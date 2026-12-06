@@ -1,0 +1,142 @@
+{
+  "lines": [
+    {
+      "id": "exist_1",
+      "text": {
+        "en_us": "I was made, not born. {trainer}, does that make my existence less real? {sound_twice}!",
+        "pt_br": "Eu fui criado, não nasci. {trainer}, isso torna minha existência menos real? {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "exist_2",
+      "text": {
+        "en_us": "{sound_twice}... Every living being has a purpose. I am still searching for mine.",
+        "pt_br": "{sound_twice}... Todo ser vivo tem um propósito. Eu ainda busco o meu."
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "exist_3",
+      "text": {
+        "en_us": "The circumstances of one's birth are irrelevant. It is what you do with life that matters, {trainer}. {sound_twice}!",
+        "pt_br": "As circunstâncias do nascimento são irrelevantes, {trainer}. O que importa é o que se faz com a vida. {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "human_1",
+      "text": {
+        "en_us": "{sound_long}... Humans built me to be a weapon. I chose to be more.",
+        "pt_br": "{sound_long}... Os humanos me fizeram pra ser uma arma. Eu escolhi ser mais."
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "human_2",
+      "text": {
+        "en_us": "I do not trust humans. You, {trainer_name}, are... an exception. For now. {sound_long}~",
+        "pt_br": "Eu não confio em humanos. Você, {trainer_name}, é... uma exceção. Por enquanto. {sound_long}~"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "pokemon_1",
+      "text": {
+        "en_us": "{sound_twice}... Pokémon deserve to live free. Never forget that I am here by choice.",
+        "pt_br": "{sound_twice}... Os Pokémon merecem viver livres. Nunca se esqueça de que estou aqui por escolha."
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "pokemon_2",
+      "text": {
+        "en_us": "I sense the Pokémon of this region. They are strong. They deserve respect. {sound_twice}!",
+        "pt_br": "Sinto os Pokémon desta região. Eles são fortes. Merecem respeito. {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "power_1",
+      "text": {
+        "en_us": "My power could level this place. I choose restraint. That is strength. {sound_twice}!",
+        "pt_br": "Meu poder arrasaria este lugar. Escolho me conter. Isso é força. {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "calm_1",
+      "text": {
+        "en_us": "... {sound}.",
+        "pt_br": "... {sound}."
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "calm_2",
+      "text": {
+        "en_us": "Silence is not emptiness. It is where thought lives. {sound_twice}!",
+        "pt_br": "Silêncio não é vazio. É onde o pensamento mora. {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      }
+    },
+    {
+      "id": "bond_1",
+      "text": {
+        "en_us": "{sound_long}... {trainer}, you have shown me that a human heart can be kind. I will remember this.",
+        "pt_br": "{sound_long}... {trainer}, você me mostrou que um coração humano pode ser gentil. Vou me lembrar disso."
+      },
+      "when": {
+        "species": "mewtwo",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "bond_2",
+      "text": {
+        "en_us": "Do not mistake my patience for loyalty, human. {sound_long}~",
+        "pt_br": "Não confunda minha paciência com lealdade, humano. {sound_long}~"
+      },
+      "when": {
+        "species": "mewtwo",
+        "friendship": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mew_1",
+      "text": {
+        "en_us": "Mew... my origin. I wonder if it ever thinks of me. {sound_twice}!",
+        "pt_br": "Mew... minha origem. Me pergunto se ele pensa em mim. {sound_twice}!"
+      },
+      "when": {
+        "species": "mewtwo"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

@@ -16,13 +16,13 @@ import kotlin.math.roundToInt
  * @param pairs Pokédex textures and their Caracatron counterparts.
  *
  * @author hadouz01
- * @since 1.29.0
+ * @since 1.7.5
  */
 class CaracatronPalette(pairs: List<Pair<ResourceLocation, ResourceLocation>>) {
 
-    private companion object {
-        const val MAX_DISTANCE = 40
-        const val MIN_ALPHA = 200
+    companion object {
+        private const val MAX_DISTANCE = 40
+        private const val MIN_ALPHA = 200
     }
 
     private val sources: IntArray

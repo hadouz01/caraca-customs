@@ -1,0 +1,11 @@
+{
+  "age": "child",
+  "temperaments": [
+    "sleepy",
+    "playful",
+    "curious"
+  ],
+  "bodies": [
+    "bear"
+  ]
+}

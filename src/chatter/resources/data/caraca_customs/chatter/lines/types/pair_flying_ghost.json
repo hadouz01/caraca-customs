@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I drift on the wind like a balloon. Small Pokémon follow me sometimes. I don't know where I'm going. Neither do they.",
+        "pt_br": "{sound}~ Flutuo no vento feito balão. Às vezes Pokémon pequenos me seguem. Não sei pra onde eu vou. Eles também não."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fighting and Ground can't touch me. Bug, Grass and Poison barely do. I'm hard to catch.",
+        "pt_br": "{sound}. Normal, Lutador e Terrestre nem encostam em mim. Inseto, Planta e Veneno mal atingem. Sou difícil de alcançar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ice, Rock, Ghost and Dark. Things that pop me, freeze me or haunt me back.",
+        "pt_br": "{sound}. Elétrico, Gelo, Pedra, Fantasma e Sombrio. Coisas que me estouram, me congelam ou me assombram de volta."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Some say I carry lost spirits to the other side. I don't know. I just float. Sometimes things float with me.",
+        "pt_br": "{sound}. Dizem que eu levo espíritos perdidos pro outro lado. Não sei. Só flutuo. Às vezes coisas flutuam comigo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. The wind takes me where it wants. I've stopped fighting it. It usually knows the way.",
+        "pt_br": "{sound}. O vento me leva aonde quer. Parei de brigar com ele. Geralmente ele sabe o caminho."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I floated past the Villager's window very slowly. Then I smiled. Then I floated away. He hasn't opened the curtains since. Hehe.",
+        "pt_br": "{sound}~ Flutuei bem devagar na frente da janela do aldeão. Aí sorri. Aí fui embora. Ele não abriu a cortina desde então. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. On windy nights, I can hear the voices of spirits in the air. Whispering. They're not scary. Mostly sad.",
+        "pt_br": "{sound}. Em noite de vento, ouço as vozes dos espíritos no ar. Sussurrando. Não são assustadores. Mais tristes."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... I tried to land somewhere once. The wind pulled me away. It always does. I'm always drifting.",
+        "pt_br": "{sound}... uma vez tentei pousar num lugar. O vento me puxou. Sempre puxa. Tô sempre à deriva."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Light as air, cold as mist. I float between the living and the gone.",
+        "pt_br": "{sound}. Leve como o ar, fri{s:o|a|e} como névoa. Flutuo entre os vivos e os que se foram."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. I tied myself to a fence post so the wind wouldn't take me. The fence post floated away instead. Hehe. Oops.",
+        "pt_br": "{sound}. Me amarrei num poste de cerca pro vento não me levar. Quem saiu flutuando foi o poste. Hehe. Ops."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. The wind always pulls me away. Except from you, {trainer}. Somehow I always drift back to you.",
+        "pt_br": "{sound}. O vento sempre me leva embora. Menos de você, {trainer}. De algum jeito, sempre volto flutuando pra você."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep this up and I'll let the wind take me, {trainer}. Somewhere far. Where you won't follow.",
+        "pt_br": "{sound}. Continua assim e eu deixo o vento me levar, {trainer}. Pra longe. Onde você não vai seguir."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I floated over your tent all night. Like a little moon. Nothing approached. You slept well.",
+        "pt_br": "{sound}. Flutuei em cima da sua barraca a noite toda. Tipo uma luazinha. Nada se aproximou. Você dormiu bem."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. No wind. I'm stuck hovering here. Doing nothing. Bored. Haunting no one. Terrible.",
+        "pt_br": "{sound}. Sem vento. Tô pres{s:o|a|e} pairando aqui. Sem fazer nada. Entediad{s:o|a|e}. Sem assombrar ninguém. Terrível."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I floated into the Villager's chimney and moaned! He thinks his house is haunted! ...It was! For a minute! Hehe!",
+        "pt_br": "{sound}! Entrei flutuando na chaminé do aldeão e fiz uuuh! Ele acha que a casa é assombrada! ...Foi! Por um minuto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost spirit was stuck to the ground. I let it hold on to me. We floated up together. It's free now.",
+        "pt_br": "{sound}. Um espírito perdido tava preso no chão. Deixei ele se segurar em mim. Subimos flutuando junto. Tá livre agora."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Wind! Big wind! Spin! Twirl! Up! Up! Wheee! I'm a ghost kite!",
+        "pt_br": "{sound}! Vento! Vento forte! Gira! Rodopia! Sobe! Sobe! Uhuul! Sou uma pipa fantasma!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I don't know where I'm from. I don't know where I'm going. The wind decides. Maybe that's freedom. Maybe it's just being lost.",
+        "pt_br": "{sound}. Não sei de onde eu vim. Não sei pra onde vou. O vento decide. Talvez isso seja liberdade. Talvez seja só estar perdid{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Gentle breeze. Blue sky. I'll float lazily above you, {trainer}. Like a little cloud.",
+        "pt_br": "{sound}~ Brisa suave. Céu azul. Vou flutuar preguiçosamente em cima de você, {trainer}. Tipo uma nuvenzinha."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Storm! The wind is too strong! It's pulling me! Hold on to me, {trainer}! Don't let go!",
+        "pt_br": "{sound}! Tempestade! O vento tá forte demais! Tá me puxando! Me segura, {trainer}! Não solta!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. The spirits float with me now. We drift together under the stars. Quietly.",
+        "pt_br": "{sound}~ Noite. Os espíritos flutuam comigo agora. A gente vaga junto debaixo das estrelas. Em silêncio."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Windy peaks! The wind is perfect up here! I could float forever!",
+        "pt_br": "{sound}! Pico com vento! O vento é perfeito aqui em cima! Eu flutuaria pra sempre!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "biome": [
+          "windswept_hills",
+          "peak",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Spooky place. Many spirits on the ground here. Stuck. I'll float low for a while. Maybe some will hold on.",
+        "pt_br": "{sound}. Lugar sinistro. Muito espírito preso no chão aqui. Vou flutuar baixo um pouco. Talvez algum se segure."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Underground. No wind. No sky. I'm bumping against the ceiling. Let's go up, {trainer}.",
+        "pt_br": "{sound}. Debaixo da terra. Sem vento. Sem céu. Fico batendo no teto. Vamos subir, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Floating. Drifting. Ready.",
+        "pt_br": "{sound}~ Saí. Flutuando. À deriva. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} couldn't catch me. I just drifted away and haunted {foe} from above. Hehe.",
+        "pt_br": "{sound}~ {foe} não conseguiu me alcançar. Só fui flutuando e assombrei {foe} lá de cima. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} popped me. That's never fun. I'll inflate again. Slowly.",
+        "pt_br": "{sound}... {foe} me estourou. Isso nunca é legal. Vou encher de novo. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm deflating, {trainer}. Hold me down. Somewhere calm. Let me rest.",
+        "pt_br": "{sound}... tô murchando, {trainer}. Me segura. Um lugar calmo. Me deixa descansar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} floats too. We drift side by side sometimes. It's peaceful. Two spirits, one breeze.",
+        "pt_br": "{sound}. {mate} também flutua. Às vezes a gente vaga lado a lado. É tranquilo. Dois espíritos, uma brisa."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. The wind takes me everywhere. But I always drift back to you, {trainer}. Every time.",
+        "pt_br": "{sound}. O vento me leva pra todo lado. Mas sempre volto flutuando pra você, {trainer}. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

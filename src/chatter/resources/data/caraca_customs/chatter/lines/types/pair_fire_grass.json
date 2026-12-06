@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A plant that burns. I should be my own worst enemy. Instead I'm a very warm garden.",
+        "pt_br": "{sound}. Uma planta que queima. Eu devia ser meu próprio pior inimigo. Em vez disso, sou um jardim bem quentinho."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass and Electric moves barely tickle me, and Fairy sparkles don't scare me either.",
+        "pt_br": "{sound}. Golpes de Planta e Elétrico mal me fazem cócegas, e o brilho das Fadas também não me assusta."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Flying types. Four times the pain. I keep one eye on the sky at all times.",
+        "pt_br": "{sound}. Tipos Voador. Quatro vezes a dor. Fico com um olho no céu o tempo todo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Some seeds only open after a fire. I'm the fire that helps them grow. Strange job. Good job.",
+        "pt_br": "{sound}. Algumas sementes só abrem depois de um incêndio. Eu sou o fogo que ajuda elas a crescer. Trabalho estranho. Trabalho bom."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. My leaves are always warm. They smell like toasted herbs. Want to sniff, {trainer}? Careful with the eyebrows.",
+        "pt_br": "{sound}. Minhas folhas tão sempre quentes. Têm cheiro de erva tostada. Quer cheirar, {trainer}? Cuidado com as sobrancelhas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I grow chili peppers on my head. Spicy ones. Don't eat them. ...Okay, a small one.",
+        "pt_br": "{sound}~ Eu cultivo pimenta na cabeça. Das ardidas. Não come. ...Tá, uma pequenininha."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I warm the soil so roots grow faster. A gentle flame is a gardener's friend.",
+        "pt_br": "{sound}. Esquento o solo pras raízes crescerem mais rápido. Uma chama gentil é amiga do jardineiro."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... I scorched a flower by accident this morning. I watered it after. I hope it forgives me.",
+        "pt_br": "{sound}... queimei uma flor sem querer hoje de manhã. Reguei depois. Espero que ela me perdoe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sun feeds my leaves and my flame. Clear days make me twice as strong.",
+        "pt_br": "{sound}. O sol alimenta minhas folhas e minha chama. Dias claros me deixam duas vezes mais forte."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Spicy berries! The hotter the better! My leaves love the sun and my belly loves the heat!",
+        "pt_br": "{sound}! Frutas ardidas! Quanto mais ardida, melhor! Minhas folhas amam o sol e minha barriga ama o calor!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I bloom brighter when you're around, {trainer}. And I burn warmer. Both at once. Only for you.",
+        "pt_br": "{sound}~ Eu floresço mais forte quando você tá por perto, {trainer}. E queimo mais quente. Os dois ao mesmo tempo. Só por você."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a spicy plant, {trainer}. Treat me badly and you'll find out how spicy.",
+        "pt_br": "{sound}. Eu sou uma planta ardida, {trainer}. Me trata mal e você descobre o quanto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I toasted a berry for you on my leaves. It's warm and sweet. Careful, it's a little spicy too!",
+        "pt_br": "{sound}~ Tostei uma fruta pra você nas minhas folhas. Tá quentinha e doce. Cuidado, tá meio ardida também!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't touch my peppers. They're mine. And they bite back.",
+        "pt_br": "{sound}. Não mexe nas minhas pimentas. São minhas. E elas mordem de volta."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dropped a pepper in the Villager's soup. He's been drinking water for ten minutes! Hehe!",
+        "pt_br": "{sound}! Larguei uma pimenta na sopa do aldeão. Ele tá tomando água faz dez minutos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I keep my flame low near the forest. Fire is a guest among trees. A guest should be polite.",
+        "pt_br": "{sound}. Deixo minha chama baixa perto da floresta. Fogo é visita entre as árvores. Visita tem que ser educada."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Sun! Heat! Growing! Burning! I feel like a wildfire in a good mood!",
+        "pt_br": "{sound}! Sol! Calor! Crescendo! Queimando! Me sinto um incêndio de bom humor!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Plants make things grow. Fire makes things end. I'm both. Maybe that's just one cycle in two pieces.",
+        "pt_br": "{sound}. Plantas fazem as coisas crescerem. Fogo faz as coisas acabarem. Eu sou os dois. Talvez seja só um ciclo em dois pedaços."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. My leaves are happy. My flame is not. Half of me is having a bad day.",
+        "pt_br": "{sound}. Chuva. Minhas folhas tão felizes. Minha chama não. Metade de mim tá num dia ruim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Full sun! Photosynthesis AND a warm flame! Best day ever!",
+        "pt_br": "{sound}! Sol cheio! Fotossíntese E chama quentinha! Melhor dia de todos!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold. My leaves curl up and my flame shivers. Bad weather for a spicy plant.",
+        "pt_br": "{sound}. Frio. Minhas folhas enrolam e minha chama treme. Clima ruim pra planta ardida."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Warm, green, sunny! My kind of place! Look at all these peppers I could grow!",
+        "pt_br": "{sound}! Quente, verde, ensolarado! Meu tipo de lugar! Olha quanta pimenta eu podia cultivar!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "biome": [
+          "jungle",
+          "savanna"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Lots of trees. I'll keep my flame small and walk carefully. Can't be too careful here.",
+        "pt_br": "{sound}. Muita árvore. Vou deixar a chama pequena e andar com cuidado. Todo cuidado é pouco aqui."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "biome": [
+          "forest",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Crops! Warm soil makes them grow faster. Want me to help the farmer, {trainer}? From a safe distance.",
+        "pt_br": "{sound}. Plantação! Solo quente faz crescer mais rápido. Quer que eu ajude o fazendeiro, {trainer}? De uma distância segura."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Sun on the leaves, warmth in the belly! Let's go!",
+        "pt_br": "{sound}! Saí! Sol nas folhas, calor na barriga! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} learned the hard way that some plants bite back! Spicy!",
+        "pt_br": "{sound}! {foe} aprendeu do jeito difícil que algumas plantas mordem de volta! Ardido!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} went right for my weak spot. Wings. Always wings.",
+        "pt_br": "{sound}... {foe} foi direto no meu ponto fraco. Asas. Sempre asas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... leaves drooping, flame flickering. Put me in the sun, {trainer}. Please.",
+        "pt_br": "{sound}... folhas caídas, chama piscando. Me põe no sol, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. I sit downwind from {mate}. Plants and sparks. Better safe than toasted.",
+        "pt_br": "{sound}. Sento longe de {mate}, a favor do vento. Planta e faísca. Melhor prevenir que tostar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ],
+        "mate_type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Green leaves, warm heart, spicy temper. That's the whole me, {trainer}.",
+        "pt_br": "{sound}. Folhas verdes, coração quente, gênio ardido. Esse sou eu inteiro, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

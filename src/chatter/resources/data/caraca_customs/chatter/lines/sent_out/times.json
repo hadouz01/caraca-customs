@@ -1,0 +1,119 @@
+{
+  "lines": [
+    {
+      "id": "tm_01",
+      "text": {
+        "en_us": "{sound}! Good morning! The day is still new!",
+        "pt_br": "{sound}! Bom dia! O dia ainda tá novinho!"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "morning"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tm_02",
+      "text": {
+        "en_us": "{sound}. Sun right above us. Midday already.",
+        "pt_br": "{sound}. Sol bem em cima da gente. Já é meio-dia."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "noon",
+        "sky": "open",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "tm_03",
+      "text": {
+        "en_us": "{sound}~ Afternoon. Long shadows and warm grass. Nice.",
+        "pt_br": "{sound}~ Tarde. Sombra comprida e grama quentinha. Bom."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "afternoon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_04",
+      "text": {
+        "en_us": "{sound}~ The sky is orange! You let me out just in time for the sunset, {trainer}.",
+        "pt_br": "{sound}~ O céu tá laranja! Você me soltou bem na hora do pôr do sol, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunset",
+        "sky": "open"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_05",
+      "text": {
+        "en_us": "{sound_long}... it's the middle of the night... why am I out, {trainer}...?",
+        "pt_br": "{sound_long}... é madrugada... por que eu tô fora da pokébola, {trainer}...?"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": [
+          "midnight",
+          "late_night"
+        ],
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "tm_06",
+      "text": {
+        "en_us": "{sound}! Late night! My favorite! Let's explore, {trainer}!",
+        "pt_br": "{sound}! Madrugada! Minha favorita! Vamos explorar, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": [
+          "midnight",
+          "late_night"
+        ],
+        "temperament": "nocturnal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tm_07",
+      "text": {
+        "en_us": "{sound}~ The sun is just coming up. Everything is pink and gold.",
+        "pt_br": "{sound}~ O sol tá nascendo agora. Tá tudo rosa e dourado."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunrise"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_08",
+      "text": {
+        "en_us": "{sound}. Evening already. Let's not wander too far before dark, {trainer}.",
+        "pt_br": "{sound}. Já é fim de tarde. {trainer}, não vamos ir muito longe antes de escurecer."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "evening",
+        "nature": "careful"
+      }
+    }
+  ]
+}

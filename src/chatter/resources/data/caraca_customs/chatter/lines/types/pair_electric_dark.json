@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Lightning in the dark is the most frightening light there is. You see it once. Then nothing.",
+        "pt_br": "{sound}. Raio no escuro é a luz mais assustadora que existe. Você vê uma vez. Depois nada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric, Flying, Steel, Ghost and Dark barely touch me. Psychics can't touch me at all.",
+        "pt_br": "{sound}. Elétrico, Voador, Aço, Fantasma e Sombrio mal me atingem. Os Psíquicos nem encostam."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Fighting, Bug and Fairy. They ground my sparks or punch through my shadows. Annoying.",
+        "pt_br": "{sound}. Terrestre, Lutador, Inseto e Fada. Aterram minhas faíscas ou socam minhas sombras. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I hide in the dark, charge up, and strike. Then I'm gone. They never see where it started.",
+        "pt_br": "{sound}. Me escondo no escuro, carrego e ataco. Depois sumo. Eles nunca veem de onde veio."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. The power goes out and people panic. That's my favorite moment. Everyone's scared. Except me.",
+        "pt_br": "{sound}. A luz acaba e as pessoas entram em pânico. Esse é meu momento favorito. Todo mundo com medo. Menos eu."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I cut every lamp in the village at midnight. Then I lit one. Just one. Right behind a Villager. Hehe.",
+        "pt_br": "{sound}. Apaguei todas as lâmpadas da vila à meia-noite. Depois acendi uma. Só uma. Bem atrás de um aldeão. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Bright, happy Electric types everywhere. All sparkle, no edge. I'm the other kind.",
+        "pt_br": "{sound}. Tipos Elétrico alegres e brilhantes pra todo lado. Só brilho, nenhum perigo. Eu sou do outro tipo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. A spark in a dark alley. That's me. Small, sudden and something you remember.",
+        "pt_br": "{sound}. Uma faísca num beco escuro. Esse sou eu. Pequen{s:o|a|e}, repentin{s:o|a|e} e inesquecível."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. My fur crackles in the dark. Black sparks. People don't believe in black sparks until they see them.",
+        "pt_br": "{sound}. Meu pelo estala no escuro. Faíscas pretas. As pessoas não acreditam em faísca preta até verem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics can't read me and can't hit me. That makes them very nervous. I enjoy it.",
+        "pt_br": "{sound}. Os Psíquicos não conseguem me ler nem me acertar. Isso deixa eles muito nervosos. Eu gosto."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. If every light in the world went out, I'd still find you, {trainer}. I'd be the only spark you need.",
+        "pt_br": "{sound}. Se todas as luzes do mundo apagassem, eu ainda te acharia, {trainer}. Seria a única faísca que você precisa."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep it up, {trainer}, and your lamps will go dark one night. And I'll be in that dark. Watching.",
+        "pt_br": "{sound}. Continua assim, {trainer}, e suas lâmpadas vão apagar uma noite. E eu vou tá nesse escuro. Olhando."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Storm last night. I stood outside your tent with my fur charged. Nothing got near. Don't thank me.",
+        "pt_br": "{sound}. Tempestade ontem à noite. Fiquei do lado de fora da sua barraca com o pelo carregado. Nada chegou perto. Não agradece."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't turn on the light. Don't talk. Don't look at me. My sparks are short and so is my temper.",
+        "pt_br": "{sound}. Não acende a luz. Não fala. Não olha pra mim. Minhas faíscas tão curtas e meu pavio também."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I made the Villager's lamp flicker in a pattern. He thinks it's a message from the dead. Hehe. It's just me.",
+        "pt_br": "{sound}. Fiz a lâmpada do aldeão piscar num padrão. Ele acha que é mensagem dos mortos. Hehe. Sou só eu."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost little one was crying in the dark. I gave it a tiny spark to see by. Then I left before it saw me.",
+        "pt_br": "{sound}. Um pequeno perdido tava chorando no escuro. Dei uma faisquinha pra ele enxergar. Depois fui embora antes de ele me ver."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Night hunt! Dark sky, charged fur! Let's find trouble, {trainer}!",
+        "pt_br": "{sound}! Caça noturna! Céu escuro, pelo carregado! Vamos achar encrenca, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning only exists because the sky is dark enough to hold it. Darkness gives light its meaning. Remember that.",
+        "pt_br": "{sound}. O raio só existe porque o céu é escuro o bastante pra segurar ele. A escuridão dá sentido à luz. Lembra disso."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My sparks are invisible in the dark until they hit. Perfect.",
+        "pt_br": "{sound}~ Noite. Minhas faíscas ficam invisíveis no escuro até acertarem. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! A thunderstorm at night! Flash, then darkness! Flash, then darkness! My kind of rhythm!",
+        "pt_br": "{sound}! Tempestade à noite! Clarão, depois escuro! Clarão, depois escuro! Meu tipo de ritmo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "weather": "thunder",
+        "time": "night"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Bright sun. My sparks look weak and everyone sees me coming. Let's walk in the shade.",
+        "pt_br": "{sound}. Sol forte. Minhas faíscas parecem fracas e todo mundo me vê chegando. Vamos andar na sombra."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. No moon. Pitch black. One spark from me and they'll see my eyes. Then nothing.",
+        "pt_br": "{sound}. Sem lua. Breu total. Uma faísca minha e eles vão ver meus olhos. Depois nada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village full of lamps. So many switches. So much fun. Hehe. Just kidding. Mostly.",
+        "pt_br": "{sound}. Uma vila cheia de lâmpadas. Tanto interruptor. Tanta diversão. Hehe. Brincadeira. Quase."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Total darkness. My sparks are the only light. Stay close, {trainer}. Or don't. It's your choice.",
+        "pt_br": "{sound}. Escuridão total. Minhas faíscas são a única luz. Fica perto, {trainer}. Ou não. A escolha é sua."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "deep_dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Lights flickering. Let them wonder.",
+        "pt_br": "{sound}. Saí. Luzes piscando. Deixa eles se perguntarem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} never saw the strike coming. Out of the dark, into the dark.",
+        "pt_br": "{sound}. {foe} nunca viu o golpe chegando. Do escuro, pro escuro."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded my sparks. Next time it'll be dark, {foe}. You won't see me.",
+        "pt_br": "{sound}... {foe} aterrou minhas faíscas. Da próxima vez vai tá escuro, {foe}. Você não vai me ver."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... low charge. Don't fuss, {trainer}. Just let me rest somewhere dark.",
+        "pt_br": "{sound}... pouca carga. Não faz alvoroço, {trainer}. Só me deixa descansar num lugar escuro."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} can't read my mind. It drives {mate} crazy. I'll never tell {mate} what I'm thinking. Hehe.",
+        "pt_br": "{sound}. {mate} não consegue ler minha mente. Isso enlouquece {mate}. Nunca vou contar o que eu tô pensando. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ],
+        "mate_type": "psychic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. When the whole world goes dark, I'll still be sparking next to you, {trainer}. That's a promise, not a sweet thing.",
+        "pt_br": "{sound}. Quando o mundo inteiro escurecer, eu ainda vou tá faiscando do seu lado, {trainer}. Isso é promessa, não é coisa fofa."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

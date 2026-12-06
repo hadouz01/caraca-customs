@@ -1,0 +1,210 @@
+{
+  "lines": [
+    {
+      "id": "wr_01",
+      "text": {
+        "en_us": "{sound}. Rain tapping on the leaves. It makes everything smell fresh.",
+        "pt_br": "{sound}. Chuva batendo nas folhas. Deixa tudo com cheiro de limpo."
+      },
+      "when": {
+        "weather": "rain",
+        "not_likes": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wr_02",
+      "text": {
+        "en_us": "{sound}. Where do all the wild Pokémon go when it rains? I bet they're all hiding somewhere dry.",
+        "pt_br": "{sound}. Pra onde vão os Pokémon selvagens quando chove? Aposto que tão todos escondidos num lugar seco."
+      },
+      "when": {
+        "weather": "rain",
+        "not_likes": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_01",
+      "text": {
+        "en_us": "{sound}! That one was close! Let's get under a roof, {trainer}!",
+        "pt_br": "{sound}! Esse foi perto! Vamos pra debaixo de um telhado, {trainer}!"
+      },
+      "when": {
+        "weather": "thunder",
+        "not_type": "electric"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_02",
+      "text": {
+        "en_us": "{sound}. Count the seconds between the flash and the boom. That's how far the storm is.",
+        "pt_br": "{sound}. Conta os segundos entre o clarão e o estrondo. É a distância da tempestade."
+      },
+      "when": {
+        "weather": "thunder",
+        "not_type": "electric"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ws_01",
+      "text": {
+        "en_us": "{sound}~ Snowflakes falling without a sound. The whole world goes quiet.",
+        "pt_br": "{sound}~ Floco de neve caindo sem fazer barulho. O mundo inteiro fica quieto."
+      },
+      "when": {
+        "weather": "snow",
+        "not_likes": "cold",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ws_02",
+      "text": {
+        "en_us": "{sound}! One landed on my nose! Another one! I'm catching snowflakes!",
+        "pt_br": "{sound}! Um caiu no meu focinho! Outro! Tô pegando floco de neve!"
+      },
+      "when": {
+        "weather": "snow",
+        "not_likes": "cold",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "wc_01",
+      "text": {
+        "en_us": "{sound}! A bright, clear day! Perfect for exploring!",
+        "pt_br": "{sound}! Um dia claro e bonito! Perfeito pra explorar!"
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "sky": "open",
+        "not_dislikes": "sun"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "wc_02",
+      "text": {
+        "en_us": "{sound}~ The sun is warm on my back. I could walk all day like this.",
+        "pt_br": "{sound}~ O sol tá quentinho nas costas. Eu andava o dia todo assim."
+      },
+      "when": {
+        "weather": "clear",
+        "time": "day",
+        "sky": "open",
+        "not_dislikes": "sun"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ch_01",
+      "text": {
+        "en_us": "{sound}. So hot. Let's walk in the shade when we can, {trainer}.",
+        "pt_br": "{sound}. Que calor. Vamos andar na sombra quando der, {trainer}."
+      },
+      "when": {
+        "climate": "hot",
+        "not_likes": "heat",
+        "not_dislikes": "heat"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ch_02",
+      "text": {
+        "en_us": "{sound}. The air shimmers over the ground from the heat. Like it's melting.",
+        "pt_br": "{sound}. O ar tremula em cima do chão de tanto calor. Parece que tá derretendo."
+      },
+      "when": {
+        "climate": "hot",
+        "not_likes": "heat",
+        "not_dislikes": "heat"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cc_01",
+      "text": {
+        "en_us": "{sound}. Cold air. My breath makes little puffs.",
+        "pt_br": "{sound}. Ar gelado. Meu fôlego vira fumacinha."
+      },
+      "when": {
+        "climate": "cold",
+        "not_likes": "cold",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cc_02",
+      "text": {
+        "en_us": "{sound}. Everything moves slower in the cold. The water, the wind, even me.",
+        "pt_br": "{sound}. Tudo fica mais lento no frio. A água, o vento, até eu."
+      },
+      "when": {
+        "climate": "cold",
+        "not_likes": "cold",
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cm_01",
+      "text": {
+        "en_us": "{sound}~ Not hot, not cold. Just right. I like this place.",
+        "pt_br": "{sound}~ Nem quente, nem frio. Na medida. Gosto desse lugar."
+      },
+      "when": {
+        "climate": "mild"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cm_02",
+      "text": {
+        "en_us": "{sound}! Nice weather to walk far today!",
+        "pt_br": "{sound}! Clima bom pra andar bastante hoje!"
+      },
+      "when": {
+        "climate": "mild"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

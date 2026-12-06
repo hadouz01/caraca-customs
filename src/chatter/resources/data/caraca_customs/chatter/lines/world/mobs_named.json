@@ -1,0 +1,299 @@
+{
+  "lines": [
+    {
+      "id": "npc_01",
+      "text": {
+        "en_us": "{sound}! Look, it's {mob}! Do you think {mob} has Pokémon with them? Can we battle?",
+        "pt_br": "{sound}! Olha, é {mob}! Será que {mob} tem Pokémon? A gente pode batalhar?"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now"
+      }
+    },
+    {
+      "id": "npc_02",
+      "text": {
+        "en_us": "{sound}. {mob} is staring at us again. If {mob} wants something, {mob} can say it.",
+        "pt_br": "{sound}. {mob} tá encarando a gente de novo. Se quiser alguma coisa, que fale."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "npc_03",
+      "text": {
+        "en_us": "{sound_twice}! Hi, {mob}! Hiii! ...{mob} waved back! {trainer}, {mob} waved at me! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound_twice}! Oi, {mob}! Oiii! ...{mob} acenou de volta! {trainer}, {mob} acenou pra mim! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "not_type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "npc_04",
+      "text": {
+        "en_us": "{sound}! {mob} walks like a trainer who's won a lot. I want to see if that's true. Challenge {mob}!",
+        "pt_br": "{sound}! {mob} anda que nem treinador que já ganhou muito. Quero ver se é verdade. Desafia {mob}!"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "npc_05",
+      "text": {
+        "en_us": "{sound}... {mob} is coming this way... I'll just stand behind you until {mob} leaves.",
+        "pt_br": "{sound}... {mob} tá vindo pra cá... vou ficar atrás de você até {mob} ir embora."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "npc_06",
+      "text": {
+        "en_us": "{sound_long}. {mob} carries the look of someone with a long road behind them. I respect that.",
+        "pt_br": "{sound_long}. {mob} tem o olhar de quem já andou muito. Eu respeito isso."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "npc_07",
+      "text": {
+        "en_us": "{sound}! Want me to sneak behind {mob} and sniff their bag? Maybe there are berries in it. No? Fine.",
+        "pt_br": "{sound}! Quer que eu chegue de fininho atrás de {mob} e cheire a bolsa? Pode ter fruta lá dentro. Não? Tá bom."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "npc_08",
+      "text": {
+        "en_us": "{sound}~ {mob} is nice, but you're my trainer. Just so you know. Just so {mob} knows too.",
+        "pt_br": "{sound}~ {mob} é legal, mas o meu treinador é você. Só pra você saber. Pra {mob} saber também."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "nature": [
+          "affectionate",
+          "needy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "npc_09",
+      "text": {
+        "en_us": "{sound}! I wonder where {mob} is going. Do you think {mob} knows any good berry trees around here?",
+        "pt_br": "{sound}! Fico imaginando pra onde {mob} vai. Será que {mob} conhece algum pé de fruta bom por aqui?"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "npc_10",
+      "text": {
+        "en_us": "{sound}. Maybe I'd like {mob} better as a trainer. ...I'm joking. Mostly.",
+        "pt_br": "{sound}. Vai ver eu gostaria mais de {mob} como treinador. ...Brincadeira. Quase."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pet_01",
+      "text": {
+        "en_us": "{sound}~ That one has a name! {mob}! Hi, {mob}! Someone takes good care of you, {trainer}.",
+        "pt_br": "{sound}~ Esse aí tem nome! {mob}! Oi, {mob}! Alguém cuida bem de você, {trainer}."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now"
+      }
+    },
+    {
+      "id": "pet_02",
+      "text": {
+        "en_us": "{sound}! It's {mob}! {mob} has a name, like me! Are we friends now? We're friends now! (≧◡≦)",
+        "pt_br": "{sound}! É {mob}! {mob} tem nome, que nem eu! Agora a gente é amigo? Agora a gente é amigo! (≧◡≦)"
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pet_03",
+      "text": {
+        "en_us": "{sound}. {mob}. They gave it a name. It still smells like a farm.",
+        "pt_br": "{sound}. {mob}. Deram até nome. Continua com cheiro de fazenda."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "pet_04",
+      "text": {
+        "en_us": "{sound}... {mob} has a name, so someone loves {mob}. Do I have a name? You'd give me one if I asked, right, {trainer}?",
+        "pt_br": "{sound}... {mob} tem nome, então alguém ama {mob}. Eu tenho nome? Você me dava um se eu pedisse, né, {trainer}?"
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "pet_05",
+      "text": {
+        "en_us": "{sound}! {mob}! I can tell from here that {mob} wants to sniff me. I want to sniff {mob} too. That's how we say hi.",
+        "pt_br": "{sound}! {mob}! Dá pra ver daqui que {mob} quer me farejar. Eu quero farejar {mob} também. É assim que a gente diz oi."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now",
+        "body": "canine"
+      }
+    },
+    {
+      "id": "pet_06",
+      "text": {
+        "en_us": "{sound_long}. {mob}. A creature with a name is a creature with a home. That's a good thing to see on the road.",
+        "pt_br": "{sound_long}. {mob}. Criatura com nome é criatura com casa. É bom ver isso no caminho."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_not_kind": "npc",
+        "mob_hostile": false,
+        "mob_seen": "now",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "named_bad_01",
+      "text": {
+        "en_us": "{sound}... that monster has a name. {mob}. Monsters with names are the ones that stick around. Let's go.",
+        "pt_br": "{sound}... aquele monstro tem nome. {mob}. Monstro com nome é monstro que não vai embora. Vamos."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": true,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "named_bad_02",
+      "text": {
+        "en_us": "{sound}! Someone named that monster {mob}! Hehe! {mob}! Hey, {mob}! ...Okay, {mob} is coming. Run.",
+        "pt_br": "{sound}! Alguém deu o nome de {mob} pra aquele monstro! Hehe! {mob}! Ei, {mob}! ...Tá, {mob} tá vindo. Corre."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "named_bad_03",
+      "text": {
+        "en_us": "{sound}! {mob}, huh? A monster with a name deserves a proper fight. Let me at it!",
+        "pt_br": "{sound}! {mob}, é? Monstro com nome merece uma luta de verdade. Me deixa ir!"
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

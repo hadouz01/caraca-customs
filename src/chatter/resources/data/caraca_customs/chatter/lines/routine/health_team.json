@@ -1,0 +1,110 @@
+{
+  "lines": [
+    {
+      "id": "t_01",
+      "text": {
+        "en_us": "{sound}... {mate} looks really hurt. Can we heal {m:him|her|it} first?",
+        "pt_br": "{sound}... {mate} parece bem machucad{m:o|a|o}. A gente cura {m:ele|ela|ele} primeiro?"
+      },
+      "when": {
+        "mate_out": true,
+        "mate_health": [
+          "fainting",
+          "exhausted",
+          "very_low",
+          "low"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "t_02",
+      "text": {
+        "en_us": "{sound}. {mate} is hurt. I'll walk in front until {m:he's|she's|it's} better.",
+        "pt_br": "{sound}. {mate} tá machucad{m:o|a|o}. Eu ando na frente até {m:ele|ela|ele} melhorar."
+      },
+      "when": {
+        "mate_out": true,
+        "mate_health": [
+          "fainting",
+          "exhausted",
+          "very_low",
+          "low"
+        ],
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "t_03",
+      "text": {
+        "en_us": "{sound}. {mate} got beaten up. Shouldn't have gone first. Should've been me.",
+        "pt_br": "{sound}. {mate} apanhou. Não devia ter ido primeiro. Devia ter sido eu."
+      },
+      "when": {
+        "mate_out": true,
+        "mate_health": [
+          "fainting",
+          "exhausted",
+          "very_low",
+          "low"
+        ],
+        "friendship": "low",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_04",
+      "text": {
+        "en_us": "{sound}~ Hold on, {mate}. I'll stay close so you can lean on me, {trainer}.",
+        "pt_br": "{sound}~ Aguenta firme, {mate}. {trainer}, vou ficar pertinho pra você se apoiar em mim."
+      },
+      "when": {
+        "mate_out": true,
+        "mate_health": [
+          "fainting",
+          "exhausted",
+          "very_low",
+          "low"
+        ],
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "t_05",
+      "text": {
+        "en_us": "{sound}... {mate} has big owies... is {mate} going to be okay? (°ロ°)",
+        "pt_br": "{sound}... {mate} tá com dodói grande... {mate} vai ficar bem? (°ロ°)"
+      },
+      "when": {
+        "mate_out": true,
+        "mate_health": [
+          "fainting",
+          "exhausted",
+          "very_low",
+          "low"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

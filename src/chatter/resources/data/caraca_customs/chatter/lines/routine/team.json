@@ -1,0 +1,104 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. The team's in good shape today. Everyone's healed and rested.",
+        "pt_br": "{sound}. O time tá em boa forma hoje. Todo mundo curado e descansado."
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}~ I like everyone on our team, {trainer}. We're a weird little family.",
+        "pt_br": "{sound}~ Gosto de todo mundo do nosso time, {trainer}. A gente é uma familiazinha esquisita."
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Let's all battle together next time, {trainer}! Team power!",
+        "pt_br": "{sound}! {trainer}, vamos todos batalhar junto da próxima vez! Poder do time!"
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. I keep an eye on the newer ones. They're learning fast.",
+        "pt_br": "{sound}. Fico de olho nos mais novos. Eles tão aprendendo rápido."
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_twice}~ Group nap later, {trainer}? Everyone in a pile?",
+        "pt_br": "{sound_twice}~ Soneca em grupo depois, {trainer}? Todo mundo amontoado?"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. We've won a lot together, {trainer}. And lost some. Still together.",
+        "pt_br": "{sound}. {trainer}, a gente já ganhou muito junto. E perdeu um pouco. Ainda junto."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}~ The big ones on the team protect me! I love them! (*^▽^*)",
+        "pt_br": "{sound}~ Os grandões do time me protegem! Eu amo eles! (*^▽^*)"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound_long}. This team reminds me of the good old days. Better, perhaps.",
+        "pt_br": "{sound_long}. Este time me lembra dos bons tempos. Melhor, talvez."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. The team is loud. Too loud. ...I'd miss them if they were gone, though.",
+        "pt_br": "{sound}. O time é barulhento. Barulhento demais. ...Mas eu ia sentir falta se eles sumissem."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}~ I gave everyone on the team a hug today. You're next, {trainer}!",
+        "pt_br": "{sound}~ Abracei todo mundo do time hoje. Você é o próximo, {trainer}!"
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

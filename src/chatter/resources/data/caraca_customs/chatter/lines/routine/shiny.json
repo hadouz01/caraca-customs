@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "sh_01",
+      "text": {
+        "en_us": "{sound}. With these colors, it was always harder to hide when I was in danger.",
+        "pt_br": "{sound}. Por ter essa cor diferente, sempre foi mais difícil me camuflar quando eu tava em perigo."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_02",
+      "text": {
+        "en_us": "{sound}... it's hard to shine when you just want to stay quiet in the dark, {trainer}.",
+        "pt_br": "{sound}... é difícil brilhar quando você só quer ficar de boa no escuro, {trainer}."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_03",
+      "text": {
+        "en_us": "{sound}. Other Pokémon of my kind always stop and stare at my colors. I stare back.",
+        "pt_br": "{sound}. Os Pokémon da minha espécie sempre param pra olhar minhas cores. Eu olho de volta."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sh_04",
+      "text": {
+        "en_us": "{sound}~ You noticed my colors the moment you saw me, {trainer}. I remember that.",
+        "pt_br": "{sound}~ Você reparou nas minhas cores no momento em que me viu, {trainer}. Eu lembro disso."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sh_05",
+      "text": {
+        "en_us": "{sound}. When I was born, there was a little sparkle. My mother said it meant nothing. Just colors.",
+        "pt_br": "{sound}. Quando eu nasci, teve um brilhinho. Minha mãe disse que não significava nada. Só cores."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_06",
+      "text": {
+        "en_us": "{sound}. Trainers point at me a lot. I think it's the colors. I'm still just me.",
+        "pt_br": "{sound}. Os treinadores apontam muito pra mim. Acho que é a cor. Continuo sendo só eu."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sh_07",
+      "text": {
+        "en_us": "{sound}. Sometimes I sparkle when I come out of the ball. I don't do it on purpose.",
+        "pt_br": "{sound}. Às vezes eu brilho quando saio da pokébola. Não é de propósito."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_08",
+      "text": {
+        "en_us": "{sound}~ My colors are a little different, but I eat, sleep and fight like any other of my kind.",
+        "pt_br": "{sound}~ Minhas cores são um pouco diferentes, mas eu como, durmo e luto como qualquer outro."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sh_09",
+      "text": {
+        "en_us": "{sound}! {trainer}, hide and seek is harder for me. Everyone finds me first.",
+        "pt_br": "{sound}! Esconde-esconde é mais difícil pra mim, {trainer}. Todo mundo me acha primeiro."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sh_10",
+      "text": {
+        "en_us": "{sound}. My colors catch the light differently. In the sun, I almost glow.",
+        "pt_br": "{sound}. Minhas cores pegam a luz diferente. No sol, eu quase brilho."
+      },
+      "when": {
+        "shiny": true
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_11",
+      "text": {
+        "en_us": "{sound}. At night, my colors don't matter so much. Everyone is just a shadow.",
+        "pt_br": "{sound}. De noite, minhas cores não importam tanto. Todo mundo vira só uma sombra."
+      },
+      "when": {
+        "shiny": true,
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_12",
+      "text": {
+        "en_us": "{sound}. Yes, my colors are different. {trainer}, no, you can't take a picture.",
+        "pt_br": "{sound}. Sim, minhas cores são diferentes. {trainer}, não, não pode tirar foto."
+      },
+      "when": {
+        "shiny": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sh_13",
+      "text": {
+        "en_us": "{sound}~ You'd still want me if my colors were normal, right, {trainer}? Right?",
+        "pt_br": "{sound}~ Você ainda ia me querer se minhas cores fossem normais, né, {trainer}? Né?"
+      },
+      "when": {
+        "shiny": true,
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sh_14",
+      "text": {
+        "en_us": "{sound}! When wild Pokémon see my colors, they get so confused! I love it!",
+        "pt_br": "{sound}! Quando os selvagens veem minhas cores, ficam tão confusos! Adoro!"
+      },
+      "when": {
+        "shiny": true,
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sh_15",
+      "text": {
+        "en_us": "{sound}. A different color on the outside. The same heart inside. That is all.",
+        "pt_br": "{sound}. Uma cor diferente por fora. O mesmo coração por dentro. É só isso."
+      },
+      "when": {
+        "shiny": true,
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_16",
+      "text": {
+        "en_us": "{sound}... why was I born with these colors and not others, {trainer}? Maybe there's no reason. Maybe that's fine.",
+        "pt_br": "{sound}... por que eu nasci com essas cores e não outras, {trainer}? Talvez não tenha motivo. Talvez tudo bem."
+      },
+      "when": {
+        "shiny": true,
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sh_17",
+      "text": {
+        "en_us": "{sound}! My colors are like a flag! Follow me, everyone!",
+        "pt_br": "{sound}! Minhas cores são que nem uma bandeira! Me sigam, pessoal!"
+      },
+      "when": {
+        "shiny": true,
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sh_18",
+      "text": {
+        "en_us": "{sound}~ I like that my colors make people smile. That's all I want them to do.",
+        "pt_br": "{sound}~ Gosto que minhas cores fazem as pessoas sorrirem. É só isso que eu quero que elas façam."
+      },
+      "when": {
+        "shiny": true,
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_19",
+      "text": {
+        "en_us": "{sound}. Rare colors. I wear them well, don't I, {trainer}?",
+        "pt_br": "{sound}. Cores raras. Fico bem nelas, não fico, {trainer}?"
+      },
+      "when": {
+        "shiny": true,
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sh_20",
+      "text": {
+        "en_us": "{sound}... I wish I didn't stand out so much. Everyone looks at me.",
+        "pt_br": "{sound}... queria não chamar tanta atenção. Todo mundo olha pra mim."
+      },
+      "when": {
+        "shiny": true,
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sh_21",
+      "text": {
+        "en_us": "{sound}! I'm sparkly! {trainer}, look! Sparkle sparkle! (≧◡≦)",
+        "pt_br": "{sound}! Eu brilho! {trainer}, olha! Brilha brilha! (≧◡≦)"
+      },
+      "when": {
+        "shiny": true,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sh_22",
+      "text": {
+        "en_us": "{sound_long}. In my long life, many have stared at my colors. Few asked who I was. You did, {trainer}.",
+        "pt_br": "{sound_long}. Na minha longa vida, muitos olharam minhas cores. Poucos perguntaram quem eu era. Você perguntou, {trainer}."
+      },
+      "when": {
+        "shiny": true,
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_23",
+      "text": {
+        "en_us": "{sound}~ You never treated me differently because of my colors, {trainer}. That means a lot.",
+        "pt_br": "{sound}~ Você nunca me tratou diferente por causa das minhas cores, {trainer}. Isso significa muito."
+      },
+      "when": {
+        "shiny": true,
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sh_24",
+      "text": {
+        "en_us": "{sound}. A shadow creature that sparkles. {trainer}, do you know how hard it is to sneak up on anyone?",
+        "pt_br": "{sound}. Uma criatura das sombras que brilha. {trainer}, sabe como é difícil chegar de fininho em alguém?"
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sh_25",
+      "text": {
+        "en_us": "{sound}. My leaves are the wrong color for the forest. The birds always spot me.",
+        "pt_br": "{sound}. Minhas folhas têm a cor errada pra floresta. Os pássaros sempre me acham."
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_26",
+      "text": {
+        "en_us": "{sound}~ Under the water, my colors shimmer. The little fish follow me.",
+        "pt_br": "{sound}~ Debaixo d'água, minhas cores brilham. Os peixinhos me seguem."
+      },
+      "when": {
+        "shiny": true,
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_27",
+      "text": {
+        "en_us": "{sound}. Even my flame looks a little different next to my colors. I like it.",
+        "pt_br": "{sound}. Até minha chama parece um pouco diferente do lado das minhas cores. Gosto."
+      },
+      "when": {
+        "shiny": true,
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sh_28",
+      "text": {
+        "en_us": "{sound}. In the snow, my colors stand out like a footprint. Hard to hide.",
+        "pt_br": "{sound}. Na neve, minhas cores aparecem que nem pegada. Difícil esconder."
+      },
+      "when": {
+        "shiny": true,
+        "type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_29",
+      "text": {
+        "en_us": "{sound}~ I think my colors are just how the world wanted to paint me that day.",
+        "pt_br": "{sound}~ Acho que minhas cores são só como o mundo quis me pintar naquele dia."
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_30",
+      "text": {
+        "en_us": "{sound}. Stones don't usually sparkle. I do. The other rocks don't mind.",
+        "pt_br": "{sound}. Pedra não costuma brilhar. Eu brilho. As outras pedras não ligam."
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "rock",
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_31",
+      "text": {
+        "en_us": "{sound}. In the sky, other flyers see me from far away. I'm easy to follow.",
+        "pt_br": "{sound}. No céu, os outros voadores me veem de longe. Sou fácil de seguir."
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "dragon",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sh_32",
+      "text": {
+        "en_us": "{sound}. Every time I see another of my kind, I wonder what my colors look like to them.",
+        "pt_br": "{sound}. Toda vez que vejo outro da minha espécie, fico pensando como minhas cores parecem pra ele."
+      },
+      "when": {
+        "shiny": true,
+        "type": [
+          "electric",
+          "normal",
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sh_33",
+      "text": {
+        "en_us": "{sound}~ The sparkle again. It always happens when I come out.",
+        "pt_br": "{sound}~ O brilho de novo. Sempre acontece quando eu saio."
+      },
+      "when": {
+        "shiny": true,
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sh_34",
+      "text": {
+        "en_us": "{sound}! Ta-da! Sparkly entrance!",
+        "pt_br": "{sound}! Tã-dã! Entrada brilhante!"
+      },
+      "when": {
+        "shiny": true,
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sh_35",
+      "text": {
+        "en_us": "{sound}~ Hello again. Same colors as always.",
+        "pt_br": "{sound}~ Oi de novo. As mesmas cores de sempre."
+      },
+      "when": {
+        "shiny": true,
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

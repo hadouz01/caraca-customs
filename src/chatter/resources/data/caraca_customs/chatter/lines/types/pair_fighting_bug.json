@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! A horn built for throwing! I lift things a hundred times my size and toss them!",
+        "pt_br": "{sound}! Um chifre feito pra arremessar! Levanto coisas cem vezes meu tamanho e jogo longe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Grass, Ground and Bug barely touch me. Small body, big strength.",
+        "pt_br": "{sound}. Lutador, Planta, Terrestre e Inseto mal me atingem. Corpo pequeno, força grande."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Flying types. Four times the pain. Fire, Psychic and Fairy hurt too. Birds are my worst enemy.",
+        "pt_br": "{sound}. Tipos Voador. Quatro vezes a dor. Fogo, Psíquico e Fada também machucam. Pássaro é meu pior inimigo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Beetles are the strongest creatures for their size. I'm the strongest beetle. Do the math.",
+        "pt_br": "{sound}. Besouros são as criaturas mais fortes pro tamanho. Eu sou o besouro mais forte. Faz a conta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I wrestle other beetles over tree sap. Not to hurt. Just to see who's stronger. It's tradition.",
+        "pt_br": "{sound}. Luto com outros besouros por seiva de árvore. Não pra machucar. Só pra ver quem é mais forte. É tradição."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I flipped a log! A huge one! Look, {trainer}! ...Okay, a medium one. Still impressive!",
+        "pt_br": "{sound}! Virei um tronco! Enorme! Olha, {trainer}! ...Tá, médio. Ainda é impressionante!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I lifted the Villager's cart with my horn! He's still looking for it! It's on his roof! Hehe!",
+        "pt_br": "{sound}~ Levantei a carroça do aldeão com meu chifre! Ele ainda tá procurando! Tá no telhado dele! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My shell is armor. My horn is a weapon. My legs are springs. I'm built for fighting.",
+        "pt_br": "{sound}. Minha carapaça é armadura. Meu chifre é arma. Minhas pernas são molas. Sou feit{s:o|a|e} pra lutar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small fighter, big heart. Never judge strength by size. I'll prove it to anyone.",
+        "pt_br": "{sound}. Lutador pequeno, coração grande. Nunca julga força pelo tamanho. Provo pra qualquer um."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Birds see me and think \"snack.\" Then they see my horn and think again. Mostly.",
+        "pt_br": "{sound}. Pássaros me veem e pensam \"lanche\". Aí veem meu chifre e pensam de novo. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'd lift mountains for you, {trainer}. Small ones. Okay, boulders. But I'd try the mountain!",
+        "pt_br": "{sound}. Eu levantaria montanhas por você, {trainer}. Pequenas. Tá, pedregulhos. Mas eu tentaria a montanha!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep calling me a bug and I'll show you what this bug can lift. Starting with you, {trainer}.",
+        "pt_br": "{sound}. Continua me chamando de inseto e eu te mostro o que esse inseto levanta. Começando por você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Heavy bag? Give it to me. I'll carry it on my horn. I like being useful to you.",
+        "pt_br": "{sound}. Bolsa pesada? Me dá. Carrego no chifre. Gosto de ser útil pra você."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone underestimates me. \"Aww, a little beetle.\" Then they fly ten meters. Every time.",
+        "pt_br": "{sound}. Todo mundo me subestima. \"Own, um besourinho.\" Aí voam dez metros. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I moved every barrel in the Villager's storage one block to the left! He thinks he's going crazy! Hehe!",
+        "pt_br": "{sound}! Mudei todos os barris do depósito do aldeão um bloco pra esquerda! Ele acha que tá ficando louco! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was trapped under a fallen tree. I lifted it off. Slowly. So nothing else fell.",
+        "pt_br": "{sound}. Um Pokémon ficou preso debaixo de uma árvore caída. Levantei. Devagar. Pra nada mais cair."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Lift! Throw! Lift! Throw! I could do this all day! Bring me heavier things!",
+        "pt_br": "{sound}! Levanta! Joga! Levanta! Joga! Fico nisso o dia todo! Me traz coisa mais pesada!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I can lift a hundred times my weight. But I can't lift the sky. Strength has limits. I'm still learning mine.",
+        "pt_br": "{sound}. Levanto cem vezes meu peso. Mas não levanto o céu. Força tem limite. Ainda tô aprendendo o meu."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny! Warm shell, strong legs! Let's find something heavy to lift!",
+        "pt_br": "{sound}! Sol! Carapaça quente, pernas fortes! Vamos achar alguma coisa pesada pra levantar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Slippery horn. Can't grip anything. Bad training day.",
+        "pt_br": "{sound}. Chuva. Chifre escorregadio. Não consigo segurar nada. Dia ruim de treino."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. Tree sap time. The other beetles come out to wrestle. Can I go, {trainer}? Just a few rounds?",
+        "pt_br": "{sound}. Noite. Hora da seiva. Os outros besouros saem pra lutar. Posso ir, {trainer}? Só uns rounds?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Big trees! Sweet sap! Other beetles to wrestle! This forest is perfect!",
+        "pt_br": "{sound}! Árvores grandes! Seiva doce! Outros besouros pra lutar! Essa floresta é perfeita!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "biome": [
+          "jungle",
+          "forest",
+          "bamboo_jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Trees. Good training weights. Let me lift a few logs before we leave.",
+        "pt_br": "{sound}. Árvores. Bons pesos pra treino. Me deixa levantar uns troncos antes de ir."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "biome": [
+          "forest",
+          "taiga",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Honey! Sweet energy! Fuel for training! Can I have some, {trainer}?",
+        "pt_br": "{sound}! Mel! Energia doce! Combustível de treino! Posso comer um pouco, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "block": "beehive"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Horn up! Who wants to get tossed?",
+        "pt_br": "{sound}! Saí! Chifre pra cima! Quem quer ser arremessado?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} flew ten meters! Never underestimate a beetle!",
+        "pt_br": "{sound}! {foe} voou dez metros! Nunca subestima um besouro!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} attacked from above. Birds. Always birds. I'll train looking up.",
+        "pt_br": "{sound}... {foe} veio de cima. Pássaro. Sempre pássaro. Vou treinar olhando pra cima."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... shell cracked, horn chipped. Still standing, {trainer}. Some honey would help.",
+        "pt_br": "{sound}... carapaça rachada, chifre lascado. Ainda de pé, {trainer}. Um pouco de mel ajudaria."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still flinch every time {mate} flies overhead. Instinct.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda me encolho toda vez que {mate} voa por cima. Instinto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}! Small body, mighty horn, huge heart! I'll carry anything for you, {trainer}!",
+        "pt_br": "{sound}! Corpo pequeno, chifre poderoso, coração enorme! Carrego qualquer coisa por você, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "lines": [
+    {
+      "id": "f_any_1",
+      "text": {
+        "en_us": "{sound}! Get it, {trainer}! I'm right behind you!",
+        "pt_br": "{sound}! Pega ele, {trainer}! Tô logo atrás de você!"
+      },
+      "when": {
+        "event": "fight"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_any_2",
+      "text": {
+        "en_us": "{sound}! That's it! Again! Hit {target} again!",
+        "pt_br": "{sound}! Isso! De novo! Bate em {target} de novo!"
+      },
+      "when": {
+        "event": "fight"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_any_3",
+      "text": {
+        "en_us": "{sound}. Steady, {trainer}. Watch its moves, then strike.",
+        "pt_br": "{sound}. Calma, {trainer}. Observa os movimentos, depois ataca."
+      },
+      "when": {
+        "event": "fight"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_any_4",
+      "text": {
+        "en_us": "{sound}! Careful, {trainer}! Don't let it hit you back!",
+        "pt_br": "{sound}! Cuidado, {trainer}! Não deixa ele revidar!"
+      },
+      "when": {
+        "event": "fight"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_any_5",
+      "text": {
+        "en_us": "{sound}. You started this fight, {trainer}. Finish it.",
+        "pt_br": "{sound}. Você começou essa briga, {trainer}. Termina."
+      },
+      "when": {
+        "event": "fight",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "f_any_6",
+      "text": {
+        "en_us": "{sound}~ Be careful, {trainer}! I'm cheering for you!",
+        "pt_br": "{sound}~ Cuidado, {trainer}! Tô torcendo por você!"
+      },
+      "when": {
+        "event": "fight",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "f_any_7",
+      "text": {
+        "en_us": "{sound}! You're so strong, {trainer}! Bonk it! Bonk!",
+        "pt_br": "{sound}! Você é tão forte, {trainer}! Bate nele! Pou!"
+      },
+      "when": {
+        "event": "fight",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_any_8",
+      "text": {
+        "en_us": "{sound_long}. Strike true and don't waste your breath. Good, {trainer}.",
+        "pt_br": "{sound_long}. Golpe certeiro, sem gastar fôlego. Isso, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_phys_1",
+      "text": {
+        "en_us": "{sound}! Let me in there! I can hit {target} too!",
+        "pt_br": "{sound}! Me deixa entrar! Eu também sei bater em {target}!"
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "physical"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_phys_2",
+      "text": {
+        "en_us": "{sound}! You hit high, I'll hit low, {trainer}! Together!",
+        "pt_br": "{sound}! Você bate em cima, eu bato embaixo, {trainer}! Juntos!"
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "physical"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_phys_3",
+      "text": {
+        "en_us": "{sound}! My claws are itching! Let me tackle {target}!",
+        "pt_br": "{sound}! Minhas garras tão coçando! Deixa eu derrubar {target}!"
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "physical",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_spec_1",
+      "text": {
+        "en_us": "{sound}! Keep it busy, {trainer}! I'll blast it from here!",
+        "pt_br": "{sound}! Distrai ele, {trainer}! Eu ataco daqui!"
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "special"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_spec_2",
+      "text": {
+        "en_us": "{sound}. I'll keep my distance and focus my energy. You keep it close, {trainer}.",
+        "pt_br": "{sound}. Vou manter distância e concentrar energia. Você segura ele perto, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "special"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_spec_3",
+      "text": {
+        "en_us": "{sound}! I'm charging up! Move aside when I say go!",
+        "pt_br": "{sound}! Tô carregando! Sai do caminho quando eu falar já!"
+      },
+      "when": {
+        "event": "fight",
+        "attacks": "special"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_sword_1",
+      "text": {
+        "en_us": "{sound}! Swish, swish! Your sword is so fast, {trainer}!",
+        "pt_br": "{sound}! Zás, zás! Sua espada é tão rápida, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "sword"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_sword_2",
+      "text": {
+        "en_us": "{sound}! Sword and Pokémon, side by side! That's a team!",
+        "pt_br": "{sound}! Espada e Pokémon, lado a lado! Isso é um time!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "sword"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_sword_3",
+      "text": {
+        "en_us": "{sound}. Good swing. Keep your guard up between strikes, {trainer}.",
+        "pt_br": "{sound}. Bom golpe. Mantém a guarda entre um ataque e outro, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "sword"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_axe_1",
+      "text": {
+        "en_us": "{sound}! The axe! Heavy hits! It felt that one!",
+        "pt_br": "{sound}! O machado! Golpe pesado! Ele sentiu essa!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "axe"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_axe_2",
+      "text": {
+        "en_us": "{sound}... I know that axe is for the monster, but please, never point it at a tree. Or me.",
+        "pt_br": "{sound}... sei que esse machado é pro monstro, mas por favor, nunca aponta pra uma árvore. Nem pra mim."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "axe",
+        "type": "grass"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_axe_3",
+      "text": {
+        "en_us": "{sound}. Slow but strong. Make every swing count.",
+        "pt_br": "{sound}. Lento mas forte. Faz cada golpe valer."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "axe"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_tool_1",
+      "text": {
+        "en_us": "{sound}. Fighting with a tool? Bold choice, {trainer}. It's working, though.",
+        "pt_br": "{sound}. Lutando com ferramenta? Escolha ousada, {trainer}. Mas tá funcionando."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "f_tool_2",
+      "text": {
+        "en_us": "{sound}! Ha! You hit it with a farming tool, {trainer}! It didn't see that coming!",
+        "pt_br": "{sound}! Rá! Você bateu nele com ferramenta de fazenda, {trainer}! Ele não esperava essa!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "f_tool_3",
+      "text": {
+        "en_us": "{sound}! That's not a weapon! Let me help, quick!",
+        "pt_br": "{sound}! Isso não é arma! Deixa eu ajudar, rápido!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_fist_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, with your bare hands?! Let me do the hitting!",
+        "pt_br": "{sound}! {trainer}, com as mãos?! Deixa que eu bato!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "empty"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_fist_2",
+      "text": {
+        "en_us": "{sound}! You're punching it, {trainer}! That's my kind of fighting!",
+        "pt_br": "{sound}! Você tá socando ele, {trainer}! Esse é meu tipo de luta!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "empty"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_fist_3",
+      "text": {
+        "en_us": "{sound}. Nice form, {trainer}. Keep your wrist straight when you punch.",
+        "pt_br": "{sound}. Boa postura, {trainer}. Deixa o pulso reto quando socar."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "empty",
+        "type": "fighting"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "f_bow_1",
+      "text": {
+        "en_us": "{sound}! Bullseye! You never miss, {trainer}!",
+        "pt_br": "{sound}! Na mosca! Você nunca erra, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "bow",
+          "crossbow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_bow_2",
+      "text": {
+        "en_us": "{sound}! You shoot from there, I'll keep it busy up close, {trainer}!",
+        "pt_br": "{sound}! Você atira daí, eu distraio ele de perto, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "bow",
+          "crossbow"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_bow_3",
+      "text": {
+        "en_us": "{sound}. Good aim. Wait for it to stop moving, then shoot again, {trainer}.",
+        "pt_br": "{sound}. Boa mira. Espera ele parar, depois atira de novo, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "bow",
+          "crossbow"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_trident_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, your trident flew right into {target}! And it came back?! Amazing!",
+        "pt_br": "{sound}! {trainer}, seu tridente acertou {target}! E voltou?! Incrível!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "trident"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_trident_2",
+      "text": {
+        "en_us": "{sound}. A trident. A weapon of the sea. You chose well, {trainer}.",
+        "pt_br": "{sound}. Um tridente. Arma do mar. Escolheu bem, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "trident",
+        "type": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "f_trident_3",
+      "text": {
+        "en_us": "{sound}! Three points, one target! Get it!",
+        "pt_br": "{sound}! Três pontas, um alvo! Pega!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "trident"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_mace_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, you jumped and smashed it! The ground shook!",
+        "pt_br": "{sound}! {trainer}, você pulou e esmagou ele! O chão tremeu!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "mace"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_mace_2",
+      "text": {
+        "en_us": "{sound}! That mace is terrifying! Remind me to never make you angry, {trainer}!",
+        "pt_br": "{sound}! Essa maça é assustadora! Me lembra de nunca te deixar bravo, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "mace"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_mace_3",
+      "text": {
+        "en_us": "{sound}! Smash it again! From higher up!",
+        "pt_br": "{sound}! Esmaga de novo! De mais alto!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": "mace"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_other_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, is that what you're fighting with? Okay... let's make it work.",
+        "pt_br": "{sound}. {trainer}, é com isso que você tá lutando? Tá... vamos fazer dar certo."
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "other",
+          "shield",
+          "fishing_rod",
+          "poke_ball",
+          "food",
+          "torch",
+          "block"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "f_other_2",
+      "text": {
+        "en_us": "{sound}! Creative fighting! I like it!",
+        "pt_br": "{sound}! Luta criativa! Gostei!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "other",
+          "shield",
+          "fishing_rod",
+          "poke_ball",
+          "food",
+          "torch",
+          "block"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "f_other_3",
+      "text": {
+        "en_us": "{sound}! Grab a real weapon, {trainer}! Or let me handle it!",
+        "pt_br": "{sound}! Pega uma arma de verdade, {trainer}! Ou deixa comigo!"
+      },
+      "when": {
+        "event": "fight",
+        "weapon": [
+          "other",
+          "shield",
+          "fishing_rod",
+          "poke_ball",
+          "food",
+          "torch",
+          "block"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_undead_1",
+      "text": {
+        "en_us": "{sound}! It's already dead and still walking! Put it to rest!",
+        "pt_br": "{sound}! Já tá morto e ainda anda! Faz ele descansar!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "undead"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_undead_2",
+      "text": {
+        "en_us": "{sound}. The undead hate fire. Let me light it up.",
+        "pt_br": "{sound}. Morto-vivo odeia fogo. Deixa eu acender ele."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "undead",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "f_undead_3",
+      "text": {
+        "en_us": "{sound}. It smells awful. Hit it faster so it goes away.",
+        "pt_br": "{sound}. Fede horrores. Bate mais rápido pra ele ir embora."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "undead"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "f_arth_1",
+      "text": {
+        "en_us": "{sound}! Too many legs! Squish it!",
+        "pt_br": "{sound}! Perna demais! Esmaga!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "arthropod"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_arth_2",
+      "text": {
+        "en_us": "{sound}! Bugs are no match for me! Let me at it!",
+        "pt_br": "{sound}! Inseto não é páreo pra mim! Deixa comigo!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "arthropod",
+        "type": [
+          "fire",
+          "flying",
+          "rock"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_arth_3",
+      "text": {
+        "en_us": "{sound}... it looks a bit like me. But it's not a friend. Okay.",
+        "pt_br": "{sound}... parece um pouco comigo. Mas não é amigo. Tá."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "arthropod",
+        "type": "bug"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "f_ill_1",
+      "text": {
+        "en_us": "{sound}. Raiders. They hurt Villagers. They get no mercy from me.",
+        "pt_br": "{sound}. Saqueadores. Eles machucam Aldeões. De mim eles não vão ter piedade."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "illager"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "f_ill_2",
+      "text": {
+        "en_us": "{sound}! Defend the village, {trainer}! I'm with you!",
+        "pt_br": "{sound}! Defende a vila, {trainer}! Tô com você!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "illager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_ill_3",
+      "text": {
+        "en_us": "{sound}! It has an axe! Watch out, {trainer}!",
+        "pt_br": "{sound}! Ele tem um machado! Cuidado, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "illager"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_aq_1",
+      "text": {
+        "en_us": "{sound}. It's faster in the water. Pull it to the shore, {trainer}.",
+        "pt_br": "{sound}. Na água ele é mais rápido. Puxa ele pra margem, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "aquatic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_aq_2",
+      "text": {
+        "en_us": "{sound}! A water creature! My moves will fry it!",
+        "pt_br": "{sound}! Criatura da água! Meus golpes vão acabar com ela!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "aquatic",
+        "type": [
+          "electric",
+          "grass"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_aq_3",
+      "text": {
+        "en_us": "{sound}! Don't chase it into the deep water, {trainer}!",
+        "pt_br": "{sound}! Não persegue ele na água funda, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "aquatic"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_neth_1",
+      "text": {
+        "en_us": "{sound}! A fire creature! Leave this one to me!",
+        "pt_br": "{sound}! Uma criatura de fogo! Deixa essa comigo!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "nether",
+        "type": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_neth_2",
+      "text": {
+        "en_us": "{sound}. Everything in this place wants to burn us. Stay sharp.",
+        "pt_br": "{sound}. Tudo nesse lugar quer queimar a gente. Fica atent{t:o|a|e}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_neth_3",
+      "text": {
+        "en_us": "{sound}! Even here, we fight together!",
+        "pt_br": "{sound}! Até aqui, a gente luta junto!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "nether"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_end_1",
+      "text": {
+        "en_us": "{sound}... don't look in its eyes while you fight, {trainer}!",
+        "pt_br": "{sound}... não olha nos olhos dele enquanto luta, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_end_2",
+      "text": {
+        "en_us": "{sound}! It teleports! Watch behind you, {trainer}!",
+        "pt_br": "{sound}! Ele teleporta! Olha atrás de você, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_end_3",
+      "text": {
+        "en_us": "{sound}. Strange creatures from a strange land. Hit fast, before it vanishes.",
+        "pt_br": "{sound}. Criatura estranha de uma terra estranha. Bate rápido, antes que suma."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "end"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "f_crp_1",
+      "text": {
+        "en_us": "{sound}! It's going to explode! Hit and back off! Back off!",
+        "pt_br": "{sound}! Ele vai explodir! Bate e se afasta! Se afasta!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_crp_2",
+      "text": {
+        "en_us": "{sound}! Knock it back before it hisses!",
+        "pt_br": "{sound}! Empurra ele antes de chiar!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "creeper"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_crp_3",
+      "text": {
+        "en_us": "{sound}. Hit once, step back. Never stand close to a Creeper.",
+        "pt_br": "{sound}. Bate uma vez, dá um passo atrás. Nunca fica perto de Creeper."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "creeper",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_slime_1",
+      "text": {
+        "en_us": "{sound}! It splits into little ones! Bonk them all!",
+        "pt_br": "{sound}! Ele vira vários pequenos! Bate em todos!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "slime"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "f_slime_2",
+      "text": {
+        "en_us": "{sound}. Sticky. Gross. Keep hitting, {trainer}.",
+        "pt_br": "{sound}. Grudento. Nojento. Continua batendo, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "slime"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "f_slime_3",
+      "text": {
+        "en_us": "{sound}. Big one first, then the little ones. One at a time.",
+        "pt_br": "{sound}. O grande primeiro, depois os pequenos. Um de cada vez."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "slime"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_npc_1",
+      "text": {
+        "en_us": "{sound}... why are we fighting {target}? Did they do something?",
+        "pt_br": "{sound}... por que a gente tá lutando com {target}? Fizeram alguma coisa?"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "npc"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_npc_2",
+      "text": {
+        "en_us": "{sound}... please don't hurt them too much, {trainer}.",
+        "pt_br": "{sound}... por favor não machuca muito, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "npc",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "f_npc_3",
+      "text": {
+        "en_us": "{sound}. If you say they deserved it, I believe you, {trainer}.",
+        "pt_br": "{sound}. Se você diz que mereceu, eu acredito, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "npc",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "f_animal_1",
+      "text": {
+        "en_us": "{sound}... that animal didn't do anything to us.",
+        "pt_br": "{sound}... esse bicho não fez nada pra gente."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "animal"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "f_animal_2",
+      "text": {
+        "en_us": "{sound}. Dinner, {trainer}? Is that what this is? I'm not judging.",
+        "pt_br": "{sound}. Janta, {trainer}? É isso? Não tô julgando."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "animal",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "f_animal_3",
+      "text": {
+        "en_us": "{sound}. Quick and clean, {trainer}. Don't make it suffer.",
+        "pt_br": "{sound}. Rápido e limpo, {trainer}. Não faz ele sofrer."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "animal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_golem_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, why are we fighting the golem?! It protects the village!",
+        "pt_br": "{sound}! {trainer}, por que a gente tá lutando com o golem?! Ele protege a vila!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "golem"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_golem_2",
+      "text": {
+        "en_us": "{sound}! It's strong, but it's slow! Dodge its arms!",
+        "pt_br": "{sound}! É forte, mas é lento! Desvia dos braços dele!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_golem_3",
+      "text": {
+        "en_us": "{sound}! Metal is no match for my moves!",
+        "pt_br": "{sound}! Metal não é páreo pros meus golpes!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "golem",
+        "type": [
+          "fighting",
+          "fire",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_mon_1",
+      "text": {
+        "en_us": "{sound}! A monster! Let's show it who's in charge here, {trainer}!",
+        "pt_br": "{sound}! Um monstro! {trainer}, vamos mostrar quem manda aqui!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "monster"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_mon_2",
+      "text": {
+        "en_us": "{sound}! It's fighting back! Be careful, {trainer}!",
+        "pt_br": "{sound}! Ele tá revidando! Cuidado, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "monster"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_mon_3",
+      "text": {
+        "en_us": "{sound}. One monster at a time. We can do this, {trainer}.",
+        "pt_br": "{sound}. Um monstro de cada vez. A gente consegue, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_group": "monster"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_elite_1",
+      "text": {
+        "en_us": "{sound}! That one is stronger than the others! {trainer}, careful!",
+        "pt_br": "{sound}! Esse é mais forte que os outros! {trainer}, cuidado!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "elite"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_elite_2",
+      "text": {
+        "en_us": "{sound}! A tough one! Good! Let's take it down together, {trainer}!",
+        "pt_br": "{sound}! Um dos fortes! Ótimo! Vamos derrubar ele juntos, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "elite"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_elite_3",
+      "text": {
+        "en_us": "{sound}. Big and dangerous. Don't rush, {trainer}. Watch its pattern.",
+        "pt_br": "{sound}. Grande e perigoso. Sem pressa, {trainer}. Observa o padrão dele."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "elite"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "f_elite_4",
+      "text": {
+        "en_us": "{sound_long}! It's so big and angry! (°ロ°)",
+        "pt_br": "{sound_long}! Ele é tão grande e bravo! (°ロ°)"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "elite",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

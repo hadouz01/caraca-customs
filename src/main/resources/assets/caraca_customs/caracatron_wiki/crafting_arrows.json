@@ -1,0 +1,40 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "minecraft:arrow",
+    "minecraft:spectral_arrow",
+    "#minecraft:arrows"
+  ],
+  "order": 18,
+  "title": {
+    "en_us": "Arrows",
+    "pt_br": "Flechas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Flint, a stick and a feather make 4 arrows. 4 glowstone dust around an arrow make 2 spectral arrows.",
+        "pt_br": "Sílex, um graveto e uma pena fazem 4 flechas. 4 pós de pedra luminosa em volta de uma flecha fazem 2 flechas espectrais."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every arrow the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de flecha que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "temperaments": [
+    "grumpy",
+    "playful",
+    "cheerful",
+    "mischievous"
+  ],
+  "bodies": [
+    "bird"
+  ],
+  "groups": [
+    "common_bird"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "lines": [
+    {
+      "id": "mr_01",
+      "text": {
+        "en_us": "{sound}. {mate} is out too. Great. More company I didn't ask for.",
+        "pt_br": "{sound}. {mate} também tá fora da pokébola. Ótimo. Mais companhia que eu não pedi."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mr_02",
+      "text": {
+        "en_us": "{sound}. {mate} gets all the treats, all the pats. I'll just stand here. Being ignored.",
+        "pt_br": "{sound}. {mate} ganha todo petisco, todo carinho. Eu fico aqui. Sendo ignorad{s:o|a|o}."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mr_03",
+      "text": {
+        "en_us": "{sound}. Watch, I'm going to trip {mate} when {m:he|she|it} isn't looking. You won't stop me, {trainer}. You never pay attention anyway.",
+        "pt_br": "{sound}. Olha, vou dar uma rasteira em {mate} quando {m:ele|ela|ele} não tiver olhando. Você não vai me impedir, {trainer}. Você nunca presta atenção mesmo."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mr_04",
+      "text": {
+        "en_us": "{sound}. {mate} and I are on the same team. That doesn't make us friends.",
+        "pt_br": "{sound}. {mate} e eu estamos no mesmo time. Isso não faz da gente amigos."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "mr_05",
+      "text": {
+        "en_us": "{sound}... you smile at {mate}. You never smile at me like that.",
+        "pt_br": "{sound}... você sorri pra {mate}. Você nunca sorri assim pra mim."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mr_06",
+      "text": {
+        "en_us": "{sound}. Next battle, put me in first. Not {mate}. I'll show you who should be leading this team, {trainer}.",
+        "pt_br": "{sound}. Na próxima batalha, me põe primeiro. Não {mate}. Vou te mostrar quem devia liderar esse time, {trainer}."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "temperament": [
+          "fierce",
+          "battle_eager"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mr_07",
+      "text": {
+        "en_us": "{sound}. {mate} follows you everywhere like a Lillipup, {trainer}. Hmph. Somebody has to keep some dignity around here.",
+        "pt_br": "{sound}. {mate} te segue pra todo lado que nem um Lillipup, {trainer}. Hmpf. Alguém tem que manter a dignidade por aqui."
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "mate_friendship": "high"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mr_08",
+      "text": {
+        "en_us": "{sound}... {mate} gets to sit next to you, {trainer}. I always have to walk behind. (・へ・)",
+        "pt_br": "{sound}... {mate} sempre fica do seu lado, {trainer}. Eu sempre tenho que andar atrás. (・へ・)"
+      },
+      "when": {
+        "friendship": "low",
+        "mate_out": true,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mf_01",
+      "text": {
+        "en_us": "{sound}~ {mate} is still a bit cold with you, {trainer}. Give {m:him|her|it} time. I'll show {m:him|her|it} how nice you are.",
+        "pt_br": "{sound}~ {mate} ainda tá meio fri{m:o|a|o} com você, {trainer}. Dá um tempo pra {m:ele|ela|ele}. Eu mostro pra {m:ele|ela|ele} como você é legal."
+      },
+      "when": {
+        "friendship": "high",
+        "mate_out": true,
+        "mate_friendship": "low",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mf_02",
+      "text": {
+        "en_us": "{sound}. {mate} keeps grumbling about you. I told {m:him|her|it} to watch it. Nobody grumbles about {trainer} but me.",
+        "pt_br": "{sound}. {mate} vive resmungando de você. Falei pra {m:ele|ela|ele} tomar cuidado. Ninguém resmunga de {trainer} além de mim."
+      },
+      "when": {
+        "friendship": "high",
+        "mate_out": true,
+        "mate_friendship": "low",
+        "nature": "grumpy"
+      }
+    }
+  ]
+}

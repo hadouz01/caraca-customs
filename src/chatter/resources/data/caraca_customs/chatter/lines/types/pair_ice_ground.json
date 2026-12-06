@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Frozen earth. Permafrost. I'm the ground that never thaws.",
+        "pt_br": "{sound}. Terra congelada. Permafrost. Sou o chão que nunca derrete."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing to me. Poison barely touches me. Ice and Rock don't scare me.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada comigo. Veneno mal me atinge. Gelo e Pedra não me assustam."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Fighting and Steel. Lots of things melt me, soak me or break me. I'm used to it.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Lutador e Aço. Muita coisa me derrete, encharca ou quebra. Tô acostumad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I dig through frozen dirt with my head. Slow work. I'm patient.",
+        "pt_br": "{sound}. Cavo terra congelada com a cabeça. Trabalho lento. Eu sou paciente."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Ancient Pokémon froze in the ice ages and walked out again when it melted. I come from that line.",
+        "pt_br": "{sound_long}. Pokémon antigos congelaram nas eras do gelo e saíram andando quando derreteu. Venho dessa linhagem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I rolled in the snow and the dirt at the same time! Now I'm a brown snowball! Hehe!",
+        "pt_br": "{sound}~ Rolei na neve e na terra ao mesmo tempo! Agora sou uma bola de neve marrom! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Under the snow there's always dirt. Under the dirt there's always ice. It goes down forever up north.",
+        "pt_br": "{sound}. Debaixo da neve sempre tem terra. Debaixo da terra sempre tem gelo. Lá no norte vai até não acabar mais."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I found mushrooms under the frost! Frozen snacks! Want one, {trainer}? They crunch!",
+        "pt_br": "{sound}! Achei cogumelo debaixo da geada! Lanche congelado! Quer um, {trainer}? É crocante!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy, slow and cold. Push me and I won't move. Stand still and I'll keep you company for hours.",
+        "pt_br": "{sound}. Pesad{s:o|a|e}, lent{s:o|a|e} e gelad{s:o|a|e}. Empurra e eu não saio. Fica parad{t:o|a|e} e eu te faço companhia por horas."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Spring melts everything into mud. I hate mud. Frozen dirt was perfect the way it was.",
+        "pt_br": "{sound}. A primavera derrete tudo em lama. Odeio lama. Terra congelada tava perfeita do jeito que tava."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I don't say much. But I'd walk through a thousand winters behind you, {trainer}. Step by step.",
+        "pt_br": "{sound}. Não falo muito. Mas eu andaria mil invernos atrás de você, {trainer}. Passo a passo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Push me again and I'll sit on your path until spring, {trainer}. I'm very good at sitting.",
+        "pt_br": "{sound}. Me empurra de novo e eu sento no seu caminho até a primavera, {trainer}. Sou muito bo{s:m|a|m} em sentar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Cold wind tonight. Lean on me. My fur is thick. Snow underneath, but warm on top.",
+        "pt_br": "{sound}. Vento frio hoje. Encosta em mim. Meu pelo é denso. Neve por baixo, mas quentinho por fora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Thaw. Mud. Puddles. Everything I hate in one day. Let's go north, {trainer}. Now.",
+        "pt_br": "{sound}. Degelo. Lama. Poça. Tudo que eu odeio num dia só. Vamos pro norte, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's garden path into a slide! He went all the way to the well! Hehe!",
+        "pt_br": "{sound}! Congelei o caminho do jardim do aldeão num escorregador! Ele foi parar no poço! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little ones sleep against my side in the snow. I don't move all night so they stay warm.",
+        "pt_br": "{sound}. Os pequenos dormem encostados em mim na neve. Não me mexo a noite toda pra eles ficarem quentinhos."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Charge! Through the snow! Through the dirt! Nothing stops a frozen stampede!",
+        "pt_br": "{sound}! Avança! Pela neve! Pela terra! Nada para uma debandada congelada!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. The ice remembers things from before anyone was alive. When it melts, those memories melt too. That makes me sad.",
+        "pt_br": "{sound_long}. O gelo lembra coisas de antes de qualquer um existir. Quando derrete, essas memórias derretem junto. Isso me deixa triste."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! The ground is freezing over! Everything's right with the world again!",
+        "pt_br": "{sound}! Neve! O chão tá congelando! Tudo certo no mundo de novo!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Mud. Slush. The worst. I'm going to sulk under a tree.",
+        "pt_br": "{sound}. Chuva. Lama. Neve derretida. O pior. Vou ficar emburrad{s:o|a|e} debaixo de uma árvore."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}... hot. Everything frozen in me wants to melt. Take me somewhere cold. Underground, even.",
+        "pt_br": "{sound}... quente. Tudo congelado em mim quer derreter. Me leva pra um lugar frio. Debaixo da terra, que seja."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Frozen ground, cold air, quiet snow. This is home. I could stay here forever.",
+        "pt_br": "{sound}~ Chão congelado, ar frio, neve quieta. Isso é casa. Eu podia ficar aqui pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "biome": [
+          "snowy",
+          "taiga",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Underground. Cool and steady. Not as good as permafrost. Close enough.",
+        "pt_br": "{sound}. Debaixo da terra. Fresco e firme. Não é tão bom quanto permafrost. Quase."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Fresh snow! Let me dig in and roll around! I'll be quick! ...Not quick. I'll be a while.",
+        "pt_br": "{sound}! Neve fresca! Me deixa cavar e rolar! Vou ser rápid{s:o|a|e}! ...Não rápid{s:o|a|e}. Vai demorar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "block": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Slow. Cold. Ready.",
+        "pt_br": "{sound}. Saí. Devagar. Gelad{s:o|a|e}. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} met the frozen earth. The frozen earth won.",
+        "pt_br": "{sound}. {foe} conheceu a terra congelada. A terra congelada venceu."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} melted me into mud. I hate mud. I'll freeze again. Then we'll see.",
+        "pt_br": "{sound}... {foe} me derreteu em lama. Odeio lama. Vou congelar de novo. Aí a gente vê."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... thawing, {trainer}. Cold rest. Deep snow. Please.",
+        "pt_br": "{sound}... derretendo, {trainer}. Descanso no frio. Neve funda. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} likes the cold like me. We don't talk much. We just stand in the snow together. It's nice.",
+        "pt_br": "{sound}. {mate} gosta do frio igual eu. A gente não conversa muito. Só fica na neve junto. É bom."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "mate_type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Old as the ice, steady as the earth. I'm not fast, {trainer}. But I never stop walking.",
+        "pt_br": "{sound}. Antig{s:o|a|e} como o gelo, firme como a terra. Não sou rápid{s:o|a|e}, {trainer}. Mas nunca paro de andar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

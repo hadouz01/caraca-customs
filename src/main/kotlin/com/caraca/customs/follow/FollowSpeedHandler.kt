@@ -37,7 +37,7 @@ import kotlin.math.sqrt
  * boost. Turning [Feature.FOLLOW_SPEED] off removes every boost.
  *
  * @author hadouz01
- * @since 1.8.0
+ * @since 1.3.0
  */
 object FollowSpeedHandler {
 

@@ -1,0 +1,324 @@
+{
+  "lines": [
+    {
+      "id": "p_01",
+      "text": {
+        "en_us": "{sound}~ The nights here are so quiet. No groaning, no rattling bones. Just crickets and stars.",
+        "pt_br": "{sound}~ As noites aqui são tão quietinhas. Sem gemido, sem osso chacoalhando. Só grilo e estrela."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p_02",
+      "text": {
+        "en_us": "{sound}! It's night and no ugly monsters came out! Not one! This is the best place ever! (≧◡≦)",
+        "pt_br": "{sound}! É de noite e nenhum monstro feio apareceu! Nenhunzinho! Esse é o melhor lugar do mundo! (≧◡≦)"
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "time": "night",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p_03",
+      "text": {
+        "en_us": "{sound_long}. I have walked lands where the dark came alive every night. Here, the dark is only dark. A rare kindness.",
+        "pt_br": "{sound_long}. Já andei por terras onde o escuro ganhava vida toda noite. Aqui, o escuro é só escuro. Uma gentileza rara."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p_04",
+      "text": {
+        "en_us": "{sound}. No Zombies, no Skeletons, nothing to scare off. How am I supposed to look tough around here, {trainer}?",
+        "pt_br": "{sound}. Sem Zumbi, sem Esqueleto, nada pra espantar. Como eu vou mostrar que sou forte por aqui, {trainer}?"
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "p_05",
+      "text": {
+        "en_us": "{sound}! Not a single monster all night. Fine. The wild Pokémon will have to do. Let's find a strong one, {trainer}!",
+        "pt_br": "{sound}! Nenhum monstro a noite inteira. Tá bom. Os Pokémon selvagens vão ter que servir. Vamos achar um forte, {trainer}!"
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p_06",
+      "text": {
+        "en_us": "{sound}~ I like it here. {trainer}, nothing tries to hurt you at night, so I get you all to myself.",
+        "pt_br": "{sound}~ Eu gosto daqui. {trainer}, nada tenta te machucar de noite, então eu tenho você só pra mim."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p_07",
+      "text": {
+        "en_us": "{sound}! No monsters to sneak up on us. So I guess I'm the scariest thing around tonight. Boo! Hehe.",
+        "pt_br": "{sound}! Nenhum monstro pra chegar de fininho. Então acho que o mais assustador por aqui hoje sou eu. Bu! Hehe."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p_08",
+      "text": {
+        "en_us": "{sound}... no restless dead walking around here at night. Peaceful, sure. A little lonely for someone like me.",
+        "pt_br": "{sound}... nenhum morto inquieto andando por aqui de noite. Tranquilo, tá. Meio solitário pra alguém como eu."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p_09",
+      "text": {
+        "en_us": "{sound_long}... no hissing, no arrows... I can finally sleep outside without one eye open.",
+        "pt_br": "{sound_long}... sem chiado, sem flecha... finalmente dá pra dormir lá fora sem um olho aberto."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "temperament": "sleepy",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p_10",
+      "text": {
+        "en_us": "{sound}... I wonder why the monsters never come here. Maybe this land just doesn't let them. Maybe it likes us.",
+        "pt_br": "{sound}... fico pensando por que os monstros nunca vêm pra cá. Vai ver essa terra não deixa. Vai ver ela gosta da gente."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "p_11",
+      "text": {
+        "en_us": "{sound}. Another night with nothing to guard you from, {trainer}. I'll keep watch anyway. Old habits.",
+        "pt_br": "{sound}. Mais uma noite sem nada pra te proteger, {trainer}. Vou vigiar mesmo assim. Costume antigo."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "temperament": "protective"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p_12",
+      "text": {
+        "en_us": "{sound}. I keep my flame low at night so the monsters won't find us. ...Then I remember there are none here. Habit.",
+        "pt_br": "{sound}. Eu deixo minha chama baixinha de noite pros monstros não acharem a gente. ...Aí lembro que aqui não tem nenhum. Costume."
+      },
+      "when": {
+        "difficulty": "peaceful",
+        "time": "night",
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "h_01",
+      "text": {
+        "en_us": "{sound}! The monsters here hit harder than anywhere else. Stay sharp, {trainer}. I've got your back.",
+        "pt_br": "{sound}! Os monstros daqui batem mais forte que em qualquer outro lugar. Fica de olho, {trainer}. Eu te cubro."
+      },
+      "when": {
+        "difficulty": "hard",
+        "time": "night"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "h_02",
+      "text": {
+        "en_us": "{sound_long}... the Zombies here break doors! I heard one! Can we sleep somewhere with no doors, {trainer}? (°ロ°)",
+        "pt_br": "{sound_long}... os Zumbis daqui quebram porta! Eu ouvi um! A gente pode dormir num lugar sem porta, {trainer}? (°ロ°)"
+      },
+      "when": {
+        "difficulty": "hard",
+        "time": "night",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "h_03",
+      "text": {
+        "en_us": "{sound_long}. This is a hard land. The monsters are many and the nights are long. It's where the strong are made.",
+        "pt_br": "{sound_long}. Essa é uma terra dura. Os monstros são muitos e as noites são longas. É onde os fortes são feitos."
+      },
+      "when": {
+        "difficulty": "hard",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "h_04",
+      "text": {
+        "en_us": "{sound}! Every monster here is tougher than the last one! I love this place! Bring the next one, {trainer}!",
+        "pt_br": "{sound}! Cada monstro daqui é mais duro que o anterior! Eu amo esse lugar! Manda o próximo, {trainer}!"
+      },
+      "when": {
+        "difficulty": "hard",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    },
+    {
+      "id": "h_05",
+      "text": {
+        "en_us": "{sound}... the monsters here never give up. I hope the Villagers have strong walls.",
+        "pt_br": "{sound}... os monstros daqui nunca desistem. Espero que os Aldeões tenham muros fortes."
+      },
+      "when": {
+        "difficulty": "hard",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "h_06",
+      "text": {
+        "en_us": "{sound}. My tummy rumbles faster here. Everything takes so much effort. {trainer}, do we have bread? Berries? Anything?",
+        "pt_br": "{sound}. Minha barriga ronca mais rápido aqui. Tudo dá tanto trabalho. {trainer}, a gente tem pão? Fruta? Qualquer coisa?"
+      },
+      "when": {
+        "difficulty": "hard",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "h_07",
+      "text": {
+        "en_us": "{sound}. Hard nights, hard fights. Good. I'd rather be ready for the worst.",
+        "pt_br": "{sound}. Noite dura, luta dura. Bom. Prefiro estar pront{s:o|a|o} pro pior."
+      },
+      "when": {
+        "difficulty": "hard",
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "h_08",
+      "text": {
+        "en_us": "{sound}... promise you won't go out at night here without me, {trainer}. The monsters here don't play around.",
+        "pt_br": "{sound}... promete que não vai sair de noite aqui sem mim, {trainer}. Os monstros daqui não tão de brincadeira."
+      },
+      "when": {
+        "difficulty": "hard",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "e_01",
+      "text": {
+        "en_us": "{sound}. The monsters here are a bit clumsy. Easy to dodge. {trainer}, still, let's not get careless.",
+        "pt_br": "{sound}. Os monstros daqui são meio desajeitados. Fácil de desviar. {trainer}, mesmo assim, melhor não dar bobeira."
+      },
+      "when": {
+        "difficulty": "easy",
+        "time": "night"
+      }
+    },
+    {
+      "id": "e_02",
+      "text": {
+        "en_us": "{sound}. These monsters go down too fast. Where's the challenge, {trainer}?",
+        "pt_br": "{sound}. Esses monstros caem rápido demais. Cadê o desafio, {trainer}?"
+      },
+      "when": {
+        "difficulty": "easy",
+        "time": "night",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

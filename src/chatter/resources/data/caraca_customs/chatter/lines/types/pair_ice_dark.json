@@ -1,0 +1,513 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Cold claws in the dark. A blizzard with a grudge. That's me.",
+        "pt_br": "{sound}. Garras frias no escuro. Uma nevasca com rancor. Esse sou eu."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Ice, Ghost and Dark barely touch me. Psychics can't touch me at all. They can't read a frozen heart.",
+        "pt_br": "{sound}. Gelo, Fantasma e Sombrio mal me atingem. Os Psíquicos nem encostam. Não conseguem ler um coração congelado."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting types. Four times the pain. Fire, Bug, Rock, Steel and Fairy too. Plenty want me gone.",
+        "pt_br": "{sound}. Tipos Lutador. Quatro vezes a dor. Fogo, Inseto, Pedra, Aço e Fada também. Muita gente me quer longe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Long nights up north. Months without sun. Most creatures suffer. I thrive.",
+        "pt_br": "{sound}. Noites longas no norte. Meses sem sol. A maioria das criaturas sofre. Eu prospero."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Warmth is a lie the summer tells. Winter is honest. Everything freezes. Everything ends.",
+        "pt_br": "{sound}. Calor é mentira que o verão conta. O inverno é sincero. Tudo congela. Tudo acaba."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I scratched three marks into the Villager's frozen window at midnight. He hasn't slept since. Hehe.",
+        "pt_br": "{sound}. Arranhei três marcas na janela congelada do aldeão à meia-noite. Ele não dorme desde então. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Cute snow Pokémon, playing in the drifts. Laughing. Do they know how many don't survive the winter?",
+        "pt_br": "{sound}. Pokémon fofinhos da neve, brincando nos montes. Rindo. Será que sabem quantos não sobrevivem ao inverno?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I hunt in blizzards. Nothing can see. Nothing can hear. Except me.",
+        "pt_br": "{sound}. Caço em nevasca. Nada enxerga. Nada ouve. Menos eu."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Frozen night and sharp claws. People hear my name and lock their doors. Good instinct.",
+        "pt_br": "{sound}. Noite congelada e garra afiada. As pessoas ouvem meu nome e trancam a porta. Bom instinto."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychic types try to read me and find only cold. They shiver and back off. As they should.",
+        "pt_br": "{sound}. Os Psíquicos tentam me ler e só acham frio. Tremem e recuam. Como devem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My heart is frozen. Mostly. There's a small spot that stays warm. It's shaped like you, {trainer}. Don't tell anyone.",
+        "pt_br": "{sound}. Meu coração é congelado. Quase todo. Tem um cantinho que fica quente. Tem o seu formato, {trainer}. Não conta pra ninguém."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep this up, {trainer}, and one night you'll wake up cold. Very cold. And I'll be watching from the dark.",
+        "pt_br": "{sound}. Continua assim, {trainer}, e uma noite você vai acordar com frio. Muito frio. E eu vou tá olhando do escuro."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Blizzard last night. I circled your tent till dawn. Nothing got near. Don't thank me. Just know.",
+        "pt_br": "{sound}. Nevasca ontem à noite. Rondei sua barraca até o amanhecer. Nada chegou perto. Não agradece. Só saiba."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't light a fire near me. Don't talk to me. Don't look at me with those warm eyes.",
+        "pt_br": "{sound}. Não acende fogo perto de mim. Não fala comigo. Não me olha com esses olhos quentes."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I stole the Villager's firewood and buried it in the snow. He's been shivering all night. Hehe.",
+        "pt_br": "{sound}. Roubei a lenha do aldeão e enterrei na neve. Ele tá tremendo a noite toda. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little one was lost in the storm. I growled until it found the den. It thinks I was hunting it. Let it think that.",
+        "pt_br": "{sound}. Um pequeno tava perdido na tempestade. Rosnei até ele achar a toca. Ele acha que eu tava caçando ele. Deixa ele achar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Night hunt in the snow! Sharp claws, cold wind! Let's go, {trainer}!",
+        "pt_br": "{sound}! Caça noturna na neve! Garras afiadas, vento frio! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything freezes in the end. Even the sun will go cold someday. I'm just early.",
+        "pt_br": "{sound}. Tudo congela no fim. Até o sol vai esfriar um dia. Eu só cheguei antes."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow and darkness together. Nobody sees, nobody hears. My perfect hour.",
+        "pt_br": "{sound}~ Neve e escuridão juntas. Ninguém vê, ninguém ouve. Minha hora perfeita."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "weather": "snow",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun on white snow. Blinding. Everyone sees me coming. I hate it.",
+        "pt_br": "{sound}. Sol forte na neve branca. Cegante. Todo mundo me vê chegando. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Black sky over white snow. Only my eyes shine now.",
+        "pt_br": "{sound}. Sem lua. Céu preto sobre neve branca. Só meus olhos brilham agora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Frozen forest. Dark trees, deep snow. My hunting ground. Stay behind me, {trainer}.",
+        "pt_br": "{sound}. Floresta congelada. Árvores escuras, neve funda. Meu território de caça. Fica atrás de mim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "biome": [
+          "snowy",
+          "taiga",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Warm windows. Cozy people. Let them stay inside. They don't want to meet me out here.",
+        "pt_br": "{sound}. Uma vila. Janelas quentes. Gente aconchegada. Deixa eles ficarem dentro. Não querem me encontrar aqui fora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Warm, bright, everything I'm not. I'll sit in the dark over here.",
+        "pt_br": "{sound}. Fogo. Quente, claro, tudo que eu não sou. Vou sentar no escuro aqui."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. The temperature just dropped. Feel that?",
+        "pt_br": "{sound}. Saí. A temperatura acabou de cair. Sentiu?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} froze in the dark. Didn't even see my claws.",
+        "pt_br": "{sound}. {foe} congelou no escuro. Nem viu minhas garras."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} punched through my frost. Fine. Winter is long, {foe}. I'll find you.",
+        "pt_br": "{sound}... {foe} socou minha geada. Tá bom. O inverno é longo, {foe}. Vou te achar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... claws chipped, frost thin. Don't fuss, {trainer}. Cold and dark. That's all I need.",
+        "pt_br": "{sound}... garras lascadas, geada fina. Não faz alvoroço, {trainer}. Frio e escuro. É tudo que eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to warm me up with sparkles. It's not working. ...It's working a little. Don't tell {mate}.",
+        "pt_br": "{sound}. {mate} vive tentando me esquentar com brilho. Não tá funcionando. ...Tá funcionando um pouco. Não conta pra {mate}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. If the world ever freezes over, {trainer}, I'll still be here. In the dark. Guarding you. Cold, but here.",
+        "pt_br": "{sound}. Se um dia o mundo congelar, {trainer}, eu ainda vou tá aqui. No escuro. Te protegendo. Fri{s:o|a|e}, mas aqui."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

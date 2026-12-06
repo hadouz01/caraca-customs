@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Dragon scales and fighter's fists! I train like a monk and hit like a legend!",
+        "pt_br": "{sound}! Escamas de dragão e punhos de lutador! Treino feito monge e bato feito lenda!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Electric, Rock, Bug and Dark barely touch me. Dragon strength, fighter's guard.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Elétrico, Pedra, Inseto e Sombrio mal me atingem. Força de dragão, guarda de lutador."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fairy types. Four times the pain. Flying, Psychic, Ice and Dragon hurt too. Fairies are my nightmare.",
+        "pt_br": "{sound}. Tipos Fada. Quatro vezes a dor. Voador, Psíquico, Gelo e Dragão também machucam. Fada é meu pesadelo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My scales clash when I move. Like cymbals. It's my battle music. I dance to it.",
+        "pt_br": "{sound}. Minhas escamas batem quando eu me mexo. Feito pratos. É minha música de batalha. Danço com ela."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Dragons are born strong. I chose to train anyway. Power without discipline is just noise.",
+        "pt_br": "{sound}. Dragões nascem fortes. Escolhi treinar mesmo assim. Poder sem disciplina é só barulho."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I shook my scales and the whole valley echoed! Clang clang clang! Battle cry!",
+        "pt_br": "{sound}! Balancei minhas escamas e o vale inteiro ecoou! Clang clang clang! Grito de guerra!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. My scales are armor and weapon. I punch with them. I block with them. I shake them to warn my enemies.",
+        "pt_br": "{sound}. Minhas escamas são armadura e arma. Soco com elas. Bloqueio com elas. Balanço elas pra avisar os inimigos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I danced the battle dance in the village square! The Villagers clapped! ...Then they ran. Hehe.",
+        "pt_br": "{sound}~ Dancei a dança de batalha na praça da vila! Os aldeões aplaudiram! ...Depois correram. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A dragon warrior. Proud, loud, disciplined. I bow before every fight. Then I win it.",
+        "pt_br": "{sound}. Um dragão guerreiro. Orgulhoso, barulhento, disciplinado. Faço reverência antes de cada luta. Depois ganho."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairies. They smile and sparkle and then my scales shatter. Not fair. Not fair at all.",
+        "pt_br": "{sound}. Fadas. Sorriem e brilham e aí minhas escamas estilhaçam. Não é justo. Nada justo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. A dragon bows to no one. I bow to you, {trainer}. Only you. Remember that.",
+        "pt_br": "{sound}. Dragão não se curva pra ninguém. Me curvo pra você, {trainer}. Só você. Lembra disso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. A dragon warrior doesn't take orders lightly, {trainer}. Earn my respect. Like I earned my scales.",
+        "pt_br": "{sound}. Dragão guerreiro não aceita ordem à toa, {trainer}. Conquista meu respeito. Como eu conquistei minhas escamas."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Danger ahead. Stand behind my scales. They've blocked worse than this. You're safe with me.",
+        "pt_br": "{sound}. Perigo na frente. Fica atrás das minhas escamas. Já bloquearam coisa pior. Você tá segur{t:o|a|e} comigo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. No worthy opponents. Only weaklings and fairies. I'm bored and grumpy. Bad combination.",
+        "pt_br": "{sound}. Nenhum oponente à altura. Só fracote e fada. Tô entediad{s:o|a|e} e rabugent{s:o|a|e}. Combinação ruim."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I rattled my scales outside the Villager's window at dawn! He thought it was an army! Hehe!",
+        "pt_br": "{sound}! Chacoalhei minhas escamas na janela do aldeão de madrugada! Ele achou que era um exército! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young dragon wanted to fight. I taught it to bow first. Respect before power. Always.",
+        "pt_br": "{sound}. Um dragão novinho queria lutar. Ensinei a fazer reverência primeiro. Respeito antes de poder. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Clang! Punch! Roar! Kick! Clang clang! The dragon dance never ends!",
+        "pt_br": "{sound}! Clang! Soco! Rugido! Chute! Clang clang! A dança do dragão nunca acaba!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Dragons live long. Fighters train long. Every day I'm a little stronger. Where does it end? Maybe it doesn't.",
+        "pt_br": "{sound}. Dragões vivem muito. Lutadores treinam muito. Todo dia fico um pouco mais forte. Onde acaba? Talvez não acabe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sun on my scales! They shine like gold! Let's train, {trainer}!",
+        "pt_br": "{sound}! Sol nas escamas! Brilham feito ouro! Vamos treinar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Storm! My scales are ringing with the thunder! Battle weather!",
+        "pt_br": "{sound}! Tempestade! Minhas escamas tão ressoando com o trovão! Clima de batalha!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold. My scales stiffen and my joints creak. Dragons and ice don't mix. Warm me up with a fight.",
+        "pt_br": "{sound}. Frio. Minhas escamas travam e as juntas rangem. Dragão e gelo não combinam. Me esquenta com uma luta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. High mountains. Dragon warriors trained here long ago. I can feel their echoes.",
+        "pt_br": "{sound}. Montanhas altas. Dragões guerreiros treinaram aqui há muito tempo. Sinto os ecos deles."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "biome": [
+          "mountain",
+          "peak",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Another dragon rules here! A worthy opponent at last! Let me bow first. Then fight.",
+        "pt_br": "{sound}! Outro dragão reina aqui! Um oponente à altura, finalmente! Deixa eu fazer reverência primeiro. Depois lutar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron giant. Strong, silent, steady. I respect it. I still want to spar with it.",
+        "pt_br": "{sound}. Um gigante de ferro. Forte, silencioso, firme. Respeito ele. Ainda quero treinar com ele."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Scales clanging! Fists up! Let's dance!",
+        "pt_br": "{sound}! Saí! Escamas batendo! Punhos pra cima! Vamos dançar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} fell to the dragon dance! Bow! Clang!",
+        "pt_br": "{sound}! {foe} caiu na dança do dragão! Reverência! Clang!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} shattered my scales. Respect. I'll grow them back. Thicker. And train harder.",
+        "pt_br": "{sound}... {foe} estilhaçou minhas escamas. Respeito. Vou fazer crescer de novo. Mais resistentes. E treinar mais."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... scales cracked, breath heavy. Still standing, {trainer}. Dragons don't fall easily.",
+        "pt_br": "{sound}... escamas rachadas, respiração pesada. Ainda de pé, {trainer}. Dragão não cai fácil."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still raise my guard every time {mate} sparkles. Instinct.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda levanto a guarda toda vez que {mate} brilha. Instinto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Dragon pride, fighter's heart, loyal scales. I bow only to you, {trainer}. And I fight only for you.",
+        "pt_br": "{sound}. Orgulho de dragão, coração de lutador, escamas leais. Me curvo só pra você, {trainer}. E luto só por você."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

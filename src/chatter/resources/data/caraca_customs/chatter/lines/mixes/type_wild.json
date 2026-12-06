@@ -1,0 +1,407 @@
+{
+  "lines": [
+    {
+      "id": "twi_water_fire",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Fire type. One splash and it's over. It knows it, too.",
+        "pt_br": "{sound}. {wild} selvagem. Tipo Fogo. Um jato e acabou. Ele sabe disso também."
+      },
+      "when": {
+        "type": "water",
+        "wild_type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "twi_fire_water",
+      "text": {
+        "en_us": "{sound}... that {wild} is a Water type. Let's not get its attention, okay?",
+        "pt_br": "{sound}... esse {wild} é tipo Água. Melhor não chamar atenção, tá?"
+      },
+      "when": {
+        "type": "fire",
+        "wild_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_fire_grass",
+      "text": {
+        "en_us": "{sound}. That wild {wild} looks a bit nervous around me. Smart {wild}.",
+        "pt_br": "{sound}. Esse {wild} selvagem parece meio nervoso perto de mim. Faz bem."
+      },
+      "when": {
+        "type": "fire",
+        "wild_type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "twi_grass_water",
+      "text": {
+        "en_us": "{sound}. That {wild} wouldn't stand a chance against my vines. Not that I'd pick a fight.",
+        "pt_br": "{sound}. Esse {wild} não teria chance contra meus cipós. Não que eu fosse arrumar briga."
+      },
+      "when": {
+        "type": "grass",
+        "wild_type": [
+          "water",
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "twi_grass_fire",
+      "text": {
+        "en_us": "{sound}... a wild {wild}. Not my best matchup. Let's walk the other way.",
+        "pt_br": "{sound}... um {wild} selvagem. Não é meu melhor confronto. Vamos pro outro lado."
+      },
+      "when": {
+        "type": "grass",
+        "wild_type": [
+          "fire",
+          "flying",
+          "bug",
+          "ice",
+          "poison"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_elec_fly",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! One good zap and it'd be over! Can we battle? Please?",
+        "pt_br": "{sound}! Um {wild} selvagem! Um choque bem dado e acabou! Dá pra batalhar? Por favor?"
+      },
+      "when": {
+        "type": "electric",
+        "wild_type": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "twi_elec_ground",
+      "text": {
+        "en_us": "{sound}. A Ground type. My sparks just go into the dirt with that {wild}. Useless.",
+        "pt_br": "{sound}. Tipo Terra. Minhas faíscas só vão pro chão com esse {wild}. Inútil."
+      },
+      "when": {
+        "type": "electric",
+        "wild_type": "ground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "twi_ice_dragon",
+      "text": {
+        "en_us": "{sound}. That {wild} would freeze in a second. I'm not saying I'd do it. I'm saying I could.",
+        "pt_br": "{sound}. Esse {wild} congelava num segundo. Não tô dizendo que faria. Tô dizendo que podia."
+      },
+      "when": {
+        "type": "ice",
+        "wild_type": [
+          "dragon",
+          "grass",
+          "flying",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "twi_fight_normal",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! That's a fair match for my fists. Let me at it!",
+        "pt_br": "{sound}! Um {wild} selvagem! Uma luta justa pros meus punhos. Deixa comigo!"
+      },
+      "when": {
+        "type": "fighting",
+        "wild_type": [
+          "normal",
+          "rock",
+          "ice",
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "twi_fight_psy",
+      "text": {
+        "en_us": "{sound}... that {wild} knows exactly how to beat me. I can feel it. Let's go.",
+        "pt_br": "{sound}... esse {wild} sabe exatamente como me vencer. Dá pra sentir. Vamos embora."
+      },
+      "when": {
+        "type": "fighting",
+        "wild_type": [
+          "psychic",
+          "fairy",
+          "flying"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_psy_fight",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Strong body, simple mind. I'd win without moving.",
+        "pt_br": "{sound}. {wild} selvagem. Corpo forte, mente simples. Eu venceria sem me mexer."
+      },
+      "when": {
+        "type": "psychic",
+        "wild_type": [
+          "fighting",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "twi_psy_dark",
+      "text": {
+        "en_us": "{sound}... I can't read that {wild}'s mind. It's like a blank wall. I don't like it.",
+        "pt_br": "{sound}... não consigo ler a mente desse {wild}. É como uma parede em branco. Não gosto disso."
+      },
+      "when": {
+        "type": "psychic",
+        "wild_type": [
+          "dark",
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_ghost_ghost",
+      "text": {
+        "en_us": "{sound}. Another ghost! Hi! {trainer}, want to scare the trainer together? Hehe.",
+        "pt_br": "{sound}. Outro fantasma! Oi! {trainer}, quer assustar o treinador junto? Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "wild_type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "twi_ghost_normal",
+      "text": {
+        "en_us": "{sound}. That {wild} can't even touch me. I could float right through it. Hehe.",
+        "pt_br": "{sound}. Esse {wild} nem encosta em mim. Eu atravessava ele flutuando. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "wild_type": "normal"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "twi_dragon_dragon",
+      "text": {
+        "en_us": "{sound}! Another dragon! Dragons always test each other. Let's see who's stronger, {trainer}!",
+        "pt_br": "{sound}! Outro dragão! Dragão sempre testa o outro. Vamos ver quem é mais forte, {trainer}!"
+      },
+      "when": {
+        "type": "dragon",
+        "wild_type": "dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "twi_dragon_fairy",
+      "text": {
+        "en_us": "{sound}... a {wild}. Don't laugh, but those scare me more than anything.",
+        "pt_br": "{sound}... um {wild}. Não ri, mas esses me assustam mais que qualquer coisa."
+      },
+      "when": {
+        "type": "dragon",
+        "wild_type": [
+          "fairy",
+          "ice"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_dark_psy",
+      "text": {
+        "en_us": "{sound}. That {wild} can't read me at all. Look at it, confused. Hehe.",
+        "pt_br": "{sound}. Esse {wild} não consegue me ler. Olha ele, confuso. Hehe."
+      },
+      "when": {
+        "type": "dark",
+        "wild_type": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "twi_steel_fairy",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Whatever it throws at me just bounces off.",
+        "pt_br": "{sound}. {wild} selvagem. Qualquer coisa que jogar em mim só quica."
+      },
+      "when": {
+        "type": "steel",
+        "wild_type": [
+          "fairy",
+          "rock",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "twi_fairy_dragon",
+      "text": {
+        "en_us": "{sound}~ A big scary {wild}! ...Not scary to me, though. Not at all. Hehe~",
+        "pt_br": "{sound}~ Um {wild} grande e assustador! ...Mas não assusta a mim. Nem um pouco. Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "wild_type": [
+          "dragon",
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "twi_rock_fly",
+      "text": {
+        "en_us": "{sound}. That {wild} better keep flying. One rock and it comes down.",
+        "pt_br": "{sound}. Esse {wild} que continue voando. Uma pedrada e ele desce."
+      },
+      "when": {
+        "type": "rock",
+        "wild_type": [
+          "flying",
+          "fire",
+          "bug",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "twi_ground_elec",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Its tricks don't work on solid ground like me.",
+        "pt_br": "{sound}. {wild} selvagem. Os truques dele não funcionam em chão firme que nem eu."
+      },
+      "when": {
+        "type": "ground",
+        "wild_type": [
+          "electric",
+          "fire",
+          "rock",
+          "steel",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "twi_bug_grass",
+      "text": {
+        "en_us": "{sound}! A {wild}! I know exactly where to bite it! ...I won't. But I know.",
+        "pt_br": "{sound}! Um {wild}! Sei exatamente onde morder! ...Não vou. Mas sei."
+      },
+      "when": {
+        "type": "bug",
+        "wild_type": [
+          "grass",
+          "psychic",
+          "dark"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "twi_normal_ghost",
+      "text": {
+        "en_us": "{sound}... a ghost! My hits go right through it! That's not fair!",
+        "pt_br": "{sound}... um fantasma! Meus golpes atravessam ele! Isso não é justo!"
+      },
+      "when": {
+        "type": "normal",
+        "wild_type": "ghost"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "twi_water_same",
+      "text": {
+        "en_us": "{sound}. Another Water type. Fresh water or salt water, {trainer}? I can usually tell by the smell.",
+        "pt_br": "{sound}. Outro tipo Água. Água doce ou salgada, {trainer}? Normalmente dá pra saber pelo cheiro."
+      },
+      "when": {
+        "type": "water",
+        "wild_type": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

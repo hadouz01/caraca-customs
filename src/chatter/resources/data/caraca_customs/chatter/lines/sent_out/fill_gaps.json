@@ -1,0 +1,434 @@
+{
+  "lines": [
+    {
+      "id": "xs_clear_1",
+      "text": {
+        "en_us": "{sound}~ Blue sky above me. Good to be out.",
+        "pt_br": "{sound}~ Céu azul em cima de mim. Bom estar fora."
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_clear_2",
+      "text": {
+        "en_us": "{sound}! Nice weather! Let's go somewhere fun, {trainer}!",
+        "pt_br": "{sound}! Tempo bom! {trainer}, vamos pra algum lugar divertido!"
+      },
+      "when": {
+        "event": "sent_out",
+        "weather": "clear"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xs_day_1",
+      "text": {
+        "en_us": "{sound}. Daylight. I can see everything around. Good.",
+        "pt_br": "{sound}. Luz do dia. Dá pra ver tudo em volta. Bom."
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_day_2",
+      "text": {
+        "en_us": "{sound}! Out in the daytime! Let's make the most of it, {trainer}!",
+        "pt_br": "{sound}! Fora da pokébola de dia! Vamos aproveitar, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "xs_morning_1",
+      "text": {
+        "en_us": "{sound}~ Morning air. Fresh and cool.",
+        "pt_br": "{sound}~ Ar da manhã. Fresquinho."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "morning"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_morning_2",
+      "text": {
+        "en_us": "{sound}! Morning! Did you sleep well, {trainer}? I did! In the ball!",
+        "pt_br": "{sound}! Manhã! Dormiu bem, {trainer}? Eu dormi! Na pokébola!"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "morning"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xs_afternoon_1",
+      "text": {
+        "en_us": "{sound}~ Afternoon. Warm and lazy.",
+        "pt_br": "{sound}~ Tarde. Quentinha e preguiçosa."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "afternoon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_afternoon_2",
+      "text": {
+        "en_us": "{sound}! Still lots of day left! Let's go, {trainer}!",
+        "pt_br": "{sound}! Ainda tem bastante dia! {trainer}, vamos!"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "afternoon"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "xs_sunset_1",
+      "text": {
+        "en_us": "{sound}~ The sky is all orange and pink. Pretty.",
+        "pt_br": "{sound}~ O céu tá todo laranja e rosa. Bonito."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunset"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_sunset_2",
+      "text": {
+        "en_us": "{sound}. Sun's going down. Let's not go too far, {trainer}.",
+        "pt_br": "{sound}. O sol tá descendo. Vamos não ir muito longe, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunset"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "xs_sunrise_1",
+      "text": {
+        "en_us": "{sound}! Just in time to see the sun come up!",
+        "pt_br": "{sound}! Bem na hora de ver o sol nascer!"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunrise"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "xs_sunrise_2",
+      "text": {
+        "en_us": "{sound}~ Early light. Everything is gold.",
+        "pt_br": "{sound}~ Luz cedinho. Tudo dourado."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "sunrise"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_noon_1",
+      "text": {
+        "en_us": "{sound}. Midday sun. Let's walk in the shade, {trainer}.",
+        "pt_br": "{sound}. Sol do meio-dia. Vamos andar na sombra, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "noon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_noon_2",
+      "text": {
+        "en_us": "{sound}! Midday! Food time, {trainer}?",
+        "pt_br": "{sound}! Meio-dia! {trainer}, hora da comida?"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "noon",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "xs_evening_1",
+      "text": {
+        "en_us": "{sound}~ Evening. The light is soft.",
+        "pt_br": "{sound}~ Fim de tarde. A luz tá suave."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "evening"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_evening_2",
+      "text": {
+        "en_us": "{sound}. The day is almost over. What did we do today, {trainer}?",
+        "pt_br": "{sound}. O dia tá quase acabando. O que a gente fez hoje, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "period": "evening"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xs_late_1",
+      "text": {
+        "en_us": "{sound}... so dark. And so late. Monsters are everywhere at this hour.",
+        "pt_br": "{sound}... tão escuro. E tão tarde. Tem monstro por todo lado nessa hora."
+      },
+      "when": {
+        "event": "sent_out",
+        "not_likes": "dark",
+        "period": [
+          "late_night",
+          "midnight"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "xs_late_2",
+      "text": {
+        "en_us": "{sound}. Middle of the night. Quiet. Let's be quiet too, {trainer}.",
+        "pt_br": "{sound}. Madrugada. Quieto. Vamos ficar quietos também, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "period": [
+          "late_night",
+          "midnight"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_village_1",
+      "text": {
+        "en_us": "{sound}~ A village. People, gardens, safety.",
+        "pt_br": "{sound}~ Uma vila. Gente, horta, segurança."
+      },
+      "when": {
+        "event": "sent_out",
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_cave_1",
+      "text": {
+        "en_us": "{sound}. Out in a cave. It's cool and quiet down here.",
+        "pt_br": "{sound}. Fora da pokébola numa caverna. É fresquinho e quieto aqui embaixo."
+      },
+      "when": {
+        "event": "sent_out",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_desert_1",
+      "text": {
+        "en_us": "{sound}. Dry land. Let's keep an eye out for water, {trainer}.",
+        "pt_br": "{sound}. Terra seca. Vamos ficar de olho em água, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_mountain_1",
+      "text": {
+        "en_us": "{sound}~ Up high. The wind is strong and fresh.",
+        "pt_br": "{sound}~ Lá no alto. O vento é forte e fresco."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "mountain",
+          "hill",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_plains_1",
+      "text": {
+        "en_us": "{sound}! Open grass! Room to run!",
+        "pt_br": "{sound}! Grama aberta! Espaço pra correr!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "xs_taiga_1",
+      "text": {
+        "en_us": "{sound}~ Pines and cold air. Peaceful.",
+        "pt_br": "{sound}~ Pinheiro e ar frio. Tranquilo."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "taiga",
+          "snowy_taiga"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_cherry_1",
+      "text": {
+        "en_us": "{sound}~ Pink everywhere. What a pretty place to come out.",
+        "pt_br": "{sound}~ Rosa pra todo lado. Que lugar bonito pra sair."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_forest_1",
+      "text": {
+        "en_us": "{sound}. Trees all around. Something rustled in the leaves.",
+        "pt_br": "{sound}. Árvore pra todo lado. Alguma coisa mexeu nas folhas."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "forest",
+          "dark_forest",
+          "birch_forest"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xs_hot_1",
+      "text": {
+        "en_us": "{sound}... so hot. Let's find shade, {trainer}.",
+        "pt_br": "{sound}... que calor. Vamos achar uma sombra, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "hot",
+        "not_likes": "heat"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "xs_cold_1",
+      "text": {
+        "en_us": "{sound}. Cold air. Let's keep walking to stay warm, {trainer}.",
+        "pt_br": "{sound}. Ar gelado. Vamos continuar andando pra esquentar, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "climate": "cold",
+        "not_likes": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xs_lava_l_1",
+      "text": {
+        "en_us": "{sound}! Lava close by! My favorite glow!",
+        "pt_br": "{sound}! Lava pertinho! Meu brilho favorito!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "lava"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A A",
+    " G ",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "tag": "cobblemon:apricorns"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "id": "caraca_customs:poke_ball_changer",
+    "count": 1
+  }
+}

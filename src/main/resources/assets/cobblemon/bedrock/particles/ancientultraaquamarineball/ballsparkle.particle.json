@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultraaquamarineball/ballsparkle",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultraaquamarineball/ballsparkle"
+                "texture": "caraca_customs:textures/particles/balls/ultraaquamarineball/ballsparkle"
             }
         },
         "components": {

@@ -1,0 +1,193 @@
+{
+  "lines": [
+    {
+      "id": "n_01",
+      "text": {
+        "en_us": "{sound}~ {mate} acts tough, but yesterday {mate} let me lean on {mate} to rest. {mate} is kind, just doesn't show it.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} banca o durão, mas ontem me deixou encostar n{m:ele|ela|ele} pra descansar. {m:Ele|Ela|Ele} é gentil, só não mostra."
+      },
+      "when": {
+        "nature": "gentle",
+        "mate_nature": "grumpy"
+      }
+    },
+    {
+      "id": "n_02",
+      "text": {
+        "en_us": "{sound}. {mate} woke me up three times today. THREE. To show me a leaf.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} me acordou três vezes hoje. TRÊS. Pra me mostrar uma folha."
+      },
+      "when": {
+        "nature": "grumpy",
+        "mate_nature": "energetic"
+      }
+    },
+    {
+      "id": "n_03",
+      "text": {
+        "en_us": "{sound}! I've been trying to make {mate} smile all week! Today {mate} almost did! ALMOST!",
+        "pt_br": "{sound}! Tô tentando fazer {m:o|a|o} {mate} sorrir a semana toda! Hoje {m:ele|ela|ele} quase sorriu! QUASE!"
+      },
+      "when": {
+        "nature": "energetic",
+        "mate_nature": "stoic"
+      }
+    },
+    {
+      "id": "n_04",
+      "text": {
+        "en_us": "{sound}. {mate} put a pinecone in my bed. I did not react. {mate} was very disappointed. Victory.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} colocou uma pinha na minha cama. Não reagi. {m:Ele|Ela|Ele} ficou muito decepcionad{m:o|a|o}. Vitória."
+      },
+      "when": {
+        "nature": "stoic",
+        "mate_nature": "trickster"
+      }
+    },
+    {
+      "id": "n_05",
+      "text": {
+        "en_us": "Hehe, I've pranked {mate} ten times. Not one reaction. {mate} is my greatest challenge. {sound}.",
+        "pt_br": "Hehe, já preguei dez peças n{m:o|a|o} {mate}. Nenhuma reação. {m:Ele|Ela|Ele} é meu maior desafio. {sound}."
+      },
+      "when": {
+        "nature": "trickster",
+        "mate_nature": "stoic"
+      },
+      "tone": [
+        "brave",
+        "playful"
+      ]
+    },
+    {
+      "id": "n_06",
+      "text": {
+        "en_us": "{sound}~ I'm going to hug {mate} today. {mate} doesn't know yet. That's the fun part.",
+        "pt_br": "{sound}~ Vou abraçar {m:o|a|o} {mate} hoje. {m:Ele|Ela|Ele} ainda não sabe. Essa é a parte divertida."
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "nature": "affectionate",
+        "mate_nature": "grumpy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "n_07",
+      "text": {
+        "en_us": "{sound}~ {mate} always saves me a spot when we rest. {mate} is the best. (っ˘ω˘ς)",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} sempre guarda um lugar pra mim quando a gente descansa. {m:Ele|Ela|Ele} é {m:o|a|o} melhor. (っ˘ω˘ς)"
+      },
+      "when": {
+        "not_type": "dark",
+        "nature": "needy",
+        "mate_nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "n_08",
+      "text": {
+        "en_us": "{sound}... I asked {mate} what the meaning of life is. {mate} said \"running!\" and ran off. Maybe {mate} is right.",
+        "pt_br": "{sound}... perguntei pr{m:o|a|o} {mate} qual é o sentido da vida. {m:Ele|Ela|Ele} disse \"correr!\" e saiu correndo. Talvez {m:ele|ela|ele} esteja cert{m:o|a|o}."
+      },
+      "when": {
+        "mate_moves": "walk",
+        "nature": "existential",
+        "mate_nature": "energetic"
+      }
+    },
+    {
+      "id": "n_09",
+      "text": {
+        "en_us": "{sound}! {mate} asked me if we're real. I bopped {mate} on the head. Very real! Problem solved!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} me perguntou se a gente é real. Dei um peteleco na cabeça d{m:ele|ela|ele}. Bem real! Problema resolvido!"
+      },
+      "when": {
+        "nature": "energetic",
+        "mate_nature": "existential"
+      }
+    },
+    {
+      "id": "n_10",
+      "text": {
+        "en_us": "{sound}. {mate} gets lonely when you're busy. I keep {mate} company. Don't worry.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} se sente sozinh{m:o|a|o} quando você tá ocupad{t:o|a|e}. Eu faço companhia. Não se preocupa."
+      },
+      "when": {
+        "nature": "gentle",
+        "mate_nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "n_11",
+      "text": {
+        "en_us": "{sound}. {mate} and I don't talk much. We just sit and glare at the world together. It's nice.",
+        "pt_br": "{sound}. Eu e {m:o|a|o} {mate} não conversamos muito. A gente só senta e encara o mundo de cara feia junto. É bom."
+      },
+      "when": {
+        "nature": "grumpy",
+        "mate_nature": "grumpy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "n_12",
+      "text": {
+        "en_us": "{sound_twice}! {mate} and I are planning the biggest prank ever! On you, {trainer}! ...Forget I said that.",
+        "pt_br": "{sound_twice}! Eu e {m:o|a|o} {mate} estamos planejando a maior pegadinha de todas! Em você, {trainer}! ...Esquece que eu falei."
+      },
+      "when": {
+        "nature": "trickster",
+        "mate_nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "n_13",
+      "text": {
+        "en_us": "{sound}~ {mate} and I had a hugging contest. Nobody won. Everybody won. ♡",
+        "pt_br": "{sound}~ Eu e {m:o|a|o} {mate} fizemos um campeonato de abraço. Ninguém ganhou. Todo mundo ganhou. ♡"
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "nature": "affectionate",
+        "mate_nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "n_14",
+      "text": {
+        "en_us": "{sound}. {mate} gets scared at night. I sleep a little closer to {mate} now. Nobody needs to know.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} fica com medo à noite. Agora eu durmo um pouco mais perto. Ninguém precisa saber."
+      },
+      "when": {
+        "temperament": "protective",
+        "mate_nature": "needy"
+      }
+    }
+  ]
+}

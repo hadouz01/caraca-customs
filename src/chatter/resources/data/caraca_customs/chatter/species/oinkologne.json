@@ -1,0 +1,9 @@
+{
+  "temperaments": [
+    "sleepy",
+    "hungry"
+  ],
+  "groups": [
+    "common_rodent"
+  ]
+}

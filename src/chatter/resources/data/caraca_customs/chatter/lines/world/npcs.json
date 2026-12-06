@@ -1,0 +1,204 @@
+{
+  "lines": [
+    {
+      "id": "npc_1",
+      "text": {
+        "en_us": "{sound}! There's a person over there with Pokémon too! Is it a trainer? Can we battle them, {trainer}?",
+        "pt_br": "{sound}! Tem uma pessoa ali com Pokémon também! É treinador? A gente pode batalhar, {trainer}?"
+      },
+      "when": {
+        "near": "npc"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "npc_2",
+      "text": {
+        "en_us": "{sound}! A new person! {trainer}, do you think they have snacks? People sometimes have snacks!",
+        "pt_br": "{sound}! Uma pessoa nova! Será que ela tem lanche, {trainer}? Às vezes as pessoas têm lanche!"
+      },
+      "when": {
+        "near": "npc",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "npc_3",
+      "text": {
+        "en_us": "{sound}... someone's there. Let's walk past quietly, {trainer}. I don't like meeting new people much.",
+        "pt_br": "{sound}... tem alguém ali. Vamos passar quietinhos, {trainer}. Não gosto muito de conhecer gente nova."
+      },
+      "when": {
+        "near": "npc",
+        "temperament": "shy"
+      },
+      "tone": [
+        "grumpy",
+        "calm"
+      ]
+    },
+    {
+      "id": "npc_4",
+      "text": {
+        "en_us": "{sound}! That person has the look of a trainer! Go talk to them, {trainer}! Challenge them! I'm ready!",
+        "pt_br": "{sound}! Aquela pessoa tem cara de treinador! Vai falar com ela, {trainer}! Desafia ela! Tô pront{s:o|a|o}!"
+      },
+      "when": {
+        "near": "npc",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "npc_5",
+      "text": {
+        "en_us": "{sound}~ That person waved at us. I think. Let's wave back, just in case, {trainer}.",
+        "pt_br": "{sound}~ Aquela pessoa acenou pra gente. Acho. {trainer}, vamos acenar de volta, por via das dúvidas."
+      },
+      "when": {
+        "near": "npc",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "npc_6",
+      "text": {
+        "en_us": "{sound}. More people. Wonderful. Don't stop to chat, {trainer}. Please don't stop to chat.",
+        "pt_br": "{sound}. Mais gente. Maravilha. Não para pra conversar, {trainer}. Por favor, não para pra conversar."
+      },
+      "when": {
+        "near": "npc",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "npc_7",
+      "text": {
+        "en_us": "{sound_long}. Every person we meet on the road has a story. Some of them are worth stopping for.",
+        "pt_br": "{sound_long}. Toda pessoa que a gente encontra no caminho tem uma história. Algumas valem a parada."
+      },
+      "when": {
+        "near": "npc",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "npc_8",
+      "text": {
+        "en_us": "{sound}! Who's that? What are they doing here? Where are they going? {trainer}, can we ask? Let's ask!",
+        "pt_br": "{sound}! Quem é aquele? O que tá fazendo aqui? Pra onde tá indo? {trainer}, a gente pode perguntar? Vamos perguntar!"
+      },
+      "when": {
+        "near": "npc",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "trader_1",
+      "text": {
+        "en_us": "{sound}! A Wandering Trader with llamas! Look at all the stuff on its blanket! Do they take emeralds, {trainer}?",
+        "pt_br": "{sound}! Um Vendedor Ambulante com lhamas! Olha quanta coisa no pano dele! Será que aceita esmeralda, {trainer}?"
+      },
+      "when": {
+        "near": "wandering_trader"
+      }
+    },
+    {
+      "id": "trader_2",
+      "text": {
+        "en_us": "{sound}. That Trader drinks invisibility potions at night. I want one. For science. And pranks.",
+        "pt_br": "{sound}. Aquele Vendedor bebe poção de invisibilidade de noite. Quero uma. Pela ciência. E pelas pegadinhas."
+      },
+      "when": {
+        "near": "wandering_trader",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trader_3",
+      "text": {
+        "en_us": "{sound}! The llamas are spitting! {trainer}, why are they spitting? I didn't do anything! (°o°)",
+        "pt_br": "{sound}! As lhamas tão cuspindo! {trainer}, por que tão cuspindo? Eu não fiz nada! (°o°)"
+      },
+      "when": {
+        "near": "wandering_trader",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "villager_1",
+      "text": {
+        "en_us": "{sound}. Even the Villagers ran inside from the rain. Smart people. Very smart.",
+        "pt_br": "{sound}. Até os Aldeões correram pra dentro por causa da chuva. Gente esperta. Muito esperta."
+      },
+      "when": {
+        "near": "villager",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      }
+    },
+    {
+      "id": "villager_2",
+      "text": {
+        "en_us": "{sound}... the Villagers are all in bed. Shh. Let's not ring the bell by accident, {trainer}.",
+        "pt_br": "{sound}... os Aldeões tão todos na cama. Shh. Não vamos tocar o sino sem querer, {trainer}."
+      },
+      "when": {
+        "near": "villager",
+        "time": "night"
+      }
+    },
+    {
+      "id": "villager_3",
+      "text": {
+        "en_us": "{sound}! That Villager is carrying bread! Ask nicely, {trainer}. Ask very nicely.",
+        "pt_br": "{sound}! Aquele Aldeão tá carregando pão! Pede com educação, {trainer}. Pede com muita educação."
+      },
+      "when": {
+        "near": "villager",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "villager_4",
+      "text": {
+        "en_us": "{sound}~ I'll keep my flame small around the Villagers. Their houses are made of wood. And hay. Lots of hay.",
+        "pt_br": "{sound}~ Vou deixar meu fogo pequeno perto dos Aldeões. As casas deles são de madeira. E de feno. Muito feno."
+      },
+      "when": {
+        "near": "villager",
+        "type": "fire",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "villager_5",
+      "text": {
+        "en_us": "{sound}. The Villagers keep looking up at me. I'm trying to walk carefully. Their doors are very small.",
+        "pt_br": "{sound}. Os Aldeões ficam olhando pra cima pra mim. Tô tentando andar com cuidado. As portas deles são muito pequenas."
+      },
+      "when": {
+        "near": "villager",
+        "size": "tall"
+      }
+    }
+  ]
+}

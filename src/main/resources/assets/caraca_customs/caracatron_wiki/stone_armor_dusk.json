@@ -1,0 +1,91 @@
+{
+  "category": "explanation",
+  "group": "stone_armor",
+  "tier": "advanced",
+  "subject": "caraca_customs:dusk_stone_chestplate",
+  "order": 60,
+  "title": {
+    "en_us": "Dusk Stone Armor",
+    "pt_br": "Armadura de Pedra do Crepúsculo"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/stone_armor_dusk.png",
+      "width": 240,
+      "height": 52
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Effects",
+        "pt_br": "Efeitos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **Hidden from mobs**: no mob goes after you, not even the Warden or Piglins, and the ones already chasing you lose interest.\n• **Giving yourself away**: hitting a monster lets every mob see you for 1.5 seconds, so the one you hit can strike back.\n• **Look Endermen in the eyes** without making them angry.\n• **Withering hits**: your melee and bow hits give the target Wither II for 5 seconds.",
+        "pt_br": "• **Escondido dos mobs**: nenhum mob vai atrás de você, nem o Warden nem os Piglins, e os que já te perseguiam perdem o interesse.\n• **Se entregando**: bater num monstro deixa todos os mobs te verem por 1,5 segundo, então o que você acertou pode revidar.\n• **Olhe os Endermen nos olhos** sem irritá-los.\n• **Golpes que murcham**: seus golpes corpo a corpo e de arco dão Wither II ao alvo por 5 segundos."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Two pieces** of the set turn every effect on, and every set also gives **5 more hearts** (10 health). **Any piece** lights the place up like a **{item:minecraft:torch}**, and **four pieces**, even from different sets, shine as bright as the **{item:caraca_customs:caracatron_3000}**. It protects like netherite. It **never breaks**: at its last point of durability it stops protecting and gives no effects until it's repaired on an **{item:minecraft:anvil}** with **{item:minecraft:netherite_ingot}** (each one brings back a third, so 3 make it like new).",
+        "pt_br": "**Duas peças** do conjunto ligam todos os efeitos, e todo conjunto também dá **5 corações a mais** (10 de vida). **Qualquer peça** ilumina como uma **{item:minecraft:torch}**, e **quatro peças**, mesmo de conjuntos diferentes, brilham tanto quanto o **{item:caraca_customs:caracatron_3000}**. Ela protege como netherita. Ela **nunca quebra**: no último ponto de durabilidade para de proteger e não dá efeito nenhum até ser consertada numa **{item:minecraft:anvil}** com **{item:minecraft:netherite_ingot}** (cada um recupera um terço, então 3 a deixam nova)."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Tip: hit and step back. After 1.5 seconds without hitting a monster, every mob forgets you again.",
+        "pt_br": "Dica: bata e se afaste. Depois de 1,5 segundo sem bater num monstro, todos os mobs te esquecem de novo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafting",
+        "pt_br": "Criação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A netherite piece and **2× {item:cobblemon:dusk_stone}** on a **{item:minecraft:smithing_table}**, with no template.",
+        "pt_br": "Uma peça de netherita e **2× {item:cobblemon:dusk_stone}** numa **{item:minecraft:smithing_table}**, sem molde."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "crafting",
+      "layout": "smithing",
+      "show_name": true,
+      "grid": [
+        ["minecraft:netherite_helmet", "minecraft:netherite_chestplate", "minecraft:netherite_leggings", "minecraft:netherite_boots"],
+        "cobblemon:dusk_stone"
+      ],
+      "result": [
+        "caraca_customs:dusk_stone_helmet",
+        "caraca_customs:dusk_stone_chestplate",
+        "caraca_customs:dusk_stone_leggings",
+        "caraca_customs:dusk_stone_boots"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Healing Machine",
+    "pt_br": "Máquina de Cura"
+  },
+  "subject": "cobblemon:healing_machine",
+  "order": 30
+}

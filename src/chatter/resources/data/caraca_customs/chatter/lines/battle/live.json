@@ -1,0 +1,987 @@
+{
+  "lines": [
+    {
+      "id": "win_01",
+      "text": {
+        "en_us": "{sound}! We're ahead, {foe}. Keep up if you can!",
+        "pt_br": "{sound}! Estamos na frente, {foe}. Acompanha se conseguir!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "win_02",
+      "text": {
+        "en_us": "{sound}. This is going our way. Stay focused, {trainer}, {foe} isn't done yet.",
+        "pt_br": "{sound}. Isso tá indo do nosso jeito. Foco, {trainer}, {foe} ainda não acabou."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "win_03",
+      "text": {
+        "en_us": "{sound}! Ha! {foe}, are you even trying? This is too easy!",
+        "pt_br": "{sound}! Rá! {foe}, você tá pelo menos tentando? Tá fácil demais!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "win_04",
+      "text": {
+        "en_us": "{sound}! We're winning! We're winning, {trainer}! (ﾉ≧∀≦)ﾉ",
+        "pt_br": "{sound}! Estamos ganhando! Estamos ganhando, {trainer}! (ﾉ≧∀≦)ﾉ"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "win_05",
+      "text": {
+        "en_us": "{sound}. The advantage is ours. No reason to rush, {foe}.",
+        "pt_br": "{sound}. A vantagem é nossa. Sem pressa, {foe}."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "lose_01",
+      "text": {
+        "en_us": "{sound}... We're behind, but I'm not giving up on you, {trainer}!",
+        "pt_br": "{sound}... Estamos atrás, mas não vou desistir de você, {trainer}!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "lose_02",
+      "text": {
+        "en_us": "{sound}... {foe}'s side is stronger right now. I'll do what I can.",
+        "pt_br": "{sound}... O lado de {foe} tá mais forte agora. Vou fazer o que der."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "lose_03",
+      "text": {
+        "en_us": "{sound}! Don't get comfortable, {foe}. It's not over until it's over.",
+        "pt_br": "{sound}! Não se acostuma, {foe}. Só acaba quando termina."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "lose_04",
+      "text": {
+        "en_us": "{sound_long}... {foe} is winning... I don't like this... (╥﹏╥)",
+        "pt_br": "{sound_long}... {foe} tá ganhando... não tô gostando disso... (╥﹏╥)"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lose_05",
+      "text": {
+        "en_us": "{sound}. Behind, then. One good turn can change everything, {foe}.",
+        "pt_br": "{sound}. Atrás, então. Um bom turno muda tudo, {foe}."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "even_01",
+      "text": {
+        "en_us": "{sound}. Neck and neck with {foe}. Next move decides a lot.",
+        "pt_br": "{sound}. Pau a pau com {foe}. O próximo golpe decide muita coisa."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "even"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "even_02",
+      "text": {
+        "en_us": "{sound}! A real fight! {foe} is as tough as I am!",
+        "pt_br": "{sound}! Uma luta de verdade! {foe} é tão forte quanto eu!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "even"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "even_03",
+      "text": {
+        "en_us": "{sound}. Even so far. Let's not make the first mistake, {trainer}.",
+        "pt_br": "{sound}. Empatados até agora. Não vamos ser os primeiros a errar, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "even"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "last_01",
+      "text": {
+        "en_us": "{sound}. It's just me now. I won't fall to you, {foe}.",
+        "pt_br": "{sound}. Agora sou só eu. Não vou cair pra você, {foe}."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "last_stand"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "last_02",
+      "text": {
+        "en_us": "{sound}... Everyone else is down. I have to hold on, {trainer}.",
+        "pt_br": "{sound}... Todo mundo caiu. Eu tenho que aguentar, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "last_stand"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "last_03",
+      "text": {
+        "en_us": "{sound}! You knocked out my whole team, {foe}? Now you deal with me.",
+        "pt_br": "{sound}! Derrubou o time inteiro, {foe}? Agora é comigo."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "last_stand"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "last_04",
+      "text": {
+        "en_us": "{sound_long}... I'm the only one left... I'll try my best, {trainer}... (；へ：)",
+        "pt_br": "{sound_long}... só sobrou eu... vou dar o meu melhor, {trainer}... (；へ：)"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "last_stand",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "foelast_01",
+      "text": {
+        "en_us": "{sound}! You're the last one, {foe}. Let's finish this.",
+        "pt_br": "{sound}! Só sobrou você, {foe}. Vamos terminar isso."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "foe_last"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "foelast_02",
+      "text": {
+        "en_us": "{sound}. Only {foe} left on their side. Careful, the last one always fights hardest.",
+        "pt_br": "{sound}. Só {foe} do lado de lá. Cuidado, o último sempre luta mais."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "foe_last"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "foelast_03",
+      "text": {
+        "en_us": "{sound}! One more, {trainer}! Just {foe} and we win!",
+        "pt_br": "{sound}! Só mais um, {trainer}! Só {foe} e a gente vence!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "foe_last"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "myhit_01",
+      "text": {
+        "en_us": "{sound}! {foe} can't handle my type. Let me at it!",
+        "pt_br": "{sound}! {foe} não aguenta o meu tipo. Deixa comigo!"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "super"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "myhit_02",
+      "text": {
+        "en_us": "{sound}. Bad matchup for you, {foe}. Good one for me.",
+        "pt_br": "{sound}. Confronto ruim pra você, {foe}. Bom pra mim."
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "super"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "myhit_03",
+      "text": {
+        "en_us": "{sound}! Oh, {foe}, you picked the wrong opponent today!",
+        "pt_br": "{sound}! Ah, {foe}, você escolheu o oponente errado hoje!"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "super",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "myhit_04",
+      "text": {
+        "en_us": "{sound}! I'm strong against {foe}! I just know it! (๑•̀ㅂ•́)و✧",
+        "pt_br": "{sound}! Eu sou forte contra {foe}! Eu sei que sou! (๑•̀ㅂ•́)و✧"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "super",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "myres_01",
+      "text": {
+        "en_us": "{sound}. {foe} shrugs off my type. I'll have to hit harder.",
+        "pt_br": "{sound}. {foe} nem liga pro meu tipo. Vou ter que golpear com mais força."
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "resisted"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "myres_02",
+      "text": {
+        "en_us": "{sound}. My type doesn't do much to {foe}. We need another plan, {trainer}.",
+        "pt_br": "{sound}. Meu tipo quase não faz nada em {foe}. Precisamos de outro plano, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "resisted"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "myres_03",
+      "text": {
+        "en_us": "{sound}... I'm not made for fighting {foe}. Still, I'll try.",
+        "pt_br": "{sound}... Eu não fui feit{s:o|a|e} pra lutar com {foe}. Mesmo assim, vou tentar."
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "resisted"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "myimm_01",
+      "text": {
+        "en_us": "{sound}! My attacks pass right through {foe}! That's not fair!",
+        "pt_br": "{sound}! Meus ataques atravessam {foe}! Isso não é justo!"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "immune"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "myimm_02",
+      "text": {
+        "en_us": "{sound}. {foe} is out of my reach. Maybe someone else should take this one, {trainer}.",
+        "pt_br": "{sound}. {foe} tá fora do meu alcance. Talvez outro devesse lutar essa, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "immune"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "myimm_03",
+      "text": {
+        "en_us": "{sound}... I can't even touch {foe}... (´；ω；`)",
+        "pt_br": "{sound}... eu nem consigo encostar em {foe}... (´；ω；`)"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "immune",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "foehit_01",
+      "text": {
+        "en_us": "{sound_long}... {foe}'s type is all wrong for me... be careful, {trainer}.",
+        "pt_br": "{sound_long}... O tipo de {foe} é péssimo pra mim... cuidado, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "super"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "foehit_02",
+      "text": {
+        "en_us": "{sound}. {foe} has the upper hand by type. Doesn't mean I'll lose.",
+        "pt_br": "{sound}. {foe} tem vantagem de tipo. Não quer dizer que eu vou perder."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "super"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "foehit_03",
+      "text": {
+        "en_us": "{sound}! Of all the Pokémon out there, it had to be {foe}...",
+        "pt_br": "{sound}! De todos os Pokémon do mundo, tinha que ser {foe}..."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "super"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "foehit_04",
+      "text": {
+        "en_us": "{sound}. {foe} hits where I'm weak. I'll have to be faster.",
+        "pt_br": "{sound}. {foe} acerta onde eu sou frac{s:o|a|e}. Vou ter que ser mais rápid{s:o|a|e}."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "super",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "foeimm_01",
+      "text": {
+        "en_us": "{sound}! {foe}'s attacks can't touch me. Go ahead, try.",
+        "pt_br": "{sound}! Os ataques de {foe} não me atingem. Pode tentar."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "immune"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "foeimm_02",
+      "text": {
+        "en_us": "{sound}! Nothing {foe} has works on me. This is fun!",
+        "pt_br": "{sound}! Nada do que {foe} tem funciona em mim. Que divertido!"
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "immune"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "foeimm_03",
+      "text": {
+        "en_us": "{sound}. {foe}'s type does nothing to me. Let's use that, {trainer}.",
+        "pt_br": "{sound}. O tipo de {foe} não faz nada comigo. Vamos aproveitar, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "immune"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "low_01",
+      "text": {
+        "en_us": "{sound_long}... I'm running out of strength, {trainer}... {foe} is too much...",
+        "pt_br": "{sound_long}... minhas forças tão acabando, {trainer}... {foe} é demais..."
+      },
+      "when": {
+        "event": "in_battle",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "low_02",
+      "text": {
+        "en_us": "{sound}... Still standing. You'll have to do better, {foe}.",
+        "pt_br": "{sound}... Ainda de pé. Vai ter que fazer melhor, {foe}."
+      },
+      "when": {
+        "event": "in_battle",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "low_03",
+      "text": {
+        "en_us": "{sound}! I'm hurt, not finished! Hear that, {foe}?",
+        "pt_br": "{sound}! Tô ferid{s:o|a|e}, não acabad{s:o|a|e}! Ouviu, {foe}?"
+      },
+      "when": {
+        "event": "in_battle",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "low_04",
+      "text": {
+        "en_us": "{sound_long}... it hurts, {trainer}... {foe} is so strong... (╥_╥)",
+        "pt_br": "{sound_long}... tá doendo, {trainer}... {foe} é tão forte... (╥_╥)"
+      },
+      "when": {
+        "event": "in_battle",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "foelow_01",
+      "text": {
+        "en_us": "{sound}! {foe} is almost down! One more hit!",
+        "pt_br": "{sound}! {foe} tá quase caindo! Mais um golpe!"
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "foelow_02",
+      "text": {
+        "en_us": "{sound}. {foe} is barely standing. Don't let it recover, {trainer}.",
+        "pt_br": "{sound}. {foe} mal se aguenta. Não dá tempo pra recuperar, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "foelow_03",
+      "text": {
+        "en_us": "{sound}. Look at you, {foe}. Wobbling already.",
+        "pt_br": "{sound}. Olha só você, {foe}. Já tá cambaleando."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "foelow_04",
+      "text": {
+        "en_us": "{sound}... {foe} looks really hurt. Let's end this quickly, it's kinder.",
+        "pt_br": "{sound}... {foe} já sofreu demais. Vamos acabar logo, é mais gentil."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "stage_01",
+      "text": {
+        "en_us": "{sound}! I feel stronger! Get ready, {foe}!",
+        "pt_br": "{sound}! Tô me sentindo mais forte! Se prepara, {foe}!"
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": [
+          "raised_attack",
+          "raised_sp_attack"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "stage_02",
+      "text": {
+        "en_us": "{sound}! I'm so fast now! Can you even see me, {foe}?",
+        "pt_br": "{sound}! Tô rápid{s:o|a|e} demais! Consegue me ver, {foe}?"
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": "raised_speed"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "stage_03",
+      "text": {
+        "en_us": "{sound}. I'm solid now. Hit me all you want, {foe}.",
+        "pt_br": "{sound}. Agora eu tô firme. Pode me acertar à vontade, {foe}."
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": [
+          "raised_defense",
+          "raised_sp_defense"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stage_04",
+      "text": {
+        "en_us": "{sound}. My attacks feel weak... {foe} got to me.",
+        "pt_br": "{sound}. Meus ataques tão fracos... {foe} me afetou."
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": [
+          "lowered_attack",
+          "lowered_sp_attack"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "stage_05",
+      "text": {
+        "en_us": "{sound}... I feel so slow. {foe} will get every move first.",
+        "pt_br": "{sound}... Tô tão lent{s:o|a|e}. {foe} vai agir primeiro toda vez."
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": "lowered_speed"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "stage_06",
+      "text": {
+        "en_us": "{sound}... I can't take many more hits like this, {trainer}.",
+        "pt_br": "{sound}... Não aguento muitos golpes assim, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "stage": [
+          "lowered_defense",
+          "lowered_sp_defense"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fstage_01",
+      "text": {
+        "en_us": "{sound}... {foe} is powering up. That's not good.",
+        "pt_br": "{sound}... {foe} tá ficando mais forte. Isso não é bom."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_stage": [
+          "raised_attack",
+          "raised_sp_attack"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fstage_02",
+      "text": {
+        "en_us": "{sound}! {foe} keeps getting faster! Stand still!",
+        "pt_br": "{sound}! {foe} fica cada vez mais rápido! Fica parado!"
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_stage": "raised_speed"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fstage_03",
+      "text": {
+        "en_us": "{sound}. {foe} is weakening. Our plan is working, {trainer}.",
+        "pt_br": "{sound}. {foe} tá enfraquecendo. Nosso plano tá dando certo, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_stage": [
+          "lowered_attack",
+          "lowered_defense",
+          "lowered_speed"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "long_01",
+      "text": {
+        "en_us": "{sound}... This is taking forever, {foe}. Just give up already.",
+        "pt_br": "{sound}... Isso tá demorando demais, {foe}. Desiste logo."
+      },
+      "when": {
+        "event": "in_battle",
+        "turn": "long"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "long_02",
+      "text": {
+        "en_us": "{sound}. A long fight. Patience wins these, {trainer}.",
+        "pt_br": "{sound}. Uma luta longa. Paciência vence essas, {trainer}."
+      },
+      "when": {
+        "event": "in_battle",
+        "turn": "long"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "long_03",
+      "text": {
+        "en_us": "{sound}... are we done yet? I'm tired... (´-ω-`)",
+        "pt_br": "{sound}... já acabou? Tô cansad{s:o|a|e}... (´-ω-`)"
+      },
+      "when": {
+        "event": "in_battle",
+        "turn": "long",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mix_01",
+      "text": {
+        "en_us": "{sound}... Hurt and behind. Perfect time for a comeback, right, {trainer}?",
+        "pt_br": "{sound}... Ferid{s:o|a|e} e atrás. Hora perfeita pra uma virada, né, {trainer}?"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "losing",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mix_02",
+      "text": {
+        "en_us": "{sound}! {foe} is almost done and we're ahead. Finish it!",
+        "pt_br": "{sound}! {foe} tá quase no fim e a gente tá na frente. Termina isso!"
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "winning",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mix_03",
+      "text": {
+        "en_us": "{sound}! We're behind, but my type beats {foe}. Leave it to me!",
+        "pt_br": "{sound}! Estamos atrás, mas meu tipo vence {foe}. Deixa comigo!"
+      },
+      "when": {
+        "event": "in_battle",
+        "my_hit": "super",
+        "battle": "losing"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mix_04",
+      "text": {
+        "en_us": "{sound_long}... one more hit from {foe} and I'm out... {trainer}, maybe switch me?",
+        "pt_br": "{sound_long}... mais um golpe de {foe} e eu caio... {trainer}, me troca?"
+      },
+      "when": {
+        "event": "in_battle",
+        "foe_hit": "super",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mix_05",
+      "text": {
+        "en_us": "{sound}. I'm the last one standing, but you're barely up, {foe}. Let's see who falls first.",
+        "pt_br": "{sound}. Sou {s:o último|a última|o último} de pé, mas você mal se aguenta, {foe}. Vamos ver quem cai primeiro."
+      },
+      "when": {
+        "event": "in_battle",
+        "battle": "last_stand",
+        "foe_health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

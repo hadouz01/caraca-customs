@@ -1,0 +1,598 @@
+{
+  "lines": [
+    {
+      "id": "cool_1",
+      "text": {
+        "en_us": "{sound}, I can handle things on my own now, {trainer}. Just so you know.",
+        "pt_br": "{sound}, eu já sei me virar sozinh{s:o|a|e}, {trainer}. Só pra você saber."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "cool_2",
+      "text": {
+        "en_us": "{sound}. Don't make a big deal out of it, but that last battle was pretty good, {trainer}.",
+        "pt_br": "{sound}. Não faz alarde, mas aquela última batalha foi bem boa, {trainer}."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mood_1",
+      "text": {
+        "en_us": "{trainer}, do we really have to walk all the way to that mountain? ...Fine. But I'm not smiling the whole way. {sound}.",
+        "pt_br": "{trainer}, a gente tem mesmo que andar até aquela montanha? ...Tá. Mas não vou sorrir o caminho todo. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "train_1",
+      "text": {
+        "en_us": "I've been getting stronger. I can feel it. Next battle, let me go first. {sound}.",
+        "pt_br": "Eu tô ficando mais forte. Dá pra sentir. Na próxima batalha, me deixa ir primeiro. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "think_1",
+      "text": {
+        "en_us": "Sometimes I wonder what I'll become after I evolve again. {sound_twice}!",
+        "pt_br": "Às vezes eu fico pensando no que eu vou virar quando evoluir de novo. {sound_twice}!"
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "style_1",
+      "text": {
+        "en_us": "{trainer}, how do I look? Be honest. Actually, don't. I know I look great. {sound}.",
+        "pt_br": "{trainer}, como eu tô? Seja sincer{t:o|a|e}. Na verdade, não precisa. Eu sei que eu tô ótim{s:o|a|e}. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "rival_1",
+      "text": {
+        "en_us": "There's a Pokémon around here I want to beat. Not saying who. {sound}.",
+        "pt_br": "Tem um Pokémon por aqui que eu quero vencer. Não vou dizer quem. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "sky_1",
+      "text": {
+        "en_us": "This place isn't bad. Not bad at all. {sound}.",
+        "pt_br": "Esse lugar não é ruim. Nem um pouco. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "plan_1",
+      "text": {
+        "en_us": "{sound}! You know, {trainer}, I've got ideas for our next battle. Want to hear them?",
+        "pt_br": "{sound}! Sabe, {trainer}, eu tenho umas ideias pra próxima batalha. Quer ouvir?"
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "help_1",
+      "text": {
+        "en_us": "If you need me, just say so, {trainer}. I'm not gonna say it twice. {sound}.",
+        "pt_br": "Se precisar de mim, é só falar, {trainer}. Não vou repetir. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "{sound}! ...You're alright, {trainer}. More than alright. Don't let it go to your head.",
+        "pt_br": "{sound}! ...Você é legal, {trainer}. Mais do que legal. Não vai se achar por isso."
+      },
+      "when": {
+        "age": "teen",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "love_2",
+      "text": {
+        "en_us": "I'd follow you anywhere, {trainer}. Even into a cave full of Zubat. {sound}.",
+        "pt_br": "Eu te seguiria pra qualquer lugar, {trainer}. Até numa caverna cheia de Zubat. {sound}."
+      },
+      "when": {
+        "age": "teen",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "distant_1",
+      "text": {
+        "en_us": "I'm only here because I have nowhere better to be. {sound}.",
+        "pt_br": "Eu só tô aqui porque não tenho lugar melhor pra ir. {sound}."
+      },
+      "when": {
+        "age": "teen",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "Night walks are kind of nice. Quiet. {sound}.",
+        "pt_br": "Caminhar de noite é meio legal. Tranquilo. {sound}."
+      },
+      "when": {
+        "age": "teen",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I'm not tired. I just walk slower to look cool. {sound}.",
+        "pt_br": "{sound_long}... Não tô cansad{s:o|a|e}. Só ando devagar pra parecer estilos{s:o|a|e}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "The little ones keep following me around. It's... fine. I guess. {sound_long}~",
+        "pt_br": "Os pequenos ficam me seguindo pra todo lado. Tá... tudo bem. Acho. {sound_long}~"
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... I don't need help. ...Okay, maybe a little help. Just this once.",
+        "pt_br": "{sound_long}... Não preciso de ajuda. ...Tá, talvez um pouquinho. Só dessa vez."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "One day I'm going to battle a Champion. Remember I said that. {sound_long}~",
+        "pt_br": "Um dia eu vou batalhar com um Campeão. Lembra que eu disse isso. {sound_long}~"
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "more_5",
+      "text": {
+        "en_us": "You've been a good trainer lately, {trainer}. I noticed. That's all. {sound}.",
+        "pt_br": "{sound_long}... Você tem sido {t:um bom|uma boa|um bom} treinador{t:|a|} ultimamente, {trainer}. Eu reparei. Só isso."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "more_6",
+      "text": {
+        "en_us": "Music, battles, exploring. That's all I need. And snacks. {sound_long}~",
+        "pt_br": "Música, batalha, exploração. É tudo que eu preciso. E petiscos. {sound_long}~"
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I'm not saying I'm the best on the team. I'm just thinking it.",
+        "pt_br": "{sound}. Não tô dizendo que sou o melhor do time. Só tô pensando."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Sometimes I just want to walk without talking. Is that okay, {trainer}? {sound}.",
+        "pt_br": "Às vezes eu só quero andar sem falar. Tudo bem, {trainer}? {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}, that battle earlier, {trainer}? I had it under control. Mostly.",
+        "pt_br": "{sound}, aquela batalha de antes, {trainer}? Eu tinha tudo sob controle. Quase tudo."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I'm figuring out who I want to be. Stronger, for sure. {sound}.",
+        "pt_br": "Tô descobrindo quem eu quero ser. Mais fort{s:e|e|e}, com certeza. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "The little ones asked me for advice. Me. Weird, right, {trainer}? {sound}.",
+        "pt_br": "Os pequenos me pediram conselho. Pra mim. Estranho, né, {trainer}? {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound_twice}. Don't tell anyone, but I still like belly rubs, {trainer}.",
+        "pt_br": "{sound_twice}. {trainer}, não conta pra ninguém, mas eu ainda gosto de carinho na barriga."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "I've been watching how you battle, {trainer}. You're getting better. {sound}. Like me.",
+        "pt_br": "Tenho reparado como você batalha, {trainer}. Tá melhorando. {sound}. Que nem eu."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Why does everyone treat me like a kid, {trainer}? I can handle a lot more. {sound}!",
+        "pt_br": "Por que todo mundo me trata como criança, {trainer}? Eu aguento bem mais. {sound}!"
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. That sunset is kind of... nice. Okay, really nice.",
+        "pt_br": "{sound}. Esse pôr do sol é meio... bonito. Tá, muito bonito."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I want to travel the whole world someday. You're coming, obviously, {trainer}. {sound}.",
+        "pt_br": "Quero viajar o mundo inteiro um dia. Você vem, óbvio, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}... I'm not sulking. I'm reflecting. There's a difference.",
+        "pt_br": "{sound}... Não tô emburrad{s:o|a|e}. Tô refletindo. Tem diferença."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Rivals keep you sharp. I should find one. A Gym Leader? The Ender Dragon? Got any suggestions? {sound}.",
+        "pt_br": "Rivais deixam a gente afiad{s:o|a|e}. Eu devia arranjar um. Um Líder de Ginásio? O Dragão do Ender? Alguma sugestão? {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. Let me pick the path this time. Trust me, I've got a good feeling, {trainer}.",
+        "pt_br": "{sound}. Me deixa escolher o caminho dessa vez. Confia, tenho um pressentimento bom, {trainer}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I used to be scared of so many things. Now only a few. {sound}. Progress.",
+        "pt_br": "Eu tinha medo de tanta coisa. Agora só de algumas. {sound}. Progresso."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}. {trainer}, you know what? I'm glad you caught me. There, I said it.",
+        "pt_br": "{sound_long}. Sabe de uma coisa? {trainer}, fico feliz que você me capturou. Pronto, falei."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "I've got new moves in mind. Let's train later, just us two, {trainer}. {sound}.",
+        "pt_br": "Tô com golpes novos na cabeça. Vamos treinar mais tarde, só nós dois, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. Everyone's so loud today. I'll be over here if you need me, {trainer}.",
+        "pt_br": "{sound}. Todo mundo tá barulhento hoje. Vou ficar aqui se precisar de mim, {trainer}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "I'm not the strongest yet, but I'm not the weakest either. {sound}. Middle is fine. For now.",
+        "pt_br": "Ainda não sou {s:o|a|e} mais fort{s:e|e|e}, mas também não sou {s:o|a|e} mais frac{s:o|a|e}. {sound}. O meio tá bom. Por enquanto."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}! That was a cool move you called earlier, {trainer}. Did you plan it?",
+        "pt_br": "{sound}! Aquele golpe que você pediu foi maneiro, {trainer}. Você planejou?"
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I don't need a nap. My eyes just close sometimes. On their own. {sound}...",
+        "pt_br": "Não preciso de soneca. Meus olhos só fecham às vezes. Sozinhos. {sound}..."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. {trainer}, want to hear something embarrassing? ...Never mind. Forget I asked.",
+        "pt_br": "{sound}. {trainer}, quer ouvir uma coisa vergonhosa? ...Esquece. Finge que eu não perguntei."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "Next time, let me handle the tough opponent. I want to prove something. {sound}.",
+        "pt_br": "Da próxima vez, deixa o oponente difícil comigo. Quero provar uma coisa. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}. You're kind of my favorite human, {trainer}. Kind of. A lot.",
+        "pt_br": "{sound}. Você é meio que meu humano favorito, {trainer}. Meio que. Muito."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "I keep thinking about my next evolution. {trainer}, will I still like the same stuff? {sound}.",
+        "pt_br": "Fico pensando na minha próxima evolução. {trainer}, vou continuar gostando das mesmas coisas? {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound_twice}. This music in my head won't stop. Want me to hum it, {trainer}?",
+        "pt_br": "{sound_twice}. Essa música na minha cabeça não para. Quer que eu cantarole, {trainer}?"
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "Training is boring. Winning is not. So I train. {sound}.",
+        "pt_br": "Treinar é chato. Vencer não é. Então eu treino. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "{sound}. I'll admit it: you have good taste in Pokémon, {trainer}. You picked me.",
+        "pt_br": "{sound}. {trainer}, vou admitir: você tem bom gosto pra Pokémon. Me escolheu."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "The world is bigger than I thought. Kind of scary, kind of exciting. {sound}.",
+        "pt_br": "O mundo é maior do que eu pensava. Meio assustador, meio empolgante. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "{sound}. If you ever need to talk, I'm, {trainer}... around. Whatever.",
+        "pt_br": "{sound}. Se um dia precisar conversar, eu tô, {trainer}... por aí. Tanto faz."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "I helped a lost Pokémon today. Not a big deal. {sound}. Okay, it was a little cool.",
+        "pt_br": "Ajudei um Pokémon perdido hoje. Nada demais. {sound}. Tá, foi um pouquinho legal."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_31",
+      "text": {
+        "en_us": "Race you to the top of that hill, {trainer}. Last one there fights the next Spider. {sound}.",
+        "pt_br": "Aposto corrida até o topo daquele morro, {trainer}. Quem chegar por último enfrenta a próxima Aranha. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "brave",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_32",
+      "text": {
+        "en_us": "I've got a reputation to keep. Can't be seen losing to a Caterpie. {sound}.",
+        "pt_br": "Tenho uma reputação a zelar. Não posso ser visto perdendo pra um Caterpie. {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_33",
+      "text": {
+        "en_us": "{sound}. Thanks for not giving up on me back then. I remember.",
+        "pt_br": "{sound}. Valeu por não desistir de mim naquela época. Eu lembro."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_34",
+      "text": {
+        "en_us": "Do you ever feel like you're stuck between two versions of yourself, {trainer}? {sound}...",
+        "pt_br": "Você já sentiu que tá preso entre duas versões de si mesmo, {trainer}? {sound}..."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_35",
+      "text": {
+        "en_us": "Let's do something nobody's done before, {trainer}. Like making friends with a Ghast. ...Is that possible? {sound}.",
+        "pt_br": "Vamos fazer algo que ninguém nunca fez, {trainer}. Tipo fazer amizade com um Ghast. ...Será que dá? {sound}."
+      },
+      "when": {
+        "age": "teen"
+      }
+    }
+  ]
+}

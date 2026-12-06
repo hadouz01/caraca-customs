@@ -1,0 +1,512 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Steel thorns, iron vines. I'm a garden that can't be cut down.",
+        "pt_br": "{sound}. Espinhos de aço, cipós de ferro. Sou um jardim que não dá pra cortar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Water, Electric, Psychic, Rock, Dragon, Steel and Fairy barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Água, Elétrico, Psíquico, Pedra, Dragão, Aço e Fada mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire types. Four times the pain. Burns my leaves AND melts my steel. My only real nightmare.",
+        "pt_br": "{sound}. Tipos Fogo. Quatro vezes a dor. Queima minhas folhas E derrete meu aço. Meu único pesadelo de verdade."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I hang from cave ceilings and drop on intruders. Iron spikes, rooted to stone. Look up, {trainer}. Always.",
+        "pt_br": "{sound}. Fico pendurad{s:o|a|e} no teto das cavernas e caio em cima dos invasores. Espinhos de ferro, enraizados na pedra. Olha pra cima, {trainer}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. My roots pull iron from the rock. That's what my spikes are made of. Slow work. Strong results.",
+        "pt_br": "{sound}. Minhas raízes puxam ferro da rocha. É disso que meus espinhos são feitos. Trabalho lento. Resultado forte."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I swung on my vine and clanged into a minecart. It sounded like a bell! Clang! Hehe.",
+        "pt_br": "{sound}~ Balancei no meu cipó e bati num carrinho de mina. Soou igual sino! Clang! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Rust spots on my leaves. Or leaves on my rust spots. I'm never sure which is which.",
+        "pt_br": "{sound}. Manchas de ferrugem nas folhas. Ou folhas nas manchas de ferrugem. Nunca sei qual é qual."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Grass types are soft. Steel types are cold. I'm neither. I'm a thorn that won't break.",
+        "pt_br": "{sound}. Tipos Planta são frágeis. Tipos Aço são frios. Eu não sou nenhum dos dois. Sou um espinho que não quebra."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Touch me and you'll get stabbed by an iron thorn. Not personal. Just how I'm built.",
+        "pt_br": "{sound}. Encosta em mim e você leva uma espetada de espinho de ferro. Nada pessoal. Só é assim que eu sou feit{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water rusts me a little and feeds me a lot. I've made my peace with it.",
+        "pt_br": "{sound}. A água me enferruja um pouco e me alimenta muito. Fiz as pazes com isso."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I fold my spikes in when you're near, {trainer}. It's uncomfortable. I do it anyway. Every time.",
+        "pt_br": "{sound}. Recolho meus espinhos quando você tá perto, {trainer}. É desconfortável. Faço mesmo assim. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Iron thorns, short temper. Stay out of reach today, {trainer}.",
+        "pt_br": "{sound}. Espinho de ferro, pavio curto. Fica fora de alcance hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I hung over your tent all night. Anything that got close got a spike. Nothing got close. You slept fine.",
+        "pt_br": "{sound}. Fiquei pendurad{s:o|a|e} em cima da sua barraca a noite toda. O que chegasse perto levava espinho. Nada chegou. Você dormiu bem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop knocking on my spikes. They're not a door. They're very, very sharp.",
+        "pt_br": "{sound}. Para de bater nos meus espinhos. Não são porta. São muito, muito afiados."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dropped from the ceiling right in front of the Villager! Clang! He's still running! Hehe!",
+        "pt_br": "{sound}! Caí do teto bem na frente do aldeão! Clang! Ele ainda tá correndo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Bats sleep next to me on the cave ceiling. I hold very still so I don't spike them. They trust me.",
+        "pt_br": "{sound}. Morcegos dormem do meu lado no teto da caverna. Fico bem parad{s:o|a|e} pra não espetar. Eles confiam em mim."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Swing! Clang! Swing! Clang! I'm the noisiest plant in the world!",
+        "pt_br": "{sound}! Balança! Clang! Balança! Clang! Sou a planta mais barulhenta do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Plants are soft and die. Steel is hard and lasts. I'm both. Will I last, or will I wilt?",
+        "pt_br": "{sound}. Plantas são frágeis e morrem. Aço é resistente e dura. Eu sou os dois. Vou durar ou vou murchar?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. My leaves love it. My steel hates it. Rust by evening. Half of me is happy.",
+        "pt_br": "{sound}. Chuva. Minhas folhas adoram. Meu aço odeia. Ferrugem até a noite. Metade de mim tá feliz."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sun. Dry steel, happy leaves. Both halves agree for once. A good day.",
+        "pt_br": "{sound}~ Sol. Aço seco, folhas felizes. As duas metades concordam pra variar. Um bom dia."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Underground. Ceiling to hang from. Iron in the rock. This is home, {trainer}.",
+        "pt_br": "{sound}~ Debaixo da terra. Teto pra me pendurar. Ferro na rocha. Isso é casa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! A cave with plants AND iron! The perfect home! I'm finding a ceiling right now!",
+        "pt_br": "{sound}! Uma caverna com planta E ferro! A casa perfeita! Vou achar um teto agora mesmo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "biome": [
+          "lush_caves",
+          "dripstone_caves"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Iron ore nearby. My roots are tingling. Can I dig in for a minute, {trainer}? It's like a vitamin.",
+        "pt_br": "{sound}. Minério de ferro aqui perto. Minhas raízes tão formigando. Posso enfiar elas um minuto, {trainer}? É tipo vitamina."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "block": [
+          "ore",
+          "metal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Burns leaves. Melts steel. Everything I am, it destroys. Keep it far away, {trainer}.",
+        "pt_br": "{sound}. Fogo. Queima folha. Derrete aço. Tudo que eu sou, ele destrói. Mantém bem longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Spikes ready! Clang!",
+        "pt_br": "{sound}! Saí! Espinhos prontos! Clang!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit iron thorns. Ouch. Hehe.",
+        "pt_br": "{sound}! {foe} bateu em espinho de ferro. Ai. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought fire. Leaves burned, steel softened. Of course. Always fire.",
+        "pt_br": "{sound}... {foe} trouxe fogo. Folha queimada, aço amolecido. Claro. Sempre fogo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... spikes bent, leaves torn, {trainer}. Let me hang somewhere dark and cool. I'll mend.",
+        "pt_br": "{sound}... espinhos tortos, folhas rasgadas, {trainer}. Me deixa pendurar num lugar escuro e fresco. Eu me conserto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is steel like me. But {mate} doesn't have leaves. I feel a little sorry for {mate}.",
+        "pt_br": "{sound}. {mate} é de aço igual eu. Mas {mate} não tem folha. Tenho um pouquinho de pena de {mate}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Iron roots, steel thorns, green heart. Hard to break. Harder to get close to. You did, {trainer}.",
+        "pt_br": "{sound}. Raízes de ferro, espinhos de aço, coração verde. Difícil de quebrar. Mais difícil ainda de chegar perto. Você chegou, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

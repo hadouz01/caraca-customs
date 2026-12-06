@@ -1,0 +1,494 @@
+{
+  "lines": [
+    {
+      "id": "t_01",
+      "text": {
+        "en_us": "{sound}~ The other day I was dying of heat, and {mate} made a little rain just for me. :3",
+        "pt_br": "{sound}~ Outro dia eu tava morrendo de calor, e {m:o|a|o} {mate} fez um pouquinho de chuva só pra mim. :3"
+      },
+      "when": {
+        "type": "grass",
+        "mate_type": "water"
+      }
+    },
+    {
+      "id": "t_02",
+      "text": {
+        "en_us": "{sound}. {mate} splashed me \"by accident\" again. My flame almost went out. Suspicious.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} me molhou \"sem querer\" de novo. Minha chama quase apagou. Suspeito."
+      },
+      "when": {
+        "type": "fire",
+        "mate_type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "t_03",
+      "text": {
+        "en_us": "{sound_twice}! {mate} dried me off with a warm breath after my swim! Best towel ever!",
+        "pt_br": "{sound_twice}! {m:O|A|O} {mate} me secou com um sopro quentinho depois do meu mergulho! Melhor toalha do mundo!"
+      },
+      "when": {
+        "type": "water",
+        "mate_type": "fire"
+      }
+    },
+    {
+      "id": "t_04",
+      "text": {
+        "en_us": "{sound}... I stay a few steps away from {mate}. For {mate}'s sake. Leaves and fire don't mix.",
+        "pt_br": "{sound}... fico uns passos longe d{m:o|a|o} {mate}. Pelo bem d{m:ele|ela|ele}. Folha e fogo não combinam."
+      },
+      "when": {
+        "type": "fire",
+        "mate_type": "grass"
+      }
+    },
+    {
+      "id": "t_05",
+      "text": {
+        "en_us": "{sound}... {mate} is nice, but I sleep on the far side of the campfire. Just in case.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} é legal, mas eu durmo do outro lado da fogueira. Só por garantia."
+      },
+      "when": {
+        "type": "grass",
+        "mate_type": "fire"
+      }
+    },
+    {
+      "id": "t_06",
+      "text": {
+        "en_us": "{sound}. {mate} keeps asking me to \"charge the water.\" I keep saying no. It's for {mate}'s own good.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} vive me pedindo pra \"eletrificar a água\". Eu sempre digo não. É pro bem d{m:ele|ela|ele}."
+      },
+      "when": {
+        "type": "electric",
+        "mate_type": "water"
+      }
+    },
+    {
+      "id": "t_07",
+      "text": {
+        "en_us": "{sound}... {mate} sparks when excited. I sit far away during the excited parts.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} solta faísca quando fica animad{m:o|a|o}. Eu sento bem longe nessas horas."
+      },
+      "when": {
+        "type": "water",
+        "mate_type": "electric"
+      }
+    },
+    {
+      "id": "t_08",
+      "text": {
+        "en_us": "{sound}. {mate} melted my snowman. {mate} said sorry. I'm still thinking about forgiving.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} derreteu meu boneco de neve. Pediu desculpa. Ainda tô pensando se perdoo."
+      },
+      "when": {
+        "type": "ice",
+        "mate_type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "t_09",
+      "text": {
+        "en_us": "{sound_twice}~ My Ghost moves go right through {mate}. And {mate}'s go right through me. We call it a draw.",
+        "pt_br": "{sound_twice}~ Meus golpes de Fantasma atravessam {m:o|a|o} {mate}. E os d{m:ele|ela|ele} me atravessam. A gente chama de empate."
+      },
+      "when": {
+        "type": "ghost",
+        "mate_type": "normal"
+      }
+    },
+    {
+      "id": "t_10",
+      "text": {
+        "en_us": "{sound}! {mate} floated through a wall and scared me! Not fair! I can't even hit back!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} atravessou uma parede e me deu um susto! Não vale! Eu nem consigo revidar!"
+      },
+      "when": {
+        "type": "normal",
+        "mate_type": "ghost"
+      }
+    },
+    {
+      "id": "t_11",
+      "text": {
+        "en_us": "{sound}. {mate} reads my moves before I make them. Sparring with {mate} is humbling.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} lê meus golpes antes de eu fazer. Treinar com {m:ele|ela|ele} é uma lição de humildade."
+      },
+      "when": {
+        "type": "fighting",
+        "mate_type": "psychic"
+      }
+    },
+    {
+      "id": "t_12",
+      "text": {
+        "en_us": "{sound}... I can't read {mate}'s mind at all. It's like a wall of shadow. It bothers me.",
+        "pt_br": "{sound}... não consigo ler a mente d{m:o|a|o} {mate} de jeito nenhum. É como uma parede de sombra. Isso me incomoda."
+      },
+      "when": {
+        "type": "psychic",
+        "mate_type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_13",
+      "text": {
+        "en_us": "Hehe, {mate} keeps trying to read my mind. Joke's on {mate}. There's nothing in here but snacks. {sound}.",
+        "pt_br": "Hehe, {m:o|a|o} {mate} vive tentando ler minha mente. Azar d{m:ele|ela|ele}. Aqui só tem lanche. {sound}."
+      },
+      "when": {
+        "type": "dark",
+        "mate_type": "psychic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "t_14",
+      "text": {
+        "en_us": "{sound}~ I offered to carry {mate} up to the clouds. {mate} said the ground is fine, thank you, {trainer}.",
+        "pt_br": "{sound}~ Ofereci levar {m:o|a|o} {mate} até as nuvens, {trainer}. {m:Ele|Ela|Ele} disse que o chão tá ótimo, obrigad{m:o|a|o}."
+      },
+      "when": {
+        "type": "flying",
+        "mate_type": "ground"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "t_15",
+      "text": {
+        "en_us": "{sound}. {mate} keeps showing off in the sky. Some of us like our feet on the ground.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} vive se exibindo no céu. Tem gente que gosta do pé no chão."
+      },
+      "when": {
+        "moves": "walk",
+        "type": "ground",
+        "mate_type": "flying"
+      }
+    },
+    {
+      "id": "t_16",
+      "text": {
+        "en_us": "{sound}... {mate} could take me down in one move. We don't talk about it. We're friends.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} me derrubava com um golpe só. A gente não fala disso. Somos amigos."
+      },
+      "when": {
+        "type": "rock",
+        "mate_type": [
+          "water",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "t_17",
+      "text": {
+        "en_us": "{sound}... {mate} looked at me like I was a snack earlier. {mate} SAID it was a joke.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} me olhou como se eu fosse um petisco mais cedo. {m:Ele|Ela|Ele} DISSE que era brincadeira."
+      },
+      "when": {
+        "type": "bug",
+        "mate_type": "flying"
+      }
+    },
+    {
+      "id": "t_18",
+      "text": {
+        "en_us": "{sound}. {mate} is small and sparkly and somehow terrifying. I keep my distance.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} é pequen{m:o|a|o}, brilhante e, de algum jeito, assustador{m:|a|}. Mantenho distância."
+      },
+      "when": {
+        "type": "dragon",
+        "mate_type": "fairy"
+      }
+    },
+    {
+      "id": "t_19",
+      "text": {
+        "en_us": "{sound}~ {mate} gets nervous when I'm around. I don't know why. I'm adorable.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} fica nervos{m:o|a|o} quando eu tô por perto. Não sei por quê. Eu sou adorável."
+      },
+      "when": {
+        "type": "fairy",
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_20",
+      "text": {
+        "en_us": "{sound}. {mate} gets a bit too warm when we sit together. My metal heats up. I move away a little.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} esquenta demais quando a gente senta junto. Meu metal fica quente. Eu me afasto um pouquinho."
+      },
+      "when": {
+        "type": "steel",
+        "mate_type": "fire"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "t_21",
+      "text": {
+        "en_us": "{sound}. I'm careful around {mate}. One wrong move and {mate} would need a Pecha Berry.",
+        "pt_br": "{sound}. Tomo cuidado perto d{m:o|a|o} {mate}. Um movimento errado e {m:ele|ela|ele} ia precisar de uma Fruta Pecha."
+      },
+      "when": {
+        "type": "poison",
+        "mate_type": [
+          "grass",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "t_22",
+      "text": {
+        "en_us": "{sound}... {mate} nibbled one of my leaves. \"Just a taste,\" {mate} said. I'm watching {mate} now.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} mordiscou uma das minhas folhas. \"Só pra provar\", {m:ele|ela|ele} disse. Agora tô de olho."
+      },
+      "when": {
+        "type": "grass",
+        "mate_type": "bug"
+      }
+    },
+    {
+      "id": "t_23",
+      "text": {
+        "en_us": "{sound}! {mate} wants to fly through the next storm while I charge the clouds. Terrible idea. Let's do it.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} quer voar na próxima tempestade enquanto eu carrego as nuvens. Péssima ideia. Vamos fazer."
+      },
+      "when": {
+        "type": "electric",
+        "mate_type": "flying"
+      }
+    },
+    {
+      "id": "t_24",
+      "text": {
+        "en_us": "{sound}~ {mate} gets nervous when I play near the river. I never splash {mate}. ...On purpose.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} fica nervos{m:o|a|o} quando eu brinco perto do rio. Eu nunca molho {m:ele|ela|ele}. ...De propósito."
+      },
+      "when": {
+        "type": "water",
+        "mate_type": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "scared",
+        "playful"
+      ]
+    },
+    {
+      "id": "t_25",
+      "text": {
+        "en_us": "{sound}. {mate} shivers when I sneeze. I sneeze a lot. Just saying.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} treme quando eu espirro. Eu espirro bastante. Só comentando."
+      },
+      "when": {
+        "type": "ice",
+        "mate_type": [
+          "dragon",
+          "grass",
+          "flying",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "t_26",
+      "text": {
+        "en_us": "{mate} is see-through! I can see the trees behind {mate}! Is {mate} sick? {sound}? (°o°)",
+        "pt_br": "{m:O|A|O} {mate} é transparente! Dá pra ver as árvores atrás d{m:ele|ela|ele}! {m:Ele|Ela|Ele} tá doente? {sound}? (°o°)"
+      },
+      "when": {
+        "mate_type": "ghost",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "t_27",
+      "text": {
+        "en_us": "{sound}... I sleep next to {mate} every night. Warmest spot on the team. (zzz)",
+        "pt_br": "{sound}... durmo do lado d{m:o|a|o} {mate} toda noite. É o lugar mais quentinho do time. (zzz)"
+      },
+      "when": {
+        "mate_type": "fire",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "t_28",
+      "text": {
+        "en_us": "{sound}... {mate}, stand between me and the sun? You're the only cold thing for miles.",
+        "pt_br": "{sound}... {mate}, fica entre mim e o sol? Você é a única coisa gelada num raio de quilômetros."
+      },
+      "when": {
+        "mate_type": "ice",
+        "climate": "hot",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "t_29",
+      "text": {
+        "en_us": "{sound}. Good thing {mate} is here. {mate}'s sparks light up the whole cave.",
+        "pt_br": "{sound}. Ainda bem que {m:o|a|o} {mate} tá aqui. As faíscas d{m:ele|ela|ele} iluminam a caverna inteira."
+      },
+      "when": {
+        "mate_type": "electric",
+        "place": "underground"
+      }
+    },
+    {
+      "id": "t_30",
+      "text": {
+        "en_us": "{sound}~ Hey, {mate}, a little splash? Please? It's so hot today.",
+        "pt_br": "{sound}~ Ei, {mate}, uma borrifadinha? Por favor? Tá tão quente hoje."
+      },
+      "when": {
+        "mate_type": "water",
+        "climate": "hot"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "t_31",
+      "text": {
+        "en_us": "{sound}... I think {mate} can hear what I'm thinking. ...Hi, {mate}. I like you, {trainer}. Stop listening now.",
+        "pt_br": "{sound}... acho que {m:o|a|o} {mate} escuta o que eu penso. ...Oi, {mate}. Gosto de você, {trainer}. Para de escutar agora."
+      },
+      "when": {
+        "mate_type": "psychic"
+      }
+    },
+    {
+      "id": "t_32",
+      "text": {
+        "en_us": "{sound}! {mate} challenged me to a sparring match! Finally, someone who gets it!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} me desafiou pra um treino de luta! Finalmente alguém que entende!"
+      },
+      "when": {
+        "mate_type": "fighting",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "t_33",
+      "text": {
+        "en_us": "{sound_twice}! {mate} is a real dragon! I want to be a dragon too! Can I? Can I?",
+        "pt_br": "{sound_twice}! {m:O|A|O} {mate} é um dragão de verdade! Eu também quero ser dragão! Posso? Posso?"
+      },
+      "when": {
+        "mate_type": "dragon",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "t_34",
+      "text": {
+        "en_us": "{sound}? {mate}'s antennae twitch right before it rains. How does {mate} know before me?",
+        "pt_br": "{sound}? As antenas d{m:o|a|o} {mate} tremem logo antes de chover. Como {m:ele|ela|ele} sabe antes de mim?"
+      },
+      "when": {
+        "mate_type": "bug",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "t_35",
+      "text": {
+        "en_us": "{sound}... {mate} hasn't seen the sun in hours. {mate} is wilting. Let's head up soon.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} não vê o sol há horas. Tá murchando. Vamos subir logo."
+      },
+      "when": {
+        "mate_type": "grass",
+        "place": "underground"
+      }
+    },
+    {
+      "id": "t_36",
+      "text": {
+        "en_us": "{sound}... {mate}, please tell me you saved some water. Please.",
+        "pt_br": "{sound}... {mate}, por favor me diz que você guardou um pouco de água. Por favor."
+      },
+      "when": {
+        "mate_type": "water",
+        "biome": "desert"
+      }
+    },
+    {
+      "id": "t_37",
+      "text": {
+        "en_us": "{sound}! {mate}, the undead hate fire! Your turn!",
+        "pt_br": "{sound}! {mate}, morto-vivo odeia fogo! Sua vez!"
+      },
+      "when": {
+        "mate_type": "fire",
+        "near": [
+          "zombie",
+          "husk",
+          "skeleton",
+          "stray"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_38",
+      "text": {
+        "en_us": "{sound}... {mate} tried to make friends with that Skeleton. It didn't go well.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} tentou fazer amizade com aquele Esqueleto. Não deu muito certo."
+      },
+      "when": {
+        "mate_type": "ghost",
+        "near": [
+          "skeleton",
+          "zombie"
+        ]
+      }
+    },
+    {
+      "id": "t_39",
+      "text": {
+        "en_us": "{sound}~ {mate} flew to the top of the peak and came back with a feather for me.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} voou até o topo do pico e voltou com uma pena pra mim."
+      },
+      "when": {
+        "mate_type": "flying",
+        "biome": "mountain"
+      }
+    }
+  ]
+}

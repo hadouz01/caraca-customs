@@ -1,0 +1,47 @@
+{
+  "category": "crafting",
+  "group": "regular_balls",
+  "tier": "basic",
+  "subject": "regular_balls",
+  "order": 20,
+  "title": {
+    "en_us": "Crafting Regular Poké Balls",
+    "pt_br": "Criando Pokébolas Regulares"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Every Regular Poké Ball takes 4 apricorns and one **{regular_material}** in the middle. The top and left apricorns pick the Poké Ball's first color, the right and bottom ones the second. Each recipe makes 4.",
+        "pt_br": "Toda Pokébola Regular leva 4 bolotas e um **{regular_material}** no meio. As bolotas de cima e da esquerda escolhem a primeira cor da Pokébola, as da direita e de baixo a segunda. Cada receita faz 4."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Single color Poké Balls take 4 apricorns of the same color. A Poké Ball and 2 apricorns of one color also turn into a Poké Ball of another color: look for them in the recipe book.",
+        "pt_br": "As Pokébolas de uma cor só levam 4 bolotas da mesma cor. Uma Pokébola e 2 bolotas de uma cor também viram uma Pokébola de outra cor: procure essas receitas no livro de receitas."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

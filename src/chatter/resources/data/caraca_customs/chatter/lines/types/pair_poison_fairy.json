@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Pretty AND poisonous! Like a toxic flower! Smell me! ...Actually, don't. Hehe~",
+        "pt_br": "{sound}~ Bonit{s:o|a|e} E venenos{s:o|a|e}! Tipo uma flor tóxica! Me cheira! ...Na verdade, não. Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting types barely scratch me. Bug, Grass, Fairy and Dark barely do either. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Lutador mal me arranha. Inseto, Planta, Fada e Sombrio também não. Dragões nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Psychic and Steel. Things that bury my sparkle, see through my charm or shrug off my venom. Mean.",
+        "pt_br": "{sound}. Terrestre, Psíquico e Aço. Coisas que enterram meu brilho, enxergam através do meu charme ou ignoram meu veneno. Malvados."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fairy tales always have a poisoned apple. Nobody ever asks the apple how it feels. I'm the apple.",
+        "pt_br": "{sound}. Conto de fadas sempre tem uma maçã envenenada. Ninguém pergunta pra maçã como ela se sente. Eu sou a maçã."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. My sparkle is real. So is my venom. People see one and forget the other. That's their mistake.",
+        "pt_br": "{sound}. Meu brilho é de verdade. Meu veneno também. As pessoas veem um e esquecem do outro. Erro delas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I gave the Villager a pretty flower! He sniffed it and turned a little green! Oops! Hehe~",
+        "pt_br": "{sound}~ Dei uma flor bonita pro aldeão! Ele cheirou e ficou meio verde! Ops! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I'm a fairy! I sparkle! I'm also toxic, so admire me from a distance, {trainer}! But do admire me! ✧",
+        "pt_br": "{sound}~ Sou uma fada! Eu brilho! Também sou tóxic{s:o|a|e}, então me admira de longe, {trainer}! Mas admira! ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The prettiest mushrooms are the most toxic. The brightest frogs too. Pretty and dangerous go together. Like me.",
+        "pt_br": "{sound}. Os cogumelos mais bonitos são os mais tóxicos. Os sapos mais coloridos também. Bonito e perigoso andam juntos. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sparkles that sting. Magic that sickens. A fairy with a dark secret. Not so secret. I glow purple.",
+        "pt_br": "{sound}. Brilho que arde. Magia que adoece. Uma fada com um segredo sombrio. Nem tão secreto. Eu brilho roxo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons fear fairies. Fairies with venom? Dragons don't even come close. Hehe.",
+        "pt_br": "{sound}. Dragões temem fadas. Fadas com veneno? Dragão nem chega perto. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I wish I could give you a hug, {trainer}. I can't. So I'll sparkle extra bright whenever you look at me! That's my hug! ✧",
+        "pt_br": "{sound}~ Queria poder te dar um abraço, {trainer}. Não posso. Então vou brilhar bem forte toda vez que você olhar pra mim! Esse é meu abraço! ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My sparkle is purple today, {trainer}. Very purple. You know what that means. Stay back.",
+        "pt_br": "{sound}. Meu brilho tá roxo hoje, {trainer}. Bem roxo. Você sabe o que isso quer dizer. Fica longe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I made you a flower crown, {trainer}. Then I realized my touch is toxic. So I left it on a rock for the rain to wash. Wear it tomorrow, okay?",
+        "pt_br": "{sound}... fiz uma coroa de flores pra você, {trainer}. Aí lembrei que meu toque é tóxico. Deixei numa pedra pra chuva lavar. Usa amanhã, tá?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone wants to touch the pretty fairy. Then they get sick and blame me. Read the colors, people!",
+        "pt_br": "{sound}. Todo mundo quer tocar na fada bonita. Aí fica doente e me culpa. Lê as cores, gente!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I sprinkled sparkly dust on the Villager's bread! He sneezed glitter all day! Hehe~ Mostly harmless! Mostly!",
+        "pt_br": "{sound}~ Salpiquei pó brilhante no pão do aldeão! Ele espirrou purpurina o dia todo! Hehe~ Quase inofensivo! Quase!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon wanted to play with me. I played with it from a few steps away. Tossing berries. Never touching. It still laughed.",
+        "pt_br": "{sound}. Um Pokémon pequeno quis brincar comigo. Brinquei de uns passos de distância. Jogando fruta. Sem encostar. Ele riu mesmo assim."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Sparkle! Sting! Twirl! Sting! Pretty and deadly! Wheee! ✧",
+        "pt_br": "{sound}! Brilha! Arde! Gira! Arde! Bonit{s:o|a|e} e mortal! Uhuul! ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fairies bring wonder. Poison brings sickness. What am I bringing to the world? Both? Can both be good?",
+        "pt_br": "{sound}. Fadas trazem encanto. Veneno traz doença. O que eu tô trazendo pro mundo? Os dois? Os dois podem ser bons?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}... rain washes my venom away for a little while. For a little while, I'm just a fairy. I wish it lasted.",
+        "pt_br": "{sound}... a chuva lava meu veneno por um tempinho. Por um tempinho, sou só uma fada. Queria que durasse."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sunshine! My sparkle is pink AND purple today! Pretty and poison, both glowing!",
+        "pt_br": "{sound}~ Sol! Meu brilho tá rosa E roxo hoje! Bonito e veneno, os dois brilhando!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. My sparkle glows purple in the silver light. Beautiful and a little scary. Like me.",
+        "pt_br": "{sound}~ Lua cheia. Meu brilho fica roxo na luz prateada. Lindo e um pouco assustador. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Toxic mushrooms everywhere! It's like a fairy garden made just for me!",
+        "pt_br": "{sound}! Cogumelo tóxico pra todo lado! É tipo um jardim de fada feito só pra mim!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "biome": [
+          "swamp",
+          "mushroom_fields",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Flowers! I'll admire them without touching. They're too pretty to wilt.",
+        "pt_br": "{sound}~ Flores! Vou admirar sem tocar. São bonitas demais pra murchar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A potion cauldron. Fairy magic and poison in one pot. I could make something wonderful. Or terrible.",
+        "pt_br": "{sound}. Um caldeirão de poção. Magia de fada e veneno num pote só. Eu podia fazer algo maravilhoso. Ou terrível."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "block": [
+          "brewing_stand",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello! Admire from a distance, please! ✧",
+        "pt_br": "{sound}~ Oi! Admirem de longe, por favor! ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got dazzled AND poisoned! Pretty and deadly! Hehe~",
+        "pt_br": "{sound}~ {foe} levou brilho E veneno! Bonito e mortal! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was immune to my venom and blind to my sparkle. Rude. Very rude.",
+        "pt_br": "{sound}... {foe} era imune ao meu veneno e cego pro meu brilho. Grosseria. Muita grosseria."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my sparkle is dim and my venom is thin, {trainer}. Toss me something sweet. From there.",
+        "pt_br": "{sound}... meu brilho tá fraco e meu veneno tá ralo, {trainer}. Me joga alguma coisa doce. Daí."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is the only friend who can sit right next to me! Toxic duo forever! ✧",
+        "pt_br": "{sound}~ {mate} é quem pode sentar bem do meu lado! Dupla tóxica pra sempre! ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ],
+        "mate_type": "poison"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Pretty and poisonous, sparkly and stinging. I can't hug you, {trainer}. But I'll always shine for you. ✧",
+        "pt_br": "{sound}~ Bonit{s:o|a|e} e venenos{s:o|a|e}, brilhante e ardid{s:o|a|e}. Não posso te abraçar, {trainer}. Mas sempre vou brilhar pra você. ✧"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

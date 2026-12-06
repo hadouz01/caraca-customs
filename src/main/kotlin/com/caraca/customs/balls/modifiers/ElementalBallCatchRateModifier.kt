@@ -13,8 +13,8 @@ import net.minecraft.world.entity.LivingEntity
  * Catch rate modifier of the elemental Poké Balls.
  *
  * The boosted multiplier applies when the target has one of the ball's [types] or a status tied to them (Burn for
- * Fire, Paralysis for Electric, Poison for Poison, Freeze for Ice), and doubles while it's asleep. Multipliers are read
- * from [DynamicConfig] on every call, so config changes apply right away.
+ * Fire, Paralysis for Electric, Poison for Poison, Freeze for Ice). Multipliers are read from
+ * [DynamicConfig] on every call, so config changes apply right away.
  *
  * @property ballNameId Path of the ball's identifier.
  * @property types Types that boost the catch rate.
@@ -41,8 +41,8 @@ class ElementalBallCatchRateModifier(
     /**
      * Checks whether the boosted multiplier applies to a target.
      *
-     * @param targetTypes Elemental types of the target Pokémon.
-     * @param status Active persistent status of the target, if any.
+     * @param targetTypes Types of the Pokémon.
+     * @param status Its status, if any.
      * @return `true` if a type or a type-bound status matches.
      */
     fun isConditionMet(targetTypes: Iterable<ElementalType>, status: PersistentStatus?): Boolean =
@@ -51,22 +51,22 @@ class ElementalBallCatchRateModifier(
     /**
      * Gets the multiplier for a target, read live from the config.
      *
-     * @param targetTypes Types of the target.
-     * @param status Status of the target, if any.
-     * @return The default multiplier, or the boosted one (doubled while asleep) when [isConditionMet].
+     * @param targetTypes Types of the Pokémon.
+     * @param status Its status, if any.
+     * @return The default multiplier, or the boosted one when [isConditionMet].
      */
     fun resolveMultiplier(targetTypes: Iterable<ElementalType>, status: PersistentStatus?): Float {
         val config = DynamicConfig.getPokeBallConfigFor(ballNameId)
         if (!isConditionMet(targetTypes, status)) {
             return config.defaultCaptureRate
         }
-        return if (status == Statuses.SLEEP) config.boostedCaptureRate * 2.0f else config.boostedCaptureRate
+        return config.boostedCaptureRate
     }
 
     /**
      * Whether a status is tied to one of the ball's types.
      *
-     * @param pokemonStatus Status of the target.
+     * @param pokemonStatus Status of the Pokémon.
      */
     fun verifyStatus(pokemonStatus: PersistentStatus?): Boolean {
         if (pokemonStatus == null) return false

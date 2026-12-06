@@ -1,0 +1,171 @@
+{
+  "lines": [
+    {
+      "id": "ele_1",
+      "text": {
+        "en_us": "One must always walk with grace, even through mud. {sound}.",
+        "pt_br": "A gente deve sempre andar com elegância, até na lama. {sound_twice}!"
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "ele_2",
+      "text": {
+        "en_us": "Did you see how I moved in that battle, {trainer}? Like a dance. {sound}~",
+        "pt_br": "Você viu como eu me movi naquela batalha, {trainer}? Feito uma dança. {sound}~"
+      },
+      "when": {
+        "temperament": "elegant"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ele_3",
+      "text": {
+        "en_us": "Rain ruins my look. Please, a little shelter, {trainer}? {sound}.",
+        "pt_br": "A chuva estraga meu visual. Por favor, um abriguinho, {trainer}? {sound}."
+      },
+      "when": {
+        "temperament": "elegant",
+        "weather": "rain",
+        "not_likes": "rain"
+      }
+    },
+    {
+      "id": "ele_4",
+      "text": {
+        "en_us": "A little grooming never hurt anyone. {trainer}, give me a moment. {sound}~",
+        "pt_br": "Um pouco de cuidado com a aparência nunca fez mal. {trainer}, me dá um momento. {sound}~"
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "ele_5",
+      "text": {
+        "en_us": "{sound}, you have good taste, {trainer}. You chose me, after all.",
+        "pt_br": "{sound}, você tem bom gosto, {trainer}. Afinal, me escolheu."
+      },
+      "when": {
+        "temperament": "elegant",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "One must always look one's best. Even on a dirt road. Especially next to a Grimer. {sound}~",
+        "pt_br": "É preciso estar sempre impecável. Mesmo numa estrada de terra. Principalmente do lado de um Grimer. {sound}~"
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Grace in battle, grace in rest, grace in everything. {sound}.",
+        "pt_br": "Elegância na batalha, elegância no descanso, elegância em tudo. {sound}."
+      },
+      "when": {
+        "temperament": "elegant"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. {trainer}, mud? On my coat? Unacceptable. Please, a cloth.",
+        "pt_br": "{sound}. {trainer}, lama? No meu pelo? Inaceitável. Por favor, um pano."
+      },
+      "when": {
+        "temperament": "elegant"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I move like water and strike like lightning. Beautifully. {sound}~",
+        "pt_br": "Me movo como água e ataco como raio. Lindamente. {sound}~"
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. A refined palate deserves refined berries. Not that bruised one.",
+        "pt_br": "{sound}. Um paladar refinado merece frutas refinadas. Não essa amassada."
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{trainer}, did you see my twirl in that battle? Pure art. {sound}~",
+        "pt_br": "Viu meu giro naquela batalha, {trainer}? Pura arte. {sound}~"
+      },
+      "when": {
+        "temperament": "elegant"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}~ The ballroom of nature: flowers, moonlight and me.",
+        "pt_br": "{sound_long}~ O salão de baile da natureza: flores, luar e eu."
+      },
+      "when": {
+        "temperament": "elegant",
+        "weather": "clear",
+        "time": "night"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Manners matter, {trainer}. Even with opponents. {sound}.",
+        "pt_br": "Boas maneiras importam, {trainer}. Até com oponentes. {sound}."
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ Brush my fur, {trainer}? It's not vanity, it's maintenance.",
+        "pt_br": "{sound}~ Escova meu pelo, {trainer}? Não é vaidade, é manutenção."
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Beauty fades. Style is eternal. {sound}.",
+        "pt_br": "A beleza passa. O estilo é eterno. {sound}."
+      },
+      "when": {
+        "temperament": "elegant"
+      }
+    }
+  ]
+}

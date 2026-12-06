@@ -1,0 +1,105 @@
+{
+  "lines": [
+    {
+      "id": "sea_01",
+      "text": {
+        "en_us": "{sound}~ The water at night is dark and calm. The squids glow down there. I can see them.",
+        "pt_br": "{sound}~ A água de noite fica escura e calma. As lulas brilham lá embaixo. Dá pra ver."
+      },
+      "when": {
+        "time": "night",
+        "place": "water",
+        "moves": "swim"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sea_02",
+      "text": {
+        "en_us": "{sound}... I can't see the bottom at night. Something could be right under us. Let's get out, {trainer}.",
+        "pt_br": "{sound}... de noite não dá pra ver o fundo. Pode ter alguma coisa bem embaixo da gente. {trainer}, vamos sair."
+      },
+      "when": {
+        "time": "night",
+        "place": "water",
+        "not_moves": "swim"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sea_03",
+      "text": {
+        "en_us": "{sound}! I saw dolphins jumping out there! Or Wailmer, {trainer}? Something big and happy!",
+        "pt_br": "{sound}! Vi golfinhos pulando lá longe! Ou Wailmer, {trainer}? Alguma coisa grande e feliz!"
+      },
+      "when": {
+        "time": "day",
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "beach"
+        ],
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sea_04",
+      "text": {
+        "en_us": "{sound_twice}! The sea is calling! Can I go out to the deep water for a while, {trainer}?",
+        "pt_br": "{sound_twice}! O mar tá chamando! Posso ir pra água funda um pouquinho, {trainer}?"
+      },
+      "when": {
+        "time": "day",
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "beach"
+        ],
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sky_01",
+      "text": {
+        "en_us": "{sound}! The sky is so blue and empty! Room for everyone! Let's fly, {trainer}!",
+        "pt_br": "{sound}! O céu tá tão azul e vazio! Tem espaço pra todo mundo! {trainer}, vamos voar!"
+      },
+      "when": {
+        "weather": "clear",
+        "sky": "open",
+        "time": "day",
+        "body": "bird"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sky_02",
+      "text": {
+        "en_us": "{sound}... the clouds keep moving and never arrive anywhere. I kind of like that.",
+        "pt_br": "{sound}... as nuvens não param de andar e nunca chegam em lugar nenhum. Até que eu gosto disso."
+      },
+      "when": {
+        "weather": "clear",
+        "sky": "open",
+        "time": "day",
+        "clouds": "on",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

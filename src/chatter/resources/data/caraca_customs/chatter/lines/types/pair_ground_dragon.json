@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon of the desert. Sand in my scales, earthquakes in my steps.",
+        "pt_br": "{sound}. Um dragão do deserto. Areia nas escamas, terremoto nos passos."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric does nothing to me. Fire, Poison and Rock barely touch me. Desert dragons are tough.",
+        "pt_br": "{sound}. Elétrico não faz nada comigo. Fogo, Veneno e Pedra mal me atingem. Dragão do deserto é resistente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. Water, Dragon and Fairy too. The cold is my worst enemy.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. Água, Dragão e Fada também. O frio é meu pior inimigo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I dig through the desert like a shark through water. Fins out, sand flying. Then I strike.",
+        "pt_br": "{sound}. Cavo o deserto feito tubarão na água. Barbatana pra fora, areia voando. Depois ataco."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Sandstorms follow me. Not because I call them. Because they recognize me.",
+        "pt_br": "{sound}. Tempestades de areia me seguem. Não porque eu chamo. Porque elas me reconhecem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I swam under the Villager's field! Only my fin showed! He thinks a sand shark lives there! ...He's right! Hehe!",
+        "pt_br": "{sound}~ Nadei debaixo do campo do aldeão! Só minha barbatana aparecia! Ele acha que mora um tubarão de areia lá! ...E mora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Dragons rule the sky. I rule the ground. Every grain of sand trembles when I pass.",
+        "pt_br": "{sound}. Dragões reinam no céu. Eu reino no chão. Cada grão de areia treme quando eu passo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Dig! Dive! Burst out! Roar! I'm a sand tsunami!",
+        "pt_br": "{sound}! Cava! Mergulha! Explode pra fora! Ruge! Sou um tsunami de areia!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sharp fins, rough scales, a hunter's heart. The desert is harsh. So am I.",
+        "pt_br": "{sound}. Barbatana afiada, escama áspera, coração de caçador. O deserto é cruel. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ice. Even a little frost and my whole body slows down. Dragons and ground both hate cold. I hate it twice.",
+        "pt_br": "{sound}. Gelo. Até um pouquinho de geada e meu corpo inteiro fica lento. Dragão e terra odeiam frio. Eu odeio em dobro."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. A desert dragon answers to no one. Except you, {trainer}. Only you.",
+        "pt_br": "{sound}. Dragão do deserto não responde a ninguém. Menos você, {trainer}. Só você."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Annoy me again and I'll swim under your feet and knock you flat, {trainer}.",
+        "pt_br": "{sound}. Me irrita de novo e eu nado debaixo dos seus pés e te derrubo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Sandstorm coming. Stand behind me. My scales will take it. You won't get a grain in your eyes.",
+        "pt_br": "{sound}. Tempestade de areia vindo. Fica atrás de mim. Minhas escamas aguentam. Você não vai levar nem um grão no olho."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Grass. Soft dirt. Puddles. Where's the sand? Where's the heat? I'm miserable.",
+        "pt_br": "{sound}. Grama. Terra fofa. Poça. Cadê a areia? Cadê o calor? Tô miserável."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I popped out of the sand right behind the Villager and roared! He's still running! Hehe!",
+        "pt_br": "{sound}! Saí da areia bem atrás do aldeão e rugi! Ele ainda tá correndo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A herd was lost in a sandstorm. I dug a trench to guide them out. They followed my fin to safety.",
+        "pt_br": "{sound}. Um rebanho se perdeu numa tempestade de areia. Cavei uma vala pra guiar eles. Seguiram minha barbatana até ficar seguros."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Earthquake! Sandstorm! Roar! The desert dragon is unstoppable!",
+        "pt_br": "{sound}! Terremoto! Tempestade de areia! Rugido! O dragão do deserto é imparável!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Deserts were once seas. Maybe I was once a sea dragon. Maybe I'm still swimming. Just in sand now.",
+        "pt_br": "{sound_long}. Desertos já foram mares. Talvez eu já tenha sido dragão do mar. Talvez eu ainda esteja nadando. Só que na areia agora."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Scorching sun! Hot sand! This is perfect dragon weather!",
+        "pt_br": "{sound}! Sol escaldante! Areia quente! Clima perfeito de dragão!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Sand turns to mud. Can't swim through mud. I'm stuck walking. Ugh.",
+        "pt_br": "{sound}. Chuva. Areia vira lama. Não dá pra nadar em lama. Vou ter que andar. Argh."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold. Frost. My scales are stiffening. Somewhere warm, {trainer}. Quickly.",
+        "pt_br": "{sound}. Frio. Geada. Minhas escamas tão travando. Um lugar quente, {trainer}. Rápido."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The desert. My kingdom. Endless sand to swim through. Everything here knows my name.",
+        "pt_br": "{sound}. O deserto. Meu reino. Areia sem fim pra nadar. Tudo aqui sabe meu nome."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. A sky dragon. Let's see how it handles one from below.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Dragão do céu. Vamos ver como lida com um que vem de baixo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Sand! Let me dive in! I'll be right back! ...Somewhere over there!",
+        "pt_br": "{sound}! Areia! Me deixa mergulhar! Já volto! ...Em algum lugar ali!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "biome": [
+          "desert",
+          "beach"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The ground shakes! The desert dragon arrives!",
+        "pt_br": "{sound}! Saí! O chão treme! O dragão do deserto chegou!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} never saw the fin until it was too late!",
+        "pt_br": "{sound}! {foe} não viu a barbatana até ser tarde demais!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze me solid. Ice. My curse. I'll thaw out in the sun. Then we'll see.",
+        "pt_br": "{sound}... {foe} me congelou inteir{s:o|a|e}. Gelo. Minha maldição. Vou descongelar no sol. Aí a gente vê."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... scales chipped, fins torn, {trainer}. Hot sand and rest. I'll be back.",
+        "pt_br": "{sound}... escamas lascadas, barbatanas rasgadas, {trainer}. Areia quente e descanso. Eu volto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is cold. I'm a desert dragon. We are not friends. ...We're teammates. That's different.",
+        "pt_br": "{sound}. {mate} é fri{m:o|a|o}. Eu sou dragão do deserto. A gente não é amigo. ...A gente é do mesmo time. É diferente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ],
+        "mate_type": "ice"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. King of sand, master of quakes, loyal to one. You, {trainer}. Never forget it.",
+        "pt_br": "{sound}. {s:Rei|Rainha|Monarca} da areia, mestre dos terremotos, leal a um só. Você, {trainer}. Nunca esquece."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

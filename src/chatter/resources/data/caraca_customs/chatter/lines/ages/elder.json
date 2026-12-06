@@ -1,0 +1,565 @@
+{
+  "lines": [
+    {
+      "id": "wise_1",
+      "text": {
+        "en_us": "{sound}! Patience, young {trainer}. The river reaches the sea without rushing.",
+        "pt_br": "{sound}! Paciência, jovem {trainer}. O rio chega ao mar sem pressa."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wise_2",
+      "text": {
+        "en_us": "I've seen many seasons. This one feels... kind. {sound}.",
+        "pt_br": "Já vi muitas estações. Esta parece... gentil. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "slow_1",
+      "text": {
+        "en_us": "Let's walk slower, {trainer}. The view is better that way. {sound}...",
+        "pt_br": "Vamos andar mais devagar, {trainer}. A vista fica melhor assim. {sound}..."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "story_1",
+      "text": {
+        "en_us": "{trainer}, have I ever told you about the storm of long ago? ...Another time, perhaps. {sound_twice}!",
+        "pt_br": "{trainer}, já te contei sobre a tempestade de muito tempo atrás? ...Outra hora, talvez. {sound_twice}!"
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "advice_1",
+      "text": {
+        "en_us": "{sound}, strength is easy to find. Wisdom takes longer.",
+        "pt_br": "{sound}, força é fácil de encontrar. Sabedoria demora mais."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "advice_2",
+      "text": {
+        "en_us": "{sound}! A battle lost is a lesson learned. Remember that, {trainer}.",
+        "pt_br": "{sound}! Batalha perdida é lição aprendida. Lembre-se disso, {trainer}."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "rest_1",
+      "text": {
+        "en_us": "These old bones like a warm place to sit. A campfire, perhaps, with a pot of something simmering. {sound_long}~",
+        "pt_br": "Estes ossos velhos gostam de um lugar quentinho pra sentar. Uma fogueira, talvez, com uma panela fervendo. {sound_long}~"
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "young_1",
+      "text": {
+        "en_us": "The young ones in the party have so much energy. It reminds me of myself. {sound}~",
+        "pt_br": "Os jovens do time têm tanta energia. Me lembra de mim mesm{s:o|a|e}. {sound}~"
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "calm_1",
+      "text": {
+        "en_us": "There's no need to hurry. These mountains have waited for ages; they will wait for us too. {sound}.",
+        "pt_br": "Não há pressa. Estas montanhas esperaram por eras; esperarão por nós também. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "watch_1",
+      "text": {
+        "en_us": "I sense change in the wind. Stay alert, but stay calm. {sound}.",
+        "pt_br": "Sinto mudança no vento. Fique atent{t:o|a|e}, mas calm{t:o|a|e}. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "You have a good heart, {trainer}. I'm glad our paths crossed. {sound}.",
+        "pt_br": "Você tem um bom coração, {trainer}. Fico feliz que nossos caminhos se cruzaram. {sound}."
+      },
+      "when": {
+        "age": "elder",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "distant_1",
+      "text": {
+        "en_us": "I follow because I choose to. Earn my trust, and you'll have it, {trainer}. {sound}.",
+        "pt_br": "Eu sigo porque escolho seguir. Conquiste minha confiança, e ela será sua, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "elder",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound}, the stars are old friends of mine. {trainer}, look how bright they are tonight.",
+        "pt_br": "{sound}, as estrelas são velhas amigas minhas. Veja como brilham esta noite, {trainer}."
+      },
+      "when": {
+        "age": "elder",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "When I was young, this whole valley was a forest. Things change. {sound}.",
+        "pt_br": "{sound_long}... Quando eu era jovem, esse vale inteiro era uma floresta. As coisas mudam."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Don't fear getting old, {trainer}. You just get more stories. {sound_long}~",
+        "pt_br": "Não tenha medo de envelhecer, {trainer}. Você só ganha mais histórias. {sound_long}~"
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... My back cracks louder than thunder these days.",
+        "pt_br": "{sound_long}... Minhas costas estalam mais alto que trovão hoje em dia."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "I've outlived many rivals. The trick is to never stop learning. {sound_long}~",
+        "pt_br": "Já vivi mais que muitos rivais. O segredo é nunca parar de aprender. {sound_long}~"
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "more_5",
+      "text": {
+        "en_us": "{sound_long}... Let the young ones rush. I'll get there just the same.",
+        "pt_br": "{sound_long}... Deixa os jovens correrem. Eu chego do mesmo jeito."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}... The wisest path is rarely the shortest one, young {trainer}.",
+        "pt_br": "{sound_long}... O caminho mais sábio raramente é o mais curto, jovem {trainer}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "In my youth, I believed strength solved everything. Time taught me otherwise. {sound}.",
+        "pt_br": "Na juventude, eu acreditava que a força resolvia tudo. O tempo me ensinou o contrário. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Observe the river: it yields to every stone, yet it carves the valley.",
+        "pt_br": "{sound}. Observe o rio: ele cede a cada pedra, e mesmo assim esculpe o vale."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "A trainer's worth is not measured in badges, but in the trust of their Pokémon. {sound}.",
+        "pt_br": "O valor de um treinador não se mede em insígnias, mas na confiança de seus Pokémon. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}... I have forgotten more battles than most Pokémon will ever fight.",
+        "pt_br": "{sound_long}... Já esqueci mais batalhas do que a maioria dos Pokémon vai lutar na vida."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Haste is the enemy of precision. Breathe before you command, {trainer}. {sound}.",
+        "pt_br": "A pressa é inimiga da precisão, {trainer}. Respire antes de comandar. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Every season returns, yet none is ever the same. So it is with us, {trainer}.",
+        "pt_br": "{sound}. Toda estação retorna, mas nenhuma é igual. Assim também somos nós, {trainer}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "The young ones see a hill. I see the centuries that shaped it. {sound}.",
+        "pt_br": "Os jovens veem um morro. Eu vejo os séculos que o moldaram. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Patience is not waiting idly; it is waiting with purpose.",
+        "pt_br": "{sound}. Paciência não é esperar à toa; é esperar com propósito."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I have outlived my rivals, my fears and most of my regrets. {sound_long}. A fair trade.",
+        "pt_br": "Sobrevivi a meus rivais, meus medos e à maioria dos meus arrependimentos. {sound_long}. Uma troca justa."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. A defeat accepted with grace weighs less than a victory won without honor.",
+        "pt_br": "{sound}. Uma derrota aceita com dignidade pesa menos que uma vitória sem honra."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Tell me, {trainer}: what do you seek beyond the next battle? {sound}.",
+        "pt_br": "Diga-me, {trainer}: o que você busca além da próxima batalha? {sound}."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_long}... The moss grows on the north side of the stones. The old ways still work.",
+        "pt_br": "{sound_long}... O musgo cresce no lado norte das pedras. Os velhos métodos ainda funcionam."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Knowledge is a lantern; wisdom is knowing where to point it. {sound}.",
+        "pt_br": "Conhecimento é uma lanterna; sabedoria é saber para onde apontá-la. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. I sense restlessness in you, {trainer}. Sit a moment. The world will wait.",
+        "pt_br": "{sound}. Sinto inquietação em você, {trainer}. Sente-se um momento. O mundo há de esperar."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "The legends of my youth spoke of trainers like you, {trainer}. I thought them fables. {sound}.",
+        "pt_br": "As lendas da minha juventude falavam de treinadores como você, {trainer}. Eu as julgava fábulas. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. Do not envy the swift; the slow see more of the road.",
+        "pt_br": "{sound}. Não inveje os velozes; os lentos veem mais da estrada."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "These old eyes have seen empires of ants rise and fall in a single summer. {sound_long}.",
+        "pt_br": "Estes velhos olhos viram impérios de formigas surgirem e caírem num só verão. {sound_long}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. A kind word costs nothing and is remembered for a lifetime.",
+        "pt_br": "{sound}. Uma palavra gentil não custa nada e é lembrada por toda a vida."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "When I was young, I chased the horizon. Now I let it come to me. {sound}.",
+        "pt_br": "Quando jovem, eu perseguia o horizonte. Agora deixo que ele venha até mim. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound_long}... My joints predict rain better than any Castform. Mark my words.",
+        "pt_br": "{sound_long}... Minhas juntas preveem chuva melhor que qualquer Castform. Guarde minhas palavras."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "The strongest Pokémon I ever met never needed to prove it. {sound}.",
+        "pt_br": "O Pokémon mais forte que conheci nunca precisou provar isso. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}. Teach the young ones well, {trainer}. They will remember you longer than you think.",
+        "pt_br": "{sound}. Ensine bem os jovens, {trainer}. Eles lembrarão de você por mais tempo do que imagina."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Silence, too, is an answer. Often the most honest one. {sound}.",
+        "pt_br": "O silêncio também é uma resposta. Muitas vezes, a mais honesta. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}. I have walked these lands before. The stones remember me, I think.",
+        "pt_br": "{sound}. Já percorri estas terras. As pedras se lembram de mim, creio eu."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "Ambition is a fine servant but a cruel master. {trainer}, keep yours on a leash. {sound}.",
+        "pt_br": "A ambição é boa serva, mas cruel senhora. Mantenha a sua na rédea, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "{sound_long}. Ah, the scent of rain on dry earth. Some joys never age.",
+        "pt_br": "{sound_long}. Ah, o cheiro da chuva na terra seca. Algumas alegrias não envelhecem."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "You remind me of a trainer I knew long ago, {trainer}. Stubborn. Kind. {sound}. A fine combination.",
+        "pt_br": "Você me lembra um treinador que conheci há muito tempo, {trainer}. Teimoso. Gentil. {sound}. Uma ótima combinação."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "{sound}. Every scar is a lesson the body refused to forget.",
+        "pt_br": "{sound}. Cada cicatriz é uma lição que o corpo se recusou a esquecer."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "The world does not owe us victories. It offers us chances. {sound}.",
+        "pt_br": "O mundo não nos deve vitórias. Ele nos oferece chances. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_31",
+      "text": {
+        "en_us": "{sound}. I may be slow, but I arrive. Always.",
+        "pt_br": "{sound}. Posso ser lent{s:o|a|e}, mas eu chego. Sempre."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_32",
+      "text": {
+        "en_us": "Listen to the old trees, {trainer}. They speak slowly, but they speak truth. {sound_long}.",
+        "pt_br": "Escute as árvores antigas, {trainer}. Elas falam devagar, mas falam a verdade. {sound_long}."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_33",
+      "text": {
+        "en_us": "{sound}. Fear is a messenger. Hear it out, then send it on its way.",
+        "pt_br": "{sound}. O medo é um mensageiro. Ouça o que ele tem a dizer, e então o dispense."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_34",
+      "text": {
+        "en_us": "In all my years, I have found that gratitude is the rarest of treasures. {sound}.",
+        "pt_br": "Em todos os meus anos, descobri que a gratidão é o mais raro dos tesouros. {sound}."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_35",
+      "text": {
+        "en_us": "{sound_long}... Rest now. Tomorrow is a scroll yet unwritten.",
+        "pt_br": "{sound_long}... Descanse agora. O amanhã é um pergaminho ainda não escrito."
+      },
+      "when": {
+        "age": "elder"
+      }
+    }
+  ]
+}

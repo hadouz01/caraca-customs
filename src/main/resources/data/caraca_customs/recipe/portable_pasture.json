@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P",
+    "T"
+  ],
+  "key": {
+    "P": {
+      "item": "cobblemon:pasture"
+    },
+    "T": {
+      "item": "cobblemon:blank_tm"
+    }
+  },
+  "result": {
+    "id": "caraca_customs:portable_pasture",
+    "count": 1
+  }
+}

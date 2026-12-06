@@ -1,0 +1,632 @@
+{
+  "lines": [
+    {
+      "id": "steady_1",
+      "text": {
+        "en_us": "I've got your back, {trainer}. Always. {sound}.",
+        "pt_br": "Eu tô contigo, {trainer}. Sempre. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "steady_2",
+      "text": {
+        "en_us": "{sound}! Stay alert. Something's moving in the grass. I'll take the front.",
+        "pt_br": "{sound}! Fica atent{t:o|a|e}. Tem algo se mexendo no mato. Eu vou na frente."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "watch_1",
+      "text": {
+        "en_us": "Keep exploring, I'll keep watch, {trainer}. Nothing gets past me. {sound}.",
+        "pt_br": "Pode explorar, eu fico de guarda, {trainer}. Nada passa por mim. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "calm_1",
+      "text": {
+        "en_us": "A good day to train. Or to rest. Either way, I'm ready. {sound}.",
+        "pt_br": "Um bom dia pra treinar. Ou pra descansar. De qualquer jeito, tô pront{s:o|a|e}. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "memory_1",
+      "text": {
+        "en_us": "{sound_twice}... I remember when I was small. Look at us now, {trainer}.",
+        "pt_br": "{sound_twice}... Eu lembro de quando eu era pequen{s:o|a|e}. Olha a gente agora, {trainer}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "advice_1",
+      "text": {
+        "en_us": "Don't rush the next battle, {trainer}. Watch first, then strike. {sound}.",
+        "pt_br": "Não se apressa na próxima batalha, {trainer}. Primeiro observa, depois ataca. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "proud_1",
+      "text": {
+        "en_us": "We've come a long way together, {trainer}. I'm proud of us. {sound_long}~",
+        "pt_br": "{trainer}, a gente já percorreu um longo caminho juntos. Tenho orgulho de nós. {sound_long}~"
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ready_1",
+      "text": {
+        "en_us": "If a strong opponent shows up, leave it to me. {sound_twice}.",
+        "pt_br": "Se aparecer um oponente forte, deixa comigo. {sound_twice}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "lead_1",
+      "text": {
+        "en_us": "The younger ones in the party look up to me. I try to set a good example. {sound_long}~",
+        "pt_br": "Os mais novos do time se espelham em mim. Eu tento dar um bom exemplo. {sound_long}~"
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "rest_1",
+      "text": {
+        "en_us": "{sound}, take a break when you need one, {trainer}. I'll still be here.",
+        "pt_br": "{sound}, descansa quando precisar, {trainer}. Eu vou continuar aqui."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "plan_1",
+      "text": {
+        "en_us": "{sound}! I've been thinking about our strategy. We should train our weak spots, {trainer}.",
+        "pt_br": "{sound}! Andei pensando na nossa estratégia. A gente devia treinar nossos pontos fracos, {trainer}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "trust_1",
+      "text": {
+        "en_us": "I trust you with my life, {trainer}. That's not something I say lightly. {sound}.",
+        "pt_br": "Eu confio minha vida a você, {trainer}. Não digo isso à toa. {sound}."
+      },
+      "when": {
+        "age": "adult",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "trust_2",
+      "text": {
+        "en_us": "Partners to the end, {trainer}. You and me. {sound}~",
+        "pt_br": "Parceiros até o fim, {trainer}. Eu e você. {sound}~"
+      },
+      "when": {
+        "age": "adult",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "distant_1",
+      "text": {
+        "en_us": "I'll fight for you, {trainer}. That's the deal. Don't expect more than that. {sound}.",
+        "pt_br": "Eu luto por você, {trainer}. Esse é o acordo. Não espera mais do que isso. {sound}."
+      },
+      "when": {
+        "age": "adult",
+        "friendship": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "It's late. You should rest; I'll keep an eye out, {trainer}. {sound}.",
+        "pt_br": "Já tá tarde. Você devia descansar; eu fico de olho, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "adult",
+        "time": "night"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I've learned to read the land. That path ahead looks safe. {sound}.",
+        "pt_br": "{sound_long}... Aprendi a ler a terra. Aquele caminho ali parece seguro."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Battles are won before they start, {trainer}. With preparation. {sound_long}~",
+        "pt_br": "Batalhas se vencem antes de começar, {trainer}. Com preparo. {sound_long}~"
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... The young ones remind me why we fight. To keep places like this safe.",
+        "pt_br": "{sound_long}... Os jovens me lembram por que lutamos. Pra manter lugares assim seguros."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "I don't need praise. A good meal and a good fight are enough. {sound}.",
+        "pt_br": "Não preciso de elogio. Uma boa refeição e uma boa luta bastam. {sound_long}~"
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "more_5",
+      "text": {
+        "en_us": "{sound_long}... We make a good team, {trainer}. I don't say that about many trainers.",
+        "pt_br": "{sound_long}... A gente forma um bom time, {trainer}. Não digo isso de muitos treinadores."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "more_6",
+      "text": {
+        "en_us": "Every scar I have is a story. Want to hear one sometime, {trainer}? {sound_long}~",
+        "pt_br": "Cada cicatriz que eu tenho é uma história. Quer ouvir uma qualquer hora, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Keep your eyes open, {trainer}. The quiet places hide the most.",
+        "pt_br": "{sound}. Fica de olhos abertos, {trainer}. Os lugares quietos são os que mais escondem."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I've fought many battles. The best ones taught me humility. {sound}.",
+        "pt_br": "Já lutei muitas batalhas. As melhores me ensinaram humildade. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Eat well, rest well, fight well. And always carry a Potion. That's all there is to it.",
+        "pt_br": "{sound}. Come bem, descansa bem, luta bem. E sempre leva uma Poção. É só isso."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "If the team falls behind, I'll slow down. Nobody gets left behind. {sound}.",
+        "pt_br": "Se o time ficar pra trás, eu diminuo o passo. Ninguém fica pra trás. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. You're a better trainer than when we started, {trainer}. I've seen it.",
+        "pt_br": "{sound}. Você é {t:um treinador|uma treinadora|alguém} melhor do que quando começamos, {trainer}. Eu vi."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Strength isn't about winning. It's about standing up again. {sound}.",
+        "pt_br": "Força não é sobre vencer. É sobre levantar de novo. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. The weather's turning. {trainer}, we should find shelter before nightfall.",
+        "pt_br": "{sound}. O tempo tá virando. {trainer}, é bom acharmos abrigo antes do anoitecer."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I don't mind carrying the hard battles. That's what I'm here for. {sound}.",
+        "pt_br": "Não me importo de segurar as batalhas difíceis. É pra isso que eu tô aqui. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}. Sometimes I miss being small. Everything was new back then.",
+        "pt_br": "{sound_long}. Às vezes sinto falta de ser pequen{s:o|a|e}. Tudo era novidade."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Let the young ones make mistakes. That's how we all learned. {sound}.",
+        "pt_br": "Deixa os jovens errarem. Foi assim que todos nós aprendemos. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I trust your calls in battle, {trainer}. Just don't make me regret it.",
+        "pt_br": "{sound}. Confio nas suas decisões em batalha, {trainer}. Só não me faz me arrepender."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "A good partner knows when to speak and when to stay quiet. {sound}.",
+        "pt_br": "Um bom parceiro sabe quando falar e quando ficar quieto. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "There's a strong presence nearby. A big wild Pokémon, or something worse. {trainer}, stay behind me. {sound}.",
+        "pt_br": "Tem uma presença forte por perto. Um Pokémon selvagem grande, ou coisa pior. {trainer}, fica atrás de mim. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I've made peace with my weaknesses. Now I train my strengths. {sound}.",
+        "pt_br": "Fiz as pazes com minhas fraquezas. Agora treino minhas forças. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. You look tired. I'll take the next fight, you catch your breath.",
+        "pt_br": "{sound}. Você parece cansad{t:o|a|e}. Eu pego a próxima luta, você recupera o fôlego."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "This land reminds me of the meadow where I hatched. Peaceful. {sound}.",
+        "pt_br": "Essa terra me lembra o campo onde eu saí do ovo. Tranquila. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. A victory shared is twice as sweet. Remember that.",
+        "pt_br": "{sound}. Vitória dividida é duas vezes mais doce. Lembra disso."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "I won't lie: some opponents still scare me. I fight anyway. {sound}.",
+        "pt_br": "Não vou mentir: alguns oponentes ainda me assustam. Eu luto mesmo assim. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound_twice}. Let's set up camp soon, {trainer}. I'll keep watch first.",
+        "pt_br": "{sound_twice}. {trainer}, vamos acampar logo. Eu fico de guarda primeiro."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "Respect your opponents, {trainer}. Even the ones who don't respect you. {sound}.",
+        "pt_br": "Respeita seus oponentes, {trainer}. Até os que não te respeitam. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. I've seen trainers come and go. You're one who stays, {trainer}.",
+        "pt_br": "{sound}. Já vi treinadores irem e virem. Você é dos que ficam, {trainer}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "My body remembers every fight. Some days it complains. {sound}. Today it's fine.",
+        "pt_br": "Meu corpo lembra de cada luta. Tem dias que reclama. {sound}. Hoje tá tudo bem."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}. Look at the young ones play, {trainer}. That's what we protect.",
+        "pt_br": "{sound}. Olha os jovens brincando, {trainer}. É isso que a gente protege."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Discipline gets you through the days motivation doesn't, {trainer}. {sound}.",
+        "pt_br": "Disciplina te leva pelos dias em que a motivação não leva, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}. I'm proud of how far we've come, {trainer}. I don't say it enough.",
+        "pt_br": "{sound}. {trainer}, tenho orgulho do quanto chegamos longe. Não digo isso o bastante."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "If you ever doubt yourself, look at your team, {trainer}. We chose to follow you. {sound}.",
+        "pt_br": "Se um dia duvidar de si, olha pro seu time, {trainer}. A gente escolheu te seguir. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "{sound}. A calm mind sees openings an angry one misses.",
+        "pt_br": "{sound}. Uma mente calma vê brechas que uma irritada perde."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "I'll lead the way through this stretch. I know this kind of terrain. {sound}.",
+        "pt_br": "Eu vou na frente nesse trecho. Conheço esse tipo de terreno. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "{sound}. Every day with you is worth the effort, {trainer}. Every single one.",
+        "pt_br": "{sound}. Cada dia com você vale o esforço, {trainer}. Cada um deles."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "Being strong means being gentle when it matters. {sound}.",
+        "pt_br": "Ser forte é ser gentil quando importa. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_31",
+      "text": {
+        "en_us": "{sound_long}. The stars are out early. A good sign for tomorrow.",
+        "pt_br": "{sound_long}. As estrelas apareceram cedo. Bom sinal pra amanhã."
+      },
+      "when": {
+        "age": "adult",
+        "weather": "clear",
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "c_32",
+      "text": {
+        "en_us": "I don't need to win every fight. Just the ones that matter. {sound}.",
+        "pt_br": "Não preciso vencer toda luta. Só as que importam. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_33",
+      "text": {
+        "en_us": "{sound}. Remember to rest your other Pokémon too, {trainer}. They work hard.",
+        "pt_br": "{sound}. Lembra de descansar os outros Pokémon também, {trainer}. Eles se esforçam."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_34",
+      "text": {
+        "en_us": "I once thought power was everything. {trainer}, then I met you. {sound}.",
+        "pt_br": "Eu achava que poder era tudo. {trainer}, aí te conheci. {sound}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_35",
+      "text": {
+        "en_us": "{sound}. Whatever comes next, we face it together.",
+        "pt_br": "{sound}. O que vier, a gente encara junto."
+      },
+      "when": {
+        "age": "adult"
+      },
+      "tone": [
+        "grumpy",
+        "sweet"
+      ]
+    }
+  ]
+}

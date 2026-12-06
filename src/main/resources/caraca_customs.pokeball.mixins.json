@@ -4,7 +4,15 @@
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"BallCornerFillMixin",
+		"BallDropPaintMixin",
+		"BallLavaMixin",
 		"BallMaterialTagMixin",
+		"ColourfulBallNameMixin",
+		"HealingMachinePaintMixin",
+		"IngredientStoredPokemonMixin",
+		"LootTableBallMixin",
+		"PokeBallThrowPaintMixin",
+		"PokemonCaughtBallMixin",
 		"PokemonPropertiesPokeBallMixin",
 		"PropertiesCompletionProviderMixin",
 		"ShapedRecipeResultMixin"

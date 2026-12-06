@@ -1,0 +1,612 @@
+{
+  "lines": [
+    {
+      "id": "desert_1",
+      "text": {
+        "en_us": "{sound}... sand, sand, cactus, sand. A Sandshrew would love it here. I'm not a Sandshrew.",
+        "pt_br": "{sound}... areia, areia, cacto, areia. Um Sandshrew ia amar aqui. Eu não sou um Sandshrew."
+      },
+      "when": {
+        "biome": "desert"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "desert_2",
+      "text": {
+        "en_us": "{sound}! Warm sand everywhere! This is the best place in the world!",
+        "pt_br": "{sound}! Areia quentinha pra todo lado! Esse é o melhor lugar do mundo!"
+      },
+      "when": {
+        "biome": "desert",
+        "type": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "desert_3",
+      "text": {
+        "en_us": "{sound}... no water anywhere. I'm drying out, {trainer}. Find me a well. Or a river. Or a puddle.",
+        "pt_br": "{sound}... nenhuma água em lugar nenhum. Tô secando, {trainer}. Me acha um poço. Ou um rio. Ou uma poça."
+      },
+      "when": {
+        "biome": "desert",
+        "type": [
+          "water",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "desert_4",
+      "text": {
+        "en_us": "{sound}! A pyramid! What's in there? Treasure? Traps? Can we look, {trainer}? Carefully?",
+        "pt_br": "{sound}! Uma pirâmide! O que será que tem lá? Tesouro? Armadilha? A gente pode olhar, {trainer}? Com cuidado?"
+      },
+      "when": {
+        "biome": "desert",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "swamp_1",
+      "text": {
+        "en_us": "{sound}. Mud, vines and frogs. I bet a Croagunk lives around here.",
+        "pt_br": "{sound}. Lama, cipó e sapo. Aposto que mora um Croagunk por aqui."
+      },
+      "when": {
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      }
+    },
+    {
+      "id": "swamp_2",
+      "text": {
+        "en_us": "{sound}. This mud will NOT touch me. Carry me across, please.",
+        "pt_br": "{sound}. Essa lama NÃO vai encostar em mim. Me leva até o outro lado, por favor."
+      },
+      "when": {
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ],
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "swamp_3",
+      "text": {
+        "en_us": "{sound}~ The swamp water smells just right. Thick, green, a little toxic. Like home.",
+        "pt_br": "{sound}~ A água do pântano tem o cheiro certo. Grossa, verde, meio tóxica. Que nem em casa."
+      },
+      "when": {
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ],
+        "type": "poison"
+      }
+    },
+    {
+      "id": "jungle_1",
+      "text": {
+        "en_us": "{sound}! Giant trees, vines, parrots! It's so loud and green! {trainer}, is there an Aipom stealing fruit somewhere?",
+        "pt_br": "{sound}! Árvores gigantes, cipós, papagaios! É tão barulhento e verde! Será que tem um Aipom roubando fruta por aí, {trainer}?"
+      },
+      "when": {
+        "biome": "jungle"
+      }
+    },
+    {
+      "id": "jungle_2",
+      "text": {
+        "en_us": "{sound_long}~ The jungle is alive everywhere. I could stay here forever.",
+        "pt_br": "{sound_long}~ A selva é viva em todo canto. Eu ficava aqui pra sempre."
+      },
+      "when": {
+        "biome": "jungle",
+        "type": [
+          "bug",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "jungle_3",
+      "text": {
+        "en_us": "{sound}... the trees are so tall I can't see the sky. Don't walk too far ahead, okay, {trainer}?",
+        "pt_br": "{sound}... as árvores são tão altas que eu não vejo o céu. Não anda muito na frente, tá, {trainer}?"
+      },
+      "when": {
+        "biome": "jungle",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "cherry_1",
+      "text": {
+        "en_us": "{sound}~ Pink petals falling everywhere... it's like walking through a Cherrim's dream.",
+        "pt_br": "{sound}~ Pétalas rosa caindo pra todo lado... é como andar pelo sonho de um Cherrim."
+      },
+      "when": {
+        "biome": "cherry_grove"
+      }
+    },
+    {
+      "id": "cherry_2",
+      "text": {
+        "en_us": "The trees are pink! PINK! I'm gathering petals! One, two, so many! {sound}! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "As árvores são rosa! ROSA! Tô juntando pétala! Uma, duas, um montão! {sound}! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "biome": "cherry_grove",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "cherry_3",
+      "text": {
+        "en_us": "{sound_long}. Blossoms fall so the tree may bear fruit. There is a lesson there, if you wish it, {trainer}.",
+        "pt_br": "{sound_long}. As flores caem para que a árvore dê frutos. Há uma lição nisso, se você quiser, {trainer}."
+      },
+      "when": {
+        "biome": "cherry_grove",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "mushroom_1",
+      "text": {
+        "en_us": "{sound}! Giant mushrooms and purple grass! {trainer}, is this where Paras and Shroomish come from?",
+        "pt_br": "{sound}! Cogumelos gigantes e grama roxa! {trainer}, é daqui que vêm os Paras e os Shroomish?"
+      },
+      "when": {
+        "biome": "mushroom_fields"
+      }
+    },
+    {
+      "id": "mushroom_2",
+      "text": {
+        "en_us": "{sound}~ The spores here are so cozy. I could take a very, very long nap.",
+        "pt_br": "{sound}~ Os esporos daqui são tão aconchegantes. Eu tirava uma soneca bem, bem longa."
+      },
+      "when": {
+        "biome": "mushroom_fields",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "deep_dark_1",
+      "text": {
+        "en_us": "{sound}... everything here is dark and quiet and covered in that strange pulsing stuff. Let's whisper, {trainer}.",
+        "pt_br": "{sound}... tudo aqui é escuro, quieto e coberto daquela coisa estranha que pulsa. Vamos falar baixinho, {trainer}."
+      },
+      "when": {
+        "biome": "deep_dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "deep_dark_2",
+      "text": {
+        "en_us": "{sound}~ I love it here. Nobody can see a thing. Except me. Hehe.",
+        "pt_br": "{sound}~ Amo esse lugar. Ninguém enxerga nada. Menos eu. Hehe."
+      },
+      "when": {
+        "biome": "deep_dark",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "lush_1",
+      "text": {
+        "en_us": "{sound}~ A cave with flowers and glowing berries! I didn't know caves could be this pretty!",
+        "pt_br": "{sound}~ Uma caverna com flores e frutinhas que brilham! Não sabia que caverna podia ser tão bonita!"
+      },
+      "when": {
+        "biome": "lush_caves"
+      }
+    },
+    {
+      "id": "lush_2",
+      "text": {
+        "en_us": "{sound}! Glow berries hanging from the ceiling! Can I have one, {trainer}? They glow in my tummy, right?",
+        "pt_br": "{sound}! Frutinhas brilhantes penduradas no teto! Posso uma, {trainer}? Elas brilham na barriga, né?"
+      },
+      "when": {
+        "biome": "lush_caves",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "dripstone_1",
+      "text": {
+        "en_us": "{sound}! Watch out above! {trainer}, those pointy stones fall if you stomp! Walk softly!",
+        "pt_br": "{sound}! Cuidado aí em cima! Essas pedras pontudas caem se você pisar forte, {trainer}! Anda devagarinho!"
+      },
+      "when": {
+        "biome": "dripstone_caves"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "badlands_1",
+      "text": {
+        "en_us": "{sound}~ Red rock, orange rock, striped hills... it looks like someone painted the land.",
+        "pt_br": "{sound}~ Pedra vermelha, pedra laranja, morros listrados... parece que alguém pintou a terra."
+      },
+      "when": {
+        "biome": "badlands"
+      }
+    },
+    {
+      "id": "badlands_2",
+      "text": {
+        "en_us": "{sound}! Look at those layers of stone, {trainer}! Each one older than the last! I love it!",
+        "pt_br": "{sound}! Olha essas camadas de pedra, {trainer}! Cada uma mais antiga que a outra! Eu amo!"
+      },
+      "when": {
+        "biome": "badlands",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ocean_1",
+      "text": {
+        "en_us": "{sound}... nothing but water as far as I can see. Somewhere out there, a Wailord is singing.",
+        "pt_br": "{sound}... só água até onde a vista alcança. Em algum lugar lá longe, um Wailord tá cantando."
+      },
+      "when": {
+        "not_dislikes": "wet",
+        "biome": "ocean"
+      }
+    },
+    {
+      "id": "ocean_2",
+      "text": {
+        "en_us": "{sound_long}~ The ocean! My home! Can I swim, {trainer}? Just a little? I'll race the dolphins!",
+        "pt_br": "{sound_long}~ O oceano! Minha casa! Posso nadar, {trainer}? Só um pouquinho? Vou apostar corrida com os golfinhos!"
+      },
+      "when": {
+        "biome": "ocean",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ocean_3",
+      "text": {
+        "en_us": "{sound}... water everywhere. Don't drop me, {trainer}. Please. Ever.",
+        "pt_br": "{sound}... água pra todo lado. Não me deixa cair, {trainer}. Por favor. Nunca."
+      },
+      "when": {
+        "biome": "ocean",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "deep_ocean_1",
+      "text": {
+        "en_us": "{sound}... it's so deep here the bottom is black. They say there are ocean temples down there. With angry guardians.",
+        "pt_br": "{sound}... aqui é tão profundo que lá embaixo é tudo preto. Dizem que tem templos submersos ali. Com guardiões bravos."
+      },
+      "when": {
+        "biome": "deep_ocean"
+      }
+    },
+    {
+      "id": "beach_1",
+      "text": {
+        "en_us": "{sound}~ Sand, waves, Krabby walking sideways... I love the beach!",
+        "pt_br": "{sound}~ Areia, onda, Krabby andando de lado... amo praia!"
+      },
+      "when": {
+        "not_dislikes": "wet",
+        "biome": "beach"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "beach_2",
+      "text": {
+        "en_us": "I'm making a sand castle! It's for you, {trainer}! Oh no, a wave! My castle! {sound_long}! (╥﹏╥)",
+        "pt_br": "Tô fazendo um castelo de areia! É pra você, {trainer}! Ah não, uma onda! Meu castelo! {sound_long}! (╥﹏╥)"
+      },
+      "when": {
+        "not_dislikes": "wet",
+        "biome": "beach",
+        "age": "baby"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "river_1",
+      "text": {
+        "en_us": "{sound}~ Listen to the river. The Magikarp are splashing. They're always splashing.",
+        "pt_br": "{sound}~ Escuta o rio. Os Magikarp tão se debatendo. Eles vivem se debatendo."
+      },
+      "when": {
+        "not_dislikes": "wet",
+        "biome": "river"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "river_2",
+      "text": {
+        "en_us": "{sound}! Salmon in the river! Fishing time, {trainer}? Please say it's fishing time!",
+        "pt_br": "{sound}! Salmão no rio! Hora de pescar, {trainer}? Diz que é hora de pescar!"
+      },
+      "when": {
+        "biome": "river",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "mountain_1",
+      "text": {
+        "en_us": "{sound}! We're so high up, {trainer}! I can see clouds below us!",
+        "pt_br": "{sound}! A gente tá tão no alto, {trainer}! Dá pra ver as nuvens lá embaixo!"
+      },
+      "when": {
+        "clouds": "on",
+        "biome": "mountain"
+      }
+    },
+    {
+      "id": "mountain_2",
+      "text": {
+        "en_us": "{sound_long}~ The mountain winds are perfect. I could glide for hours from here.",
+        "pt_br": "{sound_long}~ O vento da montanha tá perfeito. Eu planava por horas daqui."
+      },
+      "when": {
+        "biome": "mountain",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "mountain_3",
+      "text": {
+        "en_us": "{sound_long}. The mountains remember everything. Every storm, every footstep. Ours too, now.",
+        "pt_br": "{sound_long}. As montanhas lembram de tudo. Cada tempestade, cada passo. Os nossos também, agora."
+      },
+      "when": {
+        "biome": "mountain",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "mountain_4",
+      "text": {
+        "en_us": "{sound}~ Goats leaping from rock to rock... they move like part of the mountain. I respect that.",
+        "pt_br": "{sound}~ Cabras saltando de pedra em pedra... se movem como se fossem parte da montanha. Respeito."
+      },
+      "when": {
+        "biome": "mountain",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "taiga_1",
+      "text": {
+        "en_us": "{sound}~ Spruce trees, sweet berry bushes, cool air... just watch your step near those bushes, {trainer}. They prick!",
+        "pt_br": "{sound}~ Pinheiros, arbustos de frutas doces, ar fresquinho, {trainer}... só cuidado perto desses arbustos. Eles espetam!"
+      },
+      "when": {
+        "biome": [
+          "taiga",
+          "old_growth_pine_taiga",
+          "old_growth_spruce_taiga"
+        ]
+      }
+    },
+    {
+      "id": "taiga_2",
+      "text": {
+        "en_us": "{sound}. The taiga is nice, but a little more snow would make it perfect.",
+        "pt_br": "{sound}. A taiga é legal, mas um pouco mais de neve ia deixar perfeita."
+      },
+      "when": {
+        "biome": "taiga",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "savanna_1",
+      "text": {
+        "en_us": "{sound}! Flat trees, tall grass and a hot sun! A Girafarig would feel right at home.",
+        "pt_br": "{sound}! Árvores achatadas, capim alto e sol quente! Um Girafarig ia se sentir em casa."
+      },
+      "when": {
+        "biome": "savanna",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "savanna_2",
+      "text": {
+        "en_us": "{sound}~ Warm wind, open land... I feel like running forever!",
+        "pt_br": "{sound}~ Vento quente, terra aberta... dá vontade de correr pra sempre!"
+      },
+      "when": {
+        "biome": "savanna",
+        "type": [
+          "normal",
+          "fire"
+        ]
+      }
+    },
+    {
+      "id": "forest_1",
+      "text": {
+        "en_us": "{sound}~ Leaves everywhere. If we're quiet, maybe a Pinsir will show up, {trainer}. Or a Caterpie. Or a bee!",
+        "pt_br": "{sound}~ Folha pra todo lado. Se a gente ficar quieto, talvez apareça um Pinsir, {trainer}. Ou um Caterpie. Ou uma abelha!"
+      },
+      "when": {
+        "biome": "forest"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "forest_2",
+      "text": {
+        "en_us": "{sound}... this forest is dark even in the day. Huge mushrooms, thick leaves... Zombies could hide anywhere.",
+        "pt_br": "{sound}... essa floresta é escura até de dia. Cogumelos enormes, folhagem fechada... Zumbi pode se esconder em qualquer canto."
+      },
+      "when": {
+        "biome": "dark_forest"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "forest_3",
+      "text": {
+        "en_us": "{sound}! I heard there are giant mansions in dark forests, with strange people in grey robes! Let's NOT look, {trainer}. ...Okay, a peek.",
+        "pt_br": "{sound}! Ouvi dizer que tem mansões gigantes nas florestas escuras, com gente estranha de roupa cinza! {trainer}, vamos NÃO olhar. ...Tá, uma espiadinha."
+      },
+      "when": {
+        "biome": "dark_forest",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "forest_4",
+      "text": {
+        "en_us": "{sound}~ Flowers of every color! The Combee here must be the happiest in the world.",
+        "pt_br": "{sound}~ Flores de todas as cores! Os Combee daqui devem ser os mais felizes do mundo."
+      },
+      "when": {
+        "biome": [
+          "flower_forest",
+          "meadow"
+        ]
+      }
+    },
+    {
+      "id": "forest_5",
+      "text": {
+        "en_us": "{sound}~ White trees everywhere. It's so bright here even the Pidgey look polished.",
+        "pt_br": "{sound}~ Árvores brancas pra todo lado. É tão claro aqui que até os Pidgey parecem polidos."
+      },
+      "when": {
+        "biome": [
+          "birch_forest",
+          "old_growth_birch_forest"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "plains_1",
+      "text": {
+        "en_us": "{sound}! Open fields, Pidgey in the sky, Rattata in the grass! A good place to find someone new!",
+        "pt_br": "{sound}! Campo aberto, Pidgey no céu, Rattata no mato! Bom lugar pra achar alguém novo!"
+      },
+      "when": {
+        "biome": [
+          "plains",
+          "sunflower_plains"
+        ]
+      }
+    },
+    {
+      "id": "plains_2",
+      "text": {
+        "en_us": "{sound}~ All the sunflowers face the same way. Like a Sunflora fan club!",
+        "pt_br": "{sound}~ Todos os girassóis olham pro mesmo lado. Parece um fã-clube de Sunflora!"
+      },
+      "when": {
+        "biome": "sunflower_plains"
+      }
+    },
+    {
+      "id": "snow_1",
+      "text": {
+        "en_us": "{sound}~ Everything is white! I can't tell where the snow ends and the sky starts!",
+        "pt_br": "{sound}~ Tudo branco! Não sei onde termina a neve e começa o céu!"
+      },
+      "when": {
+        "biome": [
+          "snowy_plains",
+          "ice_spikes",
+          "snowy_taiga",
+          "frozen_peaks",
+          "snowy_slopes",
+          "grove",
+          "jagged_peaks"
+        ],
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "snow_2",
+      "text": {
+        "en_us": "{sound}! Giant spikes of ice! It's like a Glalie's teeth grew out of the ground!",
+        "pt_br": "{sound}! Espinhos gigantes de gelo! Parece que os dentes de um Glalie brotaram do chão!"
+      },
+      "when": {
+        "biome": "ice_spikes",
+        "not_dislikes": "cold"
+      }
+    },
+    {
+      "id": "snow_3",
+      "text": {
+        "en_us": "{sound}... my flame keeps the snow away. Stay close and warm your hands, {trainer}.",
+        "pt_br": "{sound}... minha chama mantém a neve longe. Fica perto e esquenta as mãos, {trainer}."
+      },
+      "when": {
+        "biome": [
+          "snowy_plains",
+          "ice_spikes",
+          "snowy_taiga"
+        ],
+        "type": "fire"
+      }
+    }
+  ]
+}

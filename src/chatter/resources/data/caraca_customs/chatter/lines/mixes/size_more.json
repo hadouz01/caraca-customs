@@ -1,0 +1,167 @@
+{
+  "lines": [
+    {
+      "id": "sz_tall_1",
+      "text": {
+        "en_us": "{sound}. From up here I can see over every hedge and fence. Useful, being big.",
+        "pt_br": "{sound}. Daqui de cima vejo por cima de toda cerca e moita. Útil, ser grande."
+      },
+      "when": {
+        "size": "tall"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sz_tall_2",
+      "text": {
+        "en_us": "{sound}. Village doors are too small. I always end up waiting outside. Again.",
+        "pt_br": "{sound}. As portas da vila são pequenas demais. Sempre acabo esperando do lado de fora. De novo."
+      },
+      "when": {
+        "size": "tall",
+        "home_village": "inside"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sz_tall_3",
+      "text": {
+        "en_us": "{sound}~ I'm big, so I walk carefully. I don't want to step on any small Pokémon.",
+        "pt_br": "{sound}~ Sou grande, então ando com cuidado. Não quero pisar em nenhum Pokémon pequeno."
+      },
+      "when": {
+        "size": "tall",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sz_tall_4",
+      "text": {
+        "en_us": "{sound}. Low ceiling. Very low ceiling. My head keeps scraping the stone.",
+        "pt_br": "{sound}. Teto baixo. Muito baixo. Minha cabeça fica raspando na pedra."
+      },
+      "when": {
+        "size": "tall",
+        "sky": "covered",
+        "place": "underground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sz_tall_5",
+      "text": {
+        "en_us": "{sound}! I'm a baby, but I'm already bigger than the villagers! {trainer}, is that normal?",
+        "pt_br": "{sound}! Sou bebê, mas já sou maior que os aldeões! {trainer}, isso é normal?"
+      },
+      "when": {
+        "size": "tall",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sz_small_1",
+      "text": {
+        "en_us": "{sound}... everything is so big from down here. Even the chickens look scary.",
+        "pt_br": "{sound}... tudo é tão grande daqui de baixo. Até as galinhas parecem assustadoras."
+      },
+      "when": {
+        "size": "small"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sz_small_2",
+      "text": {
+        "en_us": "{sound}! Being small means I fit in every hiding spot! Bet you can't find me, {trainer}!",
+        "pt_br": "{sound}! Ser pequen{s:o|a|e} quer dizer que eu caibo em todo esconderijo! Aposto que você não me acha, {trainer}!"
+      },
+      "when": {
+        "size": "small"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sz_small_3",
+      "text": {
+        "en_us": "{sound}. I'm small, not weak. Next one who calls me cute gets a {move}.",
+        "pt_br": "{sound}. Sou pequen{s:o|a|e}, não frac{s:o|a|e}. O próximo que me chamar de fofo leva um {move}."
+      },
+      "when": {
+        "size": "small",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sz_small_4",
+      "text": {
+        "en_us": "{sound}! The plants here are taller than me! It's like a forest just for my size!",
+        "pt_br": "{sound}! As plantas aqui são mais altas que eu! É como uma floresta do meu tamanho!"
+      },
+      "when": {
+        "size": "small",
+        "block": [
+          "crops",
+          "flowers"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sz_small_5",
+      "text": {
+        "en_us": "{sound}. Fully grown and still this size. Some of the strongest things come in small packages.",
+        "pt_br": "{sound}. Crescid{s:o|a|e} e ainda desse tamanho. Algumas das coisas mais fortes vêm em embalagem pequena."
+      },
+      "when": {
+        "size": "small",
+        "age": [
+          "adult",
+          "elder"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sz_medium_1",
+      "text": {
+        "en_us": "{sound}. Not too big, not too small. I fit through doors and still see over bushes. Perfect.",
+        "pt_br": "{sound}. Nem grande demais, nem pequen{s:o|a|e} demais. Passo nas portas e ainda vejo por cima das moitas. Perfeito."
+      },
+      "when": {
+        "size": "medium"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

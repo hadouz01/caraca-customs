@@ -3,7 +3,8 @@
 	"package": "com.caraca.customs.mixin.caracatron",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"FinishScanningHandlerMixin"
+		"FinishScanningHandlerMixin",
+		"SmithingTransformRecipeAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1

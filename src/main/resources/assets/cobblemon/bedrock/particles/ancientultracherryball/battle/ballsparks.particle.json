@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultracherryball/battle/ballsparks",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultracherryball/ancientultracherryballsparks"
+                "texture": "caraca_customs:textures/particles/balls/ultracherryball/ballsparks"
             }
         },
         "components": {

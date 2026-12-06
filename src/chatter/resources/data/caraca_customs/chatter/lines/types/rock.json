@@ -1,0 +1,242 @@
+{
+  "lines": [
+    {
+      "id": "hard_1",
+      "text": {
+        "en_us": "Nothing can crack me. I'm solid as a mountain. {sound}.",
+        "pt_br": "Nada me racha. Sou firme feito montanha. {sound}."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "I found a pretty pebble. It reminds me of my cousin. {sound}.",
+        "pt_br": "{sound}, achei uma pedrinha bonita. Ela me lembra meu primo."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "Rain seeps into my cracks and makes me heavy. I don't like it. {sound_long}~",
+        "pt_br": "A chuva entra nas minhas rachaduras e me deixa pesad{s:o|a|e}. Não gosto disso. {sound_long}~"
+      },
+      "when": {
+        "type": "rock",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "patience_1",
+      "text": {
+        "en_us": "{sound}! Rocks are patient. We wait millions of years. I can wait for you, {trainer}.",
+        "pt_br": "{sound}! Pedras são pacientes. A gente espera milhões de anos. {trainer}, eu posso te esperar."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "This cave feels like home. Cool, quiet, rocky. {sound}.",
+        "pt_br": "{sound_long}... Essa caverna parece minha casa. Fresquinha, quieta, cheia de pedra."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Grass and water types make me nervous. Keep them away, okay, {trainer}? {sound_long}~",
+        "pt_br": "Tipo Planta e Água me deixam nervos{s:o|a|e}. Mantém eles longe, tá, {trainer}? {sound_long}~"
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I don't move fast, but nothing moves me.",
+        "pt_br": "{sound}. Eu não me mexo rápido, mas nada me tira do lugar."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Water, grass, fighting, ground, steel. So many weaknesses. {sound}... I'm still standing.",
+        "pt_br": "Água, planta, lutador, terra, aço. Tanta fraqueza. {sound}... Ainda tô de pé."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! {move:rockslide}! The mountain agrees with me!",
+        "pt_br": "{sound}! {move:rockslide}! A montanha concorda comigo!"
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Fire, ice, flying and bug types crumble against me. {sound}. Hehe.",
+        "pt_br": "Tipo Fogo, Gelo, Voador e Inseto desmoronam contra mim. {sound}. Hehe."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}. Sandstorms make me stronger. Bring the sand, {trainer}.",
+        "pt_br": "{sound_long}. Tempestade de areia me deixa mais forte. Pode trazer a areia, {trainer}."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I polish myself with sand every morning. Shiny! {sound}~",
+        "pt_br": "Me lustro com areia toda manhã. Brilhante! {sound}~"
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Some of my ancestors are fossils. I hope they're comfortable.",
+        "pt_br": "{sound}. Alguns dos meus ancestrais são fósseis. Espero que estejam confortáveis."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Mountains are just big rocks with ambition. {sound}. I respect them.",
+        "pt_br": "Montanhas são só pedras grandes com ambição. {sound}. Respeito elas."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {move:stealthrock} is a gift for our opponents. A pointy gift.",
+        "pt_br": "{sound}! {move:stealthrock} é um presente pros oponentes. Um presente pontudo."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Caves feel like a hug from the earth. {sound}~",
+        "pt_br": "Caverna parece um abraço da terra. {sound}~"
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I found a geode. Ugly outside, beautiful inside. Like me!",
+        "pt_br": "{sound}. Achei um geodo. Feio por fora, lindo por dentro. Que nem eu!"
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Rain makes me feel soggy. Rocks shouldn't be soggy. {sound}.",
+        "pt_br": "Chuva me deixa encharcad{s:o|a|e}. Pedra não devia ficar encharcada. {sound}."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_twice}. I sat in one place for an hour. Very relaxing.",
+        "pt_br": "{sound_twice}. Fiquei sentad{s:o|a|e} no mesmo lugar uma hora. Muito relaxante."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Patience is a rock's greatest strength. {sound}.",
+        "pt_br": "A paciência é a maior força de uma pedra. {sound}."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. Lean on me, {trainer}. I won't budge.",
+        "pt_br": "{sound}. Se apoia em mim, {trainer}. Eu não saio do lugar."
+      },
+      "when": {
+        "type": "rock"
+      }
+    }
+  ]
+}

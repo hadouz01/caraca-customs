@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon that never stopped flying, even after death. I still haunt the skies of my old home.",
+        "pt_br": "{sound}. Um dragão que nunca parou de voar, nem depois da morte. Ainda assombro os céus do meu antigo lar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass right through me. Fire, Water, Grass, Electric, Bug and Poison barely touch me.",
+        "pt_br": "{sound}. Normal e Lutador me atravessam. Fogo, Água, Planta, Elétrico, Inseto e Veneno mal me atingem."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice, Ghost, Dragon, Dark and Fairy. Things that freeze spirits, haunt the haunted or outshine dragons.",
+        "pt_br": "{sound}. Gelo, Fantasma, Dragão, Sombrio e Fada. Coisas que congelam espírito, assombram o assombrado ou ofuscam dragão."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Old ruins tell of a dragon that ruled from beyond death. People left offerings. They still fear the name.",
+        "pt_br": "{sound_long}. Ruínas antigas falam de um dragão que reinava do além. As pessoas deixavam oferendas. Ainda temem o nome."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I carry the little ones of my kind and fire them like arrows. They enjoy it. Mostly.",
+        "pt_br": "{sound}. Carrego os pequenos da minha espécie e disparo eles feito flecha. Eles gostam. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I flew through the Villager's house. Through the walls. Through the roof. He felt a cold wind and a roar. Hehe.",
+        "pt_br": "{sound}. Voei através da casa do aldeão. Pelas paredes. Pelo telhado. Ele sentiu um vento frio e um rugido. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. When I died, I was still flying. So I kept going. I'm not sure when I'll land. Maybe never.",
+        "pt_br": "{sound}. Quando eu morri, ainda tava voando. Então continuei. Não sei quando vou pousar. Talvez nunca."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Fast as a ghost, strong as a dragon. Gone before you blink. Back before you breathe.",
+        "pt_br": "{sound}. Rápid{s:o|a|e} como fantasma, forte como dragão. Sumo antes de você piscar. Volto antes de você respirar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Translucent scales, hollow eyes, a roar from the other side. A dragon that refuses to rest.",
+        "pt_br": "{sound}. Escama translúcida, olho vazio, um rugido do outro lado. Um dragão que se recusa a descansar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... my old home is ruins now. Broken stones, empty nests. I fly over it every night. Nobody else remembers.",
+        "pt_br": "{sound}... meu antigo lar é ruína agora. Pedra quebrada, ninho vazio. Sobrevoo toda noite. Ninguém mais lembra."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons rarely bind themselves to anyone. Ghosts never do. I'm both. And I'm bound to you, {trainer}.",
+        "pt_br": "{sound}. Dragão raramente se prende a alguém. Fantasma nunca. Sou os dois. E tô pres{s:o|a|e} a você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I've haunted kings, {trainer}. I can haunt one trainer. Easily. Don't push me.",
+        "pt_br": "{sound}. Já assombrei reis, {trainer}. Consigo assombrar um treinador. Fácil. Não me provoca."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something was watching your camp from the dark. I flew through it. It left. Sleep, {trainer}. I'm circling.",
+        "pt_br": "{sound}. Alguma coisa olhava seu acampamento do escuro. Voei através dela. Foi embora. Dorme, {trainer}. Tô rondando."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone flinches when I roar. Nobody asks why a dead dragon is still roaring. Grief. It's grief.",
+        "pt_br": "{sound}. Todo mundo se encolhe quando eu rujo. Ninguém pergunta por que um dragão morto ainda ruge. Luto. É luto."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I made the Villager's lanterns flicker in the shape of wings. All night. He's moved to another village. Hehe.",
+        "pt_br": "{sound}. Fiz as lanternas do aldeão piscarem em forma de asa. A noite toda. Ele se mudou pra outra vila. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young dragon was lost in the fog. I guided it home. It never saw me. Only felt a cold wind leading the way.",
+        "pt_br": "{sound}. Um dragão jovem tava perdido na névoa. Guiei até em casa. Nunca me viu. Só sentiu um vento frio mostrando o caminho."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Swoop! Phase! Swoop! Through the mountain! Out the other side! Wheee!",
+        "pt_br": "{sound}! Rasante! Atravessa! Rasante! Pela montanha! Do outro lado! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Dragons live for centuries. Ghosts live forever. What do I do with forever? I think I'll spend it with you. Then decide.",
+        "pt_br": "{sound}. Dragão vive séculos. Fantasma vive pra sempre. O que eu faço com o pra sempre? Acho que vou passar com você. Depois decido."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The sky is mine again. Watch for a pale shape between the stars. That's me.",
+        "pt_br": "{sound}~ Noite. O céu é meu de novo. Procura uma forma pálida entre as estrelas. Sou eu."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright day. I'm almost invisible in the sunlight. Thin. Tired. Wake me at dusk.",
+        "pt_br": "{sound}. Dia claro. Fico quase invisível na luz do sol. Fin{s:o|a|e}. Cansad{s:o|a|e}. Me acorda no anoitecer."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Storm! Lightning shows my bones! Everyone sees the dragon in the clouds! Let them look!",
+        "pt_br": "{sound}! Tempestade! O raio mostra meus ossos! Todo mundo vê o dragão nas nuvens! Deixa olhar!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Old dark woods. Spirits gather here. They bow when I fly over. Old habits.",
+        "pt_br": "{sound}. Mata escura e antiga. Espíritos se juntam aqui. Eles se curvam quando eu sobrevoo. Costume antigo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "biome": [
+          "spooky",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Ruins. Old stones, old names. I knew the people who built these. They're dust. I'm still here.",
+        "pt_br": "{sound}. Ruínas. Pedra antiga, nome antigo. Conheci quem construiu isso. Viraram pó. Eu ainda tô aqui."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "structure": "ruins"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. A living one. I'll show it what a dragon becomes after the end.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Um vivo. Vou mostrar pra ele o que um dragão vira depois do fim."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. The dragon rises again.",
+        "pt_br": "{sound}. Saí. O dragão se ergue de novo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} fought a dragon that already died once. Death doesn't scare me. {foe} should have been scared.",
+        "pt_br": "{sound}. {foe} lutou com um dragão que já morreu uma vez. A morte não me assusta. {foe} devia ter tido medo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} hit my spirit. Ghost against ghost. It hurts. I'll fly it off.",
+        "pt_br": "{sound}. {foe} atingiu meu espírito. Fantasma contra fantasma. Dói. Vou voar até passar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... fading, {trainer}. Somewhere dark and high. Let me gather my bones.",
+        "pt_br": "{sound}... sumindo, {trainer}. Um lugar escuro e alto. Me deixa juntar meus ossos."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a living dragon. Warm, loud, proud. I remember being that. Fly well, {mate}. Fly long.",
+        "pt_br": "{sound}. {mate} é um dragão vivo. Quente, barulhento, orgulhoso. Lembro de ser assim. Voa bem, {mate}. Voa por muito tempo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I flew alone for centuries after death. Now I fly next to you, {trainer}. Forever isn't so long anymore.",
+        "pt_br": "{sound}. Voei sozinh{s:o|a|e} por séculos depois da morte. Agora voo do seu lado, {trainer}. O pra sempre não parece mais tão longo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

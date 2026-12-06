@@ -1,6 +1,6 @@
 package com.caraca.customs.progression
 
-import com.caraca.customs.config.DynamicConfig
+import com.caraca.customs.config.Feature
 import com.cobblemon.mod.common.api.Priority
 import com.cobblemon.mod.common.api.events.CobblemonEvents
 import com.cobblemon.mod.common.api.events.pokemon.ExperienceGainedEvent
@@ -26,7 +26,7 @@ import net.minecraft.server.level.ServerPlayer
  * online player who shares tiers is refreshed and told who registered it.
  *
  * @author hadouz01
- * @since 1.4.0
+ * @since 1.1.0
  */
 object LevelCapHandler {
 
@@ -65,7 +65,7 @@ object LevelCapHandler {
     }
 
     private fun onExperienceGained(event: ExperienceGainedEvent.Pre) {
-        if (!DynamicConfig.data.levelCapEnabled) return
+        if (!Feature.LEVEL_CAP.isEnabled) return
         if (event.source is CommandExperienceSource) return
 
         val pokemon = event.pokemon
@@ -144,7 +144,7 @@ object LevelCapHandler {
     }
 
     private fun notifyTierUp(player: ServerPlayer, info: TierInfo) {
-        val message = if (DynamicConfig.data.levelCapEnabled) {
+        val message = if (Feature.LEVEL_CAP.isEnabled) {
             Component.translatable("text.caraca_customs.tier.up", info.tier, info.tierCount, info.levelCap)
         } else {
             Component.translatable("text.caraca_customs.tier.up_no_cap", info.tier, info.tierCount)
@@ -153,7 +153,7 @@ object LevelCapHandler {
     }
 
     private fun notifySharedTierUp(player: ServerPlayer, catcherName: Component, info: TierInfo) {
-        val message = if (DynamicConfig.data.levelCapEnabled) {
+        val message = if (Feature.LEVEL_CAP.isEnabled) {
             Component.translatable("text.caraca_customs.tier.up_shared", catcherName, info.tier, info.tierCount, info.levelCap)
         } else {
             Component.translatable("text.caraca_customs.tier.up_shared_no_cap", catcherName, info.tier, info.tierCount)

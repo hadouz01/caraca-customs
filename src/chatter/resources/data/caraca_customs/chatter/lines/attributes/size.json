@@ -1,0 +1,224 @@
+{
+  "lines": [
+    {
+      "id": "tall_1",
+      "text": {
+        "en_us": "From up here I can see everything. You look tiny, {trainer}. Cute. {sound}.",
+        "pt_br": "Daqui de cima eu vejo tudo. Você parece pequenininh{t:o|a|e}, {trainer}. Fofo. {sound}."
+      },
+      "when": {
+        "size": "tall"
+      }
+    },
+    {
+      "id": "tall_2",
+      "text": {
+        "en_us": "Mind your head, little ones. Big Pokémon coming through. {sound}.",
+        "pt_br": "{sound_long}... Cuidado com a cabeça, pequenos. Pokémon grande passando."
+      },
+      "when": {
+        "size": "tall"
+      }
+    },
+    {
+      "id": "tall_3",
+      "text": {
+        "en_us": "I always watch where I step. The smaller Pokémon deserve to feel safe around me. {sound_twice}!",
+        "pt_br": "Eu sempre olho onde piso. Os Pokémon menores merecem se sentir seguros perto de mim. {sound_twice}!"
+      },
+      "when": {
+        "size": "tall",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "tall_4",
+      "text": {
+        "en_us": "These trees are too short. These doors are too short. Everything is too short. {sound}~",
+        "pt_br": "Essas árvores são baixas demais. Essas portas são baixas demais. Tudo é baixo demais. {sound}~"
+      },
+      "when": {
+        "size": "tall",
+        "nature": [
+          "grumpy",
+          "trickster"
+        ]
+      }
+    },
+    {
+      "id": "tall_5",
+      "text": {
+        "en_us": "{sound_twice}... Want to ride on my back, {trainer}? You'd see the whole world.",
+        "pt_br": "{sound_twice}... Quer subir nas minhas costas, {trainer}? Você veria o mundo inteiro."
+      },
+      "when": {
+        "size": "tall",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "small_1",
+      "text": {
+        "en_us": "Being small is great. I fit everywhere! {sound}!",
+        "pt_br": "Ser pequen{s:o|a|e} é ótimo. Eu caibo em qualquer lugar! {sound}!"
+      },
+      "when": {
+        "size": "small"
+      }
+    },
+    {
+      "id": "small_2",
+      "text": {
+        "en_us": "Everything looks huge from down here. Even the grass. {sound}...",
+        "pt_br": "{sound}, tudo parece enorme daqui de baixo. Até o mato."
+      },
+      "when": {
+        "size": "small"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "small_3",
+      "text": {
+        "en_us": "Can I ride on your shoulder, {trainer}? I promise I'm light! {sound}~",
+        "pt_br": "Posso ir no seu ombro, {trainer}? Prometo que sou lev{s:e|e|e}! {sound}~"
+      },
+      "when": {
+        "size": "small",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "small_4",
+      "text": {
+        "en_us": "I may be small, but I bite. Remember that. {sound}.",
+        "pt_br": "Posso ser pequen{s:o|a|e}, mas eu mordo. Lembra disso. {sound}."
+      },
+      "when": {
+        "size": "small",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I'm a big baby! Bigger than the grown-ups! But still a baby! (◕‿◕)",
+        "pt_br": "{sound}! Eu sou um bebê grandão! Maior que os adultos! Mas ainda bebê! (◕‿◕)"
+      },
+      "when": {
+        "size": "tall",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. From this height, the world looks small and precious.",
+        "pt_br": "{sound_long}. Desta altura, o mundo parece pequeno e precioso."
+      },
+      "when": {
+        "size": "tall",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Stand in my shadow, little ones. Nothing will reach you, {trainer}.",
+        "pt_br": "{sound}. Fiquem na minha sombra, pequenos. Nada vai chegar até vocês, {trainer}."
+      },
+      "when": {
+        "size": "tall",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}~ Being big means I can grab berries from the top of the tree. All of them. Hehe.",
+        "pt_br": "{sound}~ Ser grande quer dizer que eu pego as frutas do topo da árvore. Todas. Hehe."
+      },
+      "when": {
+        "size": "tall",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}... I'm big, but I wish I could hide. Everyone stares.",
+        "pt_br": "{sound}... sou grande, mas queria conseguir me esconder. Todo mundo encara."
+      },
+      "when": {
+        "size": "tall",
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}~ I'm teeny tiny! Carry me! Carry me in your arms, {trainer}! (๑>◡<๑)",
+        "pt_br": "{sound}~ Eu sou pequenininh{s:o|a|e}! Me leva no colo! Por favorzinho, {trainer}! (๑>◡<๑)"
+      },
+      "when": {
+        "size": "small",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! I'm small, but my bite is HUGE!",
+        "pt_br": "{sound}! Sou pequen{s:o|a|e}, mas minha mordida é ENORME!"
+      },
+      "when": {
+        "size": "small",
+        "temperament": "fierce"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}! I can fit in this burrow! Let's see if a Diglett lives down here, {trainer}!",
+        "pt_br": "{sound}! Eu caibo nessa toca! {trainer}, vamos ver se mora algum Diglett aqui!"
+      },
+      "when": {
+        "size": "small",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Small in body, great in years. Do not underestimate me, young one.",
+        "pt_br": "{sound}. Pequeno no corpo, grande nos anos. Não me subestime, jovem."
+      },
+      "when": {
+        "size": "small",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}... not too big, not too small. Am I the measure of all things, {trainer}?",
+        "pt_br": "{sound}... nem grande demais, nem pequeno demais. Será que eu sou a medida de todas as coisas, {trainer}?"
+      },
+      "when": {
+        "size": "medium",
+        "nature": "existential"
+      }
+    }
+  ]
+}

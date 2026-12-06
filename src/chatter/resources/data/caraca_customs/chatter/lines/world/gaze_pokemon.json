@@ -1,0 +1,164 @@
+{
+  "lines": [
+    {
+      "id": "gp_wild_1",
+      "text": {
+        "en_us": "{sound}. Hey, {wild}. What are you looking at? ...Me? Hi.",
+        "pt_br": "{sound}. Ei, {wild}. Tá olhando o quê? ...Eu? Oi."
+      },
+      "when": {
+        "wild_gaze": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gp_wild_2",
+      "text": {
+        "en_us": "{sound}~ Hello, wild {wild}! We're friendly, don't worry.",
+        "pt_br": "{sound}~ Oi, {wild} selvagem! A gente é amigável, não se preocupa."
+      },
+      "when": {
+        "wild_gaze": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gp_wild_3",
+      "text": {
+        "en_us": "{sound}. You, {wild}. Want to battle? I'm ready.",
+        "pt_br": "{sound}. Você, {wild}. Quer batalhar? Tô pront{s:o|a|o}."
+      },
+      "when": {
+        "wild_gaze": true
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gp_wild_4",
+      "text": {
+        "en_us": "{sound}! Boo, {wild}! ...Ha! It jumped!",
+        "pt_br": "{sound}! Bu, {wild}! ...Rá! Pulou!"
+      },
+      "when": {
+        "wild_gaze": true,
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gp_wild_5",
+      "text": {
+        "en_us": "{sound}. ...{wild}.",
+        "pt_br": "{sound}. ...{wild}."
+      },
+      "when": {
+        "wild_gaze": true,
+        "nature": "quiet"
+      }
+    },
+    {
+      "id": "gp_other_1",
+      "text": {
+        "en_us": "{sound}~ Hi, {other}! Is {other_trainer} a good trainer? Mine is the best.",
+        "pt_br": "{sound}~ Oi, {other}! {other_trainer} é um treinador bom? O meu é o melhor."
+      },
+      "when": {
+        "other_gaze": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gp_other_2",
+      "text": {
+        "en_us": "{sound}. Hello, {other}. Where are you and {other_trainer} going?",
+        "pt_br": "{sound}. Oi, {other}. Pra onde você e {other_trainer} tão indo?"
+      },
+      "when": {
+        "other_gaze": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gp_other_3",
+      "text": {
+        "en_us": "{sound}. {other}. Someday we'll battle. I'm looking forward to it.",
+        "pt_br": "{sound}. {other}. Um dia a gente batalha. Tô ansios{s:o|a|o} por isso."
+      },
+      "when": {
+        "other_gaze": true
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gp_mate_1",
+      "text": {
+        "en_us": "{sound}~ {mate}, you're looking well today.",
+        "pt_br": "{sound}~ {mate}, você tá com uma cara boa hoje."
+      },
+      "when": {
+        "mate_gaze": true,
+        "mate_out": true
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gp_mate_2",
+      "text": {
+        "en_us": "{sound}! {mate}! Tag! You're it!",
+        "pt_br": "{sound}! {mate}! Pega-pega! Tá com você!"
+      },
+      "when": {
+        "mate_gaze": true,
+        "mate_out": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gp_mate_3",
+      "text": {
+        "en_us": "{sound}. What are you thinking about, {mate}?",
+        "pt_br": "{sound}. No que você tá pensando, {mate}?"
+      },
+      "when": {
+        "mate_gaze": true,
+        "mate_out": true
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gp_mate_4",
+      "text": {
+        "en_us": "{sound}. What are you looking at, {mate}?",
+        "pt_br": "{sound}. Tá olhando o quê, {mate}?"
+      },
+      "when": {
+        "mate_gaze": true,
+        "mate_out": true,
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "temperaments": [
+    "hungry"
+  ],
+  "sounds": [
+    "Gree",
+    "Greee",
+    "Dent"
+  ],
+  "bodies": [
+    "rodent"
+  ],
+  "groups": [
+    "common_rodent"
+  ]
+}

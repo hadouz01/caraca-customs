@@ -1,0 +1,6 @@
+{
+	"parent": "caraca_customs:block/carpet_pressure_plate/pressed",
+	"textures": {
+		"wool": "minecraft:block/blue_wool"
+	}
+}

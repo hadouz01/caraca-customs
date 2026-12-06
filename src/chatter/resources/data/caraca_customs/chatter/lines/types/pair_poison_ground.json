@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Toxic spikes and solid earth. I'm a walking fortress with venom in every horn.",
+        "pt_br": "{sound}. Espinhos tóxicos e terra firme. Sou uma fortaleza ambulante com veneno em cada chifre."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric does nothing to me. Poison, Rock, Fighting and Bug barely touch me. Hard to bring down.",
+        "pt_br": "{sound}. Elétrico não faz nada comigo. Veneno, Pedra, Lutador e Inseto mal me atingem. Difícil de derrubar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Ice, Ground and Psychic. Things that wash me, freeze me, shake me or outthink me.",
+        "pt_br": "{sound}. Água, Gelo, Terrestre e Psíquico. Coisas que me lavam, me congelam, me sacodem ou pensam mais rápido."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My horn carries venom. One poke and the target swells up. Don't poke me back, {trainer}. Ever.",
+        "pt_br": "{sound}. Meu chifre carrega veneno. Uma espetada e o alvo incha. Não me cutuca de volta, {trainer}. Nunca."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I dig through toxic soil without a problem. Other Pokémon get sick. I get stronger.",
+        "pt_br": "{sound}. Cavo terra tóxica sem problema. Outros Pokémon ficam doentes. Eu fico mais forte."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I dug a tunnel under the Villager's garden. His carrots turned purple. Hehe. Oops.",
+        "pt_br": "{sound}. Cavei um túnel debaixo da horta do aldeão. As cenouras dele ficaram roxas. Hehe. Ops."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! When I charge, the ground shakes and the air stings. Get out of the way or get both!",
+        "pt_br": "{sound}! Quando eu avanço, o chão treme e o ar arde. Sai da frente ou leva os dois!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Everyone gives me space. Good. My spikes need space. My venom needs space. I need space.",
+        "pt_br": "{sound}. Todo mundo me dá espaço. Ótimo. Meus espinhos precisam de espaço. Meu veneno precisa. Eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy, spiked and toxic. I protect my territory. And my trainer. With everything I've got.",
+        "pt_br": "{sound}. Pesad{s:o|a|e}, espinhent{s:o|a|e} e tóxic{s:o|a|e}. Protejo meu território. E {t:meu treinador|minha treinadora|quem me treina}. Com tudo que eu tenho."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Electric types try to shock me. Nothing happens. I stomp toward them. Something happens.",
+        "pt_br": "{sound}. Tipos Elétrico tentam me dar choque. Nada acontece. Eu piso na direção deles. Alguma coisa acontece."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I lower my spikes when you're near, {trainer}. It's the closest thing I have to a hug. You know that, right?",
+        "pt_br": "{sound}. Abaixo meus espinhos quando você tá perto, {trainer}. É o mais perto que eu tenho de um abraço. Você sabe disso, né?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My horn is raised and my venom is ready. Think carefully before you give me an order, {trainer}.",
+        "pt_br": "{sound}. Meu chifre tá levantado e meu veneno tá pronto. Pensa bem antes de me dar ordem, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wish I could carry you on my back. My spikes would hurt you. So I'll walk beside you instead. Close. Not too close.",
+        "pt_br": "{sound}... queria poder te carregar nas costas. Meus espinhos iam te machucar. Então ando do seu lado. Perto. Não perto demais."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Mud in my spikes. Venom in the mud. Everything's sticky and toxic. Leave me alone.",
+        "pt_br": "{sound}. Lama nos espinhos. Veneno na lama. Tudo grudento e tóxico. Me deixa em paz."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I stomped near the Villager's well. The water tastes funny now. He blames the neighbors. Hehe.",
+        "pt_br": "{sound}. Pisei forte perto do poço do aldeão. A água tá com gosto estranho agora. Ele culpa os vizinhos. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I dug a den for some lost little ones. Then I left so my venom wouldn't seep in. They're safe. That's enough.",
+        "pt_br": "{sound}. Cavei uma toca pra uns pequenos perdidos. Depois fui embora pro meu veneno não infiltrar. Tão seguros. Basta."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Charge! Stomp! Horn first! The ground shakes when I run!",
+        "pt_br": "{sound}! Avança! Pisa! Chifre na frente! O chão treme quando eu corro!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The ground holds everything that dies. My venom puts things there. I'm part of the cycle. Not the pleasant part.",
+        "pt_br": "{sound}. O chão guarda tudo que morre. Meu veneno coloca coisas lá. Faço parte do ciclo. Não da parte agradável."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Mud. My venom runs into the puddles. Watch where you step, {trainer}. Really.",
+        "pt_br": "{sound}. Chuva. Lama. Meu veneno escorre pras poças. Cuidado onde pisa, {trainer}. Sério."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Dry, hard ground. Good footing. Good day to stomp around and remind everyone who's here.",
+        "pt_br": "{sound}. Chão seco e firme. Boa pisada. Bom dia pra pisar forte e lembrar a todos quem tá aqui."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I'll stand guard. Anything that comes near the tent meets my horn. Sleep, {trainer}.",
+        "pt_br": "{sound}. Noite. Fico de guarda. O que chegar perto da barraca conhece meu chifre. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Open land. Hard ground. Room to charge. This is my kind of territory.",
+        "pt_br": "{sound}. Terra aberta. Chão firme. Espaço pra avançar. Esse é meu tipo de território."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "biome": [
+          "badlands",
+          "savanna",
+          "desert"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Swamp. Toxic mud. Other Pokémon avoid it. I find it relaxing.",
+        "pt_br": "{sound}. Pântano. Lama tóxica. Os outros Pokémon evitam. Eu acho relaxante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. I'll keep my horn down and walk slowly. Villagers don't recover well from venom.",
+        "pt_br": "{sound}. Uma vila. Vou abaixar o chifre e andar devagar. Aldeão não se recupera bem de veneno."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Horn up! Venom ready!",
+        "pt_br": "{sound}! Saí! Chifre pra cima! Veneno pronto!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got stomped AND poisoned. Should've stayed out of my territory.",
+        "pt_br": "{sound}! {foe} levou pisão E veneno. Devia ter ficado fora do meu território."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} washed me away with water. Cowardly. Face me on dry ground next time.",
+        "pt_br": "{sound}... {foe} me levou embora com água. Covarde. Me enfrenta em chão seco da próxima vez."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... spikes chipped, venom low, {trainer}. Throw me something from there. Don't come close.",
+        "pt_br": "{sound}... espinhos lascados, pouco veneno, {trainer}. Me joga alguma coisa daí. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is the only one who walks right next to me. Toxic company is the only company I get. I'm glad it's {mate}.",
+        "pt_br": "{sound}. {mate} é quem anda bem do meu lado. Companhia tóxica é a única que eu tenho. Fico feliz que seja {mate}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ],
+        "mate_type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Spiked, toxic, heavy, loyal. Anyone who threatens you, {trainer}, has to go through me first.",
+        "pt_br": "{sound}. Espinhent{s:o|a|e}, tóxic{s:o|a|e}, pesad{s:o|a|e}, leal. Quem te ameaçar, {trainer}, tem que passar por mim primeiro."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "lines": [
+    {
+      "id": "frog_01",
+      "text": {
+        "en_us": "{sound}! Ribbit! ...Sorry, it just comes out sometimes. Frog thing.",
+        "pt_br": "{sound}! Croac! ...Desculpa, às vezes sai sozinho. Coisa de sapo."
+      },
+      "when": {
+        "body": "frog"
+      }
+    },
+    {
+      "id": "frog_02",
+      "text": {
+        "en_us": "{sound_twice}! Rain! The best weather for hopping! Every puddle is a little pond!",
+        "pt_br": "{sound_twice}! Chuva! O melhor clima pra pular! Cada poça é uma lagoinha!"
+      },
+      "when": {
+        "body": "frog",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "frog_03",
+      "text": {
+        "en_us": "{sound}! A fly went by! My tongue was faster. ...Don't make that face, it's what frogs eat.",
+        "pt_br": "{sound}! Passou uma mosca! Minha língua foi mais rápida. ...Não faz essa cara, é o que sapo come."
+      },
+      "when": {
+        "body": "frog"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "frog_04",
+      "text": {
+        "en_us": "{sound}... my skin is drying out. Frogs need damp skin. Can we find a pond, {trainer}?",
+        "pt_br": "{sound}... minha pele tá ressecando. Sapo precisa de pele úmida. A gente acha uma lagoa, {trainer}?"
+      },
+      "when": {
+        "body": "frog",
+        "climate": "hot",
+        "not_type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "frog_05",
+      "text": {
+        "en_us": "{sound}! {trainer}, watch me hop! One, two, three... the big one! ...I landed in the mud. Worth it.",
+        "pt_br": "{sound}! {trainer}, olha eu pulando! Um, dois, três... o grandão! ...Caí na lama. Valeu a pena."
+      },
+      "when": {
+        "body": "frog",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "frog_06",
+      "text": {
+        "en_us": "{sound}. Don't touch my skin, {trainer}. It's poisonous. That's how everyone knows to leave a frog like me alone.",
+        "pt_br": "{sound}. Não encosta na minha pele, {trainer}. Ela é venenosa. É assim que todo mundo sabe que é melhor deixar um sapo como eu em paz."
+      },
+      "when": {
+        "body": "frog",
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "frog_07",
+      "text": {
+        "en_us": "{sound}! My cheek pouches are full of poison. When they puff up, they go croak. Wanna hear, {trainer}? ...From over there.",
+        "pt_br": "{sound}! Minhas bolsas nas bochechas tão cheias de veneno. Quando elas incham, fazem croac. Quer ouvir, {trainer}? ...Daí de longe."
+      },
+      "when": {
+        "body": "frog",
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "frog_08",
+      "text": {
+        "en_us": "{sound}. Wild Pokémon see my bright colors and run. They know what poison looks like. Hehe.",
+        "pt_br": "{sound}. Os Pokémon selvagens veem minhas cores e fogem. Eles sabem como é a cara do veneno. Hehe."
+      },
+      "when": {
+        "body": "frog",
+        "type": "poison",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "frog_09",
+      "text": {
+        "en_us": "{sound}~ My skin is cool and a little slippery, but totally safe. You can pat me, {trainer}. Go on.",
+        "pt_br": "{sound}~ Minha pele é fresquinha e meio escorregadia, mas é segura, {trainer}. Pode fazer carinho. Vai."
+      },
+      "when": {
+        "body": "frog",
+        "not_type": "poison",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "frog_10",
+      "text": {
+        "en_us": "{sound}~ A lily pad over there. Perfect for sitting on and listening to the pond.",
+        "pt_br": "{sound}~ Uma folha de vitória-régia ali. Perfeita pra sentar e ouvir a lagoa."
+      },
+      "when": {
+        "body": "frog",
+        "not_type": "poison",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "frog_11",
+      "text": {
+        "en_us": "{sound}! Frogs jump high and punch hard. Well, I do. {trainer}, want to see?",
+        "pt_br": "{sound}! Sapo pula alto e soca forte. Pelo menos eu. {trainer}, quer ver?"
+      },
+      "when": {
+        "body": "frog",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "frog_12",
+      "text": {
+        "en_us": "{sound}. A frog in the shadows. Quiet. Fast. Gone before you blink, {trainer}.",
+        "pt_br": "{sound}. Um sapo nas sombras. Quieto. Rápido. Some antes de você piscar, {trainer}."
+      },
+      "when": {
+        "body": "frog",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tur_01",
+      "text": {
+        "en_us": "{sound}. Slow and steady. I get there. Always.",
+        "pt_br": "{sound}. Devagar e sempre. Eu chego. Sempre."
+      },
+      "when": {
+        "body": "turtle"
+      }
+    },
+    {
+      "id": "tur_02",
+      "text": {
+        "en_us": "{sound}! Something moved! I'm pulling my head into my shell. ...Is it gone, {trainer}?",
+        "pt_br": "{sound}! Alguma coisa se mexeu! Vou recolher a cabeça no casco. ...Foi embora, {trainer}?"
+      },
+      "when": {
+        "body": "turtle"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tur_03",
+      "text": {
+        "en_us": "{sound_long}. My shell has seen many seasons. Every scratch on it is a story.",
+        "pt_br": "{sound_long}. Meu casco já viu muitas estações. Cada arranhão nele é uma história."
+      },
+      "when": {
+        "body": "turtle",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tur_04",
+      "text": {
+        "en_us": "{sound}! On land I'm slow, but in water I'm a rocket. Let's find a lake and I'll prove it, {trainer}!",
+        "pt_br": "{sound}! Em terra eu sou lent{s:o|a|o}, mas na água sou um foguete. Vamos achar um lago que eu provo, {trainer}!"
+      },
+      "when": {
+        "body": "turtle",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tur_05",
+      "text": {
+        "en_us": "{sound}! I'm going to spray a little water! Pssh! Got the flowers! {trainer}, they say thank you!",
+        "pt_br": "{sound}! Vou soltar um jatinho de água! Pssh! Acertei as flores! {trainer}, elas tão agradecendo!"
+      },
+      "when": {
+        "body": "turtle",
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tur_06",
+      "text": {
+        "en_us": "{sound_long}~ Smoke is coming out of my shell. That means I'm happy. Or hungry. Or both.",
+        "pt_br": "{sound_long}~ Tá saindo fumaça do meu casco. Quer dizer que eu tô feliz. Ou com fome. Ou os dois."
+      },
+      "when": {
+        "body": "turtle",
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tur_07",
+      "text": {
+        "en_us": "{sound}! A turtle that can't swim! That's me! Get me out of here!",
+        "pt_br": "{sound}! Uma tartaruga que não nada! Sou eu! Me tira daqui!"
+      },
+      "when": {
+        "body": "turtle",
+        "type": "fire",
+        "not_type": "water",
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tur_08",
+      "text": {
+        "en_us": "{sound}~ The little tree on my back is growing. Birds might nest in it someday. I wouldn't mind.",
+        "pt_br": "{sound}~ A arvorezinha nas minhas costas tá crescendo. Um dia os pássaros podem fazer ninho nela. Eu não ia me importar."
+      },
+      "when": {
+        "body": "turtle",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tur_09",
+      "text": {
+        "en_us": "{sound}! Sun on my back! My leaves are drinking it all!",
+        "pt_br": "{sound}! Sol nas costas! Minhas folhas tão bebendo tudo!"
+      },
+      "when": {
+        "body": "turtle",
+        "type": "grass",
+        "weather": "clear",
+        "sky": "open"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tur_10",
+      "text": {
+        "en_us": "{sound}. My shell is older than most mountains around here. Ancient, and still hard as ever.",
+        "pt_br": "{sound}. Meu casco é mais antigo que a maioria das montanhas daqui. Antiquíssimo, e duro como sempre."
+      },
+      "when": {
+        "body": "turtle",
+        "type": "rock"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tur_11",
+      "text": {
+        "en_us": "{sound}! I'm a turtle, but I'm a FAST turtle! {trainer}, watch! ...Okay, a fast-ish turtle.",
+        "pt_br": "{sound}! Eu sou tartaruga, mas sou uma tartaruga RÁPIDA! {trainer}, olha! ...Tá, mais ou menos rápida."
+      },
+      "when": {
+        "body": "turtle",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mk_01",
+      "text": {
+        "en_us": "{sound}! Berries! I'll climb up and grab the ripest ones! Catch!",
+        "pt_br": "{sound}! Frutas! Vou subir e pegar as mais maduras! Pega!"
+      },
+      "when": {
+        "body": "monkey",
+        "block": [
+          "crops",
+          "berries"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mk_02",
+      "text": {
+        "en_us": "{sound_twice}! Trees everywhere! Branch to branch to branch! Try to keep up!",
+        "pt_br": "{sound_twice}! Árvore pra todo lado! Galho em galho em galho! Tenta me acompanhar!"
+      },
+      "when": {
+        "body": "monkey",
+        "biome": [
+          "forest",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mk_03",
+      "text": {
+        "en_us": "{sound}! I swung down from the branch upside down to surprise you, {trainer}! Did it work? It worked!",
+        "pt_br": "{sound}! {trainer}, me pendurei de cabeça pra baixo no galho pra te assustar! Funcionou? Funcionou!"
+      },
+      "when": {
+        "body": "monkey",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mk_04",
+      "text": {
+        "en_us": "{sound_long}. From the top of a tree you see where the path goes, {trainer}. Climb first, walk later.",
+        "pt_br": "{sound_long}. Do alto de uma árvore dá pra ver pra onde o caminho vai, {trainer}. Primeiro sobe, depois anda."
+      },
+      "when": {
+        "body": "monkey",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mk_05",
+      "text": {
+        "en_us": "{sound}! My flame flickers when I swing! Look how bright it gets, {trainer}!",
+        "pt_br": "{sound}! Minha chama tremula quando eu balanço! Olha como ela fica forte, {trainer}!"
+      },
+      "when": {
+        "body": "monkey",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mk_06",
+      "text": {
+        "en_us": "{sound}... so many dry branches. I'll climb carefully. Very carefully. My flame stays away from the leaves.",
+        "pt_br": "{sound}... tanto galho seco. Vou subir com cuidado. Muito cuidado. Minha chama fica longe das folhas."
+      },
+      "when": {
+        "body": "monkey",
+        "type": "fire",
+        "biome": [
+          "forest",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mk_07",
+      "text": {
+        "en_us": "{sound}! The water in my tuft is fresh! Want some? I'll splash you, {trainer}! Hehe!",
+        "pt_br": "{sound}! A água no meu topete tá fresquinha! Quer um pouco? Eu te molho, {trainer}! Hehe!"
+      },
+      "when": {
+        "body": "monkey",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mk_08",
+      "text": {
+        "en_us": "{sound}~ The leaf on my head is happy here. It likes the shade of the big trees.",
+        "pt_br": "{sound}~ A folha na minha cabeça tá feliz aqui. Ela gosta da sombra das árvores grandes."
+      },
+      "when": {
+        "body": "monkey",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mk_09",
+      "text": {
+        "en_us": "{sound}! Something about that tree annoys me. Don't ask what, {trainer}. I'm going to punch it.",
+        "pt_br": "{sound}! Alguma coisa naquela árvore me irrita. {trainer}, não pergunta o quê. Vou dar um soco nela."
+      },
+      "when": {
+        "body": "monkey",
+        "type": "fighting",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mk_10",
+      "text": {
+        "en_us": "{sound}! My tail can grab things! Watch, I'll pick an Apricorn with it, {trainer}! ...Got it!",
+        "pt_br": "{sound}! Minha cauda pega coisas! Olha, vou pegar uma Bolota com ela, {trainer}! ...Peguei!"
+      },
+      "when": {
+        "body": "monkey",
+        "species": [
+          "aipom",
+          "ambipom"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

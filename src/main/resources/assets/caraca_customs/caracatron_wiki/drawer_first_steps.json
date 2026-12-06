@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "First Steps",
+    "pt_br": "Primeiros Passos"
+  },
+  "subject": ["minecraft:oak_log", "minecraft:oak_planks", "minecraft:stick"],
+  "order": 1
+}

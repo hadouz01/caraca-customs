@@ -1,0 +1,155 @@
+{
+  "lines": [
+    {
+      "id": "hi_01",
+      "text": {
+        "en_us": "{sound}~ Home. Everything smells right here.",
+        "pt_br": "{sound}~ Casa. Tudo aqui tem o cheiro certo."
+      },
+      "when": {
+        "home": "inside"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_02",
+      "text": {
+        "en_us": "{sound}~ It's good to be home, {trainer}.",
+        "pt_br": "{sound}~ É bom estar em casa, {trainer}."
+      },
+      "when": {
+        "home": "inside"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_03",
+      "text": {
+        "en_us": "{sound}! Home! I know every corner here! {trainer}, watch me run to my favorite spot!",
+        "pt_br": "{sound}! Casa! Conheço cada cantinho daqui! {trainer}, olha eu correndo pro meu lugar favorito!"
+      },
+      "when": {
+        "home": "inside"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "hi_04",
+      "text": {
+        "en_us": "{sound_long}. A home is where a traveler rests their bones. Ours is a good one.",
+        "pt_br": "{sound_long}. Casa é onde o viajante descansa os ossos. A nossa é boa."
+      },
+      "when": {
+        "home": "inside",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_05",
+      "text": {
+        "en_us": "{sound}. Home. Finally. Nobody bother me for an hour.",
+        "pt_br": "{sound}. Casa. Finalmente. Ninguém me incomoda por uma hora."
+      },
+      "when": {
+        "home": "inside",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "hi_06",
+      "text": {
+        "en_us": "{sound}~ Home with you is my favorite place in the whole world, {trainer}.",
+        "pt_br": "{sound}~ Casa com você é meu lugar favorito no mundo inteiro, {trainer}."
+      },
+      "when": {
+        "home": "inside",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hi_07",
+      "text": {
+        "en_us": "{sound}~ Our bed. Well, your bed, {trainer}. My spot is right next to it.",
+        "pt_br": "{sound}~ Nossa cama. Tá, sua cama, {trainer}. Meu cantinho é bem do lado."
+      },
+      "when": {
+        "home": "inside",
+        "block": "bed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_08",
+      "text": {
+        "en_us": "{sound}. Night at home. Safe walls, warm light. Let's rest, {trainer}.",
+        "pt_br": "{sound}. Noite em casa. Parede segura, luz quentinha. Vamos descansar, {trainer}."
+      },
+      "when": {
+        "home": "inside",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_09",
+      "text": {
+        "en_us": "{sound}! Out at home! Hello, house!",
+        "pt_br": "{sound}! Fora da pokébola em casa! Oi, casa!"
+      },
+      "when": {
+        "home": "inside",
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hi_10",
+      "text": {
+        "en_us": "{sound}~ Home. I can relax now.",
+        "pt_br": "{sound}~ Casa. Agora dá pra relaxar."
+      },
+      "when": {
+        "home": "inside",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hi_11",
+      "text": {
+        "en_us": "{sound}~ Back home with you, {trainer}. Nothing better.",
+        "pt_br": "{sound}~ De volta pra casa com você, {trainer}. Nada melhor."
+      },
+      "when": {
+        "home": "inside",
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

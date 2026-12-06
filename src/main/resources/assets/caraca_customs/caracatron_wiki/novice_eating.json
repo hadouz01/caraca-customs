@@ -1,0 +1,71 @@
+{
+  "category": "explanation",
+  "group": "survival",
+  "tier": "novice",
+  "subject": [
+    "minecraft:apple",
+    "minecraft:cooked_porkchop",
+    "minecraft:baked_potato"
+  ],
+  "order": 2,
+  "title": {
+    "en_us": "How to Eat",
+    "pt_br": "Como Comer"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Pick the food on your hotbar and **hold the right mouse button** until it's eaten. You can only eat while you're not full, except for a few foods like golden apples.",
+        "pt_br": "Selecione a comida na hotbar e **segure o botão direito do mouse** até terminar de comer. Só dá para comer quando você não está cheio, menos algumas comidas como maçãs douradas."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "items",
+      "items": [
+        "minecraft:apple",
+        "minecraft:sweet_berries",
+        "minecraft:carrot",
+        "minecraft:bread",
+        "minecraft:cooked_cod",
+        "minecraft:cooked_chicken",
+        "minecraft:cooked_porkchop",
+        "minecraft:cooked_beef",
+        "minecraft:golden_carrot"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Careful with",
+        "pt_br": "Cuidado com"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:rotten_flesh"
+      ],
+      "text": {
+        "en_us": "Rotten flesh, raw chicken, spider eyes and pufferfish fill you up but can make you sick or poisoned.",
+        "pt_br": "Carne podre, frango cru, olho de aranha e baiacu matam a fome, mas podem te deixar enjoado ou envenenado."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:beef"
+      ],
+      "text": {
+        "en_us": "Raw meat is safe, but cooking it fills more than twice as much.",
+        "pt_br": "Carne crua não faz mal, mas cozida enche mais que o dobro."
+      }
+    }
+  ]
+}

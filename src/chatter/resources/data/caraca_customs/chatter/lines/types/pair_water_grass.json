@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Lily pads, reeds, quiet ponds. Where water meets green, that's where I live.",
+        "pt_br": "{sound}. Vitórias-régias, juncos, lagos quietos. Onde a água encontra o verde, é ali que eu moro."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Ground, Electric and Steel barely touch me. I'm a very calm pond.",
+        "pt_br": "{sound}. Água, Terrestre, Elétrico e Aço mal me atingem. Sou um lago muito calmo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug, Poison and Flying types. They don't respect a pond. They just buzz and nibble.",
+        "pt_br": "{sound}. Tipos Inseto, Veneno e Voador. Não respeitam um lago. Só zumbem e mordiscam."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Rain falls and I drink it with my leaves and my skin. Best feeling in the world.",
+        "pt_br": "{sound}. A chuva cai e eu bebo com minhas folhas e minha pele. Melhor sensação do mundo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I wear a lily pad as a hat. It's not a hat. It's part of me. But it's a great hat.",
+        "pt_br": "{sound}~ Eu uso uma vitória-régia de chapéu. Não é chapéu. É parte de mim. Mas é um ótimo chapéu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Floating on the water, soaking up sun. Most Pokémon have to choose. I get both.",
+        "pt_br": "{sound}. Boiando na água, tomando sol. A maioria dos Pokémon tem que escolher. Eu tenho os dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! Rain! Rain! RAIN! Dance with me, {trainer}! My leaves are so happy!",
+        "pt_br": "{sound}! Chuva! Chuva! CHUVA! Dança comigo, {trainer}! Minhas folhas tão tão felizes!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Little fish hide under my leaves when I'm in the pond. I don't mind. I like being a roof.",
+        "pt_br": "{sound}. Peixinhos se escondem debaixo das minhas folhas quando eu tô no lago. Não me importo. Gosto de ser telhado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Slow river, slow day. I'm not in a hurry, {trainer}. Ponds never are.",
+        "pt_br": "{sound}. Rio lento, dia lento. Não tô com pressa, {trainer}. Lagos nunca tão."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... a pond near here dried up. The plants around it are gone. I can still feel where they were.",
+        "pt_br": "{sound}... um lago aqui perto secou. As plantas em volta sumiram. Ainda sinto onde elas estavam."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're my sunshine and my rain, {trainer}. Both things I need to grow.",
+        "pt_br": "{sound}~ Você é meu sol e minha chuva, {trainer}. As duas coisas que eu preciso pra crescer."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I've been drooping lately. Not enough sun. Not enough water. Not enough attention, maybe, {trainer}.",
+        "pt_br": "{sound}. Ando murch{s:o|a|e} ultimamente. Pouco sol. Pouca água. Pouca atenção, talvez, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hot day? Sit under my leaves. I'll drip a little cool water on you. Ahh, nice, right?",
+        "pt_br": "{sound}~ Dia quente? Senta debaixo das minhas folhas. Vou pingar um pouquinho de água fresca em você. Ahh, bom, né?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Bugs on my leaves, birds on my head, fish under my feet. Can a pond get some peace?",
+        "pt_br": "{sound}. Inseto nas minhas folhas, passarinho na minha cabeça, peixe nos meus pés. Um lago não pode ter paz?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I floated in the Villager's pond pretending to be a lily pad. He tried to sit on me! Splash! Hehe!",
+        "pt_br": "{sound}! Boiei no laguinho do aldeão fingindo ser uma vitória-régia. Ele tentou sentar em mim! Tchibum! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I water the flowers along the road as we walk. Just a little. They nod at me. I think.",
+        "pt_br": "{sound}. Rego as flores da estrada enquanto a gente anda. Só um pouquinho. Elas acenam pra mim. Acho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm a happy pond! I'm splashing AND blooming! Look, a flower on my head!",
+        "pt_br": "{sound}! Sou um lago feliz! Tô espirrando água E florescendo! Olha, uma flor na minha cabeça!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Plants drink water. I'm plant and water. Do I drink myself? I think about that during rain.",
+        "pt_br": "{sound}. Plantas bebem água. Eu sou planta e água. Eu me bebo? Penso nisso quando chove."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain on my leaves AND on my skin! Double happy! Can we stay out in it, {trainer}?",
+        "pt_br": "{sound}! Chuva nas folhas E na pele! Felicidade dupla! Podemos ficar debaixo dela, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... hot and dry. My leaves are curling. I need a pond. Or a bucket. Anything.",
+        "pt_br": "{sound}... quente e seco. Minhas folhas tão enrolando. Preciso de um lago. Ou de um balde. Qualquer coisa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night the frogs sing by the pond. I sing with them. Quietly. Want to hear, {trainer}?",
+        "pt_br": "{sound}. À noite os sapos cantam no lago. Eu canto junto. Baixinho. Quer ouvir, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Water and green everywhere! This is paradise, {trainer}! Let me float for a while!",
+        "pt_br": "{sound}! Água e verde pra todo lado! Isso é o paraíso, {trainer}! Me deixa boiar um pouco!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "river"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Lily pads. Distant cousins. They float. I float. We get along.",
+        "pt_br": "{sound}~ Vitórias-régias. Primas distantes. Elas boiam. Eu boio. A gente se dá bem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Crops! Thirsty ones! Can I water them, {trainer}? Just a little rain from me?",
+        "pt_br": "{sound}~ Plantação! Com sede! Posso regar, {trainer}? Só uma chuvinha minha?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Is there a pond nearby? Even a puddle will do.",
+        "pt_br": "{sound}~ Saí. Tem algum lago por perto? Até uma poça serve."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} splashed and splashed, and I just drank it all! Hehe!",
+        "pt_br": "{sound}! {foe} espirrou água e espirrou, e eu só bebi tudo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} nibbled my leaves and stung my skin. That's not fair. Ponds don't fight back. Usually.",
+        "pt_br": "{sound}... {foe} mordiscou minhas folhas e picou minha pele. Não é justo. Lago não revida. Normalmente."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... drooping, {trainer}. Some water and some sun. That's all I need. Please.",
+        "pt_br": "{sound}... murchando, {trainer}. Um pouco de água e de sol. É só isso que eu preciso. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is warm and nice, but I keep my leaves soaked when {mate} is close. Just in case.",
+        "pt_br": "{sound}. {mate} é quentinh{m:o|a|e} e legal, mas eu deixo as folhas encharcadas quando {mate} tá perto. Só por garantia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Still water, green leaves, slow days. If you ever need peace, {trainer}, sit by me.",
+        "pt_br": "{sound}. Água parada, folhas verdes, dias lentos. Se um dia você precisar de paz, {trainer}, senta do meu lado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.pasture",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PastureBlockEntityTypeMixin",
+		"PokemonPastureBlockEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

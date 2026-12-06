@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Pretty flowers, toxic pollen. The prettiest things in the forest are usually the most dangerous. Like me.",
+        "pt_br": "{sound}. Flores bonitas, pólen tóxico. As coisas mais bonitas da floresta costumam ser as mais perigosas. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Fighting and Fairy barely touch me. Pretty and tough.",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Lutador e Fada mal me atingem. Bonit{s:o|a|e} e resistente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ice, Flying and Psychic. They burn, freeze, peck or out-think me. I hate all four.",
+        "pt_br": "{sound}. Fogo, Gelo, Voador e Psíquico. Queimam, congelam, bicam ou pensam mais rápido que eu. Odeio os quatro."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Bees visit me and leave very confused. My nectar is sweet. My pollen is not.",
+        "pt_br": "{sound}. As abelhas me visitam e saem muito confusas. Meu néctar é doce. Meu pólen não."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I smell like a flower garden. A flower garden that makes you dizzy. Sniff me, {trainer}. ...Actually, don't.",
+        "pt_br": "{sound}~ Eu tenho cheiro de jardim florido. Um jardim florido que dá tontura. Me cheira, {trainer}. ...Na verdade, não cheira."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Some plants defend themselves with thorns. I use poison. It's quieter. And it works longer.",
+        "pt_br": "{sound}. Algumas plantas se defendem com espinhos. Eu uso veneno. É mais silencioso. E funciona por mais tempo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... a butterfly landed on me and fell asleep. It didn't wake up for an hour. I was so worried. It woke up. Barely.",
+        "pt_br": "{sound}... uma borboleta pousou em mim e dormiu. Não acordou por uma hora. Fiquei tão preocupad{s:o|a|e}. Ela acordou. Por pouco."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My roots can taste poison in the soil. And sweetness. And iron. The ground tells me a lot.",
+        "pt_br": "{sound}. Minhas raízes sentem o gosto de veneno no solo. E de doce. E de ferro. O chão me conta muita coisa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Beautiful, deadly, rooted. Admire me from the path, {trainer}. Never from up close.",
+        "pt_br": "{sound}. Bonit{s:o|a|e}, mortal, enraizad{s:o|a|e}. Me admira da trilha, {trainer}. Nunca de perto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everyone wants to pick the pretty flower. Then they learn. Hehe.",
+        "pt_br": "{sound}. Todo mundo quer colher a flor bonita. Aí aprendem. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I keep my pollen in when you walk past, {trainer}. Every time. It takes effort. You're worth the effort.",
+        "pt_br": "{sound}. Seguro meu pólen quando você passa, {trainer}. Toda vez. Dá trabalho. Você vale o trabalho."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You sneeze every time I'm near. Not my fault. Okay, a little my fault. On purpose, today.",
+        "pt_br": "{sound}. Você espirra toda vez que eu chego perto. Não é culpa minha. Tá, um pouco culpa minha. Hoje, de propósito."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I grew a flower just for you, {trainer}. You can look at it. Just... don't smell it. Or touch it. Sorry.",
+        "pt_br": "{sound}... fiz uma flor crescer só pra você, {trainer}. Pode olhar. Só... não cheira. Nem encosta. Desculpa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Pick one more of my petals and see how far your nose swells.",
+        "pt_br": "{sound}. Arranca mais uma das minhas pétalas e vê o quanto seu nariz incha."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sneezed pollen on the Villager's bread. He's been sneezing for an hour! Hehe!",
+        "pt_br": "{sound}! Espirrei pólen no pão do aldeão. Ele tá espirrando faz uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Some of my poisons heal, in tiny amounts. I give the sick wild Pokémon a little. Very little. I count carefully.",
+        "pt_br": "{sound}. Alguns dos meus venenos curam, em quantidade pequenininha. Dou um pouco pros Pokémon selvagens doentes. Bem pouco. Conto com cuidado."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm blooming! Pollen everywhere! Spores everywhere! Everyone back up! I'm happy!",
+        "pt_br": "{sound}! Tô florescendo! Pólen pra todo lado! Esporos pra todo lado! Todo mundo pra trás! Tô feliz!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A flower that heals and harms with the same petals. Maybe everyone is a little like that, {trainer}.",
+        "pt_br": "{sound}. Uma flor que cura e machuca com as mesmas pétalas. Talvez todo mundo seja um pouco assim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. My leaves drink, my pollen washes away. Everyone's safe near me for an hour. Enjoy it.",
+        "pt_br": "{sound}~ Chuva. Minhas folhas bebem, meu pólen vai embora com a água. Todo mundo fica seguro perto de mim por uma hora. Aproveita."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sun! My flower is wide open! And so is my pollen! Sorry, everyone!",
+        "pt_br": "{sound}! Sol! Minha flor tá toda aberta! E meu pólen também! Desculpa, todo mundo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my flower closes and my poison sleeps. It's the only time I'm safe to sit next to. Sit, {trainer}.",
+        "pt_br": "{sound}. À noite minha flor fecha e meu veneno dorme. É a única hora que dá pra sentar do meu lado. Senta, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Humid air, rich soil, toxic mushrooms. This is the perfect garden for something like me.",
+        "pt_br": "{sound}~ Ar úmido, solo rico, cogumelos tóxicos. Esse é o jardim perfeito pra alguém como eu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Regular flowers. So innocent. So boring. No offense, flowers.",
+        "pt_br": "{sound}. Flores comuns. Tão inocentes. Tão sem graça. Sem ofensa, flores."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A farm. I'll stay out of the field. One spore near the crops and someone's dinner is ruined.",
+        "pt_br": "{sound}. Uma fazenda. Vou ficar fora do campo. Um esporo perto da plantação e o jantar de alguém tá arruinado."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Mind the pollen, everyone. It's pretty AND toxic.",
+        "pt_br": "{sound}~ Saí! Cuidado com o pólen, todo mundo. É bonito E tóxico."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} breathed in my spores. Then fell asleep. Then lost. Hehe.",
+        "pt_br": "{sound}. {foe} respirou meus esporos. Depois dormiu. Depois perdeu. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my petals. You'll pay for that, {foe}. Slowly. Like poison does.",
+        "pt_br": "{sound}... {foe} queimou minhas pétalas. Você vai pagar por isso, {foe}. Devagar. Como o veneno faz."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wilting. Water me from a distance, {trainer}. My pollen is loose.",
+        "pt_br": "{sound}... murchando. Me rega de longe, {trainer}. Meu pólen tá solto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} and I share the sunlight. I keep my spores pointed away from {mate}. Friends shouldn't sneeze at friends.",
+        "pt_br": "{sound}. Eu e {mate} dividimos o sol. Deixo meus esporos apontados pro outro lado de {mate}. Amigo não faz amigo espirrar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ],
+        "mate_type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Pretty to look at. Painful to touch. Loyal to you, {trainer}. All three are true.",
+        "pt_br": "{sound}. Bonit{s:o|a|e} de olhar. Doloros{s:o|a|e} de tocar. Leal a você, {trainer}. As três coisas são verdade."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

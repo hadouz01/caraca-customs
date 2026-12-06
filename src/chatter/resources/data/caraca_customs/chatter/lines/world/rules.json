@@ -1,0 +1,774 @@
+{
+  "lines": [
+    {
+      "id": "ki_01",
+      "text": {
+        "en_us": "{sound}. In this land, when you fall, your bag comes back with you, {trainer}. Strange. But kind.",
+        "pt_br": "{sound}. Nessa terra, quando você cai, sua bolsa volta junto, {trainer}. Estranho. Mas gentil."
+      },
+      "when": {
+        "rules": "keep_inventory"
+      }
+    },
+    {
+      "id": "ki_02",
+      "text": {
+        "en_us": "{sound}! {trainer}, your stuff always comes back with you here. So I can hide it and it still won't get lost! Hehe.",
+        "pt_br": "{sound}! {trainer}, suas coisas sempre voltam com você aqui. Então eu posso esconder e mesmo assim não perde! Hehe."
+      },
+      "when": {
+        "rules": "keep_inventory",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ki_03",
+      "text": {
+        "en_us": "{sound_long}. Here, nothing you carry is ever truly lost, {trainer}. The land forgives. Few places do.",
+        "pt_br": "{sound_long}. Aqui, nada do que você carrega se perde de verdade, {trainer}. A terra perdoa. Poucos lugares fazem isso."
+      },
+      "when": {
+        "rules": "keep_inventory",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ki_04",
+      "text": {
+        "en_us": "{sound}. Even if your things come back, I'd rather you didn't fall in the first place, {trainer}.",
+        "pt_br": "{sound}. Mesmo que suas coisas voltem, eu prefiro que você nem caia, {trainer}."
+      },
+      "when": {
+        "rules": "keep_inventory",
+        "nature": "careful"
+      }
+    },
+    {
+      "id": "nk_01",
+      "text": {
+        "en_us": "{sound}... if you fall here, everything in your bag stays where you fell, {trainer}. Let's be careful near the lava.",
+        "pt_br": "{sound}... se você cair aqui, tudo da sua bolsa fica onde você caiu, {trainer}. Vamos tomar cuidado perto da lava."
+      },
+      "when": {
+        "not_rules": "keep_inventory",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nk_02",
+      "text": {
+        "en_us": "{sound}. Out here, you lose your things if you fall, {trainer}. So you won't fall. I won't let you.",
+        "pt_br": "{sound}. Aqui, você perde suas coisas se cair, {trainer}. Então você não vai cair. Eu não deixo."
+      },
+      "when": {
+        "not_rules": "keep_inventory",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nk_03",
+      "text": {
+        "en_us": "{sound}! If you fall, the berries in your bag stay behind, {trainer}! Let's eat them now, to be safe!",
+        "pt_br": "{sound}! Se você cair, as frutas da sua bolsa ficam pra trás, {trainer}! Vamos comer agora, por segurança!"
+      },
+      "when": {
+        "not_rules": "keep_inventory",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "nk_04",
+      "text": {
+        "en_us": "{sound}. Everything we gather can be lost in one bad step. This land doesn't do second chances.",
+        "pt_br": "{sound}. Tudo o que a gente junta pode sumir num passo errado. Essa terra não dá segunda chance."
+      },
+      "when": {
+        "not_rules": "keep_inventory",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "nd_01",
+      "text": {
+        "en_us": "{sound}... the sun hasn't moved in a long time. Is it stuck, {trainer}? Is the sky taking a nap?",
+        "pt_br": "{sound}... o sol não se mexe faz tempo. Será que travou, {trainer}? O céu tá tirando um cochilo?"
+      },
+      "when": {
+        "not_rules": "daylight_cycle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nd_02",
+      "text": {
+        "en_us": "{sound}... it's been night for so long. Will the sun ever come back, {trainer}?",
+        "pt_br": "{sound}... faz tanto tempo que é noite. O sol vai voltar um dia, {trainer}?"
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "not_likes": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nd_03",
+      "text": {
+        "en_us": "{sound_long}... the sun never goes down here. {trainer}, when am I supposed to sleep? I'll just sleep now.",
+        "pt_br": "{sound_long}... o sol nunca se põe aqui. {trainer}, quando é que eu durmo? Vou dormir agora mesmo."
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "time": "day",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "nd_04",
+      "text": {
+        "en_us": "{sound_long}. Time stands still in this place. The sky holds its breath. I don't mind.",
+        "pt_br": "{sound_long}. O tempo parou nesse lugar. O céu tá prendendo a respiração. Não me incomoda."
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nd_05",
+      "text": {
+        "en_us": "{sound}! Night forever! Best place ever! I'm never sleeping again!",
+        "pt_br": "{sound}! Noite pra sempre! Melhor lugar do mundo! Nunca mais vou dormir!"
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "temperament": "nocturnal",
+        "time": "night"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nw_01",
+      "text": {
+        "en_us": "{sound}. Not a single cloud has come by in ages. The sky here never changes its mind.",
+        "pt_br": "{sound}. Nenhuma nuvem passa faz séculos. O céu daqui nunca muda de ideia."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "clouds": "off",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "nw_02",
+      "text": {
+        "en_us": "{sound}... this rain never ends. It's been raining since I can remember.",
+        "pt_br": "{sound}... essa chuva não acaba nunca. Tá chovendo desde que eu me lembro."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": [
+          "rain",
+          "thunder"
+        ],
+        "dislikes": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nw_03",
+      "text": {
+        "en_us": "{sound_twice}! The rain never stops here! Best place in the world!",
+        "pt_br": "{sound_twice}! A chuva nunca para aqui! Melhor lugar do mundo!"
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": "rain",
+        "likes": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nw_04",
+      "text": {
+        "en_us": "{sound}... no rain, ever. My leaves are thirsty. {trainer}, can we find a river?",
+        "pt_br": "{sound}... nunca chove. Minhas folhas tão com sede. {trainer}, a gente acha um rio?"
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "type": "grass",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nf_01",
+      "text": {
+        "en_us": "{sound}! I jumped off that ledge and landed soft as a feather! Everything lands soft here!",
+        "pt_br": "{sound}! Pulei daquela beirada e caí macio que nem pena! Tudo cai macio aqui!"
+      },
+      "when": {
+        "not_rules": "fall_damage"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nf_02",
+      "text": {
+        "en_us": "{sound}. Falling doesn't hurt anyone here. Takes the fun out of having wings. A little.",
+        "pt_br": "{sound}. Cair não machuca ninguém aqui. Tira um pouco da graça de ter asas."
+      },
+      "when": {
+        "not_rules": "fall_damage",
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "nf_03",
+      "text": {
+        "en_us": "{sound_twice}! Jump with me from the top of the hill! We'll bounce, {trainer}! Probably!",
+        "pt_br": "{sound_twice}! Pula comigo do alto do morro! {trainer}, a gente quica! Acho!"
+      },
+      "when": {
+        "not_rules": "fall_damage",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fd_01",
+      "text": {
+        "en_us": "{sound}... that cliff is high. Walk slowly near the edge, please.",
+        "pt_br": "{sound}... esse penhasco é alto. Anda devagar perto da beirada, por favor."
+      },
+      "when": {
+        "rules": "fall_damage",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fd_02",
+      "text": {
+        "en_us": "{sound}. Big drops all around. Stay on my side of the path, {trainer}.",
+        "pt_br": "{sound}. Muita queda por aqui. Fica do meu lado do caminho, {trainer}."
+      },
+      "when": {
+        "rules": "fall_damage",
+        "biome": [
+          "mountain",
+          "hill"
+        ],
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "nn_01",
+      "text": {
+        "en_us": "{sound}! I stayed under the water forever and I never ran out of breath! {trainer}, am I a Water type now?!",
+        "pt_br": "{sound}! Fiquei debaixo d'água um tempão e o fôlego não acabou! Virei tipo Água, {trainer}?!"
+      },
+      "when": {
+        "not_rules": "drowning_damage",
+        "not_moves": "swim"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nn_02",
+      "text": {
+        "en_us": "{sound}. The water here can't drown anyone. It can still put out my flame. Not a fan.",
+        "pt_br": "{sound}. A água daqui não afoga ninguém. Mas ainda apaga minha chama. Não gosto."
+      },
+      "when": {
+        "not_rules": "drowning_damage",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dd_01",
+      "text": {
+        "en_us": "{sound}! I'm running out of air! Up, up, up!",
+        "pt_br": "{sound}! Tô ficando sem ar! Pra cima, pra cima!"
+      },
+      "when": {
+        "rules": "drowning_damage",
+        "not_moves": "swim",
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "dd_02",
+      "text": {
+        "en_us": "{sound}~ You need air, {trainer}. I don't. Want me to fetch whatever's down there?",
+        "pt_br": "{sound}~ Você precisa de ar, {trainer}. Eu não. Quer que eu busque o que tem lá embaixo?"
+      },
+      "when": {
+        "rules": "drowning_damage",
+        "moves": "swim",
+        "place": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "nr_01",
+      "text": {
+        "en_us": "{sound}! Fire doesn't hurt anyone here! Come warm up next to me, as close as you want, {trainer}!",
+        "pt_br": "{sound}! Fogo não machuca ninguém aqui! Vem se esquentar do meu lado, o mais perto que quiser, {trainer}!"
+      },
+      "when": {
+        "not_rules": "fire_damage",
+        "type": "fire"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nr_02",
+      "text": {
+        "en_us": "{sound}... I touched a flame and nothing happened. This place is strange. Good strange.",
+        "pt_br": "{sound}... encostei numa chama e nada aconteceu. Esse lugar é estranho. Estranho bom."
+      },
+      "when": {
+        "not_rules": "fire_damage",
+        "type": [
+          "grass",
+          "ice",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nz_01",
+      "text": {
+        "en_us": "{sound}. The snow here is cold but it doesn't bite. I can live with that.",
+        "pt_br": "{sound}. A neve daqui é fria mas não machuca. Dá pra viver com isso."
+      },
+      "when": {
+        "not_rules": "freeze_damage",
+        "type": [
+          "fire",
+          "grass"
+        ],
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "nz_02",
+      "text": {
+        "en_us": "{sound}! Powder snow everywhere and nobody gets frostbite! Let's jump in it, {trainer}!",
+        "pt_br": "{sound}! Neve fofa por todo lado e ninguém congela! Vamos pular nela, {trainer}!"
+      },
+      "when": {
+        "not_rules": "freeze_damage",
+        "type": "ice"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ws_01",
+      "text": {
+        "en_us": "{sound}! Two little pools side by side and the water never runs out! This land makes water out of nothing!",
+        "pt_br": "{sound}! Duas poçinhas lado a lado e a água nunca acaba! Essa terra faz água do nada!"
+      },
+      "when": {
+        "rules": "water_sources",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ws_02",
+      "text": {
+        "en_us": "{sound}... water that never runs out. Endless water. Wonderful. For someone else.",
+        "pt_br": "{sound}... água que nunca acaba. Água infinita. Maravilha. Pros outros."
+      },
+      "when": {
+        "rules": "water_sources",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ws_03",
+      "text": {
+        "en_us": "{sound_long}. Water here springs back wherever two pools meet. A generous land. Never go thirsty in it.",
+        "pt_br": "{sound_long}. Aqui a água brota de novo onde duas poças se encontram. Terra generosa. Ninguém passa sede nela."
+      },
+      "when": {
+        "rules": "water_sources",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "nws_01",
+      "text": {
+        "en_us": "{sound}... the water here doesn't come back. Every bucket we take is gone. Use it wisely, {trainer}.",
+        "pt_br": "{sound}... a água daqui não volta. Cada balde que a gente tira some. Usa com cuidado, {trainer}."
+      },
+      "when": {
+        "not_rules": "water_sources",
+        "type": "water"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nws_02",
+      "text": {
+        "en_us": "{sound}. Water doesn't refill itself here. The crops depend on every drop.",
+        "pt_br": "{sound}. A água não se renova aqui. A plantação depende de cada gota."
+      },
+      "when": {
+        "not_rules": "water_sources",
+        "block": "farmland"
+      }
+    },
+    {
+      "id": "ls_01",
+      "text": {
+        "en_us": "{sound}! Lava that refills itself! It's like a warm bath that never gets cold!",
+        "pt_br": "{sound}! Lava que se renova sozinha! É que nem um banho quente que nunca esfria!"
+      },
+      "when": {
+        "rules": "lava_sources",
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ls_02",
+      "text": {
+        "en_us": "{sound}... here even the lava comes back. Endless fire. Keep your distance, please, {trainer}.",
+        "pt_br": "{sound}... aqui até a lava volta. Fogo sem fim. Fica longe, por favor, {trainer}."
+      },
+      "when": {
+        "rules": "lava_sources",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mg_01",
+      "text": {
+        "en_us": "{sound}. Creepers here explode without even scratching the ground. Still scary. Less messy.",
+        "pt_br": "{sound}. Os Creepers daqui explodem sem nem arranhar o chão. Continua assustador. Menos bagunça."
+      },
+      "when": {
+        "not_rules": "mob_griefing",
+        "near": "creeper"
+      }
+    },
+    {
+      "id": "mg_02",
+      "text": {
+        "en_us": "{sound}. That tall one never picks up blocks here. It just walks around, bored.",
+        "pt_br": "{sound}. Aquele alto nunca pega bloco aqui. Só anda por aí, entediado."
+      },
+      "when": {
+        "not_rules": "mob_griefing",
+        "near": "enderman"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mg_03",
+      "text": {
+        "en_us": "{sound_long}. In this land, monsters can't break what you build, {trainer}. Your home is safe. That's a rare comfort.",
+        "pt_br": "{sound_long}. Nessa terra, os monstros não quebram o que você constrói, {trainer}. Sua casa tá segura. Conforto raro."
+      },
+      "when": {
+        "not_rules": "mob_griefing",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_01",
+      "text": {
+        "en_us": "{sound}! {trainer}, that Creeper could blow a hole in our home! Keep it away from the walls!",
+        "pt_br": "{sound}! {trainer}, aquele Creeper pode abrir um buraco na nossa casa! Mantém ele longe das paredes!"
+      },
+      "when": {
+        "rules": "mob_griefing",
+        "near": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_02",
+      "text": {
+        "en_us": "{sound}. That Enderman just took a block of grass right out of the ground. Thief.",
+        "pt_br": "{sound}. Aquele Enderman arrancou um bloco de grama do chão. Ladrão."
+      },
+      "when": {
+        "rules": "mob_griefing",
+        "near": "enderman",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fs_01",
+      "text": {
+        "en_us": "{sound}! Fire doesn't spread here! I can use my flames anywhere without burning the forest!",
+        "pt_br": "{sound}! O fogo não se espalha aqui! Posso usar minhas chamas em qualquer lugar sem queimar a floresta!"
+      },
+      "when": {
+        "not_rules": "fire_spread",
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fs_02",
+      "text": {
+        "en_us": "{sound}~ Fire stays where it starts here. My forest friends are safe.",
+        "pt_br": "{sound}~ O fogo fica onde começa aqui. Meus amigos da floresta tão seguros."
+      },
+      "when": {
+        "not_rules": "fire_spread",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fr_01",
+      "text": {
+        "en_us": "{sound}... so many trees, so dry. One spark from me and the whole forest goes. I'll keep my flame tight.",
+        "pt_br": "{sound}... tanta árvore, tão seca. Uma faísca minha e a floresta inteira vai. Vou segurar minha chama."
+      },
+      "when": {
+        "rules": "fire_spread",
+        "type": "fire",
+        "biome": "forest"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fr_02",
+      "text": {
+        "en_us": "{sound}! Fire! It's spreading! Get away from it! Get me away from it!",
+        "pt_br": "{sound}! Fogo! Tá se espalhando! Sai de perto! Me tira de perto!"
+      },
+      "when": {
+        "rules": "fire_spread",
+        "type": "grass",
+        "block": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ni_01",
+      "text": {
+        "en_us": "{sound}. {trainer}, even when you skip sleep here, those flying night things never come. Small mercies.",
+        "pt_br": "{sound}. {trainer}, mesmo quando você não dorme aqui, aquelas coisas voadoras da noite nunca vêm. Pequenas bênçãos."
+      },
+      "when": {
+        "not_rules": "insomnia",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ni_02",
+      "text": {
+        "en_us": "{sound}! We can stay up all night here and nothing swoops down on us, {trainer}! Let's stay up!",
+        "pt_br": "{sound}! Aqui dá pra ficar acordado a noite toda e nada mergulha em cima da gente, {trainer}! Vamos ficar acordados!"
+      },
+      "when": {
+        "not_rules": "insomnia",
+        "temperament": "nocturnal",
+        "time": "night"
+      }
+    },
+    {
+      "id": "in_01",
+      "text": {
+        "en_us": "{sound}. You haven't slept in a while. Those flying night things are coming soon. Bed, {trainer}.",
+        "pt_br": "{sound}. Você não dorme faz tempo. Aquelas coisas voadoras da noite vão vir logo. Cama, {trainer}."
+      },
+      "when": {
+        "rules": "insomnia",
+        "time": "night",
+        "nature": "careful"
+      }
+    },
+    {
+      "id": "in_02",
+      "text": {
+        "en_us": "{sound_long}... I'm not saying you need sleep, {trainer}. I'm saying I need sleep. Let's both sleep.",
+        "pt_br": "{sound_long}... não tô dizendo que você precisa dormir, {trainer}. Tô dizendo que eu preciso. Vamos dormir os dois."
+      },
+      "when": {
+        "rules": "insomnia",
+        "time": "night",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "nh_01",
+      "text": {
+        "en_us": "{sound}... wounds don't close on their own here. Every scratch stays until we heal it. Let's carry Potions, {trainer}.",
+        "pt_br": "{sound}... machucado não fecha sozinho aqui. Todo arranhão fica até a gente curar. Vamos levar Poções, {trainer}."
+      },
+      "when": {
+        "not_rules": "natural_regeneration",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nh_02",
+      "text": {
+        "en_us": "{sound}. Eating doesn't heal you here, {trainer}? Then what's the point? ...Fine, I'll still eat.",
+        "pt_br": "{sound}. Comer não cura aqui, {trainer}? Então pra que serve? ...Tá, eu como mesmo assim."
+      },
+      "when": {
+        "not_rules": "natural_regeneration",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "ms_01",
+      "text": {
+        "en_us": "{sound}~ No monsters, no wild animals popping out of nowhere. This land is so still.",
+        "pt_br": "{sound}~ Nenhum monstro, nenhum bicho aparecendo do nada. Essa terra é tão quieta."
+      },
+      "when": {
+        "not_rules": "mob_spawning"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ms_02",
+      "text": {
+        "en_us": "{sound}. Nothing ever shows up to fight here. I'm going to get rusty.",
+        "pt_br": "{sound}. Nada aparece pra lutar aqui. Vou ficar enferrujad{s:o|a|o}."
+      },
+      "when": {
+        "not_rules": "mob_spawning",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "np_01",
+      "text": {
+        "en_us": "{sound}. No raiders roaming around here. The villages sleep easy.",
+        "pt_br": "{sound}. Nenhum saqueador rondando por aqui. As vilas dormem tranquilas."
+      },
+      "when": {
+        "not_rules": "patrols",
+        "near": "village",
+        "temperament": "protective"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nt_01",
+      "text": {
+        "en_us": "{sound}... the traveling trader with the llamas never comes by here. I liked the llamas. Mostly.",
+        "pt_br": "{sound}... o mercador viajante com as lhamas nunca passa por aqui. Eu gostava das lhamas. Quase sempre."
+      },
+      "when": {
+        "not_rules": "traders"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

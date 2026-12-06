@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! An ancient dragon of stone! I walked the earth when the mountains were young!",
+        "pt_br": "{sound}! Um dragão antigo de pedra! Eu andava pela terra quando as montanhas eram jovens!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Flying, Poison and Electric barely touch me. Fire can't touch my stone.",
+        "pt_br": "{sound}. Normal, Fogo, Voador, Veneno e Elétrico mal me atingem. Fogo não encosta na minha pedra."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice, Fighting, Ground, Steel, Dragon and Fairy. Lots of ways to crack a dragon of stone. I endure.",
+        "pt_br": "{sound}. Gelo, Lutador, Terrestre, Aço, Dragão e Fada. Muito jeito de rachar um dragão de pedra. Eu aguento."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. I was found as a fossil. Bones in stone. Someone brought me back. I'm still angry about the waiting.",
+        "pt_br": "{sound_long}. Fui encontrad{s:o|a|e} como fóssil. Osso na pedra. Alguém me trouxe de volta. Ainda tô com raiva da espera."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. In my time, dragons ruled the land. Now there are villages. Small houses. Small people. I'll be patient. Mostly.",
+        "pt_br": "{sound}. Na minha época, dragões reinavam na terra. Agora tem vila. Casa pequena. Gente pequena. Vou ter paciência. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I roared at the Villager's barn! The whole roof shook! The chickens laid eggs out of fear! Hehe!",
+        "pt_br": "{sound}~ Rugi pro celeiro do aldeão! O telhado inteiro tremeu! As galinhas botaram ovo de susto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! My jaws can crush boulders! My tail can topple trees! Nothing in this age can stand against me!",
+        "pt_br": "{sound}! Minha mandíbula esmaga pedregulho! Minha cauda derruba árvore! Nada nessa era fica de pé contra mim!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Flowers. Grass. Little birds. None of these existed in my time. The world got... softer. I'm still deciding if I like it.",
+        "pt_br": "{sound}. Flor. Grama. Passarinho. Nada disso existia no meu tempo. O mundo ficou... mais macio. Ainda tô decidindo se gosto."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Stone hide, ancient fury, a roar that shakes valleys. I'm a king from another age.",
+        "pt_br": "{sound}. Couro de pedra, fúria antiga, um rugido que sacode vale. Sou {s:um rei|uma rainha|realeza} de outra era."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ice. In my age, the cold arrived and ended everything. I hate the cold more than anything.",
+        "pt_br": "{sound}. Gelo. Na minha era, o frio chegou e acabou com tudo. Odeio o frio mais que qualquer coisa."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. An ancient dragon bows to no one. I'd lower my head for you, {trainer}. Only you. Don't tell anyone.",
+        "pt_br": "{sound}. Dragão antigo não se curva pra ninguém. Eu abaixaria a cabeça por você, {trainer}. Só você. Não conta pra ninguém."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I was a tyrant once, {trainer}. Don't make me remember how.",
+        "pt_br": "{sound}. Já fui um tirano, {trainer}. Não me faz lembrar como."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something big is coming. Stand behind me. I've faced bigger. In my age, everything was bigger.",
+        "pt_br": "{sound}. Alguma coisa grande tá vindo. Fica atrás de mim. Já enfrentei maior. Na minha era, tudo era maior."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Small. Everything is small and soft and weak in this age. Where are the real monsters? I'm bored.",
+        "pt_br": "{sound}. Pequeno. Tudo é pequeno, macio e fraco nessa era. Cadê os monstros de verdade? Tô entediad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stomped next to the Villager's house so hard his pictures fell! He thinks it was an earthquake! Hehe!",
+        "pt_br": "{sound}! Pisei tão forte do lado da casa do aldeão que os quadros caíram! Ele acha que foi terremoto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little Pokémon hid under my tail during a storm. In my time, I'd have eaten them. Times change. I let them stay.",
+        "pt_br": "{sound}. Pokémon pequenos se esconderam debaixo da minha cauda numa tempestade. No meu tempo, eu teria comido. Os tempos mudam. Deixei ficar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Stomp! Roar! Smash! The ancient age returns! Everyone run! Hehe!",
+        "pt_br": "{sound}! Pisa! Ruge! Esmaga! A era antiga voltou! Todo mundo corre! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. My whole world ended. The cold arrived, everything died. I woke up again. Alone. Is it a gift or a punishment? I'm still deciding.",
+        "pt_br": "{sound_long}. Meu mundo inteiro acabou. O frio chegou, tudo morreu. Eu voltei. Sozinh{s:o|a|e}. É presente ou castigo? Ainda tô decidindo."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Hot sun! Warm stone! Like the ancient days! I feel strong!",
+        "pt_br": "{sound}! Sol quente! Pedra quentinha! Igual nos tempos antigos! Me sinto forte!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. The cold ended my world once. I don't like it. Somewhere warm, {trainer}. Please.",
+        "pt_br": "{sound}. Frio. O frio acabou com meu mundo uma vez. Não gosto. Um lugar quente, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Rain. Wearing my stone. Dulling my roar. Not a dragon's weather. Shelter.",
+        "pt_br": "{sound}. Chuva. Desgastando minha pedra. Abafando meu rugido. Não é clima de dragão. Abrigo."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Red rocks and dry land. This is what the world looked like in my age. I feel at home here.",
+        "pt_br": "{sound}. Pedra vermelha e terra seca. Era assim que o mundo parecia na minha era. Me sinto em casa aqui."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "biome": [
+          "badlands",
+          "desert",
+          "mountain"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Fossils sleep in stones like these. Bones of my kind. My family, maybe. I'll stand here a moment. Quietly.",
+        "pt_br": "{sound}. Fósseis dormem em pedras como essas. Ossos da minha espécie. Minha família, talvez. Vou ficar aqui um momento. Em silêncio."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. Younger than me. Much younger. Let's teach it some respect.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Mais novo que eu. Bem mais novo. Vamos ensinar um pouco de respeito."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The ancient dragon roars again!",
+        "pt_br": "{sound}! Saí! O dragão antigo ruge de novo!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} faced an ancient tyrant. Ancient tyrants still win.",
+        "pt_br": "{sound}! {foe} enfrentou um tirano antigo. Tirano antigo ainda vence."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} cracked my stone. I survived the end of the world. I'll survive {foe}.",
+        "pt_br": "{sound}... {foe} rachou minha pedra. Sobrevivi ao fim do mundo. Sobrevivo a {foe}."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... stone cracked, roar weak, {trainer}. Warm sun and rest. I'll rise again. I always do.",
+        "pt_br": "{sound}... pedra rachada, rugido fraco, {trainer}. Sol quente e descanso. Vou me levantar de novo. Sempre levanto."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is stone too. But {mate} is new. Young rock. I could teach {mate} about the old days. If {mate} listens.",
+        "pt_br": "{sound}. {mate} também é pedra. Mas {mate} é novo. Pedra jovem. Eu podia ensinar sobre os velhos tempos. Se {mate} escutar."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. My world ended. I woke up in yours, {trainer}. It's not so bad. Because you're in it.",
+        "pt_br": "{sound}. Meu mundo acabou. Acordei no seu, {trainer}. Não é tão ruim. Porque você tá nele."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

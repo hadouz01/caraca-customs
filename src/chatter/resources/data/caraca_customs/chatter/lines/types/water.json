@@ -1,0 +1,256 @@
+{
+  "lines": [
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "Rain! Finally! I feel so refreshed! {sound_twice}~",
+        "pt_br": "Chuva! Finalmente! Me sinto tão renovad{s:o|a|e}! {sound_twice}~"
+      },
+      "when": {
+        "type": "water",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "swim_1",
+      "text": {
+        "en_us": "{trainer}, can we go swimming? Please? The water is calling me. {sound}~",
+        "pt_br": "{trainer}, a gente pode ir nadar? Por favor? A água tá me chamando. {sound}~"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "dry_1",
+      "text": {
+        "en_us": "It's so dry here... my skin is getting itchy. {sound}...",
+        "pt_br": "Tá tão seco aqui... minha pele tá coçando. {sound}..."
+      },
+      "when": {
+        "type": "water",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "splash_1",
+      "text": {
+        "en_us": "{sound}! Sorry, did I splash you, {trainer}? ...On purpose? Maybe.",
+        "pt_br": "{sound}! Desculpa, te molhei, {trainer}? ...De propósito? Talvez."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sea_1",
+      "text": {
+        "en_us": "I can smell the ocean from here. Or maybe I'm just imagining it. {sound}.",
+        "pt_br": "Dá pra sentir o cheiro do mar daqui. Ou talvez eu esteja imaginando. {sound}."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "I don't like this place. There's no water anywhere! {sound}...",
+        "pt_br": "Não gosto desse lugar. Não tem água em lugar nenhum! {sound}..."
+      },
+      "when": {
+        "type": "water",
+        "dimension": "nether"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I can hear a river nearby. Can we go, {trainer}? Please? {sound}~",
+        "pt_br": "Dá pra ouvir um rio por perto. Vamos, {trainer}? Por favor? {sound}~"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "My skin feels dry. {trainer}, do you have some water? {sound_long}~",
+        "pt_br": "Minha pele tá seca. {trainer}, você tem um pouco de água? {sound_long}~"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I can hear the waves even when we're far from the sea, {trainer}.",
+        "pt_br": "{sound}~ Eu ouço as ondas mesmo longe do mar, {trainer}."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Grass types drink my water and then fight me. {sound}. The audacity.",
+        "pt_br": "Tipo Planta bebe minha água e depois me enfrenta. {sound}. Que audácia."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Splash! I'm a fountain! Wheee!",
+        "pt_br": "{sound}! Splash! Eu sou um chafariz! Uhuu!"
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Electric types give me the shivers. Bad memories. {sound}...",
+        "pt_br": "Tipo Elétrico me dá arrepio. Lembranças ruins. {sound}..."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Water flows around obstacles. I try to do the same.",
+        "pt_br": "{sound}. A água contorna os obstáculos. Eu tento fazer o mesmo."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I could swim across that lake in a minute. {sound}! Want to time me, {trainer}?",
+        "pt_br": "Eu atravesso aquele lago nadando em um minuto. {sound}! Quer cronometrar, {trainer}?"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}~ Rain is just the sky saying hello to me.",
+        "pt_br": "{sound_twice}~ Chuva é só o céu me dando oi."
+      },
+      "when": {
+        "type": "water",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Fire types back away when I'm near. I'm not even trying. {sound}.",
+        "pt_br": "Tipo Fogo recua quando eu chego perto. E eu nem tô tentando. {sound}."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. I'd love a little pond to call home someday. With lily pads.",
+        "pt_br": "{sound}. Adoraria uma lagoinha pra chamar de casa um dia. Com vitórias-régias."
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "My skin gets dry in the desert. {trainer}, water, please? {sound}...",
+        "pt_br": "Minha pele resseca no deserto. {trainer}, água, por favor? {sound}..."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! {move:hydropump}! Okay, it was a little splash. Still impressive!",
+        "pt_br": "{sound}! {move:hydropump}! Tá, foi só um respingo. Ainda assim impressionante!"
+      },
+      "when": {
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I found a pretty shell at the shore. It's for you, {trainer}. {sound}~",
+        "pt_br": "Achei uma concha bonita na praia. É pra você, {trainer}. {sound}~"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_long}. The sound of a stream helps me fall asleep.",
+        "pt_br": "{sound_long}. O barulho de um riacho me ajuda a dormir."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "The ocean has so many secrets. I want to find them all. {sound}!",
+        "pt_br": "O oceano tem tantos segredos. Quero descobrir todos. {sound}!"
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ Let's sit by the water a while, {trainer}. Everything feels better here.",
+        "pt_br": "{sound}~ Vamos sentar perto da água um pouco, {trainer}. Tudo fica melhor aqui."
+      },
+      "when": {
+        "type": "water"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "temperaments": [
+    "battle_eager",
+    "fierce",
+    "loyal"
+  ],
+  "sounds": [
+    "Infer",
+    "Inferr",
+    "Nape"
+  ],
+  "bodies": [
+    "monkey"
+  ]
+}

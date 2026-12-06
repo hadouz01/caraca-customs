@@ -1,0 +1,118 @@
+{
+  "lines": [
+    {
+      "id": "attack_low_1",
+      "text": {
+        "en_us": "I'm not the strongest hitter. But I have other tricks. {sound}.",
+        "pt_br": "Eu não sou {s:o|a|e} que bate mais forte. Mas tenho outros truques. {sound_long}~"
+      },
+      "when": {
+        "stat_low": "attack"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "attack_low_2",
+      "text": {
+        "en_us": "{sound}, do you think I'm weak, {trainer}? ...Please say no.",
+        "pt_br": "{sound}, você me acha frac{s:o|a|e}, {trainer}? ...Diz que não, por favor."
+      },
+      "when": {
+        "stat_low": "attack",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "attack_low_3",
+      "text": {
+        "en_us": "Who needs muscles when you've got brains, {trainer}? Hehe. {sound}.",
+        "pt_br": "Quem precisa de músculo quando se tem cérebro, {trainer}? Hehe. {sound}."
+      },
+      "when": {
+        "stat_low": "attack",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "defense_low_1",
+      "text": {
+        "en_us": "I'm a bit fragile, so I try not to get hit. Smart, right, {trainer}? {sound}.",
+        "pt_br": "Eu sou meio frágil, então tento não apanhar. Esperto, né, {trainer}? {sound}."
+      },
+      "when": {
+        "stat_low": "defense"
+      }
+    },
+    {
+      "id": "defense_low_2",
+      "text": {
+        "en_us": "Yes, I bruise easily. No, I don't want to talk about it. {sound_twice}!",
+        "pt_br": "Sim, eu me machuco fácil. Não, não quero falar sobre isso. {sound_twice}!"
+      },
+      "when": {
+        "stat_low": "defense",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "sp_attack_low_1",
+      "text": {
+        "en_us": "Fancy beams aren't my thing. I'd rather hit things up close. {sound}!",
+        "pt_br": "Raios chiques não são comigo. Prefiro bater de perto. {sound}!"
+      },
+      "when": {
+        "stat_low": "sp_attack"
+      }
+    },
+    {
+      "id": "sp_defense_low_1",
+      "text": {
+        "en_us": "{sound_twice}... Weird energy attacks make my head spin. I don't like them.",
+        "pt_br": "{sound_twice}... Ataques de energia esquisitos me deixam tont{s:o|a|e}. Não gosto deles."
+      },
+      "when": {
+        "stat_low": "sp_defense"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "hp_low_1",
+      "text": {
+        "en_us": "{sound_long}... I get tired quicker than the others. But I give it my all while I can!",
+        "pt_br": "{sound_long}... Eu canso mais rápido que os outros. Mas dou tudo de mim enquanto dá!"
+      },
+      "when": {
+        "stat_low": "hp"
+      }
+    },
+    {
+      "id": "hp_low_2",
+      "text": {
+        "en_us": "My body has limits. My will does not. {sound}~",
+        "pt_br": "Meu corpo tem limites. Minha vontade não. {sound}~"
+      },
+      "when": {
+        "stat_low": "hp",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "speed_low_1",
+      "text": {
+        "en_us": "My legs are slow but my heart is fast! Does that count, {trainer}? {sound}!",
+        "pt_br": "Minhas pernas são lentas mas meu coração é rápido! Isso conta, {trainer}? {sound}!"
+      },
+      "when": {
+        "stat_low": "speed",
+        "nature": "energetic"
+      }
+    }
+  ]
+}

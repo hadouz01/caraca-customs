@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * don't cover the scanner overlay.
  *
  * @author hadouz01
- * @since 1.20.0
+ * @since 1.7.4
  */
 @Mixin(ItemInHandRenderer.class)
 public abstract class CaracatronItemInHandRendererMixin {

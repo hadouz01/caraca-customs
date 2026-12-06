@@ -26,7 +26,7 @@ import net.minecraft.resources.ResourceLocation
  * @property size Most blocks in a vein, `0` when it isn't an ore vein.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialSpot(
     val kind: String,
@@ -105,7 +105,7 @@ data class CaracatronMaterialSpot(
  * biome of [dimension] or they're unknown.
  *
  * @author hadouz01
- * @since 1.28.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialStructure(val structure: ResourceLocation, val dimension: ResourceLocation?, val biomes: List<String>) {
 
@@ -145,7 +145,7 @@ data class CaracatronMaterialStructure(val structure: ResourceLocation, val dime
  * @property structures Every structure the block is part of.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialBlock(
     val block: ResourceLocation,
@@ -194,7 +194,7 @@ data class CaracatronMaterialBlock(
  * [dimension] or they're unknown.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialLoot(
     val kind: String,
@@ -244,21 +244,77 @@ data class CaracatronMaterialLoot(
 }
 
 /**
+ * A plant that gives the searched item when right-clicked while grown, like an apricorn tree.
+ *
+ * @property state Grown block state, as written by `BlockStateParser.serialize`, drawn as the plant's icon.
+ * @property min Fewest items one harvest gives, when it gives any.
+ * @property max Most items one harvest gives.
+ * @property chance Chance (0 to 1) a harvest gives the item at all.
+ * @property mod Mod that adds the right-click harvest (like `rightclickharvest`), `null` when the plant has it itself.
+ * @property hoe Whether that mod asks for a hoe in hand.
+ *
+ * @author hadouz01
+ * @since 1.7.11
+ */
+data class CaracatronMaterialHarvest(
+    val state: String,
+    val min: Int,
+    val max: Int,
+    val chance: Float,
+    val mod: String?,
+    val hoe: Boolean
+) {
+
+    /**
+     * Writes this harvest to a buffer.
+     *
+     * @param buf Buffer to write to.
+     */
+    fun write(buf: FriendlyByteBuf) {
+        buf.writeUtf(state)
+        buf.writeVarInt(min)
+        buf.writeVarInt(max)
+        buf.writeFloat(chance)
+        buf.writeNullable(mod) { out, id -> out.writeUtf(id) }
+        buf.writeBoolean(hoe)
+    }
+
+    companion object {
+        /**
+         * Reads a harvest written by [write].
+         *
+         * @param buf Source buffer.
+         * @return The decoded harvest.
+         */
+        fun read(buf: FriendlyByteBuf): CaracatronMaterialHarvest = CaracatronMaterialHarvest(
+            state = buf.readUtf(),
+            min = buf.readVarInt(),
+            max = buf.readVarInt(),
+            chance = buf.readFloat(),
+            mod = buf.readNullable { it.readUtf() },
+            hoe = buf.readBoolean()
+        )
+    }
+}
+
+/**
  * Server → client packet answering a [CaracatronMaterialRequestPayload] with where an item comes from.
  *
  * @property item Item the answer belongs to.
  * @property blocks Generated blocks that are, or drop, the item.
  * @property loot Loot found in the world holding the item: suspicious blocks, structure chests.
  * @property source Recipe making the item, and for berries where they grow and their mutations.
+ * @property harvests Plants giving the item when right-clicked.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 data class CaracatronMaterialInfoPayload(
     val item: ResourceLocation,
     val blocks: List<CaracatronMaterialBlock>,
     val loot: List<CaracatronMaterialLoot>,
-    val source: CaracatronItemSource
+    val source: CaracatronItemSource,
+    val harvests: List<CaracatronMaterialHarvest>
 ) : CustomPacketPayload {
 
     override fun type(): CustomPacketPayload.Type<CaracatronMaterialInfoPayload> = TYPE
@@ -268,6 +324,7 @@ data class CaracatronMaterialInfoPayload(
         buf.writeCollection(blocks) { out, block -> block.write(out) }
         buf.writeCollection(loot) { out, entry -> entry.write(out) }
         source.write(buf)
+        buf.writeCollection(harvests) { out, harvest -> harvest.write(out) }
     }
 
     companion object {
@@ -282,7 +339,7 @@ data class CaracatronMaterialInfoPayload(
         val TYPE: CustomPacketPayload.Type<CaracatronMaterialInfoPayload> = CustomPacketPayload.Type(ID)
 
         /**
-         * Codec writing the generated blocks, the loot and the item source.
+         * Codec writing the generated blocks, the loot, the item source and the right-click harvests.
          */
         val CODEC: StreamCodec<RegistryFriendlyByteBuf, CaracatronMaterialInfoPayload> = StreamCodec.ofMember(
             CaracatronMaterialInfoPayload::write,
@@ -293,7 +350,8 @@ data class CaracatronMaterialInfoPayload(
             item = buf.readResourceLocation(),
             blocks = buf.readList(CaracatronMaterialBlock::read),
             loot = buf.readList(CaracatronMaterialLoot::read),
-            source = CaracatronItemSource.read(buf)
+            source = CaracatronItemSource.read(buf),
+            harvests = buf.readList(CaracatronMaterialHarvest::read)
         )
     }
 }

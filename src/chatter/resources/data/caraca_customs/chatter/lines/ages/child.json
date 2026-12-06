@@ -1,0 +1,690 @@
+{
+  "lines": [
+    {
+      "id": "explore_1",
+      "text": {
+        "en_us": "Race you to that tree, {trainer}! Last one there is a Slowpoke! {sound_twice}!",
+        "pt_br": "Aposto corrida até aquela árvore, {trainer}! Quem chegar por último é um Slowpoke! {sound_twice}!"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "explore_2",
+      "text": {
+        "en_us": "What's over there? A village? A cave full of Zubat? Can we go see, {trainer}? Pleeease? {sound}!",
+        "pt_br": "O que tem lá? Uma vila? Uma caverna cheia de Zubat? Vamos ver, {trainer}? Por favooor? {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "curious_1",
+      "text": {
+        "en_us": "{sound}, why is the sky blue? Do you know everything, {trainer}?",
+        "pt_br": "{sound}, por que o céu é azul? Você sabe, {trainer}? Hein, hein?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "curious_2",
+      "text": {
+        "en_us": "I found a weird rock! I'm keeping it. It's mine now. {sound}!",
+        "pt_br": "Achei uma pedra esquisita! Vou guardar. Agora ela é minha. {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "brave_1",
+      "text": {
+        "en_us": "I'm not scared of anything! ...except maybe Gyarados. {sound}.",
+        "pt_br": "Eu não tenho medo de nada! ...só um pouquinho de zumbis. {sound}."
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "game_1",
+      "text": {
+        "en_us": "Let's play hide and seek! You hide behind the hay bales, I'll count, {trainer}! One, two, {sound}...",
+        "pt_br": "Vamos brincar de esconde-esconde! Você se esconde atrás dos fardos de feno, eu conto, {trainer}! Um, dois, {sound}..."
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "train_1",
+      "text": {
+        "en_us": "Watch this move I've been practicing! {sound_twice}! {trainer}, was it cool?",
+        "pt_br": "Olha esse golpe que eu tô treinando! {sound_twice}! Ficou legal, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "bored_1",
+      "text": {
+        "en_us": "I'm booored. Can we battle someone, {trainer}? Anyone? {sound_long}~",
+        "pt_br": "Tô entediad{s:o|a|e}. A gente pode batalhar com alguém, {trainer}? Qualquer um? Hein? {sound_long}~"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "friend_1",
+      "text": {
+        "en_us": "I want to make friends with every Pokémon in this place! {sound}!",
+        "pt_br": "Quero fazer amizade com todos os Pokémon desse lugar! {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "snack_1",
+      "text": {
+        "en_us": "{trainer}, if I'm good today, do I get an extra berry? {sound}~",
+        "pt_br": "{trainer}, se eu me comportar hoje, ganho uma frutinha a mais, pode ser? {sound}~"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "grow_1",
+      "text": {
+        "en_us": "When I grow up I'm gonna be the strongest! You'll see, {trainer}! {sound}.",
+        "pt_br": "Quando eu crescer vou ser {s:o|a|e} mais forte! Você vai ver, {trainer}! {sound}."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "proud_1",
+      "text": {
+        "en_us": "Did you see that, {trainer}? I helped! {sound}! I'm a big help!",
+        "pt_br": "Viu isso, {trainer}? Eu ajudei! {sound}! Eu ajudo muito!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "{sound}! You're the best trainer ever, {trainer}! Don't tell the others I said that.",
+        "pt_br": "{sound}! Você é {t:o|a|e} melhor treinador{t:|a|e} de todos, {trainer}! Não conta pros outros que eu disse isso."
+      },
+      "when": {
+        "age": "child",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet",
+        "proud"
+      ]
+    },
+    {
+      "id": "love_2",
+      "text": {
+        "en_us": "{sound}! Thanks for always picking me, {trainer}. It makes me happy.",
+        "pt_br": "{sound}! Valeu por sempre me escolher, {trainer}. Isso me deixa feliz."
+      },
+      "when": {
+        "age": "child",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "distant_1",
+      "text": {
+        "en_us": "Hmph. I'll follow you, but only because I want to, {trainer}. {sound}.",
+        "pt_br": "Hunf. Eu vou te seguir, mas só porque eu quero, {trainer}. {sound}."
+      },
+      "when": {
+        "age": "child",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "I'm not tired! I'm totally not... (yawn) {sound}...",
+        "pt_br": "Eu não tô cansad{s:o|a|e}! Nem um pouco... (bocejo) {sound}..."
+      },
+      "when": {
+        "age": "child",
+        "time": "night"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Bet I can jump higher than that Pokémon over there. {trainer}, watch! {sound}!",
+        "pt_br": "{sound_long}... Aposto que pulo mais alto que aquele Pokémon ali, {trainer}. Olha!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Can I have a cool nickname, {trainer}? Like \"Thunderstrike\"? No? Okay... {sound_long}~",
+        "pt_br": "Posso ter um apelido maneiro, {trainer}? Tipo \"Golpe Trovão\"? Não? Tá bom... {sound_long}~"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "I found a shiny thing! It's treasure! Probably. {sound}!",
+        "pt_br": "Achei uma coisa brilhante! É um tesouro! Provavelmente. {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "The older ones never let me do anything fun. I'm almost grown up! {sound_long}~",
+        "pt_br": "Os mais velhos nunca me deixam fazer nada legal. Eu já tô quase grande! {sound_long}~"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "more_5",
+      "text": {
+        "en_us": "{sound_long}... Tell me a story tonight, {trainer}? A scary one! But not too scary.",
+        "pt_br": "{sound_long}... Me conta uma história hoje à noite, {trainer}? Uma de terror! Mas não muito."
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "more_6",
+      "text": {
+        "en_us": "I practiced my battle cry. {sound_long}!! Was it scary, {trainer}?",
+        "pt_br": "Treinei meu grito de guerra. {sound_long}!! Deu medo, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "brave",
+        "sad"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! {trainer}, watch me climb that rock! I'll be king of the hill!",
+        "pt_br": "{sound}! {trainer}, me vê subindo naquela pedra! Vou ser {s:o rei|a rainha|o rei} do morro!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I bet I could beat a Gyarados. A small one. A sleeping one. {sound}!",
+        "pt_br": "Aposto que eu venceria um Gyarados. Um pequeno. Dormindo. {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "Can we have a picnic, {trainer}? With sandwiches? And berries? {sound_twice}! (≧▽≦)",
+        "pt_br": "A gente pode fazer um piquenique, {trainer}? Com sanduíche? E frutas? {sound_twice}! (≧▽≦)"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}, did you know Pidgey can fly, {trainer}? Of course you knew. I just wanted to say it.",
+        "pt_br": "{sound}, sabia que Pidgey voa, {trainer}? Claro que sabia. Eu só queria falar."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "I'm practicing my scary face. Grrr! {sound}! Was it scary, {trainer}?",
+        "pt_br": "Tô treinando minha cara de mau. Grrr! {sound}! Deu medo, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "The older ones get all the cool battles. Next one is mine, okay, {trainer}? {sound}!",
+        "pt_br": "Os mais velhos ficam com as batalhas legais. A próxima é minha, tá, {trainer}? {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}~ I found a secret path! Don't tell anyone, it's our secret, {trainer}.",
+        "pt_br": "{sound}~ Achei um caminho secreto! {trainer}, não conta pra ninguém, é nosso segredo."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "When I evolve, I want to look super cool. Like, super super cool. {sound}!",
+        "pt_br": "Quando eu evoluir, quero ficar superlegal. Tipo, super superlegal. {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "Why do we have to sleep, {trainer}? Sleeping is wasting time! {sound}... (yawn)",
+        "pt_br": "Por que a gente tem que dormir, {trainer}? Dormir é perder tempo! {sound}... (bocejo)"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I can run faster than you, {trainer}! {sound_twice}! Last one there is a rotten egg!",
+        "pt_br": "{trainer}, eu corro mais rápido que você! {sound_twice}! Quem chegar por último é ovo podre!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! Look at this bug! It has so many legs! Let's count, {trainer}!",
+        "pt_br": "{sound}! Olha esse bichinho! Ele tem um monte de pernas! Vamos contar, {trainer}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Can I keep this feather, {trainer}? It's for my collection. I have one feather. {sound}.",
+        "pt_br": "Posso guardar essa pena, {trainer}? É pra minha coleção. Eu tenho uma pena. {sound}."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "My friend told me there's a ghost in that cave. I'm not scared. {sound}... {trainer}, you go first.",
+        "pt_br": "Meu amigo disse que tem um fantasma naquela caverna. Não tô com medo. {sound}... {trainer}, vai você primeiro."
+      },
+      "when": {
+        "age": "child",
+        "not_type": "ghost"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{trainer}, are we best friends? Like, officially? {sound}! (・ω・)",
+        "pt_br": "{trainer}, a gente é melhor amigo? Tipo, oficialmente? {sound}! (・ω・)"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "I made up a game! The rules are: I win. {sound_twice}! Hehe!",
+        "pt_br": "Inventei um jogo! As regras são: eu ganho. {sound_twice}! Hehe!"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}, is it lunch time yet, {trainer}? I can smell bread from that village. It feels like lunch time.",
+        "pt_br": "{sound}, já é hora do almoço, {trainer}? Tô sentindo cheiro de pão daquela vila. Parece hora do almoço."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "When I'm big, I'll protect the little ones like the big ones protect me. {sound}!",
+        "pt_br": "Quando eu for grande, vou proteger os pequenos igual os grandes me protegem. {sound}!"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "I tried to jump over that log. I didn't make it. {sound}. Again!",
+        "pt_br": "Tentei pular aquele tronco. Não consegui. {sound}. De novo!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound_long}! That was my loudest roar ever! {trainer}, did the mountains hear it?",
+        "pt_br": "{sound_long}! Esse foi meu rugido mais alto! {trainer}, as montanhas ouviram?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "What's your favorite Pokémon, {trainer}? It's me, right? {sound}~ It's me.",
+        "pt_br": "Qual é seu Pokémon favorito, {trainer}? Sou eu, né? {sound}~ Sou eu."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}! I'll be your bodyguard today, {trainer}! Nobody gets past me! (•̀ᴗ•́)و",
+        "pt_br": "{sound}! Hoje eu sou seu guarda-costas, {trainer}! Ninguém passa por mim! (•̀ᴗ•́)و"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "Rain is cool because puddles. Sun is cool because running. Everything is cool! {sound}!",
+        "pt_br": "Chuva é legal por causa das poças. Sol é legal por causa da corrida. Tudo é legal! {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "I asked a Bidoof what it does all day. It said \"Bidoof.\" {sound}. Rude.",
+        "pt_br": "Perguntei pra um Bidoof o que ele faz o dia todo. Ele disse \"Bidoof\". {sound}. Que grosso."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "{sound_twice}~ Can we stay up late tonight, {trainer}? Just this once?",
+        "pt_br": "{sound_twice}~ A gente pode ficar acordado até tarde hoje, {trainer}? Só dessa vez?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "I got a scratch! {trainer}, look! It's a battle scar now. {sound}! I'm tough.",
+        "pt_br": "Ganhei um arranhão! {trainer}, olha! Agora é cicatriz de batalha. {sound}! Eu sou dur{s:ão|ona|ão}."
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "{sound}, are you proud of me, {trainer}? You can say yes. I'll wait.",
+        "pt_br": "{sound}, você tem orgulho de mim, {trainer}? Pode dizer que sim. Eu espero."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "I'm going to learn a super move and name it after you, {trainer}! {sound}!",
+        "pt_br": "Vou aprender um supergolpe e dar seu nome pra ele, {trainer}! {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "That rock looks like a Geodude. {sound}! ...It IS a Geodude! Hi!",
+        "pt_br": "Aquela pedra parece um Geodude. {sound}! ...É um Geodude! Oi!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "I'm bored of walking. Let's ride a minecart, {trainer}! Minecarts are way more fun! {sound}!",
+        "pt_br": "Cansei de andar. Vamos andar de carrinho de mina, {trainer}! Carrinho de mina é muito mais legal! {sound}!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "Someday I'll beat a Gym Leader all by myself. {sound}! You'll cheer, right, {trainer}?",
+        "pt_br": "Um dia eu vou vencer um Líder de Ginásio sozinh{s:o|a|e}. {sound}! Você vai torcer, né, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_31",
+      "text": {
+        "en_us": "I don't like vegetables. Berries are fruit, so they're fine. {sound}~",
+        "pt_br": "Eu não gosto de verdura. Fruta é fruta, então pode. {sound}~"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_32",
+      "text": {
+        "en_us": "{sound}! Tell me again how we met, {trainer}! I like that story.",
+        "pt_br": "{sound}! Me conta de novo como a gente se conheceu, {trainer}! Eu gosto dessa história."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_33",
+      "text": {
+        "en_us": "I'm not scared of the dark. The dark is scared of ME. {sound}!",
+        "pt_br": "Eu não tenho medo do escuro. O escuro que tem medo de MIM. {sound}!"
+      },
+      "when": {
+        "age": "child",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_34",
+      "text": {
+        "en_us": "{sound_twice}! Bet you can't find me in the tall grass, {trainer}! Ready? Go!",
+        "pt_br": "{sound_twice}! Aposto que você não me acha no mato alto, {trainer}! Pront{t:o|a|e}? Vai!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_35",
+      "text": {
+        "en_us": "Can I have a ribbon, {trainer}? All the cool contest Pokémon have ribbons. {sound}.",
+        "pt_br": "Posso ganhar uma fita, {trainer}? Todos os Pokémon legais de concurso têm fita. {sound}."
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_36",
+      "text": {
+        "en_us": "{sound}~ The water is so clear I can see the fish! Hi, fish!",
+        "pt_br": "{sound}~ A água tá tão limpa que dá pra ver os peixes! Oi, peixes!"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_37",
+      "text": {
+        "en_us": "{trainer}, when you're sad I'll make funny faces. Like this! {sound}! (≖ᴗ≖)",
+        "pt_br": "{trainer}, quando você ficar triste eu faço careta. Assim! {sound}! (≖ᴗ≖)"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_38",
+      "text": {
+        "en_us": "{sound}. I wonder if Pokémon on the other side of the world like the same games.",
+        "pt_br": "{sound}. Será que os Pokémon do outro lado do mundo gostam dos mesmos jogos?"
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "playful",
+        "curious"
+      ]
+    },
+    {
+      "id": "c_39",
+      "text": {
+        "en_us": "I'm saving my energy for a big battle. That's why I'm lying down. {sound}.",
+        "pt_br": "Tô guardando energia pra uma batalha grande. Por isso que eu tô deitad{s:o|a|e}. {sound}."
+      },
+      "when": {
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_40",
+      "text": {
+        "en_us": "{sound_long}~ Today was a good day. {trainer}, can tomorrow be good too?",
+        "pt_br": "{sound_long}~ Hoje foi um bom dia. Amanhã pode ser bom também, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      }
+    }
+  ]
+}

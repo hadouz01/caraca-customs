@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Toxic crystals grow on my shell. Beautiful, sharp and poisonous. Look, don't touch.",
+        "pt_br": "{sound}. Cristais tóxicos crescem na minha carapaça. Bonitos, afiados e venenosos. Olha, não toca."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Flying, Poison, Bug and Fairy barely touch me. A poisoned rock is hard to break.",
+        "pt_br": "{sound}. Normal, Fogo, Voador, Veneno, Inseto e Fada mal me atingem. Pedra envenenada é difícil de quebrar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. Water, Psychic and Steel hurt too. Plenty to worry about.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. Água, Psíquico e Aço também machucam. Muita coisa pra me preocupar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I spread toxic spikes wherever I walk. Anyone who follows me pays for it. Walk in front of me, {trainer}.",
+        "pt_br": "{sound}. Espalho espinhos tóxicos por onde eu ando. Quem vem atrás paga. Anda na minha frente, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Some caves have poisoned stone. Rocks that make you sick just by sitting near them. That's where I come from.",
+        "pt_br": "{sound}. Algumas cavernas têm pedra envenenada. Rocha que deixa você doente só de sentar perto. É de lá que eu venho."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I left toxic spikes around the Villager's door. He tiptoed out like a dancer. Hehe. It's a good look.",
+        "pt_br": "{sound}. Deixei espinhos tóxicos em volta da porta do aldeão. Ele saiu na ponta dos pés feito bailarino. Hehe. Ficou bonito."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. My crystals change color when I'm angry. Purple to green to black. Right now? Purple. You're safe.",
+        "pt_br": "{sound}. Meus cristais mudam de cor quando eu fico com raiva. Roxo pra verde pra preto. Agora? Roxo. Você tá segur{t:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Miners keep trying to break off my crystals. They get sick. Then they stop trying. Good.",
+        "pt_br": "{sound}. Mineradores vivem tentando arrancar meus cristais. Ficam doentes. Aí param de tentar. Ótimo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Hard shell, toxic crystals, slow temper. I'm patient. Until I'm not.",
+        "pt_br": "{sound}. Carapaça resistente, cristais tóxicos, pavio longo. Sou paciente. Até não ser mais."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairy types sparkle at me. My crystals sparkle back. Then they start coughing. Hehe.",
+        "pt_br": "{sound}. Tipos Fada brilham pra mim. Meus cristais brilham de volta. Aí eles começam a tossir. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I grew a crystal for you, {trainer}. It's the only one on my shell that isn't toxic. Took months. Don't touch the others.",
+        "pt_br": "{sound}. Fiz crescer um cristal pra você, {trainer}. É o único na minha carapaça que não é tóxico. Levou meses. Não toca nos outros."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My crystals are turning green. You know what that means, {trainer}. Back off.",
+        "pt_br": "{sound}. Meus cristais tão ficando verdes. Você sabe o que isso quer dizer, {trainer}. Recua."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I want to sit right next to you by the fire. But my crystals leak. So I'll sit a little farther. Close enough to hear you.",
+        "pt_br": "{sound}... quero sentar bem do seu lado perto do fogo. Mas meus cristais vazam. Então sento um pouco mais longe. Perto o bastante pra te ouvir."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Someone chipped one of my crystals. I'm in a terrible mood. Everyone stay away. Far away.",
+        "pt_br": "{sound}. Alguém lascou um dos meus cristais. Tô num humor terrível. Todo mundo longe. Bem longe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I sat in the Villager's mine and pretended to be ore. He swung his pickaxe. Then he got sick. Hehe. Oops.",
+        "pt_br": "{sound}. Sentei na mina do aldeão e fingi ser minério. Ele bateu com a picareta. Aí passou mal. Hehe. Ops."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon wanted to touch my crystals. I rolled away before it could. It cried. Better tears than poison.",
+        "pt_br": "{sound}. Um Pokémon pequeno quis tocar nos meus cristais. Rolei pra longe antes. Ele chorou. Melhor lágrima que veneno."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Roll! Spike! Roll! Spike! I'm leaving a toxic trail everywhere! Watch your step!",
+        "pt_br": "{sound}! Rola! Espinho! Rola! Espinho! Tô deixando um rastro tóxico pra todo lado! Cuidado onde pisa!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Crystals take ages to grow. Poison takes moments to work. I'm slow and fast at the same time. Strange existence.",
+        "pt_br": "{sound_long}. Cristal leva eras pra crescer. Veneno leva instantes pra agir. Sou lent{s:o|a|e} e rápid{s:o|a|e} ao mesmo tempo. Existência estranha."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. It washes my venom into the ground and my crystals dull. Shelter, {trainer}.",
+        "pt_br": "{sound}. Chuva. Lava meu veneno pro chão e meus cristais perdem o brilho. Abrigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sun on my crystals. They glow purple. Pretty. Deadly. Pretty deadly. Hehe.",
+        "pt_br": "{sound}~ Sol nos meus cristais. Brilham roxo. Bonitos. Mortais. Bonitamente mortais. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Underground. Dark stone, damp air. My crystals grow faster here. Home.",
+        "pt_br": "{sound}~ Debaixo da terra. Pedra escura, ar úmido. Meus cristais crescem mais rápido aqui. Casa."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Crystal caves. My cousins grow here. Not toxic like me. I'm the interesting one.",
+        "pt_br": "{sound}. Caverna de cristal. Meus primos crescem aqui. Não são tóxicos como eu. Eu sou {s:o interessante|a interessante|o interessante}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "biome": [
+          "dripstone_caves",
+          "lush_caves"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Amethyst. Pretty crystals. No venom. Boring. ...Pretty, though.",
+        "pt_br": "{sound}. Ametista. Cristal bonito. Sem veneno. Sem graça. ...Bonito, porém."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "block": [
+          "amethyst",
+          "ore"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. I'll keep my spikes to myself. Villagers walk barefoot. Mostly.",
+        "pt_br": "{sound}. Uma vila. Vou guardar meus espinhos. Aldeão anda descalço. Quase sempre."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Crystals glowing. Spikes ready.",
+        "pt_br": "{sound}. Saí. Cristais brilhando. Espinhos prontos."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} stepped on my spikes, then hit my crystals. Two mistakes. One loss.",
+        "pt_br": "{sound}. {foe} pisou nos meus espinhos e depois bateu nos meus cristais. Dois erros. Uma derrota."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought the earth against me. Shook my crystals loose. I'll grow them back. Sharper.",
+        "pt_br": "{sound}... {foe} trouxe a terra contra mim. Soltou meus cristais. Vou fazer crescer de novo. Mais afiados."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... crystals chipped, shell cracked, {trainer}. Somewhere dark and damp. Don't touch.",
+        "pt_br": "{sound}... cristais lascados, carapaça rachada, {trainer}. Um lugar escuro e úmido. Não encosta."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a rock too. Clean stone. No venom. {mate} sits near me anyway. Brave. Or foolish.",
+        "pt_br": "{sound}. {mate} também é pedra. Pedra limpa. Sem veneno. {mate} senta perto de mim mesmo assim. Corajos{m:o|a|e}. Ou bob{m:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Toxic crystals, a stone heart and one clean crystal grown for you, {trainer}. That says everything.",
+        "pt_br": "{sound}. Cristais tóxicos, um coração de pedra e um cristal limpo que eu fiz crescer pra você, {trainer}. Isso diz tudo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

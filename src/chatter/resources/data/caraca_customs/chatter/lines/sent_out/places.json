@@ -1,0 +1,165 @@
+{
+  "lines": [
+    {
+      "id": "pl_01",
+      "text": {
+        "en_us": "{sound}~ Trees all around. It smells like moss and leaves. Good place to be let out.",
+        "pt_br": "{sound}~ Árvore por todo lado. Cheiro de musgo e folha. Lugar bom pra ser solto."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": "forest"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pl_02",
+      "text": {
+        "en_us": "{sound}... sand and sun and nothing else. Do we have water, {trainer}? Please tell me we have water.",
+        "pt_br": "{sound}... areia, sol e mais nada. A gente tem água, {trainer}? Por favor diz que tem água."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "desert",
+          "badlands"
+        ],
+        "not_likes": "heat"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "pl_03",
+      "text": {
+        "en_us": "{sound}! A village! So many smells! Bread, hay, smoke from the chimneys!",
+        "pt_br": "{sound}! Uma vila! Quanto cheiro! Pão, feno, fumaça das chaminés!"
+      },
+      "when": {
+        "event": "sent_out",
+        "near": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pl_04",
+      "text": {
+        "en_us": "{sound}. A cave. Echoes everywhere. {sound}... {sound}... see, {trainer}?",
+        "pt_br": "{sound}. Uma caverna. Eco por todo lado. {sound}... {sound}... viu, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "place": "underground",
+        "not_likes": "underground",
+        "not_dislikes": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pl_05",
+      "text": {
+        "en_us": "{sound}! High up! Look how far we can see from here, {trainer}!",
+        "pt_br": "{sound}! Lá no alto! Olha quanto dá pra ver daqui, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "mountain",
+          "hill"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pl_06",
+      "text": {
+        "en_us": "{sound}! Open grass! Wind in my face! Let's run, {trainer}!",
+        "pt_br": "{sound}! Grama aberta! Vento na cara! {trainer}, vamos correr!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "plains",
+          "sunflower_plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pl_07",
+      "text": {
+        "en_us": "{sound}~ Pine trees. The air smells like resin. Cold and clean.",
+        "pt_br": "{sound}~ Pinheiros. O ar tem cheiro de resina. Frio e limpo."
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": [
+          "taiga",
+          "snowy_taiga"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pl_08",
+      "text": {
+        "en_us": "{sound}~ Pink petals falling everywhere! It's like the trees are celebrating me coming out!",
+        "pt_br": "{sound}~ Pétala rosa caindo por todo lado! Parece que as árvores tão comemorando minha saída!"
+      },
+      "when": {
+        "event": "sent_out",
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pl_09",
+      "text": {
+        "en_us": "{sound}... red sky, hot air, strange noises. {trainer}, why are we here?",
+        "pt_br": "{sound}... céu vermelho, ar quente, barulho estranho. {trainer}, por que a gente tá aqui?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dimension": "nether",
+        "not_likes": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pl_10",
+      "text": {
+        "en_us": "{sound}... it's so quiet here. And dark. And those tall ones are everywhere. Don't look at them, {trainer}.",
+        "pt_br": "{sound}... é tão quieto aqui. E escuro. E aqueles altos tão por todo lado. Não olha pra eles, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

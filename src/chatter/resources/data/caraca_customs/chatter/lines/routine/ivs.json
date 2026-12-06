@@ -1,0 +1,488 @@
+{
+  "lines": [
+    {
+      "id": "ivp_01",
+      "text": {
+        "en_us": "{sound}. Ever since I hatched, nobody in my family had more {iv_stat} than me. Nobody.",
+        "pt_br": "{sound}. Desde que eu nasci, ninguém da minha família tinha mais {iv_stat} que eu. Ninguém."
+      },
+      "when": {
+        "iv_any": "perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivp_02",
+      "text": {
+        "en_us": "{sound}. I was born with as much {iv_stat} as one of my kind can have. I try to use it well.",
+        "pt_br": "{sound}. Nasci com toda a {iv_stat} que alguém da minha espécie pode ter. Tento usar bem."
+      },
+      "when": {
+        "iv_any": "perfect"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivp_03",
+      "text": {
+        "en_us": "{sound}. Of everyone on this team, my {iv_stat} came out the best. Ask {mate}.",
+        "pt_br": "{sound}. De todo mundo desse time, minha {iv_stat} veio a melhor. Pergunta pra {mate}."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "mate_out": true
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivp_04",
+      "text": {
+        "en_us": "{sound}~ I was lucky. My {iv_stat} is as good as it gets. I can help the others with it.",
+        "pt_br": "{sound}~ Tive sorte. Minha {iv_stat} é a melhor possível. Posso ajudar os outros com ela."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ivp_05",
+      "text": {
+        "en_us": "{sound}. Best {iv_stat} of anyone I've met. Don't make me prove it, {trainer}.",
+        "pt_br": "{sound}. Melhor {iv_stat} de qualquer um que eu já conheci. {trainer}, não me faz provar."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivp_06",
+      "text": {
+        "en_us": "{sound}! Mom always said I had the best {iv_stat} of the whole nest! I still do!",
+        "pt_br": "{sound}! A mamãe sempre dizia que eu tinha a melhor {iv_stat} do ninho inteiro! Ainda tenho!"
+      },
+      "when": {
+        "iv_any": "perfect",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ivp_07",
+      "text": {
+        "en_us": "{sound_long}. I was born with great {iv_stat}. Talent is a gift; what you do with it is the work, {trainer}.",
+        "pt_br": "{sound_long}. Nasci com muita {iv_stat}. Talento é presente; o que você faz com ele é o trabalho, {trainer}."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivp_08",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} was perfect from the start. That never made me better than anyone.",
+        "pt_br": "{sound}. Minha {iv_stat} foi perfeita desde o começo. Isso nunca me fez melhor que ninguém."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": [
+          "stoic",
+          "existential"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivg_01",
+      "text": {
+        "en_us": "{sound}. I've always had great {iv_stat}. Not perfect, but close.",
+        "pt_br": "{sound}. Sempre tive uma {iv_stat} muito boa. Não perfeita, mas quase."
+      },
+      "when": {
+        "iv_any": "great"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ivg_02",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} came naturally. I barely had to try.",
+        "pt_br": "{sound}. Minha {iv_stat} veio natural. Quase nem precisei tentar."
+      },
+      "when": {
+        "iv_any": "great"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivg_03",
+      "text": {
+        "en_us": "{sound}! I was born with lots of {iv_stat}! I can feel it!",
+        "pt_br": "{sound}! Nasci com bastante {iv_stat}! Dá pra sentir!"
+      },
+      "when": {
+        "iv_any": "great"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ivd_01",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} is above average. A good start.",
+        "pt_br": "{sound}. Minha {iv_stat} é acima da média. Um bom começo."
+      },
+      "when": {
+        "iv_any": "good"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivd_02",
+      "text": {
+        "en_us": "{sound}. I think my {iv_stat} is better than most of my kind. Not by much, but still.",
+        "pt_br": "{sound}. Acho que minha {iv_stat} é melhor que a da maioria da minha espécie. Não muito, mas é."
+      },
+      "when": {
+        "iv_any": "good"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ivd_03",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} is decent. I'll take it.",
+        "pt_br": "{sound}. Minha {iv_stat} é decente. Aceito."
+      },
+      "when": {
+        "iv_any": "good"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "iva_01",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} is pretty normal. Just like most of my kind.",
+        "pt_br": "{sound}. Minha {iv_stat} é bem normal. Que nem a da maioria da minha espécie."
+      },
+      "when": {
+        "iv_any": "average"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "iva_02",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} is average. That just means I have room to grow.",
+        "pt_br": "{sound}. Minha {iv_stat} tá na média. Isso só quer dizer que tenho espaço pra crescer."
+      },
+      "when": {
+        "iv_any": "average"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "iva_03",
+      "text": {
+        "en_us": "{sound}... I was born with ordinary {iv_stat}. {trainer}, is ordinary bad? I don't think so.",
+        "pt_br": "{sound}... nasci com uma {iv_stat} comum. Comum é ruim, {trainer}? Acho que não."
+      },
+      "when": {
+        "iv_any": "average",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ivb_01",
+      "text": {
+        "en_us": "{sound}... my {iv_stat} was always a bit weaker than my siblings'.",
+        "pt_br": "{sound}... minha {iv_stat} sempre foi um pouco mais fraca que a dos meus irmãos."
+      },
+      "when": {
+        "iv_any": "below"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivb_02",
+      "text": {
+        "en_us": "{sound}. Not much {iv_stat} from birth. I'll make up for it with heart.",
+        "pt_br": "{sound}. Não nasci com muita {iv_stat}. Compenso com coração."
+      },
+      "when": {
+        "iv_any": "below"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ivb_03",
+      "text": {
+        "en_us": "{sound}. My strong side isn't {iv_stat}. Everyone has a weak side.",
+        "pt_br": "{sound}. Meu forte não é a {iv_stat}. Todo mundo tem um lado fraco."
+      },
+      "when": {
+        "iv_any": "below"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivr_01",
+      "text": {
+        "en_us": "{sound}... I was born with almost no {iv_stat}. Sorry, {trainer}.",
+        "pt_br": "{sound}... nasci quase sem {iv_stat}. Desculpa, {trainer}."
+      },
+      "when": {
+        "iv_any": "poor"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivr_02",
+      "text": {
+        "en_us": "{sound}. Yeah, my {iv_stat} is terrible. I know. You don't have to say it, {trainer}.",
+        "pt_br": "{sound}. É, minha {iv_stat} é péssima. Eu sei. Não precisa falar, {trainer}."
+      },
+      "when": {
+        "iv_any": "poor",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ivr_03",
+      "text": {
+        "en_us": "{sound}. My {iv_stat} is weak. {trainer}, so what? I'll still try my hardest.",
+        "pt_br": "{sound}. Minha {iv_stat} é fraca. {trainer}, e daí? Vou me esforçar mesmo assim."
+      },
+      "when": {
+        "iv_any": "poor"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ivr_04",
+      "text": {
+        "en_us": "{sound}... the others in my nest always had more {iv_stat} than me. (・へ・)",
+        "pt_br": "{sound}... os outros do meu ninho sempre tinham mais {iv_stat} que eu. (・へ・)"
+      },
+      "when": {
+        "iv_any": "poor",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivn_01",
+      "text": {
+        "en_us": "{sound}... are you sure you want a Pokémon with zero {iv_stat}? Like me?? =[",
+        "pt_br": "{sound}... tem certeza que quer um Pokémon com nadica de {iv_stat} igual eu?? =["
+      },
+      "when": {
+        "iv_any": "none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivn_02",
+      "text": {
+        "en_us": "{sound}... I was born with no {iv_stat} at all. None. Not even a little.",
+        "pt_br": "{sound}... nasci sem {iv_stat} nenhuma. Nenhuma. Nem um pouquinho."
+      },
+      "when": {
+        "iv_any": "none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivn_03",
+      "text": {
+        "en_us": "{sound}! My {iv_stat} is zero! That's rare! Rare things are special! ...Right, {trainer}?",
+        "pt_br": "{sound}! Minha {iv_stat} é zerada! Isso é raro! Coisa rara é especial! ...Né, {trainer}?"
+      },
+      "when": {
+        "iv_any": "none",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ivn_04",
+      "text": {
+        "en_us": "{sound}. I have no {iv_stat} at all. I've made my peace with it.",
+        "pt_br": "{sound}. Não tenho {iv_stat} nenhuma. Já fiz as pazes com isso."
+      },
+      "when": {
+        "iv_any": "none",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "iva_all_01",
+      "text": {
+        "en_us": "{sound}. I was born good at everything. Strength, speed, toughness. All of it.",
+        "pt_br": "{sound}. Nasci {s:bom|boa|bom} em tudo. Força, velocidade, defesa. Tudo."
+      },
+      "when": {
+        "iv_all": "perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "iva_all_02",
+      "text": {
+        "en_us": "{sound}~ I was born lucky in everything. Maybe I can teach the others a little.",
+        "pt_br": "{sound}~ Nasci com sorte em tudo. Talvez eu possa ensinar um pouco pros outros."
+      },
+      "when": {
+        "iv_all": "perfect",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "iva_all_03",
+      "text": {
+        "en_us": "{sound}. Perfect in every way since birth. Try to keep up.",
+        "pt_br": "{sound}. Perfeit{s:o|a|o} em tudo desde que nasci. Tenta acompanhar."
+      },
+      "when": {
+        "iv_all": "perfect",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "iva_all_04",
+      "text": {
+        "en_us": "{sound_long}. I was given everything at birth. It taught me humility, not pride.",
+        "pt_br": "{sound_long}. Recebi tudo ao nascer. Isso me ensinou humildade, não orgulho."
+      },
+      "when": {
+        "iv_all": "perfect",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ivz_all_01",
+      "text": {
+        "en_us": "{sound}... I was born with nothing special at all. Not one thing. You still picked me, {trainer}?",
+        "pt_br": "{sound}... nasci sem nada de especial. Nem uma coisinha. Mesmo assim você me escolheu, {trainer}?"
+      },
+      "when": {
+        "iv_all": "none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ivz_all_02",
+      "text": {
+        "en_us": "{sound}. Weakest of my litter in everything. And I'm still here. That counts.",
+        "pt_br": "{sound}. {s:O mais fraco|A mais fraca|O mais fraco} da ninhada em tudo. E ainda tô aqui. Isso conta."
+      },
+      "when": {
+        "iv_all": "none"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ivz_all_03",
+      "text": {
+        "en_us": "{sound}... are you sure about me, {trainer}? I'm not good at anything... =[",
+        "pt_br": "{sound}... tem certeza sobre mim, {trainer}? Eu não sou {s:bom|boa|bom} em nada... =["
+      },
+      "when": {
+        "iv_all": "none"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

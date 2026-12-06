@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Tiny wings, big sparkle! I'm the smallest fairy in the meadow! But the shiniest! ✧",
+        "pt_br": "{sound}~ Asinha pequena, brilho grande! Sou a menor fada do campo! Mas a mais brilhante! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting barely scratches me. Grass, Bug and Dark barely do either. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Lutador mal me arranha. Planta, Inseto e Sombrio também mal. Dragões nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Flying, Poison, Rock and Steel. So many meanies who want to squish a tiny fairy. Hmph.",
+        "pt_br": "{sound}. Fogo, Voador, Veneno, Pedra e Aço. Tanto malvado querendo esmagar uma fadinha. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I sprinkle pollen that makes flowers bloom and people smile. Tiny magic. Big results.",
+        "pt_br": "{sound}. Espalho pólen que faz flor desabrochar e gente sorrir. Magia pequenininha. Resultado grande."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I hid inside a flower and popped out when the Villager smelled it! He sneezed sparkles! Hehe~",
+        "pt_br": "{sound}~ Me escondi dentro de uma flor e saí quando o aldeão cheirou! Ele espirrou brilho! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A flower bigger than me! I'm going to sit in it! It's like a little throne! ✧",
+        "pt_br": "{sound}! Uma flor maior que eu! Vou sentar nela! É tipo um tronozinho! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Small things matter. A drop of dew. A grain of pollen. A tiny fairy. The world is made of small things.",
+        "pt_br": "{sound}. Coisa pequena importa. Uma gota de orvalho. Um grão de pólen. Uma fadinha. O mundo é feito de coisa pequena."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made you a crown out of a single petal, {trainer}! It's very small! It fits your pinky! ✧",
+        "pt_br": "{sound}~ Fiz uma coroa pra você com uma pétala só, {trainer}! É bem pequenininha! Cabe no seu mindinho! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small, sparkly, a little brave. I may be tiny, but my magic is real. Dragons know it.",
+        "pt_br": "{sound}. Pequenininh{s:o|a|e}, brilhante, um pouco corajos{s:o|a|e}. Posso ser miúd{s:o|a|e}, mas minha magia é de verdade. Dragões sabem."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. A bird is circling. Birds eat bugs. Even sparkly ones. Hide me in your pocket, {trainer}! Please!",
+        "pt_br": "{sound}. Um pássaro tá rondando. Pássaro come inseto. Até os brilhantes. Me esconde no seu bolso, {trainer}! Por favor!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're so big and I'm so small, {trainer}. But my heart is exactly your size! ✧",
+        "pt_br": "{sound}~ Você é tão grande e eu sou tão pequenininh{s:o|a|e}, {trainer}. Mas meu coração é exatamente do seu tamanho! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... I'm small, {trainer}. Small things get forgotten. Please don't forget me.",
+        "pt_br": "{sound}... sou pequen{s:o|a|e}, {trainer}. Coisa pequena é esquecida. Por favor, não esquece de mim."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll sit on your shoulder all day and sprinkle a little happiness on you! Tiny fairy service! (◕‿◕✿)",
+        "pt_br": "{sound}~ Vou ficar no seu ombro o dia todo salpicando felicidade em você! Serviço de fadinha! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone says \"aww, so tiny!\" I'm small, not helpless! I've beaten dragons! ...One dragon! Still counts!",
+        "pt_br": "{sound}. Todo mundo fala \"own, tão pequenininho!\" Sou pequen{s:o|a|e}, não indefes{s:o|a|e}! Já venci dragão! ...Um dragão! Conta igual!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I sprinkled sparkly pollen in the Villager's tea! He's been glowing all afternoon! Hehe~",
+        "pt_br": "{sound}~ Salpiquei pólen brilhante no chá do aldeão! Ele tá brilhando a tarde toda! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A flower was wilting. I sprinkled my brightest pollen on it. It stood up again. Small magic, big heart.",
+        "pt_br": "{sound}. Uma flor tava murchando. Salpiquei meu pólen mais brilhante. Ela se levantou de novo. Magia pequena, coração grande."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Flutter! Sparkle! Zip! Sparkle! Tiny comet! Wheee! ✧",
+        "pt_br": "{sound}! Bate asa! Brilha! Zum! Brilha! Cometinha! Uhuul! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I'm so small the world barely notices me. But the flowers do. And you do, {trainer}. That's enough for a tiny fairy.",
+        "pt_br": "{sound}. Sou tão pequen{s:o|a|e} que o mundo mal me nota. Mas as flores notam. E você nota, {trainer}. Isso basta pra uma fadinha."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunshine! Flowers open! My wings sparkle! Best day ever!",
+        "pt_br": "{sound}! Sol! Flor aberta! Minhas asas brilhando! Melhor dia de todos!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Raindrops as big as me! Hide me, {trainer}! Under a mushroom! Anywhere!",
+        "pt_br": "{sound}! Gota de chuva do meu tamanho! Me esconde, {trainer}! Debaixo de um cogumelo! Qualquer lugar!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. Fairy dances happen in the flower rings tonight. Want to come watch, {trainer}? Quietly!",
+        "pt_br": "{sound}~ Lua cheia. Hoje tem dança de fada nos círculos de flor. Quer vir ver, {trainer}? Em silêncio!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Flowers! Everywhere! A fairy kingdom! I'm the tiniest guest here!",
+        "pt_br": "{sound}! Flores! Pra todo lado! Um reino de fada! Sou {s:o menor convidado|a menor convidada|o menor convidado} daqui!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Flowers! Hello! May I sit in you for a minute? Thank you! ✧",
+        "pt_br": "{sound}~ Flores! Oi! Posso sentar em vocês um minutinho? Obrigad{s:o|a|e}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. It's bigger than me. Everything is bigger than me. But fire is the scariest.",
+        "pt_br": "{sound}. Fogo. É maior que eu. Tudo é maior que eu. Mas fogo é o mais assustador."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Tiny but sparkly! Hello! ✧",
+        "pt_br": "{sound}~ Saí! Pequenininh{s:o|a|e} mas brilhante! Oi! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got beaten by a tiny fairy! Small but mighty! Hehe~",
+        "pt_br": "{sound}~ {foe} perdeu pra uma fadinha! Pequena mas poderosa! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was too big. Everything is too big. I'll grow a little. Maybe. Someday.",
+        "pt_br": "{sound}... {foe} era grande demais. Tudo é grande demais. Vou crescer um pouquinho. Talvez. Um dia."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, sparkle dim, {trainer}. A flower to rest in, please. And a drop of honey.",
+        "pt_br": "{sound}... asas cansadas, brilho fraco, {trainer}. Uma flor pra descansar, por favor. E uma gotinha de mel."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is huge and I'm tiny. But {mate} is scared of me! Hehe~ Don't worry, {mate}! I'm friendly!",
+        "pt_br": "{sound}~ {mate} é enorme e eu sou pequenininh{s:o|a|e}. Mas {mate} tem medo de mim! Hehe~ Calma, {mate}! Sou amigável!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ The smallest fairy with the biggest love! All of it is for you, {trainer}! ✧",
+        "pt_br": "{sound}~ A menor fada com o maior amor! É tudo pra você, {trainer}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

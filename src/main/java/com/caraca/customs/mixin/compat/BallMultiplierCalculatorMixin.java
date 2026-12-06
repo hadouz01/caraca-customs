@@ -25,9 +25,9 @@ public abstract class BallMultiplierCalculatorMixin {
     /**
      * Returns the mod's multiplier for bare ball ids that match a registered custom Poké Ball.
      *
-     * @param ballId The ball id forwarded by catchrate-display.
-     * @param ctx    The target Pokémon context.
-     * @param cir    Callback holding the ball result.
+     * @param ballId Ball id sent by catchrate-display.
+     * @param ctx    Pokémon being caught.
+     * @param cir    Callback for the result.
      */
     @Inject(method = "calculate", at = @At("HEAD"), cancellable = true)
     private static void caraca$calculateBareBallId(String ballId, BallContext ctx, CallbackInfoReturnable<BallResult> cir) {
@@ -36,7 +36,8 @@ public abstract class BallMultiplierCalculatorMixin {
         }
 
         BallResult result = CatchRateDisplayCompat.INSTANCE.evaluateBareId(
-                ballId, ctx.getPrimaryType(), ctx.getSecondaryType(), ctx.getStatusPath()
+                ballId, ctx.getPrimaryType(), ctx.getSecondaryType(), ctx.getStatusPath(),
+                ctx.getSpeciesId(), ctx.getPokemonAspects()
         );
         if (result != null) {
             cir.setReturnValue(result);

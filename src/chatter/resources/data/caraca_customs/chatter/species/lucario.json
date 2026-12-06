@@ -1,0 +1,18 @@
+{
+  "temperaments": [
+    "battle_eager",
+    "aura",
+    "proud",
+    "protective",
+    "loyal"
+  ],
+  "sounds": [
+    "Lu",
+    "Luu",
+    "Luca",
+    "Rio"
+  ],
+  "bodies": [
+    "canine"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "lines": [
+    {
+      "id": "swim_01",
+      "text": {
+        "en_us": "{sound}! A wild {wild} in the water! Look how it cuts through the current!",
+        "pt_br": "{sound}! Um {wild} selvagem na água! Olha como ele corta a correnteza!"
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk"
+      }
+    },
+    {
+      "id": "swim_02",
+      "text": {
+        "en_us": "{sound}... how does that {wild} breathe down there? I'd last three seconds. Two.",
+        "pt_br": "{sound}... como aquele {wild} respira lá embaixo? Eu durava três segundos. Dois."
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "not_moves": "swim"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "swim_03",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! Can I go swim with it? Just a lap! Please?",
+        "pt_br": "{sound}! Um {wild} selvagem! Posso ir nadar com ele? Só uma volta! Por favor?"
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "moves": "swim"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "swim_04",
+      "text": {
+        "en_us": "{sound}. A {wild}, happy in the water. Good for it. It can stay there. Far from me.",
+        "pt_br": "{sound}. Um {wild}, feliz na água. Que bom pra ele. Pode ficar lá. Longe de mim."
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "swim_05",
+      "text": {
+        "en_us": "{sound_twice}! Bubbles! The {wild} is making bubbles! I want to make bubbles too! (°o°)",
+        "pt_br": "{sound_twice}! Bolhas! O {wild} tá fazendo bolhas! Eu também quero fazer bolha! (°o°)"
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "swim_06",
+      "text": {
+        "en_us": "{sound}... that {wild} is swimming so close to the surface. I'm not hunting it. I'm just... watching. Closely.",
+        "pt_br": "{sound}... aquele {wild} tá nadando tão pertinho da superfície. Não tô caçando. Só tô... olhando. Bem de perto."
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "body": [
+          "bird",
+          "feline"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "swim_07",
+      "text": {
+        "en_us": "{sound}! Did you see that {wild} dart away? Faster than anything on land!",
+        "pt_br": "{sound}! Viu aquele {wild} disparar? Mais rápido que qualquer coisa em terra!"
+      },
+      "when": {
+        "wild_moves": "swim",
+        "wild_not_moves": "walk",
+        "wild_vs": "more_speed"
+      }
+    },
+    {
+      "id": "fly_01",
+      "text": {
+        "en_us": "{sound}... look at that {wild} up there. I wonder what the world looks like from that high.",
+        "pt_br": "{sound}... olha aquele {wild} lá em cima. Fico imaginando como o mundo parece lá do alto."
+      },
+      "when": {
+        "wild_moves": "fly",
+        "not_moves": "fly"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fly_02",
+      "text": {
+        "en_us": "{sound}! A {wild} flying! Let's race it! Up, up, up!",
+        "pt_br": "{sound}! Um {wild} voando! Vamos apostar corrida com ele! Pra cima, pra cima!"
+      },
+      "when": {
+        "wild_moves": "fly",
+        "moves": "fly"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fly_03",
+      "text": {
+        "en_us": "{sound}! That {wild} can fly! Can I fly too if I jump really, really high? Look! ...No. (・へ・)",
+        "pt_br": "{sound}! Aquele {wild} voa! Eu também consigo voar se pular bem, bem alto? Olha! ...Não. (・へ・)"
+      },
+      "when": {
+        "wild_moves": "fly",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_moves": "fly"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fly_04",
+      "text": {
+        "en_us": "{sound}... that {wild} landed on the branch. If it comes down a little lower... just a little...",
+        "pt_br": "{sound}... aquele {wild} pousou no galho. Se ele descer só mais um pouquinho... só um pouquinho..."
+      },
+      "when": {
+        "wild_moves": "fly",
+        "body": "feline"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

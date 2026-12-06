@@ -1,0 +1,67 @@
+{
+  "category": "explanation",
+  "group": "pc",
+  "tier": "basic",
+  "subject": "cobblemon:pc",
+  "order": 10,
+  "title": {
+    "en_us": "PC",
+    "pt_br": "PC"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Your party holds only 6 Pokémon: every other Pokémon you catch goes to your **PC**. It's the same PC in every **{item:cobblemon:pc}** of the world, and it starts with **40 boxes** of 30 Pokémon each.",
+        "pt_br": "A sua equipe só leva 6 Pokémon: todo Pokémon que você captura a mais vai para o seu **PC**. É o mesmo PC em todo **{item:cobblemon:pc}** do mundo, e ele começa com **40 caixas** de 30 Pokémon cada."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:pc"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "With the **Easy PC** option on (Mechanics tab of the config), it's made with Copper Ingots, Glass and Stone. The recipe above is always the one your world uses.",
+        "pt_br": "Com a opção **PC Facilitado** ligada (aba Mecânicas da configuração), ele é feito com Barras de Cobre, Vidro e Pedra. A receita acima é sempre a que o seu mundo usa."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How to use it",
+        "pt_br": "Como usar"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Use** the PC to open it. Click a Pokémon to pick it up and click where it goes to move it between your party and the boxes. Switch boxes with the arrows and search them with the filter.",
+        "pt_br": "**Use** o PC para abrir. Clique num Pokémon para pegar e clique onde ele vai para mover entre a equipe e as caixas. Mude de caixa pelas setas e procure pelo filtro."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Pastures send their Pokémon out from the PC and back to it.",
+        "pt_br": "Os pastos tiram os Pokémon do PC e mandam de volta para ele."
+      }
+    }
+  ]
+}

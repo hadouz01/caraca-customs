@@ -1,0 +1,160 @@
+{
+  "lines": [
+    {
+      "id": "healer_1",
+      "text": {
+        "en_us": "{sound}~ The healing machine! I always feel brand new after a turn in there.",
+        "pt_br": "{sound}~ A máquina de cura! Sempre saio novinh{s:o|a|o} depois de uma volta nela."
+      },
+      "when": {
+        "block": "healer"
+      }
+    },
+    {
+      "id": "healer_2",
+      "text": {
+        "en_us": "{sound}! The machine with the little lights! It goes ding-ding and then I feel better! Ding-ding!",
+        "pt_br": "{sound}! A máquina das luzinhas! Ela faz plim-plim e eu fico melhor! Plim-plim!"
+      },
+      "when": {
+        "block": "healer",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "healer_3",
+      "text": {
+        "en_us": "{sound}. The healing machine. I'm fine. I don't need it. ...Okay, maybe one quick heal.",
+        "pt_br": "{sound}. A máquina de cura. Tô bem. Não preciso. ...Tá, talvez uma curadinha rápida."
+      },
+      "when": {
+        "block": "healer",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "healer_4",
+      "text": {
+        "en_us": "{sound}! Healing machine! {trainer}, that means we can battle as much as we want! Let's go find someone!",
+        "pt_br": "{sound}! Máquina de cura! {trainer}, quer dizer que dá pra batalhar o quanto quiser! Vamos achar alguém!"
+      },
+      "when": {
+        "block": "healer",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "pc_1",
+      "text": {
+        "en_us": "{sound}... that's the PC. You're not going to put me in there, are you, {trainer}? I'll be good. I promise.",
+        "pt_br": "{sound}... aquele é o PC. Você não vai me colocar lá dentro, né, {trainer}? Vou me comportar. Prometo."
+      },
+      "when": {
+        "block": "pc",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "pc_2",
+      "text": {
+        "en_us": "{sound}! The box where Pokémon sleep! Is it cozy in there, {trainer}? Do they have snacks?",
+        "pt_br": "{sound}! A caixa onde os Pokémon dormem! É confortável lá dentro, {trainer}? Eles têm lanche?"
+      },
+      "when": {
+        "block": "pc",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "pc_3",
+      "text": {
+        "en_us": "{sound}... so many Pokémon in that PC, all in little boxes. {trainer}, do they dream? I hope they dream.",
+        "pt_br": "{sound}... tanto Pokémon naquele PC, todos em caixinhas. Será que eles sonham, {trainer}? Espero que sonhem."
+      },
+      "when": {
+        "block": "pc",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "pc_4",
+      "text": {
+        "en_us": "{sound}~ The PC. I'm not worried. You'd never send me there. Right, {trainer}? Right.",
+        "pt_br": "{sound}~ O PC. Não tô preocupad{s:o|a|o}. Você nunca ia me mandar pra lá. Né, {trainer}? Né."
+      },
+      "when": {
+        "block": "pc",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "pc_5",
+      "text": {
+        "en_us": "{sound}! If I unplug the PC, everyone in there gets a holiday! ...I'm joking. Don't look at me like that, {trainer}.",
+        "pt_br": "{sound}! Se eu desligar o PC, todo mundo lá dentro ganha férias! ...Tô brincando. Não me olha assim, {trainer}."
+      },
+      "when": {
+        "block": "pc",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "pasture_1",
+      "text": {
+        "en_us": "{sound}~ A pasture! Pokémon running around free all day. That looks like a good life.",
+        "pt_br": "{sound}~ Uma pastagem! Pokémon correndo soltos o dia todo. Parece uma vida boa."
+      },
+      "when": {
+        "block": "pasture"
+      }
+    },
+    {
+      "id": "pasture_2",
+      "text": {
+        "en_us": "{sound}! A pasture! Can I go play with everyone, {trainer}? Just for a while? I'll come back, promise!",
+        "pt_br": "{sound}! Uma pastagem! Posso ir brincar com todo mundo, {trainer}? Só um pouquinho? Eu volto, prometo!"
+      },
+      "when": {
+        "block": "pasture",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pasture_3",
+      "text": {
+        "en_us": "{sound}... you're not leaving me at the pasture, are you, {trainer}? I like being with you better.",
+        "pt_br": "{sound}... você não vai me deixar na pastagem, né, {trainer}? Gosto mais de ficar com você."
+      },
+      "when": {
+        "block": "pasture",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "pasture_4",
+      "text": {
+        "en_us": "{sound_long}. A pasture is a fine place to retire. Not yet, though. I've got a few adventures left in me.",
+        "pt_br": "{sound_long}. Uma pastagem é um bom lugar pra se aposentar. Mas ainda não. Tenho umas aventuras sobrando."
+      },
+      "when": {
+        "block": "pasture",
+        "age": "elder"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "age": "child",
+  "temperaments": [
+    "playful",
+    "hungry",
+    "cheerful",
+    "curious",
+    "loyal"
+  ],
+  "sounds": [
+    "Pika",
+    "Pikaa",
+    "Pika pi",
+    "Chu"
+  ],
+  "bodies": [
+    "rodent"
+  ]
+}

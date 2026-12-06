@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Sparks AND flames! I'm basically a firework that walks! Watch this! Bzzt-FWOOSH!",
+        "pt_br": "{sound}! Faísca E chama! Eu sou basicamente um fogo de artifício que anda! Olha isso! Bzzt-FUUUSH!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Steel, Ice, Fairy, Bug and Flying. All of them sizzle against me.",
+        "pt_br": "{sound}. Aço, Gelo, Fada, Inseto e Voador. Todos chiam contra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. They eat my sparks AND put out my fire. Double rude.",
+        "pt_br": "{sound}. Tipos Terrestre. Comem minhas faíscas E apagam meu fogo. Grosseria dupla."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Heat and lightning. I'm what happens when a storm hits a forge.",
+        "pt_br": "{sound}. Calor e raio. Eu sou o que acontece quando uma tempestade cai numa forja."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. My flame crackles when I'm charged. Listen. Crackle, crackle, zap. It's like music.",
+        "pt_br": "{sound}. Minha chama estala quando eu tô carregad{s:o|a|e}. Escuta. Estala, estala, zap. Parece música."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I lit the campfire with a spark AND a flame. Overkill? Maybe. Pretty? Very.",
+        "pt_br": "{sound}~ Acendi a fogueira com uma faísca E uma chama. Exagero? Talvez. Bonito? Muito."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Too much energy in one body. I meditate to keep it from leaking out. Sometimes it leaks.",
+        "pt_br": "{sound}. Energia demais num corpo só. Eu medito pra ela não vazar. Às vezes vaza."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I'm so warm and so charged that my fur stands up and glows! Look at me, {trainer}!",
+        "pt_br": "{sound}! Tô tão quente e tão carregad{s:o|a|e} que meu pelo arrepia e brilha! Olha pra mim, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Water is my only real problem. And Rock. And Ground. Okay, three problems. Still fewer than most.",
+        "pt_br": "{sound}. Água é meu único problema de verdade. E Pedra. E Terrestre. Tá, três problemas. Ainda menos que a maioria."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Point me at the enemy and step back! I hit hot and fast!",
+        "pt_br": "{sound}! Me aponta pro inimigo e dá um passo pra trás! Eu acerto quente e rápido!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You make my sparks dance, {trainer}. Literally. Look, they're dancing right now.",
+        "pt_br": "{sound}~ Você faz minhas faíscas dançarem, {trainer}. Literalmente. Olha, tão dançando agora."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Short fuse, hot temper. Bad day to annoy me, {trainer}.",
+        "pt_br": "{sound}. Pavio curto, gênio quente. Dia ruim pra me irritar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Dark night? I'll glow for you. Cold night? I'll warm you. I'm a two-in-one, {trainer}!",
+        "pt_br": "{sound}~ Noite escura? Eu brilho pra você. Noite fria? Eu te esquento. Sou dois em um, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Touch me and you'll get burned AND shocked. Your choice which one hurts more.",
+        "pt_br": "{sound}. Encosta em mim e você leva queimadura E choque. Você escolhe qual dói mais."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's lamp flicker on and off all night. He thinks his house is haunted! Hehe!",
+        "pt_br": "{sound}! Fiz a lamparina do aldeão piscar a noite toda. Ele acha que a casa é assombrada! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I keep my sparks small near the little ones. Big energy needs a gentle touch.",
+        "pt_br": "{sound}. Deixo minhas faíscas pequenas perto dos filhotes. Energia grande precisa de cuidado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm buzzing! I'm burning! I can't sit still! Let's run until something catches fire! Not the forest!",
+        "pt_br": "{sound}! Tô zumbindo! Tô queimando! Não consigo ficar parad{s:o|a|e}! Vamos correr até alguma coisa acender! Não a floresta!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning is just fire that's in a hurry. Or fire is lightning that learned patience. I'm still figuring out which.",
+        "pt_br": "{sound}. Raio é só fogo com pressa. Ou fogo é raio que aprendeu paciência. Ainda tô descobrindo qual."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Storm! The sky is doing my thing! Lightning everywhere! I'm fully charged!",
+        "pt_br": "{sound}! Tempestade! O céu tá fazendo o que eu faço! Raio pra todo lado! Tô com carga total!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! My flame hisses AND my sparks go everywhere! Stay away from the puddles, {trainer}!",
+        "pt_br": "{sound}! Chuva! Minha chama chia E minhas faíscas vão pra todo lado! Fica longe das poças, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my sparks look like fireflies. Little flashes in the dark. Pretty, right?",
+        "pt_br": "{sound}. À noite minhas faíscas parecem vaga-lumes. Clarões pequenos no escuro. Bonito, né?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! That thing hums with power! Can I touch it? Just once? What's the worst that could happen?",
+        "pt_br": "{sound}! Aquilo zumbe de energia! Posso encostar? Só uma vez? O que de pior pode acontecer?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "block": [
+          "redstone",
+          "lightning_rod"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A furnace. I could heat that in a second. Need help smelting, {trainer}?",
+        "pt_br": "{sound}. Uma fornalha. Eu esquento isso num segundo. Precisa de ajuda pra fundir, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "block": "furnace"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Heat everywhere! I feel unstoppable here! Like a sun with legs!",
+        "pt_br": "{sound}! Calor pra todo lado! Me sinto imparável aqui! Igual um sol com pernas!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Bzzt! Fwoosh! I'm out and I'm HOT!",
+        "pt_br": "{sound}! Bzzt! Fuuush! Saí e tô QUENTE!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got burned and zapped! Hehe! Two for the price of one!",
+        "pt_br": "{sound}! {foe} levou queimadura e choque! Hehe! Dois pelo preço de um!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded me. Flame and spark, both out. I hate that.",
+        "pt_br": "{sound}... {foe} me aterrou. Chama e faísca, as duas apagadas. Odeio isso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... low battery, low flame, {trainer}. Charge me up with some rest.",
+        "pt_br": "{sound}... bateria baixa, chama baixa, {trainer}. Me recarrega com um pouco de descanso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}, stay over there. Water and me? Hissing, sparking, bad idea.",
+        "pt_br": "{sound}. {mate}, fica aí. Água e eu? Chiado, faísca, péssima ideia."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}! Heat and lightning, all the time! Being me is never boring, {trainer}!",
+        "pt_br": "{sound}! Calor e raio, o tempo todo! Ser eu nunca é chato, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

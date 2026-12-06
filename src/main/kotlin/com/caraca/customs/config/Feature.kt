@@ -9,7 +9,7 @@ import com.mojang.serialization.DataResult
  * @property id Identifier used by the `caraca_customs:feature_enabled` recipe and loot conditions.
  *
  * @author hadouz01
- * @since 1.7.0
+ * @since 1.3.1
  */
 enum class Feature(val id: String, private val enabled: (ConfigData) -> Boolean) {
     CUSTOM_BALLS("custom_balls", { it.customBallsEnabled }),
@@ -19,7 +19,10 @@ enum class Feature(val id: String, private val enabled: (ConfigData) -> Boolean)
     FOLLOW_SPEED("follow_speed", { it.dynamicFollowSpeedEnabled }),
     SPAWN_LEVELS("spawn_levels", { it.tierSpawnLevelsEnabled }),
     EXP_SHARE_ALL("exp_share_all", { it.expShareAllEnabled }),
-    SHARED_TIERING("shared_tiering", { it.playerSharedTieringEnabled });
+    SHARED_TIERING("shared_tiering", { it.playerSharedTieringEnabled }),
+    POKEMON_ENDURANCE("pokemon_endurance", { it.pokemonEnduranceEnabled }),
+    POKEMON_RETREAT("pokemon_retreat", { it.pokemonRetreatEnabled }),
+    POKEMON_TO_INVENTORY("pokemon_to_inventory", { it.pokemonToInventoryEnabled });
 
     /**
      * Whether this mechanic is currently enabled in the active config.

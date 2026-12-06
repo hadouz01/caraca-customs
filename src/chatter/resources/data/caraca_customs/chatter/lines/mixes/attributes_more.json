@@ -1,0 +1,266 @@
+{
+  "lines": [
+    {
+      "id": "at_iv_perfect_ene",
+      "text": {
+        "en_us": "{sound}! I was born with amazing {iv_stat}! Like, the best there is! Want to see, {trainer}?",
+        "pt_br": "{sound}! Nasci com {iv_stat} incrível! Tipo, o melhor que existe! Quer ver, {trainer}?"
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "at_iv_perfect_gru",
+      "text": {
+        "en_us": "{sound}. Perfect {iv_stat}. Born that way. Try to keep up, everyone else.",
+        "pt_br": "{sound}. Quando o assunto é {iv_stat}, nasci perfeit{s:o|a|e}. Tentem acompanhar, todo mundo."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "at_iv_perfect_gen",
+      "text": {
+        "en_us": "{sound}. I was born strong in {iv_stat}. It's a gift. I try to use it kindly.",
+        "pt_br": "{sound}. Nasci forte em {iv_stat}. É um presente. Tento usar com gentileza."
+      },
+      "when": {
+        "iv_any": "perfect",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_iv_none_need",
+      "text": {
+        "en_us": "{sound}... I wasn't born good at {iv_stat}. Not even a little. You still want me, right, {trainer}?",
+        "pt_br": "{sound}... não nasci {s:bom|boa|bom} em {iv_stat}. Nem um pouco. Você ainda me quer, né, {trainer}?"
+      },
+      "when": {
+        "iv_any": "none",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "at_iv_none_sto",
+      "text": {
+        "en_us": "{sound}. Born with nothing in {iv_stat}. Doesn't matter. Training fills the gaps.",
+        "pt_br": "{sound}. Nasci sem nada em {iv_stat}. Não importa. Treino preenche os buracos."
+      },
+      "when": {
+        "iv_any": "none",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_iv_none_tri",
+      "text": {
+        "en_us": "{sound}. {trainer}, bad {iv_stat}? Nah. I'm just hiding my real power. Very well. Too well.",
+        "pt_br": "{sound}. {iv_stat} ruim, {trainer}? Nada. Só tô escondendo meu verdadeiro poder. Muito bem. Bem até demais."
+      },
+      "when": {
+        "iv_any": "none",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "at_iv_all_perfect",
+      "text": {
+        "en_us": "{sound}. Everything about me came out right when I hatched. Lucky egg, huh, {trainer}?",
+        "pt_br": "{sound}. Tudo em mim saiu certo quando eu nasci. Ovo de sorte, hein, {trainer}?"
+      },
+      "when": {
+        "iv_all": "perfect"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "at_iv_all_none",
+      "text": {
+        "en_us": "{sound}~ I wasn't born strong at anything. But you picked me anyway, {trainer}. That's my favorite thing about you.",
+        "pt_br": "{sound}~ Não nasci forte em nada. Mas você me escolheu mesmo assim, {trainer}. É minha coisa favorita em você."
+      },
+      "when": {
+        "iv_all": "none",
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "at_ev_max_ene",
+      "text": {
+        "en_us": "{sound}! All that {ev_stat} training paid off! I can't get any better at it! Woo!",
+        "pt_br": "{sound}! Todo aquele treino de {ev_stat} valeu a pena! Não dá pra melhorar mais! Uhu!"
+      },
+      "when": {
+        "ev_any": "max",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "at_ev_max_sto",
+      "text": {
+        "en_us": "{sound}. {ev_stat}: fully trained. Next goal.",
+        "pt_br": "{sound}. {ev_stat}: treinamento completo. Próximo objetivo."
+      },
+      "when": {
+        "ev_any": "max",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_ev_none_gru",
+      "text": {
+        "en_us": "{sound}. Zero training. Zero. When are we actually going to train, {trainer}?",
+        "pt_br": "{sound}. Zero treino. Zero. Quando a gente vai treinar de verdade, {trainer}?"
+      },
+      "when": {
+        "ev_total": "none",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "at_ev_none_lazy",
+      "text": {
+        "en_us": "{sound}... no training yet, {trainer}? Good. More time for naps.",
+        "pt_br": "{sound}... nada de treino ainda, {trainer}? Ótimo. Mais tempo pra cochilo."
+      },
+      "when": {
+        "ev_total": "none",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_ev_full_aff",
+      "text": {
+        "en_us": "{sound}~ I trained all I could, {trainer}. All for you. Are you proud of me?",
+        "pt_br": "{sound}~ Treinei tudo que dava, {trainer}. Tudo por você. Você tá orgulhos{t:o|a|e} de mim?"
+      },
+      "when": {
+        "ev_total": "max",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "at_ev_full_exi",
+      "text": {
+        "en_us": "{sound_long}. My body can't learn anything more from training. Only from living now.",
+        "pt_br": "{sound_long}. Meu corpo não aprende mais nada com treino. Só com a vida agora."
+      },
+      "when": {
+        "ev_total": "max",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_stat_speed",
+      "text": {
+        "en_us": "{sound}! Bet I can get to that tree and back before you blink, {trainer}! ...See? You blinked!",
+        "pt_br": "{sound}! Aposto que vou até aquela árvore e volto antes de você piscar, {trainer}! ...Viu? Piscou!"
+      },
+      "when": {
+        "stat_high": "speed",
+        "nature": [
+          "energetic",
+          "trickster"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "at_stat_def",
+      "text": {
+        "en_us": "{sound}. Hits don't hurt me much. So stand behind me when trouble comes, {trainer}.",
+        "pt_br": "{sound}. Golpe não me machuca muito. Então fica atrás de mim quando vier encrenca, {trainer}."
+      },
+      "when": {
+        "stat_high": [
+          "defense",
+          "sp_defense"
+        ],
+        "nature": [
+          "stoic",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "at_stat_atk",
+      "text": {
+        "en_us": "{sound}. One hit. That's all it takes. Anyone want to test that, {trainer}?",
+        "pt_br": "{sound}. Um golpe. É só o que precisa. Alguém quer testar, {trainer}?"
+      },
+      "when": {
+        "stat_high": "attack",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "at_stat_lowspd",
+      "text": {
+        "en_us": "{sound}. Slow, they say. I'm not slow. I'm careful. And I always get there.",
+        "pt_br": "{sound}. Lent{s:o|a|e}, dizem. Não sou lent{s:o|a|e}. Sou cuidados{s:o|a|e}. E sempre chego."
+      },
+      "when": {
+        "stat_low": "speed"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

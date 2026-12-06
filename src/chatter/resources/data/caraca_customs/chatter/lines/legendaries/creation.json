@@ -1,0 +1,111 @@
+{
+  "lines": [
+    {
+      "id": "arceus_1",
+      "text": {
+        "en_us": "{sound_twice}... I shaped this world with a thousand arms. Now I walk it beside you, {trainer}. Curious.",
+        "pt_br": "{sound_twice}... Moldei este mundo com mil braços. Agora caminho por ele ao seu lado, {trainer}. Curioso."
+      },
+      "when": {
+        "species": "arceus"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "arceus_2",
+      "text": {
+        "en_us": "Every Pokémon you meet carries a piece of my will, {trainer}. Treat them well. {sound_twice}!",
+        "pt_br": "Cada Pokémon que você encontra carrega um pedaço da minha vontade, {trainer}. Trate-os bem. {sound_twice}!"
+      },
+      "when": {
+        "species": "arceus"
+      }
+    },
+    {
+      "id": "arceus_3",
+      "text": {
+        "en_us": "{sound_twice}... Time, space and antimatter answer to me. {trainer}, you, however, I simply ask.",
+        "pt_br": "{sound_twice}... Tempo, espaço e antimatéria me obedecem. {trainer}, a você, eu apenas peço."
+      },
+      "when": {
+        "species": "arceus"
+      }
+    },
+    {
+      "id": "arceus_4",
+      "text": {
+        "en_us": "I have watched humans since the first one lit a fire. You are, {trainer}... one of the better ones. {sound_twice}!",
+        "pt_br": "Observo os humanos desde que o primeiro acendeu uma fogueira. Você é, {trainer}... dos melhores. {sound_twice}!"
+      },
+      "when": {
+        "species": "arceus"
+      }
+    },
+    {
+      "id": "arceus_5",
+      "text": {
+        "en_us": "{sound_twice}... I created the world, {trainer}. You have made it feel like home.",
+        "pt_br": "{sound_twice}... Eu criei o mundo, {trainer}. Você fez ele parecer um lar."
+      },
+      "when": {
+        "species": "arceus",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "darkrai_1",
+      "text": {
+        "en_us": "The night belongs to me. Sleep well, {trainer}... if you can. {sound}~",
+        "pt_br": "A noite pertence a mim. Durma bem, {trainer}... se conseguir. {sound}~"
+      },
+      "when": {
+        "species": "darkrai",
+        "time": "night"
+      }
+    },
+    {
+      "id": "darkrai_2",
+      "text": {
+        "en_us": "{sound}, I do not cause nightmares on purpose. They simply follow me.",
+        "pt_br": "{sound}, não causo pesadelos de propósito. Eles simplesmente me seguem."
+      },
+      "when": {
+        "species": "darkrai"
+      }
+    },
+    {
+      "id": "darkrai_3",
+      "text": {
+        "en_us": "Most run from me. You did not, {trainer}. Why? {sound}~",
+        "pt_br": "A maioria foge de mim. Você não, {trainer}. Por quê? {sound}~"
+      },
+      "when": {
+        "species": "darkrai"
+      }
+    },
+    {
+      "id": "darkrai_4",
+      "text": {
+        "en_us": "{sound}, I will keep my distance while you sleep, {trainer}. You deserve sweet dreams.",
+        "pt_br": "{sound}, vou manter distância enquanto você dorme, {trainer}. Você merece bons sonhos."
+      },
+      "when": {
+        "species": "darkrai",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "darkrai_5",
+      "text": {
+        "en_us": "The light hurts. Let us find some shade, {trainer}. {sound}~",
+        "pt_br": "A luz incomoda. Vamos achar alguma sombra, {trainer}. {sound}~"
+      },
+      "when": {
+        "species": "darkrai",
+        "time": "day"
+      }
+    }
+  ]
+}

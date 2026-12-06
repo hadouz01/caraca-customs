@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I drift on the breeze like a seed. Where the wind goes, I go. It's very relaxing.",
+        "pt_br": "{sound}~ Eu flutuo na brisa feito semente. Pra onde o vento vai, eu vou. É muito relaxante."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Fighting and Ground barely bother me. Ground can't even reach me.",
+        "pt_br": "{sound}. Água, Planta, Lutador e Terrestre mal me incomodam. O chão nem me alcança."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. A cold wind and I'm a frozen leaf falling out of the sky.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. Um vento frio e eu viro uma folha congelada caindo do céu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I spread seeds as I fly. Somewhere behind us, a hundred little plants will grow. Thanks to me!",
+        "pt_br": "{sound}. Espalho sementes enquanto voo. Em algum lugar atrás da gente, cem plantinhas vão crescer. Graças a mim!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ A big wind blew me across the whole field! I didn't even flap! Free ride!",
+        "pt_br": "{sound}~ Um vento forte me levou pelo campo inteiro! Nem bati as asas! Carona grátis!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Leaves and feathers. Both catch the wind. I'm built to float.",
+        "pt_br": "{sound}. Folhas e penas. As duas seguram o vento. Fui feit{s:o|a|e} pra flutuar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! The pollen is in the air! Spring is here! I'm going to fly through all the flowers!",
+        "pt_br": "{sound}! O pólen tá no ar! A primavera chegou! Vou voar por todas as flores!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A big gust! I'm being blown away! Hold me down, {trainer}! I'm too light!",
+        "pt_br": "{sound}! Uma rajada forte! Tô sendo levad{s:o|a|e}! Me segura, {trainer}! Sou leve demais!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Light as a leaf, free as a bird. I don't carry much. I don't need much.",
+        "pt_br": "{sound}. Leve como folha, livre como pássaro. Não carrego muito. Não preciso de muito."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. From up here I can see all the gardens in the village. That one has the best flowers. Let's visit.",
+        "pt_br": "{sound}. Daqui de cima consigo ver todos os jardins da vila. Aquele tem as melhores flores. Vamos visitar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ The wind can take me anywhere. But I always float back to you, {trainer}. Every time.",
+        "pt_br": "{sound}~ O vento pode me levar pra qualquer lugar. Mas eu sempre flutuo de volta pra você, {trainer}. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. One strong wind and I could just drift away. Some days I think about letting it happen, {trainer}.",
+        "pt_br": "{sound}. Um vento forte e eu podia simplesmente ir embora flutuando. Tem dias que penso em deixar acontecer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll float above you like a little umbrella! Shade for my favorite person!",
+        "pt_br": "{sound}~ Vou flutuar em cima de você feito um guarda-chuvinha! Sombra pra minha pessoa favorita!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. No wind today. I have to flap. Like a common bird. Ugh.",
+        "pt_br": "{sound}. Sem vento hoje. Tenho que bater as asas. Igual um pássaro qualquer. Argh."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I floated down and landed on the Villager's head like a hat! He didn't notice for an hour! Hehe!",
+        "pt_br": "{sound}! Desci flutuando e pousei na cabeça do aldeão feito um chapéu! Ele não percebeu por uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I carry seeds to empty places. Burned forests, bare hills. Something will grow there because of me.",
+        "pt_br": "{sound}. Levo sementes pra lugares vazios. Florestas queimadas, morros sem nada. Algo vai crescer ali por minha causa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Ride the wind! Loop! Spin! Float! Dive! Again! This is the best day!",
+        "pt_br": "{sound}! Anda no vento! Loop! Gira! Flutua! Mergulha! De novo! Esse é o melhor dia!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A seed doesn't choose where it lands. It just grows wherever it falls. I'm trying to be like that.",
+        "pt_br": "{sound}. Uma semente não escolhe onde cai. Só cresce onde cair. Tô tentando ser assim."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Heavy leaves, heavy feathers. I can't float at all. I'm a sad soggy plant.",
+        "pt_br": "{sound}. Chuva. Folhas pesadas, penas pesadas. Não consigo flutuar nada. Sou uma planta triste e encharcada."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Warm sun, soft breeze! Perfect floating weather! See you up there, {trainer}!",
+        "pt_br": "{sound}! Sol quente, brisa leve! Tempo perfeito pra flutuar! Te vejo lá em cima, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold wind. My leaves are stiffening. If I freeze up there I'll fall like a rock. Let's land.",
+        "pt_br": "{sound}. Vento frio. Minhas folhas tão enrijecendo. Se eu congelar lá em cima, caio feito pedra. Vamos pousar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Open fields and flowers! The wind here is perfect! I'm going up!",
+        "pt_br": "{sound}! Campo aberto e flores! O vento aqui é perfeito! Tô subindo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "biome": [
+          "meadow",
+          "flower_forest",
+          "plains"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Mountain wind! Strong and steady! I could fly to the next valley without flapping!",
+        "pt_br": "{sound}! Vento de montanha! Forte e firme! Eu podia voar até o próximo vale sem bater asa!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "biome": [
+          "mountain",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. No wind. No sun. Just dust. My leaves are curling. Let's get out, {trainer}.",
+        "pt_br": "{sound}. Sem vento. Sem sol. Só poeira. Minhas folhas tão enrolando. Vamos sair, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Is there wind? There's wind! Wheee!",
+        "pt_br": "{sound}~ Saí! Tem vento? Tem vento! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} couldn't catch a leaf in the wind! Hehe!",
+        "pt_br": "{sound}! {foe} não conseguiu alcançar uma folha no vento! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze my leaves and I fell. Like a leaf in autumn. Not fun.",
+        "pt_br": "{sound}... {foe} congelou minhas folhas e eu caí. Igual folha no outono. Nada divertido."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I can't float anymore, {trainer}. Carry me somewhere sunny. Please.",
+        "pt_br": "{sound}... não consigo mais flutuar, {trainer}. Me leva pra um lugar com sol. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} flaps and flaps. I just float. Who's faster? The wind decides! Hehe!",
+        "pt_br": "{sound}~ {mate} bate e bate as asas. Eu só flutuo. Quem é mais rápido? O vento decide! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Wherever the wind takes me, a garden grows. And wherever you go, {trainer}, I'll float along.",
+        "pt_br": "{sound}. Pra onde o vento me leva, nasce um jardim. E pra onde você for, {trainer}, eu vou flutuando junto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

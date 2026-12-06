@@ -16,7 +16,7 @@ import java.util.UUID
  * taking a player off the list brings their past captures back right away.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.6.0
  */
 object SharedPokedex {
 
@@ -47,19 +47,21 @@ object SharedPokedex {
     }
 
     /**
-     * Records a player as a catcher of a species.
+     * Records a player as a catcher of a species. Mobmon's mobs are never recorded.
      *
      * @param playerId Player UUID.
      * @param speciesId Species identifier, like `cobblemon:bulbasaur`.
      * @return Whether the species just started counting for the shared pool.
      */
     fun contribute(playerId: UUID, speciesId: ResourceLocation): Boolean {
+        if (MobmonSpecies.isMob(speciesId)) return false
         val pokedex = data ?: return false
         val catchers = pokedex.species.getOrPut(speciesId) { mutableSetOf() }
         val wasCounted = isCounted(catchers)
         if (!catchers.add(playerId)) return false
 
         pokedex.setDirty()
+        CaughtByOthersSync.markDirty()
         if (wasCounted || !isCounted(catchers)) return false
         cachedCount = null
         return true
@@ -84,20 +86,20 @@ object SharedPokedex {
     }
 
     /**
-     * Species caught by at least one player outside the blocklist. Cached, since tiers are checked on every experience
-     * gain.
+     * Species caught by at least one player outside the blocklist, Mobmon's mobs left out. Cached, since tiers are checked
+     * on every experience gain.
      *
      * @return Amount of species in the shared pool.
      */
     fun sharedCount(): Int {
         cachedCount?.let { return it }
-        val count = data?.species?.values?.count(::isCounted) ?: 0
+        val count = data?.species?.count { (species, catchers) -> !MobmonSpecies.isMob(species) && isCounted(catchers) } ?: 0
         cachedCount = count
         return count
     }
 
     /**
-     * Species caught by any player other than the given one, blocklisted players included, since it only tells who caught
+     * Species caught by any player other than this one, blocklisted players included, since it only tells who caught
      * what and has nothing to do with the shared tiers.
      *
      * @param playerId Player to leave out.
@@ -109,13 +111,13 @@ object SharedPokedex {
     }
 
     /**
-     * Species in the shared pool, caught by at least one player outside the blocklist.
+     * Species in the shared pool, caught by at least one player outside the blocklist, Mobmon's mobs left out.
      *
      * @return The species identifiers counted for the shared tiers.
      */
     fun countedSpecies(): Set<ResourceLocation> {
         val pokedex = data ?: return emptySet()
-        return pokedex.species.filterValues(::isCounted).keys.toSet()
+        return pokedex.species.filter { (species, catchers) -> !MobmonSpecies.isMob(species) && isCounted(catchers) }.keys.toSet()
     }
 
     /**

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Sparkling fists! Cute AND strong! Underestimate me. I dare you. ✧",
+        "pt_br": "{sound}! Punhos brilhantes! Fofura E força! Me subestima. Te desafio. ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Bug and Dark barely scratch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Sombrio mal me arranha. Lutador e Inseto também. Dragões nem encostam em mim!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Psychic, Poison, Flying and Steel. They don't care how cute or how strong I am. Rude.",
+        "pt_br": "{sound}. Psíquico, Veneno, Voador e Aço. Não ligam pro quão fof{s:o|a|e} ou forte eu sou. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fairy tales always have a knight who saves the day. I'm the knight. And the fairy. Both at once.",
+        "pt_br": "{sound}. Conto de fadas sempre tem um cavaleiro que salva o dia. Eu sou o cavaleiro. E a fada. Os dois ao mesmo tempo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I flexed for the Villager! He said \"aww!\" Then I punched a tree down. He stopped saying \"aww.\" Hehe!",
+        "pt_br": "{sound}~ Mostrei meus músculos pro aldeão! Ele disse \"own!\" Aí derrubei uma árvore com um soco. Ele parou de dizer \"own\". Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! Training montage! Sparkle push-ups! Glitter jumps! Pink punches! ✧",
+        "pt_br": "{sound}! Sequência de treino! Flexão com brilho! Pulo com purpurina! Soco rosa! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Dragons tremble when they see me. Bullies too. A fairy who punches is a fairy who protects.",
+        "pt_br": "{sound}. Dragões tremem quando me veem. Valentões também. Fada que soca é fada que protege."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made you a flower crown after training, {trainer}! The flowers got a little crushed. I was still pumped. Hehe.",
+        "pt_br": "{sound}~ Fiz uma coroa de flores pra você depois do treino, {trainer}! As flores amassaram um pouco. Eu ainda tava empolgad{s:o|a|e}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Kindness is strength. Strength is kindness, if you use it right. That's my whole philosophy.",
+        "pt_br": "{sound}. Bondade é força. Força é bondade, se usada direito. Essa é toda a minha filosofia."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everyone thinks fairies are delicate. I bench-press boulders. Delicate? Come say that again.",
+        "pt_br": "{sound}. Todo mundo acha que fada é delicada. Eu levanto pedregulho. Delicad{s:o|a|e}? Vem falar de novo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'll fight any monster for you, {trainer}! And then give you a hug! Hugs after battles are the best! ✧",
+        "pt_br": "{sound}~ Luto com qualquer monstro por você, {trainer}! E depois te dou um abraço! Abraço depois da batalha é o melhor! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My sparkle is dim and my fists are tight. Guess why, {trainer}. Go on. Guess.",
+        "pt_br": "{sound}. Meu brilho tá fraco e meus punhos tão fechados. Adivinha por quê, {trainer}. Vai. Adivinha."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Bad day? Want me to punch something for you? Or give you a hug? Or both? Both is good! (◕‿◕)",
+        "pt_br": "{sound}~ Dia ruim? Quer que eu soque alguma coisa por você? Ou te dê um abraço? Ou os dois? Os dois é bom! (◕‿◕)"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Call me cute while I'm training one more time. I will show you cute. Painful cute.",
+        "pt_br": "{sound}. Me chama de fof{s:o|a|e} enquanto eu treino mais uma vez. Eu te mostro o que é fofo. Fofo dolorido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I left glitter in the Villager's training gloves! Every punch, a sparkle cloud! He loves it! ...He doesn't. Hehe!",
+        "pt_br": "{sound}! Deixei purpurina nas luvas de treino do aldeão! Cada soco, uma nuvem de brilho! Ele amou! ...Não amou. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon was being bullied. I stood between them. I didn't even need to punch. Just stand. And sparkle.",
+        "pt_br": "{sound}. Um Pokémon pequeno tava sendo intimidado. Fiquei no meio. Nem precisei socar. Só ficar. E brilhar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Punch! Sparkle! Kick! Sparkle! Spin! Double sparkle! I'm unstoppable! ✧",
+        "pt_br": "{sound}! Soco! Brilho! Chute! Brilho! Giro! Brilho duplo! Sou imparável! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Is it strange to fight for kindness? I don't think so. Some things are worth protecting with fists.",
+        "pt_br": "{sound}. É estranho lutar pela bondade? Acho que não. Algumas coisas valem ser protegidas com os punhos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny! Sparkly! Training day! Let's go, {trainer}!",
+        "pt_br": "{sound}! Sol! Brilho! Dia de treino! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain training! Sparkles AND splashes! Real heroes train in any weather!",
+        "pt_br": "{sound}! Treino na chuva! Brilho E respingo! Herói de verdade treina em qualquer clima!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. My sparkle is extra bright. Let's do one last training round under the moon, {trainer}!",
+        "pt_br": "{sound}~ Lua cheia. Meu brilho tá mais forte. Vamos fazer um último round de treino sob a lua, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Flowers everywhere! I'll train here! Carefully! I won't crush a single one! ...I'll try!",
+        "pt_br": "{sound}~ Flor pra todo lado! Vou treinar aqui! Com cuidado! Não vou amassar nenhuma! ...Vou tentar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! An iron giant! Sparring partner! Don't worry, I'll be gentle! ...With the giant!",
+        "pt_br": "{sound}! Um gigante de ferro! Parceiro de treino! Calma, vou ser delicad{s:o|a|e}! ...Com o gigante!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Cake! Post-training reward! I earned it! Didn't I, {trainer}?",
+        "pt_br": "{sound}! Bolo! Recompensa pós-treino! Eu mereci! Não mereci, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Sparkle fists ready! ✧",
+        "pt_br": "{sound}! Saí! Punhos brilhantes prontos! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got punched with sparkles! Cute AND powerful! ✧",
+        "pt_br": "{sound}! {foe} levou um soco de brilho! Fofo E poderoso! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was stronger today. Respect! I'll train with double sparkle tomorrow!",
+        "pt_br": "{sound}... {foe} tava mais forte hoje. Respeito! Amanhã treino com brilho dobrado!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... sparkle low, fists tired, {trainer}. But still smiling! Something sweet, please?",
+        "pt_br": "{sound}... brilho baixo, punhos cansados, {trainer}. Mas ainda sorrindo! Alguma coisa doce, por favor?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} gets nervous when I train near {mate}. Don't worry, {mate}! I'm on your side! ...Mostly! Hehe!",
+        "pt_br": "{sound}~ {mate} fica nervos{m:o|a|e} quando eu treino perto. Calma, {mate}! Tô do seu lado! ...Quase sempre! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Strong enough to protect you, kind enough to hug you. That's what I'm here for, {trainer}! ✧",
+        "pt_br": "{sound}~ Forte o bastante pra te proteger, carinhos{s:o|a|e} o bastante pra te abraçar. É pra isso que eu tô aqui, {trainer}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

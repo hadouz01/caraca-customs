@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon of the frozen wastes. My breath is a blizzard and my roar shatters glaciers.",
+        "pt_br": "{sound}. Um dragão das terras congeladas. Meu sopro é nevasca e meu rugido estilhaça geleiras."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass and Electric barely touch me. My frost hurts Dragons, Flying and Grass types badly.",
+        "pt_br": "{sound}. Água, Planta e Elétrico mal me atingem. Minha geada machuca muito Dragões, Voadores e Plantas."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting, Rock, Steel, Dragon and Fairy. Many enemies. I've fought them all in the cold.",
+        "pt_br": "{sound}. Lutador, Pedra, Aço, Dragão e Fada. Muitos inimigos. Já lutei com todos no frio."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Legends tell of a dragon frozen in ice for a thousand years. When it woke, winter followed. I may be that dragon.",
+        "pt_br": "{sound_long}. Lendas falam de um dragão congelado no gelo por mil anos. Quando acordou, o inverno veio junto. Posso ser esse dragão."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Most dragons need warmth. I don't. Cold makes me stronger. Fire makes me angry.",
+        "pt_br": "{sound}. A maioria dos dragões precisa de calor. Eu não. O frio me deixa mais forte. O fogo me deixa com raiva."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I breathed on the lake and froze it solid! Now everyone can skate! You're welcome, Villagers! Hehe!",
+        "pt_br": "{sound}~ Soprei no lago e congelei inteiro! Agora todo mundo pode patinar! De nada, aldeões! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Even other dragons fear my frost. Ice is their weakness. It's my strength.",
+        "pt_br": "{sound}. Até outros dragões temem minha geada. Gelo é a fraqueza deles. É minha força."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Some of my scales are frozen so deep they'll never thaw. They hold old memories. I can feel them sometimes.",
+        "pt_br": "{sound}. Algumas das minhas escamas tão congeladas tão fundo que nunca vão derreter. Guardam memórias antigas. Às vezes sinto elas."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A cold dragon. Patient, quiet, ancient. When I move, mountains notice.",
+        "pt_br": "{sound}. Um dragão gelado. Paciente, quieto, antigo. Quando eu me mexo, as montanhas reparam."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons and I hurt each other. Natural rivals.",
+        "pt_br": "{sound}. Dragões e eu. A gente se machuca mutuamente. Rivais naturais."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I slept frozen for a thousand years. I'm glad I woke up in time to meet you, {trainer}. Truly.",
+        "pt_br": "{sound}. Dormi congelad{s:o|a|e} por mil anos. Fico feliz de ter acordado a tempo de te conhecer, {trainer}. De verdade."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. An ice dragon doesn't take orders. It freezes those who give them. Ask nicely, {trainer}.",
+        "pt_br": "{sound}. Dragão de gelo não recebe ordem. Congela quem dá. Pede com educação, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Hot day. Stand in my shadow. I'll breathe a little cold breeze. Only for you.",
+        "pt_br": "{sound}. Dia quente. Fica na minha sombra. Vou soprar uma brisinha gelada. Só pra você."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too warm. Too green. Too many flowers. Where's the snow? Where's the wind? Bah.",
+        "pt_br": "{sound}. Quente demais. Verde demais. Flor demais. Cadê a neve? Cadê o vento? Bah."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's well solid! He's been chipping at it all morning! Hehe!",
+        "pt_br": "{sound}! Congelei o poço do aldeão inteiro! Ele tá quebrando o gelo a manhã toda! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A herd was trapped by an avalanche. I broke the snow with my body until they got out.",
+        "pt_br": "{sound}. Um rebanho ficou preso numa avalanche. Quebrei a neve com o corpo até eles saírem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Blizzard! Roar! Freeze everything! The dragon of winter is here!",
+        "pt_br": "{sound}! Nevasca! Rugido! Congela tudo! O dragão do inverno chegou!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. A thousand years frozen. The world moved on without me. Now I walk in a world I don't know. With you. It's enough.",
+        "pt_br": "{sound_long}. Mil anos congelad{s:o|a|e}. O mundo seguiu sem mim. Agora ando num mundo que não conheço. Com você. Basta."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! My power is rising! Let the blizzard come!",
+        "pt_br": "{sound}! Neve! Meu poder tá subindo! Que venha a nevasca!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Heat. My scales soften. My breath turns to mist. Take me north, {trainer}. Now.",
+        "pt_br": "{sound}. Calor. Minhas escamas amolecem. Meu sopro vira névoa. Me leva pro norte, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Frozen night. Stars like shards of ice. This is when I feel most like myself.",
+        "pt_br": "{sound}~ Noite congelada. Estrelas feito lascas de gelo. É quando eu me sinto mais eu mesm{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The frozen lands. My kingdom. Everything here bows to winter. And winter bows to me.",
+        "pt_br": "{sound}. As terras congeladas. Meu reino. Tudo aqui se curva ao inverno. E o inverno se curva a mim."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "biome": [
+          "frozen_peaks",
+          "ice_spikes",
+          "snowy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. Fire or void, I don't care. Let's see if it can handle the cold.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Fogo ou vazio, não importa. Vamos ver se aguenta o frio."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. I'll freeze it if it comes closer. Tell it, {trainer}.",
+        "pt_br": "{sound}. Fogo. Vou congelar se chegar mais perto. Avisa ele, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! The air freezes! The ice dragon has arrived!",
+        "pt_br": "{sound}! Saí! O ar congela! O dragão de gelo chegou!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} is frozen solid! Winter wins again!",
+        "pt_br": "{sound}! {foe} virou estátua de gelo! O inverno vence de novo!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} broke through my frost. Fine. Winters come back, {foe}. Always.",
+        "pt_br": "{sound}... {foe} rompeu minha geada. Tá bom. O inverno sempre volta, {foe}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... scales cracked, breath weak, {trainer}. Find me snow. I'll rise again.",
+        "pt_br": "{sound}... escamas rachadas, sopro fraco, {trainer}. Me acha neve. Vou me levantar de novo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon too. A warm one. If we ever fight, I'll win. And {mate} knows it.",
+        "pt_br": "{sound}. {mate} também é dragão. Um quente. Se a gente brigar um dia, eu ganho. E {mate} sabe disso."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I woke from a thousand-year sleep, and the first warm thing I trusted was you, {trainer}.",
+        "pt_br": "{sound}. Acordei de um sono de mil anos, e a primeira coisa quente em que eu confiei foi você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

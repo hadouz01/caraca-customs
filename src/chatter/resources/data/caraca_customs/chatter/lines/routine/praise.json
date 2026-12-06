@@ -1,0 +1,130 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! You're a really good trainer, {trainer}. Just so you know.",
+        "pt_br": "{sound}! Você é {t:um treinador muito bom|uma treinadora muito boa|uma pessoa treinadora muito boa}, {trainer}. Só pra você saber."
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}~ You always know what to do in battle, {trainer}. How?",
+        "pt_br": "{sound}~ Você sempre sabe o que fazer na batalha, {trainer}. Como?"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. {trainer}, your bag is always organized. Impressive. Mine would be chaos.",
+        "pt_br": "{sound}. {trainer}, sua mochila tá sempre organizada. Impressionante. A minha ia ser um caos."
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}! I like how you talk to all of us, {trainer}. Like we matter.",
+        "pt_br": "{sound}! Gosto de como você fala com todos nós, {trainer}. Como se a gente importasse."
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ You never give up, {trainer}. I learned that from you.",
+        "pt_br": "{sound}~ Você nunca desiste, {trainer}. Aprendi isso com você."
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. {trainer}, you picked a great path today. Good berries, no Creepers. I approve.",
+        "pt_br": "{sound}. {trainer}, você escolheu um ótimo caminho hoje. Fruta boa, nenhum Creeper. Aprovo."
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! The way you threw that Poké Ball earlier, {trainer}? Perfect form!",
+        "pt_br": "{sound_twice}! O jeito que você jogou aquela pokébola, {trainer}? Postura perfeita!"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}. You remembered to heal everyone, {trainer}. Thank you. Not every trainer does.",
+        "pt_br": "{sound}. Você lembrou de curar todo mundo, {trainer}. Obrigad{s:o|a|e}. Nem todo treinador faz isso."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ You have kind eyes, {trainer}.",
+        "pt_br": "{sound}~ Você tem olhos gentis, {trainer}."
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}! I bet other Pokémon wish they had a trainer like you, {trainer}.",
+        "pt_br": "{sound}! Aposto que outros Pokémon queriam ter {t:um treinador|uma treinadora|alguém} como você, {trainer}."
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ You're the bestest! The bestest bestest! (✿◠‿◠)",
+        "pt_br": "{sound}~ Você é {t:o|a|e} melhorzinh{t:o|a|e}! {t:O|A|E} melhorzinh{t:o|a|e} de todos! (✿◠‿◠)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound_long}. {trainer}, you lead with a steady hand and an open heart. A rare pairing.",
+        "pt_br": "{sound_long}. {trainer}, você conduz com mão firme e coração aberto. Uma combinação rara."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. You're, {trainer}... not bad. At all. That's the nicest thing I've said this year.",
+        "pt_br": "{sound}. Você não é, {trainer}... nada mal. Nem um pouco. Essa é a coisa mais legal que eu disse esse ano."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}~ You're perfect. Is that too much? It's true though. (*/ω＼*)",
+        "pt_br": "{sound}~ Você é perfeit{t:o|a|e}. É demais? Mas é verdade. (*/ω＼*)"
+      },
+      "when": {
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. {trainer}, you're nearly as impressive as me. That's a compliment of the highest order.",
+        "pt_br": "{sound}. {trainer}, você é quase tão impressionante quanto eu. Esse é um elogio do mais alto nível."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    }
+  ]
+}

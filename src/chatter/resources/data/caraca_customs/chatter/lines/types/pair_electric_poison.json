@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A toxic shock. My sparks don't just sting. They linger. Hehe.",
+        "pt_br": "{sound}. Um choque tóxico. Minhas faíscas não só ardem. Elas ficam. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric, Grass, Fighting, Poison, Bug, Fairy, Steel and Flying barely touch me. I'm a hard hazard.",
+        "pt_br": "{sound}. Elétrico, Planta, Lutador, Veneno, Inseto, Fada, Aço e Voador mal me atingem. Sou um perigo difícil."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. They eat my sparks AND soak up my venom. I hate the dirt.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. Comem minhas faíscas E absorvem meu veneno. Odeio terra."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My poison carries a current. One touch and you're shocked AND sick. Don't touch, {trainer}. Ever.",
+        "pt_br": "{sound}. Meu veneno carrega corrente. Um toque e você leva choque E fica doente. Não encosta, {trainer}. Nunca."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Loud music in my head all the time. Bzzt, bzzt. It makes me cranky. Toxic and cranky.",
+        "pt_br": "{sound}. Música alta na minha cabeça o tempo todo. Bzzt, bzzt. Me deixa irritad{s:o|a|e}. Tóxic{s:o|a|e} e irritad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I play my body like a guitar. The sparks are the music. The poison is the attitude. Rock on.",
+        "pt_br": "{sound}~ Toco meu corpo feito guitarra. As faíscas são a música. O veneno é a atitude. Rock!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Bright purple sparks. A warning and a weapon. Pretty, though. I'm a little proud of them.",
+        "pt_br": "{sound}. Faíscas roxas brilhantes. Aviso e arma. Bonitas, porém. Tenho um pouco de orgulho delas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I'm buzzing! I'm toxic! I'm loud! Let's start a fight! Or a concert! Same thing!",
+        "pt_br": "{sound}! Tô zumbindo! Tô tóxic{s:o|a|e}! Tô barulhent{s:o|a|e}! Vamos começar uma briga! Ou um show! Dá no mesmo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sparks fade fast. Poison doesn't. That's why I use both. One to hit, one to last.",
+        "pt_br": "{sound}. Faísca some rápido. Veneno não. Por isso uso os dois. Um pra acertar, outro pra durar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everyone covers their ears around me. Then their noses. Then they leave. Fine by me.",
+        "pt_br": "{sound}. Todo mundo tapa os ouvidos perto de mim. Depois o nariz. Depois vai embora. Por mim, tudo bem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I turn my volume down around you, {trainer}. And my poison. It's not easy. For you, I do it.",
+        "pt_br": "{sound}. Abaixo meu volume perto de você, {trainer}. E meu veneno. Não é fácil. Por você, eu faço."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep annoying me and I'll play my loudest, most toxic song right next to your tent, {trainer}.",
+        "pt_br": "{sound}. Continua me irritando e eu toco minha música mais alta e mais tóxica do lado da sua barraca, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wish I could sit close to you without sparking or stinging. I'll play you a soft song from over here instead.",
+        "pt_br": "{sound}... queria poder sentar perto de você sem soltar faísca nem arder. Em vez disso, vou tocar uma música calma daqui."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Shocked AND poisoned. That's what happens to people who bother me. You want to try?",
+        "pt_br": "{sound}. Choque E veneno. É isso que acontece com quem me incomoda. Quer tentar?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I played a loud chord next to the Villager's window at midnight! He fell out of bed! Hehe!",
+        "pt_br": "{sound}! Toquei um acorde alto na janela do aldeão à meia-noite! Ele caiu da cama! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I keep my sparks and venom away from the little ones. They don't know how dangerous I am. They don't need to.",
+        "pt_br": "{sound}. Mantenho faísca e veneno longe dos pequenos. Eles não sabem o quanto eu sou perigos{s:o|a|e}. Nem precisam saber."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Turn it up! Louder! More sparks! More venom! This is the best show ever!",
+        "pt_br": "{sound}! Aumenta! Mais alto! Mais faísca! Mais veneno! Esse é o melhor show de todos!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Noise and poison. Things people want to escape from. And yet, here you are, {trainer}. Why?",
+        "pt_br": "{sound}. Barulho e veneno. Coisas das quais as pessoas querem fugir. E mesmo assim, aqui tá você, {trainer}. Por quê?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Thunder! The sky is playing my song! Let's jam!",
+        "pt_br": "{sound}! Trovão! O céu tá tocando minha música! Vamos tocar junto!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. My sparks hiss and my venom washes into the puddles. Don't step in them, {trainer}. Really.",
+        "pt_br": "{sound}. Chuva. Minhas faíscas chiam e meu veneno escorre pras poças. Não pisa nelas, {trainer}. Sério."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. My sparks glow purple in the dark. Best stage lighting in the world. Hehe.",
+        "pt_br": "{sound}~ Noite. Minhas faíscas brilham roxo no escuro. Melhor iluminação de palco do mundo. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Swamp gas and humid air. My sparks crackle extra loud here. Careful, {trainer}. Very careful.",
+        "pt_br": "{sound}. Gás de pântano e ar úmido. Minhas faíscas estalam mais alto aqui. Cuidado, {trainer}. Muito cuidado."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Quiet, peaceful, sleepy. Not for long. Hehe. Just kidding. Mostly.",
+        "pt_br": "{sound}. Uma vila. Quieta, tranquila, sonolenta. Não por muito tempo. Hehe. Brincadeira. Quase."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! A music box! Let me plug in! I'll make it play something toxic!",
+        "pt_br": "{sound}! Uma caixa de música! Me deixa conectar! Vou fazer ela tocar algo tóxico!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "block": "music"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Cover your ears and hold your breath, everyone! Showtime!",
+        "pt_br": "{sound}~ Saí! Tapa os ouvidos e prende a respiração, todo mundo! Hora do show!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got shocked, then poisoned, then booed off stage! Hehe!",
+        "pt_br": "{sound}! {foe} levou choque, depois veneno, depois vaia! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded my sparks and ignored my venom. Worst audience ever.",
+        "pt_br": "{sound}... {foe} aterrou minhas faíscas e ignorou meu veneno. Pior plateia de todas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... battery low, venom leaking, {trainer}. Throw the Potion from there. Don't come close.",
+        "pt_br": "{sound}... bateria baixa, veneno vazando, {trainer}. Joga a Poção daí. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is the only one who stays close during my shows. Toxic friends stick together. Hehe.",
+        "pt_br": "{sound}~ {mate} é quem fica perto durante meus shows. Amigo tóxico fica junto. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ],
+        "mate_type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Loud, toxic, honest. I don't pretend to be safe. I just play my song. Listen if you dare, {trainer}.",
+        "pt_br": "{sound}. Barulhent{s:o|a|e}, tóxic{s:o|a|e}, sincer{s:o|a|e}. Não finjo ser segur{s:o|a|e}. Só toco minha música. Escuta se tiver coragem, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

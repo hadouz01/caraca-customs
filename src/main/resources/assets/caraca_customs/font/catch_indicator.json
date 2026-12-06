@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "caraca_customs:item/poke_balls/citrine_ball.png",
+      "height": 14,
+      "ascent": 10,
+      "chars": ["ꀀ"]
+    }
+  ]
+}

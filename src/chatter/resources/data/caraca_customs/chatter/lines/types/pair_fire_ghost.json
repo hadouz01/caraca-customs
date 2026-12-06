@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My flame doesn't burn wood. It burns something else. Something you can't see.",
+        "pt_br": "{sound}. Minha chama não queima madeira. Queima outra coisa. Algo que você não vê."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}~ Will-o'-wisp, they call me. I lead travelers off the road. Not you, {trainer}. You I lead home.",
+        "pt_br": "{sound}~ Fogo-fátuo, me chamam. Eu levo os viajantes pra fora da estrada. Você não, {trainer}. Você eu levo pra casa."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Dark, Ghost, Water, Ground, Rock. Five ways to blow out a spirit flame. I keep track.",
+        "pt_br": "{sound}. Sombrio, Fantasma, Água, Terrestre, Pedra. Cinco jeitos de apagar uma chama espiritual. Eu anoto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Blue flames, cold light. Candles flicker when I pass. They know what I am.",
+        "pt_br": "{sound}. Chamas azuis, luz fria. As velas tremulam quando eu passo. Elas sabem o que eu sou."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting moves pass through me. Bug and Grass burn. Fairy and Steel too. I'm hard to touch and hard to stop.",
+        "pt_br": "{sound}. Golpes Normal e Lutador passam por mim. Inseto e Planta queimam. Fada e Aço também. Sou difícil de tocar e de parar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound_long}. Every flame I burn holds a memory. Not mine. Someone's. I don't ask whose.",
+        "pt_br": "{sound_long}. Cada chama que eu queimo guarda uma memória. Não minha. De alguém. Não pergunto de quem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I lit every candle in the graveyard at once. The Villagers ran so fast! It was just a hello! Hehe.",
+        "pt_br": "{sound}~ Acendi todas as velas do cemitério de uma vez. Os aldeões correram tão rápido! Era só um oi! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... a flame that warms nothing. That's what I am sometimes. Light without heat. Present without being here.",
+        "pt_br": "{sound}... uma chama que não aquece nada. Às vezes é isso que eu sou. Luz sem calor. Presente sem estar aqui."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Fire usually means life. Mine means the opposite. Don't worry. I'm on your side, {trainer}.",
+        "pt_br": "{sound}. Fogo costuma significar vida. O meu significa o contrário. Não se preocupa. Tô do seu lado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Spirit flames burn longest in the dark. I'll be bright tonight. You'll see.",
+        "pt_br": "{sound}. Chamas espirituais queimam mais tempo no escuro. Hoje eu vou brilhar forte. Você vai ver."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My flame burns warmer near you, {trainer}. For a ghost, that's... a lot. Take it as a compliment.",
+        "pt_br": "{sound}. Minha chama queima mais quente perto de você, {trainer}. Pra um fantasma, isso é... muito. Toma como elogio."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep ignoring me and I'll sit by your bed with my blue light on all night, {trainer}. Hehe.",
+        "pt_br": "{sound}. Continua me ignorando e eu fico do lado da sua cama com minha luz azul acesa a noite toda, {trainer}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I lit a small flame at the foot of your bed. Not to scare you. To keep the dark company so it doesn't bother you.",
+        "pt_br": "{sound}. Acendi uma chama pequena no pé da sua cama. Não pra te assustar. Pra fazer companhia pro escuro, assim ele não te incomoda."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Living things and their warm little campfires. So cheerful. So loud. Hmph.",
+        "pt_br": "{sound}. Os vivos e suas fogueirinhas quentes. Tão alegres. Tão barulhentos. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's torch burn blue. He's been staring at it for an hour! Hehe!",
+        "pt_br": "{sound}! Fiz a tocha do aldeão queimar azul. Ele tá encarando faz uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Lost souls find their way by my light. I don't ask where they're going. I just keep burning.",
+        "pt_br": "{sound}. Almas perdidas acham o caminho pela minha luz. Não pergunto pra onde vão. Só continuo queimando."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Through the walls, leaving blue sparks! Look, {trainer}! I'm a ghost firework!",
+        "pt_br": "{sound}! Pelas paredes, deixando faíscas azuis! Olha, {trainer}! Sou um fogo de artifício fantasma!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fire needs fuel. I don't know what I burn. Sometimes I'm afraid it's me.",
+        "pt_br": "{sound}. Fogo precisa de combustível. Não sei o que eu queimo. Às vezes tenho medo de que seja eu mesm{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My flame shines brightest now. Stay in my light, {trainer}. It's cold, but it's mine.",
+        "pt_br": "{sound}~ Noite. Minha chama brilha mais forte agora. Fica na minha luz, {trainer}. É fria, mas é minha."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain falls right through my flame. It doesn't even hiss. Strange, right? Even to me.",
+        "pt_br": "{sound}. A chuva passa direto pela minha chama. Nem chia. Estranho, né? Até pra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Too much sun. My blue light disappears. Let's walk in the shade, {trainer}.",
+        "pt_br": "{sound}. Sol demais. Minha luz azul some. Vamos andar na sombra, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Blue fires everywhere. I feel at home. Don't be scared, {trainer}. They're friends. Mostly.",
+        "pt_br": "{sound}. Fogo azul pra todo lado. Me sinto em casa. Não fica com medo, {trainer}. São amigos. Quase todos."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "biome": [
+          "spooky",
+          "soul_sand_valley"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Soul fire. Cousins. Old, quiet cousins. I'll say hello.",
+        "pt_br": "{sound}~ Fogo das almas. Primos. Primos velhos e quietos. Vou dar um oi."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "block": [
+          "soul",
+          "candle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. So many lost souls here. Their flames are like mine. Sad and blue.",
+        "pt_br": "{sound}. Tantas almas perdidas aqui. As chamas delas são como a minha. Tristes e azuis."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! The candles are already flickering. They know I'm here. Hehe.",
+        "pt_br": "{sound}~ Saí! As velas já tão tremulando. Elas sabem que eu cheguei. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} kept hitting nothing and burning anyway. Spirit flame! Hehe.",
+        "pt_br": "{sound}~ {foe} ficou acertando nada e queimando mesmo assim. Chama espiritual! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} snuffed me out. For now. Ghost flames always come back.",
+        "pt_br": "{sound}. {foe} me apagou. Por enquanto. Chama fantasma sempre volta."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my flame is barely a wisp, {trainer}. Light a candle near me. It helps.",
+        "pt_br": "{sound}... minha chama mal é um fiapo, {trainer}. Acende uma vela perto de mim. Ajuda."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} and I light candles in empty rooms. The Villagers never sleep well near us. Hehe.",
+        "pt_br": "{sound}~ Eu e {mate} acendemos velas em quartos vazios. Os aldeões nunca dormem bem perto da gente. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A light for the lost. That's my job. And you, {trainer}, are never lost while I'm here.",
+        "pt_br": "{sound}. Uma luz pros perdidos. Esse é meu trabalho. E você, {trainer}, nunca tá perdid{t:o|a|e} enquanto eu tô aqui."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

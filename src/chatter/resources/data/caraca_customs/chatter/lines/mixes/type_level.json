@@ -1,0 +1,343 @@
+{
+  "lines": [
+    {
+      "id": "tl_fire_low",
+      "text": {
+        "en_us": "{sound}! My flame is still small, but it's getting bigger every battle!",
+        "pt_br": "{sound}! Minha chama ainda é pequena, mas cresce a cada batalha!"
+      },
+      "when": {
+        "type": "fire",
+        "level": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tl_fire_top",
+      "text": {
+        "en_us": "{sound}. My flame burns hot enough to melt stone now. All those battles paid off.",
+        "pt_br": "{sound}. Minha chama queima o bastante pra derreter pedra agora. Todas aquelas batalhas valeram a pena."
+      },
+      "when": {
+        "type": "fire",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_water_low",
+      "text": {
+        "en_us": "{sound}. My water jets only reach a few steps. One day they'll reach the other side of the river!",
+        "pt_br": "{sound}. Meu jato d'água só alcança uns passos. Um dia vai chegar do outro lado do rio!"
+      },
+      "when": {
+        "type": "water",
+        "level": "low"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tl_water_top",
+      "text": {
+        "en_us": "{sound}. I could flood this whole valley if I wanted. I don't want to. That's what strength is.",
+        "pt_br": "{sound}. Eu podia inundar esse vale inteiro se quisesse. Não quero. Isso é força."
+      },
+      "when": {
+        "type": "water",
+        "level": "top"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tl_grass_low",
+      "text": {
+        "en_us": "{sound}~ I'm just a sprout in battle still. But sprouts become trees!",
+        "pt_br": "{sound}~ Ainda sou só um brotinho na batalha. Mas broto vira árvore!"
+      },
+      "when": {
+        "type": "grass",
+        "level": "low"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tl_grass_high",
+      "text": {
+        "en_us": "{sound}. My roots go deep now. Hard to knock me over. Many have tried.",
+        "pt_br": "{sound}. Minhas raízes vão fundo agora. Difícil me derrubar. Muitos tentaram."
+      },
+      "when": {
+        "type": "grass",
+        "level": [
+          "high",
+          "top"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_elec_low",
+      "text": {
+        "en_us": "{sound}! My sparks are tiny, but they tickle! That counts, right, {trainer}?",
+        "pt_br": "{sound}! Minhas faíscas são pequenininhas, mas dão cócegas! Isso conta, né, {trainer}?"
+      },
+      "when": {
+        "type": "electric",
+        "level": "low"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tl_elec_top",
+      "text": {
+        "en_us": "{sound}. I hold enough power to light a whole village now. Maybe two.",
+        "pt_br": "{sound}. Guardo energia pra iluminar uma vila inteira agora. Talvez duas."
+      },
+      "when": {
+        "type": "electric",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_ice_low",
+      "text": {
+        "en_us": "{sound}... my frost melts too fast still. I need more practice.",
+        "pt_br": "{sound}... minha geada ainda derrete rápido demais. Preciso treinar mais."
+      },
+      "when": {
+        "type": "ice",
+        "level": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tl_ice_top",
+      "text": {
+        "en_us": "{sound}. One breath and this lake would freeze solid. Strength like this needs a cool head.",
+        "pt_br": "{sound}. Um sopro e esse lago congelava inteiro. Força assim pede cabeça fria."
+      },
+      "when": {
+        "type": "ice",
+        "level": "top"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tl_fight_low",
+      "text": {
+        "en_us": "{sound}! My punches are getting heavier! Want to feel, {trainer}? ...On that tree, I mean.",
+        "pt_br": "{sound}! Meus socos tão ficando mais pesados! Quer sentir, {trainer}? ...Naquela árvore, digo."
+      },
+      "when": {
+        "type": "fighting",
+        "level": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tl_fight_top",
+      "text": {
+        "en_us": "{sound}. Years of training in every muscle. Every battle made me what I am.",
+        "pt_br": "{sound}. Anos de treino em cada músculo. Cada batalha me fez o que eu sou."
+      },
+      "when": {
+        "type": "fighting",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_psy_low",
+      "text": {
+        "en_us": "{sound}. Sometimes I hear one thought, then it's gone. My powers are still waking up.",
+        "pt_br": "{sound}. Às vezes ouço um pensamento, depois some. Meus poderes ainda tão acordando."
+      },
+      "when": {
+        "type": "psychic",
+        "level": "low"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tl_psy_top",
+      "text": {
+        "en_us": "{sound}. My mind reaches far now. I can feel every Pokémon around us. They're calm. Good.",
+        "pt_br": "{sound}. Minha mente alcança longe agora. Sinto cada Pokémon em volta. Tão calmos. Bom."
+      },
+      "when": {
+        "type": "psychic",
+        "level": "top"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tl_ghost_low",
+      "text": {
+        "en_us": "{sound}. I can only go half see-through right now. Half scary. Still scary!",
+        "pt_br": "{sound}. Por enquanto só fico meio transparente. Meio assustador. Ainda assustador!"
+      },
+      "when": {
+        "type": "ghost",
+        "level": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tl_ghost_top",
+      "text": {
+        "en_us": "{sound}. I move through walls without thinking now. It took a long time to get here.",
+        "pt_br": "{sound}. Atravesso parede sem pensar agora. Levou muito tempo pra chegar aqui."
+      },
+      "when": {
+        "type": "ghost",
+        "level": "top"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tl_dragon_low",
+      "text": {
+        "en_us": "{sound}! I'm a dragon, even if I'm still weak! Dragons grow into legends!",
+        "pt_br": "{sound}! Sou dragão, mesmo sem força ainda! Dragão cresce e vira lenda!"
+      },
+      "when": {
+        "type": "dragon",
+        "level": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tl_dragon_top",
+      "text": {
+        "en_us": "{sound}. My roar shakes the leaves now. The wild ones know to stay away.",
+        "pt_br": "{sound}. Meu rugido sacode as folhas agora. Os selvagens sabem que é pra ficar longe."
+      },
+      "when": {
+        "type": "dragon",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_rock_low",
+      "text": {
+        "en_us": "{sound}. Pebble now. Boulder later. Mountain one day.",
+        "pt_br": "{sound}. Pedrinha agora. Pedregulho depois. Montanha um dia."
+      },
+      "when": {
+        "type": "rock",
+        "level": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tl_steel_top",
+      "text": {
+        "en_us": "{sound}. Not a scratch on my armor from the last ten battles. Steel only gets better.",
+        "pt_br": "{sound}. Nenhum arranhão na minha armadura nas últimas dez batalhas. Aço só melhora."
+      },
+      "when": {
+        "type": "steel",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_bug_low",
+      "text": {
+        "en_us": "{sound}... bird Pokémon look at me like I'm a snack. I need to get stronger fast.",
+        "pt_br": "{sound}... Pokémon pássaro me olham como se eu fosse lanche. Preciso ficar forte logo."
+      },
+      "when": {
+        "type": "bug",
+        "level": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tl_bug_top",
+      "text": {
+        "en_us": "{sound}. The birds don't look at me like a snack anymore. Now they look away.",
+        "pt_br": "{sound}. Os pássaros não me olham mais como lanche. Agora desviam o olhar."
+      },
+      "when": {
+        "type": "bug",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tl_fairy_top",
+      "text": {
+        "en_us": "{sound}~ My sparkle is so strong now even dragons are scared of it. Hehe~",
+        "pt_br": "{sound}~ Meu brilho tá tão forte agora que até dragão tem medo. Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "level": "top"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tl_normal_top",
+      "text": {
+        "en_us": "{sound}. Normal type, top level. Turns out normal can be pretty special.",
+        "pt_br": "{sound}. Tipo Normal, nível alto. Parece que normal pode ser bem especial."
+      },
+      "when": {
+        "type": "normal",
+        "level": "top"
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

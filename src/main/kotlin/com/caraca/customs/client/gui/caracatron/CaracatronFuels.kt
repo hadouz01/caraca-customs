@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity
  * their own; logs and planks show up as a group, and sticks close the list.
  *
  * @author hadouz01
- * @since 1.36.0
+ * @since 1.7.6
  */
 object CaracatronFuels {
 

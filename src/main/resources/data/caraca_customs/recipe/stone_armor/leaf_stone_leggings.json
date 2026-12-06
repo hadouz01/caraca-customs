@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_leggings"
+  },
+  "addition": {
+    "item": "cobblemon:leaf_stone"
+  },
+  "result": {
+    "id": "caraca_customs:leaf_stone_leggings",
+    "count": 1
+  }
+}

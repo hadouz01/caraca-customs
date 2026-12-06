@@ -1,0 +1,85 @@
+{
+  "lines": [
+    {
+      "id": "b_01",
+      "text": {
+        "en_us": "{sound}... I miss {mate}. Could you let {mate} out for a while? We could walk together.",
+        "pt_br": "{sound}... sinto falta d{m:o|a|o} {mate}. Deixa {m:ele|ela|ele} sair um pouco? A gente podia andar junto."
+      },
+      "when": {
+        "moves": "walk",
+        "mate_moves": "walk",
+        "mate_out": false
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "b_02",
+      "text": {
+        "en_us": "{sound}~ Look, {mate} is out too! Now the walk is twice as fun!",
+        "pt_br": "{sound}~ Olha, {m:o|a|o} {mate} saiu também! Agora a caminhada é duas vezes mais divertida!"
+      },
+      "when": {
+        "moves": "walk",
+        "mate_moves": "walk",
+        "mate_out": true
+      }
+    },
+    {
+      "id": "b_03",
+      "text": {
+        "en_us": "{sound_twice}! {mate}! Race you to that tree! Go!",
+        "pt_br": "{sound_twice}! {mate}! Aposto corrida até aquela árvore! Vai!"
+      },
+      "when": {
+        "moves": "walk",
+        "mate_moves": "walk",
+        "mate_out": true,
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_04",
+      "text": {
+        "en_us": "{sound}. {mate} is out too. Wonderful. Now there are two of us out here in the sun.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} saiu também. Maravilha. Agora somos dois aqui fora no sol."
+      },
+      "when": {
+        "mate_out": true,
+        "nature": "grumpy",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "b_05",
+      "text": {
+        "en_us": "{sound}! {mate}, get away from that Creeper! Now!",
+        "pt_br": "{sound}! {mate}, sai de perto desse Creeper! Agora!"
+      },
+      "when": {
+        "mate_out": true,
+        "near": "creeper"
+      }
+    },
+    {
+      "id": "b_06",
+      "text": {
+        "en_us": "{sound}~ The Villagers keep staring at {mate} like they've never seen a Pokémon. Maybe they haven't.",
+        "pt_br": "{sound}~ Os Aldeões não param de encarar {m:o|a|o} {mate}, como se nunca tivessem visto um Pokémon. Talvez nunca tenham."
+      },
+      "when": {
+        "mate_out": true,
+        "near": "village"
+      }
+    }
+  ]
+}

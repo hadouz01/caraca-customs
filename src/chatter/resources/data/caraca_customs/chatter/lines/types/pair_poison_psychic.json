@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Toxic thoughts. I can poison a body or a mind. I usually choose neither. Usually.",
+        "pt_br": "{sound}. Pensamentos tóxicos. Posso envenenar um corpo ou uma mente. Geralmente não escolho nenhum. Geralmente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Poison, Grass, Psychic and Fairy barely touch me. Few things get through.",
+        "pt_br": "{sound}. Lutador, Veneno, Planta, Psíquico e Fada mal me atingem. Pouca coisa passa."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Ghost and Dark. Things that crush me, haunt me or hide their thoughts. Hate them.",
+        "pt_br": "{sound}. Terrestre, Fantasma e Sombrio. Coisas que me esmagam, me assombram ou escondem os pensamentos. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I read minds. Most are boring. Some are scared of me. They should be. A little.",
+        "pt_br": "{sound}. Leio mentes. A maioria é chata. Algumas têm medo de mim. Deveriam. Um pouco."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Poison works slowly. So do doubts. Plant one in a mind and watch it grow. I don't do that to you, {trainer}.",
+        "pt_br": "{sound}. Veneno age devagar. Dúvida também. Planta uma numa mente e vê crescer. Não faço isso com você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I made the Villager think his soup was poisoned. It wasn't. He threw it away anyway. Hehe. Psychology.",
+        "pt_br": "{sound}. Fiz o aldeão achar que a sopa dele tava envenenada. Não tava. Ele jogou fora mesmo assim. Hehe. Psicologia."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Some toxins make you see things. My venom does it on purpose. Visions. Fears. Truths.",
+        "pt_br": "{sound}. Algumas toxinas fazem você ver coisas. Meu veneno faz de propósito. Visões. Medos. Verdades."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Purple mist around me. Inside it, minds go quiet and bodies go weak. Step in carefully. Or don't.",
+        "pt_br": "{sound}. Névoa roxa em volta de mim. Dentro dela, mentes ficam quietas e corpos ficam fracos. Entra com cuidado. Ou não entra."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Venom in my body, whispers in my mind. I'm the poison that thinks. Be grateful I like you.",
+        "pt_br": "{sound}. Veneno no corpo, sussurro na mente. Sou o veneno que pensa. Agradece que eu goste de você."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fighting types punch first and think later. I think first. Then they don't get to punch.",
+        "pt_br": "{sound}. Lutadores socam primeiro e pensam depois. Eu penso primeiro. Aí eles não chegam a socar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Your mind is the only one I never want to poison, {trainer}. It's clean. I keep my thoughts far from it.",
+        "pt_br": "{sound}. Sua mente é a única que eu nunca quero envenenar, {trainer}. É limpa. Mantenho meus pensamentos longe dela."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I know exactly what you're thinking, {trainer}. Shall I put a little venom in that thought?",
+        "pt_br": "{sound}. Sei exatamente o que você tá pensando, {trainer}. Quer que eu ponha um pouco de veneno nesse pensamento?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... you had a nightmare. I wanted to calm you, but my mind is toxic too. So I just watched. Until it passed.",
+        "pt_br": "{sound}... você teve um pesadelo. Eu quis te acalmar, mas minha mente é tóxica também. Então só fiquei olhando. Até passar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Loud minds. Stupid thoughts. Everyone thinks so loudly. I'm tempted to make them all quiet. For a long while.",
+        "pt_br": "{sound}. Mente barulhenta. Pensamento bobo. Todo mundo pensa tão alto. Tô com vontade de calar todo mundo. Por um bom tempo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I made the Villager dream his house was made of slime. He woke up and poked every wall. Hehe.",
+        "pt_br": "{sound}. Fiz o aldeão sonhar que a casa dele era de geleca. Ele acordou e cutucou cada parede. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was terrified. I gave it a calm thought. Just one. Clean. No venom. It's sleeping now.",
+        "pt_br": "{sound}. Um Pokémon tava apavorado. Dei um pensamento calmo pra ele. Só um. Limpo. Sem veneno. Tá dormindo agora."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Mist! Visions! Swirls! Minds spinning! Everyone's dizzy except me! Hehe!",
+        "pt_br": "{sound}! Névoa! Visões! Redemoinho! Mentes girando! Todo mundo tont{s:o|a|e} menos eu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I can poison thoughts, are my own thoughts poisoned? How would I know? I try not to think about it. That's hard for me.",
+        "pt_br": "{sound}. Se eu consigo envenenar pensamentos, os meus são envenenados? Como eu saberia? Tento não pensar nisso. É difícil pra mim."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Night. Dreams everywhere. Some taste sweet. Some taste rotten. I only sample.",
+        "pt_br": "{sound}. Noite. Sonho pra todo lado. Alguns têm gosto doce. Alguns têm gosto podre. Só experimento."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Minds go slow and gray. Easy to read. Easy to... no. Just easy to read.",
+        "pt_br": "{sound}. Chuva. Mente fica lenta e cinza. Fácil de ler. Fácil de... não. Só fácil de ler."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Swamp mist. Toxic air. The thoughts here are slow and murky. I feel at home.",
+        "pt_br": "{sound}. Névoa do pântano. Ar tóxico. Os pensamentos aqui são lentos e turvos. Me sinto em casa."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. A village full of open minds. So tempting. I'll behave. For you, {trainer}. Mostly.",
+        "pt_br": "{sound}. Uma vila cheia de mente aberta. Tão tentador. Vou me comportar. Por você, {trainer}. Quase."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A brewing stand. Someone mixes poisons here. Amateurs. I could teach them a thing or two.",
+        "pt_br": "{sound}. Um suporte de poções. Alguém mistura veneno aqui. Amadores. Eu podia ensinar umas coisas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "block": [
+          "brewing_stand",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. Old minds, still talking. Some of these writers knew about poison. I can feel it.",
+        "pt_br": "{sound}. Livros. Mentes antigas, ainda falando. Alguns desses escritores sabiam de veneno. Consigo sentir."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Mist spreading. Minds open. Let's begin.",
+        "pt_br": "{sound}. Saí. Névoa se espalhando. Mentes abertas. Vamos começar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe}'s body was poisoned and {foe}'s mind was lost. It was over before it started.",
+        "pt_br": "{sound}. O corpo de {foe} tava envenenado e a mente de {foe}, perdida. Acabou antes de começar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was dark. I couldn't reach it. I hate a mind I can't touch.",
+        "pt_br": "{sound}... a mente de {foe} era escura. Não consegui alcançar. Odeio uma mente que eu não consigo tocar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... mind foggy, venom thin, {trainer}. Quiet place. Don't come close. Let me recover.",
+        "pt_br": "{sound}... mente nublada, veneno fraco, {trainer}. Lugar quieto. Não chega perto. Me deixa recuperar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind is closed to me. Completely. It drives me mad. I keep trying. {mate} keeps smirking.",
+        "pt_br": "{sound}. A mente de {mate} é fechada pra mim. Totalmente. Me enlouquece. Continuo tentando. {mate} continua dando risadinha."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I could poison any mind in the world. Yours is the one I protect. Don't forget that, {trainer}.",
+        "pt_br": "{sound}. Eu podia envenenar qualquer mente do mundo. A sua é a que eu protejo. Não esquece disso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

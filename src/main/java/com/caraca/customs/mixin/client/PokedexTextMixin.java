@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * component version of {@code drawString} all end in these two methods.
  *
  * @author hadouz01
- * @since 1.29.0
+ * @since 1.7.5
  */
 @Mixin(GuiGraphics.class)
 public abstract class PokedexTextMixin {

@@ -1,0 +1,144 @@
+{
+  "lines": [
+    {
+      "id": "i_01",
+      "text": {
+        "en_us": "{sound}! Puddle! *splash* Oops. Did that get you, {trainer}? It got you. Hehe.",
+        "pt_br": "{sound}! Poça! *tchibum* Ops. Te molhou, {trainer}? Te molhou. Hehe."
+      },
+      "when": {
+        "nature": "impish",
+        "weather": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_02",
+      "text": {
+        "en_us": "{sound}! Watch me sneak up on that Villager! Hmm, {trainer}? HRRM! Hehe, it jumped!",
+        "pt_br": "{sound}! Olha eu chegando de fininho no Aldeão! Hmm, {trainer}? HRRM! Hehe, ele pulou!"
+      },
+      "when": {
+        "nature": "impish",
+        "near": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_03",
+      "text": {
+        "en_us": "{sound}! Let's hide something in that chest for the next person to find, {trainer}. Something weird. A rotten flesh, maybe.",
+        "pt_br": "{sound}! Vamos esconder alguma coisa nesse baú pro próximo que abrir, {trainer}. Alguma coisa esquisita. Uma carne podre, talvez."
+      },
+      "when": {
+        "nature": "impish",
+        "block": "chest"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_04",
+      "text": {
+        "en_us": "{sound}! Night is the best time for pranks! Nobody can see me coming!",
+        "pt_br": "{sound}! A noite é a melhor hora pra pegadinha! Ninguém me vê chegando!"
+      },
+      "when": {
+        "nature": "impish",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_05",
+      "text": {
+        "en_us": "{sound}! {mate} is napping. I'm going to put a leaf on {m:his|her|its} nose. Shhh!",
+        "pt_br": "{sound}! {mate} tá cochilando. Vou colocar uma folha no nariz del{m:e|a|e}. Shhh!"
+      },
+      "when": {
+        "nature": "impish",
+        "mate_out": true
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_06",
+      "text": {
+        "en_us": "{sound}! I'm going to hop through the wheat and make a funny path! From above it'll look like a {self}!",
+        "pt_br": "{sound}! Vou pular pelo trigo e fazer um caminho engraçado! Lá de cima vai parecer um {self}!"
+      },
+      "when": {
+        "nature": "impish",
+        "block": "crops"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_07",
+      "text": {
+        "en_us": "{sound}! I hid behind a tree and you walked right past me, {trainer}! You didn't notice! Again! Again!",
+        "pt_br": "{sound}! Me escondi atrás de uma árvore e você passou reto, {trainer}! Nem percebeu! De novo! De novo!"
+      },
+      "when": {
+        "nature": "impish",
+        "biome": "forest"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_08",
+      "text": {
+        "en_us": "{sound}! I'm going to chase the Chickens! Just a little! They make the funniest noise!",
+        "pt_br": "{sound}! Vou correr atrás das Galinhas! Só um pouquinho! Elas fazem o barulho mais engraçado!"
+      },
+      "when": {
+        "nature": "impish",
+        "near": "chicken"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_09",
+      "text": {
+        "en_us": "{sound}! That {wild} is so big. Wanna bet I can make it trip over a root?",
+        "pt_br": "{sound}! Aquele {wild} é enorme. Aposta que eu faço ele tropeçar numa raiz?"
+      },
+      "when": {
+        "nature": "impish",
+        "wild_vs": "bigger"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "i_10",
+      "text": {
+        "en_us": "{sound_long}. Old as I am, I still hide your things now and then, {trainer}. Keeps your mind sharp.",
+        "pt_br": "{sound_long}. {s:Velho|Velha|Velho} como eu sou, ainda escondo suas coisas de vez em quando, {trainer}. Mantém sua mente afiada."
+      },
+      "when": {
+        "nature": "impish",
+        "age": "elder"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

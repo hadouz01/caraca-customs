@@ -1,0 +1,417 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. No element, no tricks. Just a body that keeps going and a heart that keeps showing up.",
+        "pt_br": "{sound}. Sem elemento, sem truques. Só um corpo que continua andando e um coração que continua aparecendo."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}! Every other type has a weakness to something fancy. Mine is just Fighting. I can live with that.",
+        "pt_br": "{sound}! Todo outro tipo é fraco contra alguma coisa chique. O meu é só contra Lutador. Dá pra viver com isso."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. I learn moves from everyone I meet. Fire from a Charmander, a trick from a Meowth. I'm a collection of friends.",
+        "pt_br": "{sound}. Eu aprendo golpes com todo mundo que eu conheço. Fogo com um Charmander, um truque com um Meowth. Eu sou uma coleção de amigos."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}~ They call it Normal. I call it ready for anything.",
+        "pt_br": "{sound}~ Chamam de Normal. Eu chamo de pront{s:o|a|e} pra qualquer coisa."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. A warm meal, a dry place to sleep, a friend nearby. Everything else is extra, {trainer}.",
+        "pt_br": "{sound}. Uma comida quente, um lugar seco pra dormir, um amigo por perto. O resto é extra, {trainer}."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. I don't glow, burn or float. I just notice things. You looked tired at lunch, {trainer}.",
+        "pt_br": "{sound}. Eu não brilho, não queimo, não flutuo. Eu só reparo nas coisas. Você parecia cansad{t:o|a|e} no almoço, {trainer}."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Ghost types are the only ones I can't touch. It's rude. They don't even try to be touchable.",
+        "pt_br": "{sound}. Os tipos Fantasma são os únicos que eu não consigo acertar. É falta de educação. Eles nem tentam ser acertáveis."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}! A road we haven't walked yet! Let's walk it! Normal types love normal roads!",
+        "pt_br": "{sound}! Uma estrada que a gente ainda não andou! Vamos andar nela! Tipo Normal adora estrada normal!"
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. I've seen Pokémon with three elements lose to one that just didn't give up. That's my plan.",
+        "pt_br": "{sound}. Já vi Pokémon com três elementos perderem pra um que simplesmente não desistiu. Esse é o meu plano."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ I don't have anything special to give you, {trainer}. So I give you all of my ordinary days. Every one.",
+        "pt_br": "{sound}~ Eu não tenho nada especial pra te dar, {trainer}. Então eu te dou todos os meus dias comuns. Todos."
+      },
+      "when": {
+        "type": "normal",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. When we started, I was just a Pokémon from the side of the road. Now I'm your Pokémon. Big difference.",
+        "pt_br": "{sound}. Quando a gente começou, eu era só um Pokémon da beira da estrada. Agora eu sou o seu Pokémon. Grande diferença."
+      },
+      "when": {
+        "type": "normal",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. You only call me when the strong ones are tired. I noticed, {trainer}. Normal doesn't mean blind.",
+        "pt_br": "{sound}. Você só me chama quando os fortes estão cansados. Eu percebi, {trainer}. Normal não quer dizer ceg{s:o|a|e}."
+      },
+      "when": {
+        "type": "normal",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I kept the warmest corner of the camp for you. Normal types are very good at finding warm corners.",
+        "pt_br": "{sound}~ Guardei o canto mais quentinho do acampamento pra você. Tipo Normal é muito bom em achar canto quentinho."
+      },
+      "when": {
+        "type": "normal",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Don't call me plain, {trainer}. Plain bread still feeds more people than any fancy cake.",
+        "pt_br": "{sound}. Não me chama de simples, {trainer}. Pão simples ainda alimenta mais gente que qualquer bolo chique."
+      },
+      "when": {
+        "type": "normal",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. Nobody suspects the Normal type. That's why I'm the one who ate the berries. Hehe.",
+        "pt_br": "{sound}. Ninguém desconfia do tipo Normal. Foi por isso que eu comi as frutas. Hehe."
+      },
+      "when": {
+        "type": "normal",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. A plain stone holds up the wall better than a gem. I'm fine being the stone.",
+        "pt_br": "{sound}. Uma pedra simples segura a parede melhor que uma joia. Tô bem sendo a pedra."
+      },
+      "when": {
+        "type": "normal",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! I can't breathe fire, but I can run all day! Race me to that tree, {trainer}!",
+        "pt_br": "{sound}! Eu não solto fogo, mas consigo correr o dia inteiro! Aposta corrida comigo até aquela árvore, {trainer}!"
+      },
+      "when": {
+        "type": "normal",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. If normal is what everyone expects, and I'm what I am, then maybe I'm the strangest one here.",
+        "pt_br": "{sound}. Se normal é o que todo mundo espera, e eu sou o que eu sou, talvez eu seja o mais estranho daqui."
+      },
+      "when": {
+        "type": "normal",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I tried to learn a fire move! Nothing happened! But I made a really loud noise! (≧▽≦)",
+        "pt_br": "{sound}! Tentei aprender um golpe de fogo! Não saiu nada! Mas eu fiz um barulho bem alto! (≧▽≦)"
+      },
+      "when": {
+        "type": "normal",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've outlived flashier Pokémon than me. Being simple keeps you going a long time.",
+        "pt_br": "{sound_long}. Eu vivi mais que Pokémon bem mais vistosos que eu. Ser simples faz a gente durar muito."
+      },
+      "when": {
+        "type": "normal",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}... my fur gets so heavy in the rain. No element to dry it. Just waiting.",
+        "pt_br": "{sound}... meu pelo fica tão pesado na chuva. Nenhum elemento pra secar. Só esperar."
+      },
+      "when": {
+        "type": "normal",
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}~ A clear day, an open field. Nothing special happening. That's the best kind of special.",
+        "pt_br": "{sound}~ Um dia limpo, um campo aberto. Nada especial acontecendo. Esse é o melhor tipo de especial."
+      },
+      "when": {
+        "type": "normal",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. At night I can't see in the dark, and I can't glow. So I stay close to you. Simple.",
+        "pt_br": "{sound}. À noite eu não enxergo no escuro e não brilho. Então fico perto de você. Simples."
+      },
+      "when": {
+        "type": "normal",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}~ Grass to my knees, wind in my ears. A Normal type in a normal field. Perfect fit.",
+        "pt_br": "{sound}~ Grama até os joelhos, vento nas orelhas. Um tipo Normal num campo normal. Encaixe perfeito."
+      },
+      "when": {
+        "type": "normal",
+        "biome": [
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Villages are full of Normal things. Doors, bread, cats. I feel right at home.",
+        "pt_br": "{sound}. Vilas são cheias de coisas normais. Portas, pão, gatos. Eu me sinto em casa."
+      },
+      "when": {
+        "type": "normal",
+        "near": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}! I'm out! Okay, what do you need, {trainer}? Carry, fetch, guard, run? I do it all!",
+        "pt_br": "{sound}! Saí! Tá, do que você precisa, {trainer}? Carregar, buscar, vigiar, correr? Eu faço tudo!"
+      },
+      "when": {
+        "type": "normal",
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! {foe} had a fancy element and still lost. Plain and steady wins again!",
+        "pt_br": "{sound}! {foe} tinha um elemento chique e mesmo assim perdeu. Simples e firme vence de novo!"
+      },
+      "when": {
+        "type": "normal",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}... {foe} was just better today. No excuses, no type to blame. I'll train.",
+        "pt_br": "{sound}... {foe} foi melhor hoje. Sem desculpa, sem tipo pra culpar. Vou treinar."
+      },
+      "when": {
+        "type": "normal",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... I'm not out yet. Normal types don't have tricks, but we have stubbornness.",
+        "pt_br": "{sound}... ainda não caí. Tipo Normal não tem truque, mas tem teimosia."
+      },
+      "when": {
+        "type": "normal",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}. {mate} floats through me every morning. I can't even push back. Unfair.",
+        "pt_br": "{sound}. {mate} atravessa meu corpo toda manhã. Eu nem consigo empurrar de volta. Injusto."
+      },
+      "when": {
+        "type": "normal",
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

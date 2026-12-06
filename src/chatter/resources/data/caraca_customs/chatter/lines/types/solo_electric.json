@@ -1,0 +1,423 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}! I'm buzzing! Can you hear it? Bzzz! That's me being happy!",
+        "pt_br": "{sound}! Tô zumbindo! Dá pra ouvir? Bzzz! Sou eu ficando feliz!"
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}! Zap! Sorry! Not sorry! Okay, a little sorry, {trainer}.",
+        "pt_br": "{sound}! Zap! Desculpa! Não peço desculpa! Tá, peço um pouquinho, {trainer}."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. My fur is standing up. A storm is coming. I always know before the clouds do.",
+        "pt_br": "{sound}. Meu pelo tá arrepiado. Uma tempestade tá chegando. Eu sempre sei antes das nuvens."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Ground types just swallow my thunder. All that power into the dirt. What a waste.",
+        "pt_br": "{sound}. Os tipos Terrestre engolem meu trovão. Todo aquele poder indo pra terra. Que desperdício."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}! Water types, flying types, they all go stiff when I spark. I'm faster than their fear.",
+        "pt_br": "{sound}! Tipos Água, tipos Voador, todos travam quando eu solto faísca. Eu sou mais rápid{s:o|a|e} que o medo deles."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. That redstone is humming. It's like a tiny cousin who never learned to talk.",
+        "pt_br": "{sound}. Aquele redstone tá zumbindo. É como um priminho que nunca aprendeu a falar."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}! I can't stand still! My legs are full of sparks! Let's go somewhere, anywhere!",
+        "pt_br": "{sound}! Não consigo ficar parad{s:o|a|e}! Minhas pernas tão cheias de faísca! Vamos pra algum lugar, qualquer lugar!"
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. Lightning is fast, but it chooses where to strike. I'm learning to choose too.",
+        "pt_br": "{sound}. O raio é rápido, mas escolhe onde cai. Eu tô aprendendo a escolher também."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. If you need light tonight, {trainer}, I can glow. Not a lot. Enough.",
+        "pt_br": "{sound}. Se você precisar de luz hoje à noite, {trainer}, eu consigo brilhar. Não muito. O suficiente."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}! When you smile at me, I spark without trying! See? There! That one was for you!",
+        "pt_br": "{sound}! Quando você sorri pra mim, eu solto faísca sem querer! Viu? Ali! Essa foi pra você!"
+      },
+      "when": {
+        "type": "electric",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I've learned to hold my charge around you, {trainer}. Never zapped you once this month. That's love, in Electric.",
+        "pt_br": "{sound}. Aprendi a segurar minha carga perto de você, {trainer}. Nenhum choque esse mês. Isso é carinho, em Elétrico."
+      },
+      "when": {
+        "type": "electric",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. Careful, {trainer}. My fuse is short today. With you, mostly.",
+        "pt_br": "{sound}. Cuidado, {trainer}. Meu pavio tá curto hoje. Com você, principalmente."
+      },
+      "when": {
+        "type": "electric",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I warmed my cheeks up just a little so you'd have somewhere cozy to rest your hand. No shocks. Promise.",
+        "pt_br": "{sound}~ Esquentei minhas bochechas só um pouquinho pra você ter onde descansar a mão. Sem choque. Prometo."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Poke me again and you'll find out how my day is going, {trainer}. Bzzt.",
+        "pt_br": "{sound}. Me cutuca de novo e você vai descobrir como tá o meu dia, {trainer}. Bzzt."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I charged that doorknob. The next Villager is in for a surprise! Hehe!",
+        "pt_br": "{sound}! Eu carreguei aquela maçaneta. O próximo aldeão vai ter uma surpresa! Hehe!"
+      },
+      "when": {
+        "type": "electric",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I let my static out into the ground before I come close to the little ones. No shocks for them.",
+        "pt_br": "{sound}. Eu solto minha estática no chão antes de chegar perto dos pequenos. Nada de choque pra eles."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Ten laps around the camp! No, twenty! I'm still full! Thirty!",
+        "pt_br": "{sound}! Dez voltas no acampamento! Não, vinte! Ainda tenho energia! Trinta!"
+      },
+      "when": {
+        "type": "electric",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. A spark lives for a blink. Maybe it's enough to be bright for a moment.",
+        "pt_br": "{sound}. Uma faísca vive por uma piscada. Talvez baste ser brilhante por um momento."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I hiccuped and made a spark! Did it hurt? It surprised me! (>_<)",
+        "pt_br": "{sound}! Eu solucei e saiu uma faísca! Doeu? Me assustou! (>_<)"
+      },
+      "when": {
+        "type": "electric",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Young ones spend their sparks on everything. I save mine. A good storm is worth waiting for.",
+        "pt_br": "{sound_long}. Os jovens gastam faísca com tudo. Eu guardo as minhas. Uma boa tempestade vale a espera."
+      },
+      "when": {
+        "type": "electric",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}! The sky is full of power! {trainer}, did you see that one? I want to catch the next one!",
+        "pt_br": "{sound}! O céu tá cheio de poder! {trainer}, viu aquele? Quero sentir o próximo de perto!"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! I'm soaked and full of sparks. Stand back a little, {trainer}. Just in case.",
+        "pt_br": "{sound}! Tô encharcad{s:o|a|e} e chei{s:o|a|e} de faísca. Fica um pouco pra trás, {trainer}. Só por precaução."
+      },
+      "when": {
+        "type": "electric",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Everyone's asleep and I'm still humming. Electric types don't really have a bedtime.",
+        "pt_br": "{sound}. Todo mundo dormindo e eu ainda zumbindo. Tipo Elétrico não tem muito horário pra dormir."
+      },
+      "when": {
+        "type": "electric",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}! That block is full of power! Can I touch it, {trainer}? Just a little? Just to say hi?",
+        "pt_br": "{sound}! Aquele bloco tá cheio de energia! Posso encostar, {trainer}? Só um pouquinho? Só pra dar oi?"
+      },
+      "when": {
+        "type": "electric",
+        "block": [
+          "redstone",
+          "lightning_rod"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Water right there. If I fall in, everything in it gets zapped. Let's keep away.",
+        "pt_br": "{sound}. Água bem ali. Se eu cair, tudo dentro dela leva choque. Vamos ficar longe."
+      },
+      "when": {
+        "type": "electric",
+        "block": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}! A storm on the mountain! The sky is so close here! I want all of it!",
+        "pt_br": "{sound}! Tempestade na montanha! O céu tá tão perto aqui! Quero tudo!"
+      },
+      "when": {
+        "type": "electric",
+        "biome": [
+          "mountain",
+          "hill"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! Bzzt! Fully charged! What are we doing? Let's do it fast!",
+        "pt_br": "{sound}! Bzzt! Carga total! O que a gente vai fazer? Vamos fazer rápido!"
+      },
+      "when": {
+        "type": "electric",
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} didn't even see it coming! Lightning doesn't wait for anyone!",
+        "pt_br": "{sound}! {foe} nem viu chegando! Raio não espera ninguém!"
+      },
+      "when": {
+        "type": "electric",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} grounded me. All my sparks, gone. I need to recharge. And rethink.",
+        "pt_br": "{sound}... {foe} me aterrou. Todas as minhas faíscas, embora. Preciso recarregar. E repensar."
+      },
+      "when": {
+        "type": "electric",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my battery is blinking, {trainer}. Low power. Very low. A Potion would be a nice charger.",
+        "pt_br": "{sound}... minha bateria tá piscando, {trainer}. Pouca carga. Bem pouca. Uma Poção seria um ótimo carregador."
+      },
+      "when": {
+        "type": "electric",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

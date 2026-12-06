@@ -1,0 +1,12 @@
+{
+  "age": "child",
+  "temperaments": [
+    "sleepy",
+    "hungry",
+    "cheerful",
+    "curious"
+  ],
+  "groups": [
+    "common_rodent"
+  ]
+}

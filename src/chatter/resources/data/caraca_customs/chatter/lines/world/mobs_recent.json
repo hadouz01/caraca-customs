@@ -1,0 +1,181 @@
+{
+  "lines": [
+    {
+      "id": "rec_01",
+      "text": {
+        "en_us": "{sound}... that monster from a moment ago is still around here somewhere. I can smell it.",
+        "pt_br": "{sound}... aquele monstro de agora há pouco ainda tá por aqui. Dá pra sentir o cheiro."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true
+      }
+    },
+    {
+      "id": "rec_02",
+      "text": {
+        "en_us": "{sound}... is that monster gone, {trainer}? It's not gone, is it? It's behind a tree. I know it is.",
+        "pt_br": "{sound}... aquele monstro foi embora, {trainer}? Não foi, né? Tá atrás de alguma árvore. Eu sei que tá."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "rec_03",
+      "text": {
+        "en_us": "{sound}. That monster went off somewhere close. I'm keeping my ears up until we're far away, {trainer}.",
+        "pt_br": "{sound}. Aquele monstro foi pra algum lugar aqui perto. {trainer}, vou ficar de orelha em pé até a gente se afastar."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "rec_04",
+      "text": {
+        "en_us": "{sound}! That monster ran off before I could finish it! Coward! Come back!",
+        "pt_br": "{sound}! Aquele monstro fugiu antes de eu acabar com ele! Covarde! Volta aqui!"
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "rec_05",
+      "text": {
+        "en_us": "{sound}... I keep thinking about that monster... can I walk on your other side, {trainer}? The side far from where it went?",
+        "pt_br": "{sound}... não paro de pensar naquele monstro... posso andar do seu outro lado, {trainer}? Do lado longe de onde ele foi?"
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "rec_06",
+      "text": {
+        "en_us": "{sound}! {trainer}, did you see me with that monster? I wasn't scared! Well, a tiny bit. But I didn't run!",
+        "pt_br": "{sound}! {trainer}, viu eu com aquele monstro? Não fiquei com medo! Tá, um pouquinho. Mas eu não corri!"
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "rec_07",
+      "text": {
+        "en_us": "{sound}. That monster is still lurking somewhere. Now I can't relax. Thanks, monster.",
+        "pt_br": "{sound}. Aquele monstro ainda tá rondando por aí. Agora não consigo relaxar. Valeu, monstro."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "rec_08",
+      "text": {
+        "en_us": "{sound}... the hissing one walked off somewhere close. Let's check every corner before we turn it.",
+        "pt_br": "{sound}... aquele que chia foi pra algum lugar aqui perto. Vamos olhar cada canto antes de virar."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_hostile": true,
+        "mob_kind": "creeper"
+      }
+    },
+    {
+      "id": "rec_n_01",
+      "text": {
+        "en_us": "{sound}~ I wonder where {mob} went. {mob} was here a minute ago.",
+        "pt_br": "{sound}~ Fico pensando pra onde {mob} foi. {mob} tava aqui agora há pouco."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_named": true,
+        "mob_hostile": false
+      }
+    },
+    {
+      "id": "rec_n_02",
+      "text": {
+        "en_us": "{sound}... {mob} left without saying bye. Will we see {mob} again?",
+        "pt_br": "{sound}... {mob} foi embora sem dar tchau. A gente vai ver {mob} de novo?"
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_named": true,
+        "mob_hostile": false,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "rec_n_03",
+      "text": {
+        "en_us": "{sound}~ {mob} was nice. Let's come back this way sometime and say hi again.",
+        "pt_br": "{sound}~ {mob} era legal. Vamos voltar por aqui um dia e dar oi de novo."
+      },
+      "when": {
+        "mob_seen": "recent",
+        "mob_named": true,
+        "mob_hostile": false,
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

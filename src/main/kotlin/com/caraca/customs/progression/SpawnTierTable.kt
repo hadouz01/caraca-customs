@@ -1,6 +1,5 @@
 package com.caraca.customs.progression
 
-import com.caraca.CaracaCustoms
 import com.caraca.customs.config.DynamicConfig
 import com.cobblemon.mod.common.api.spawning.CobblemonSpawnPools
 import com.cobblemon.mod.common.api.spawning.detail.PokemonHerdSpawnDetail
@@ -18,11 +17,11 @@ import kotlin.math.ceil
  * their early tier rate. Rebuilt on server start, datapack reloads and after config or spawn group changes.
  *
  * @author hadouz01
- * @since 1.5.3
+ * @since 1.2.0
  */
 object SpawnTierTable {
 
-    private val LOGGER = LoggerFactory.getLogger(CaracaCustoms.MOD_ID)
+    private val LOGGER = LoggerFactory.getLogger("caraca_customs/spawn_tier_table")
 
     /**
      * Built multipliers and the tiers where groups had to be unlocked early.
@@ -133,7 +132,8 @@ object SpawnTierTable {
     }
 
     /**
-     * Collects every species with natural spawns in Cobblemon's world spawn pool, herd members included.
+     * Collects every species with natural spawns in Cobblemon's world spawn pool, herd members included. Mobmon's mobs are
+     * left out, since they never count towards the tiers.
      *
      * @return The spawnable species, or `null` when the spawn pool isn't loaded (like on the client).
      */
@@ -150,6 +150,7 @@ object SpawnTierTable {
             }
             .filterNotNull()
             .mapNotNull { SpawnGroupRegistry.parseSpecies(it) }
+            .filterNot(MobmonSpecies::isMob)
             .toSet()
     }
 }

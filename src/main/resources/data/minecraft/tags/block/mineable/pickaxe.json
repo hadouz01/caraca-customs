@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "caraca_customs:copper_furnace",
+    "caraca_customs:iron_furnace",
+    "caraca_customs:gold_furnace",
+    "caraca_customs:diamond_furnace",
+    "caraca_customs:nethermond_furnace",
+    "caraca_customs:belt_conveyor"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "category": "explanation",
+  "group": "painting",
+  "tier": "basic",
+  "subject": "caraca_customs:poke_ball_changer",
+  "order": 20,
+  "title": {
+    "en_us": "Poké Ball Changer",
+    "pt_br": "Trocador de Poké Bolas"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/poke_ball_changer.png",
+      "width": 101,
+      "height": 124
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:caraca_customs:poke_ball_changer}** moves any of your Pokémon into another Poké Ball. Its screen glows in the color of your own Caracatron.",
+        "pt_br": "O **{item:caraca_customs:poke_ball_changer}** coloca qualquer um dos seus Pokémon em outra pokébola. A tela dele brilha na cor do seu próprio Caracatron."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:poke_ball_changer"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Changing the Poké Ball",
+        "pt_br": "Trocando a pokébola"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "1. Use the Changer. Its screen shows your PC like Cobblemon does, with your boxes, the filter and your party.\n2. Click the Pokémon.\n3. Put a Poké Ball in the slot next to its current one. The new ball turns in 3D above them.\n4. Confirm with the **check**.",
+        "pt_br": "1. Use o Trocador. A tela mostra o seu PC como o Cobblemon, com as caixas, o filtro e o seu time.\n2. Clique no Pokémon.\n3. Coloque uma pokébola no espaço ao lado da atual. A nova pokébola gira em 3D acima delas.\n4. Confirme com o **check**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The old Poké Ball is gone, like when the Pokémon was caught. A **{item:caraca_customs:colourful_ball}** keeps its colors and sparkle every time the Pokémon is sent out, and shows them in your party and PC.",
+        "pt_br": "A pokébola antiga some, como quando o Pokémon foi capturado. Uma **{item:caraca_customs:colourful_ball}** mantém as cores e o brilho toda vez que o Pokémon sai, e mostra tudo no seu time e no PC."
+      }
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. From up here I see everything. With my mind, I see even more. Past, future, a little of both.",
+        "pt_br": "{sound}. Daqui de cima eu vejo tudo. Com a mente, vejo ainda mais. Passado, futuro, um pouco dos dois."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Grass and Psychic barely touch me. Ground can't reach me at all.",
+        "pt_br": "{sound}. Lutador, Planta e Psíquico mal me atingem. Terrestre nem me alcança."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ice, Rock, Ghost and Dark. Things that ground me, freeze me or cloud my sight. I watch for them.",
+        "pt_br": "{sound}. Elétrico, Gelo, Pedra, Fantasma e Sombrio. Coisas que me derrubam, me congelam ou nublam minha visão. Fico atent{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I stand on one leg and stare at the sun all day. People think I'm strange. I'm watching tomorrow.",
+        "pt_br": "{sound}. Fico num pé só e encaro o sol o dia todo. As pessoas acham estranho. Tô olhando o amanhã."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Birds see the land from above. I see time from above. It's not so different. Everything is a map.",
+        "pt_br": "{sound}. Pássaro vê a terra de cima. Eu vejo o tempo de cima. Não é tão diferente. Tudo é um mapa."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I told the Villager it would rain in an hour. It did. Now he asks me every morning. Hehe.",
+        "pt_br": "{sound}~ Falei pro aldeão que ia chover em uma hora. Choveu. Agora ele me pergunta toda manhã. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Flying is easy. Floating with your mind is easier. I do both at once. It's very relaxing.",
+        "pt_br": "{sound}. Voar é fácil. Flutuar com a mente é mais fácil. Faço os dois ao mesmo tempo. É muito relaxante."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Old peoples carved birds like me on their totems. Watchers. Messengers. I like the job.",
+        "pt_br": "{sound}. Povos antigos esculpiam pássaros como eu nos totens. Vigias. Mensageiros. Gosto do trabalho."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Wide eyes, open wings, quiet mind. I see what's coming before it arrives.",
+        "pt_br": "{sound}. Olho arregalado, asa aberta, mente quieta. Vejo o que vem antes de chegar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... sometimes I see things that haven't happened yet. Sad things. I can't always change them. That's the hardest part.",
+        "pt_br": "{sound}... às vezes vejo coisas que ainda não aconteceram. Coisas tristes. Nem sempre consigo mudar. Essa é a parte mais difícil."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've seen many futures, {trainer}. You're in every one I like.",
+        "pt_br": "{sound}. Já vi muitos futuros, {trainer}. Você tá em todos que eu gosto."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I see a future where you treat me better, {trainer}. It's very blurry. Try harder.",
+        "pt_br": "{sound}. Vejo um futuro em que você me trata melhor, {trainer}. Tá bem embaçado. Esforça mais."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I saw a storm coming tomorrow. Let's camp somewhere sheltered tonight. I already picked the spot.",
+        "pt_br": "{sound}. Vi uma tempestade vindo amanhã. Vamos acampar num lugar protegido hoje. Já escolhi o lugar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone asks me about the future. \"Will I be rich? Will it rain?\" Ask me something interesting for once.",
+        "pt_br": "{sound}. Todo mundo me pergunta do futuro. \"Vou ficar rico? Vai chover?\" Me pergunta algo interessante pra variar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I told the Villager a cow would fall from the sky! Then I lifted one with my mind! Just a little! He fainted! Hehe!",
+        "pt_br": "{sound}! Falei pro aldeão que ia cair uma vaca do céu! Aí levantei uma com a mente! Só um pouquinho! Ele desmaiou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A flock was flying into a storm they couldn't see yet. I warned them. They turned in time.",
+        "pt_br": "{sound}. Um bando tava voando pra uma tempestade que ainda não viam. Avisei. Viraram a tempo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Fly! Float! Spin! See the future! Fly again! What a day!",
+        "pt_br": "{sound}! Voa! Flutua! Gira! Vê o futuro! Voa de novo! Que dia!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I can see the future, is it already written? Or am I seeing just one path of many? I hope it's many.",
+        "pt_br": "{sound}. Se eu consigo ver o futuro, ele já tá escrito? Ou só vejo um caminho entre muitos? Espero que sejam muitos."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Clear sky. Clear mind. I can see far today. Very far.",
+        "pt_br": "{sound}~ Céu limpo. Mente limpa. Consigo ver longe hoje. Muito longe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Storm! Too much noise in the sky AND in my head! Land! Let's land, {trainer}!",
+        "pt_br": "{sound}! Tempestade! Barulho demais no céu E na cabeça! Pousa! Vamos pousar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Dawn. A new day being born. I can see a little of how it'll go. It's a good one.",
+        "pt_br": "{sound}~ Amanhecer. Um dia novo nascendo. Consigo ver um pouco de como vai ser. É um bom dia."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The desert sun. Old totems once stood here. I can feel their echoes. Watchers, like me.",
+        "pt_br": "{sound}. O sol do deserto. Totens antigos ficavam aqui. Sinto os ecos deles. Vigias, como eu."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. So many futures tangled together. Too many to see clearly. Let's fly over it.",
+        "pt_br": "{sound}. Uma vila. Tanto futuro emaranhado. Demais pra ver direito. Vamos voar por cima."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. The past, written down. I see the future, they hold the past. Together we'd know everything.",
+        "pt_br": "{sound}. Livros. O passado, escrito. Eu vejo o futuro, eles guardam o passado. Junt{s:o|a|e}s a gente saberia tudo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I saw this coming. Let's begin.",
+        "pt_br": "{sound}. Saí. Vi isso chegando. Vamos começar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. I saw {foe}'s every move before {foe} made it. Easy.",
+        "pt_br": "{sound}. Vi cada golpe de {foe} antes de ser feito. Fácil."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe}'s future was hidden from me. Dark minds. I couldn't read it. Next time.",
+        "pt_br": "{sound}. O futuro de {foe} tava escondido de mim. Mente sombria. Não consegui ler. Da próxima vez."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... feathers ruffled, mind foggy, {trainer}. I see rest in my near future. Please make it true.",
+        "pt_br": "{sound}... penas arrepiadas, mente nublada, {trainer}. Vejo descanso no meu futuro próximo. Por favor, faz ser verdade."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s future is a blank spot. I can't see anything. It's the only mystery I have left. I like it.",
+        "pt_br": "{sound}. O futuro de {mate} é um ponto em branco. Não vejo nada. É o único mistério que me resta. Gosto disso."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I've seen a thousand tomorrows, {trainer}. The best ones have you in them. Let's go find one.",
+        "pt_br": "{sound}. Já vi mil amanhãs, {trainer}. Os melhores têm você neles. Vamos achar um."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

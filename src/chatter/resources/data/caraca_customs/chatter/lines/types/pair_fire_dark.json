@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Some fires warm. Mine burns things down. I don't apologize for it.",
+        "pt_br": "{sound}. Alguns fogos aquecem. O meu destrói. Não peço desculpa por isso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Psychics can't read me and Ghosts can't scare me. Grass, Ice, Steel melt. I'm a hard flame to deal with.",
+        "pt_br": "{sound}. Os Psíquicos não me leem e os Fantasmas não me assustam. Planta, Gelo, Aço derretem. Sou uma chama difícil de encarar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Ground, Rock, Fighting. Four ways to drown, bury, crush or punch a fire. I know them all.",
+        "pt_br": "{sound}. Água, Terrestre, Pedra, Lutador. Quatro jeitos de afogar, enterrar, esmagar ou socar um fogo. Conheço todos."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Hellfire, they whisper when I pass. Let them. A name like that keeps the road clear.",
+        "pt_br": "{sound}. Fogo do inferno, sussurram quando eu passo. Deixa. Um nome desses deixa a estrada livre."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Everything burns eventually. Forests, villages, promises. I'm just honest about it.",
+        "pt_br": "{sound}. Tudo queima, mais cedo ou mais tarde. Florestas, vilas, promessas. Eu só sou sincer{s:o|a|e} sobre isso."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Cheerful campfires make me sick. Fire isn't cozy. Fire is hunger.",
+        "pt_br": "{sound}. Fogueira alegre me dá enjoo. Fogo não é aconchego. Fogo é fome."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I howled at the edge of the village last night. All the lights went out in fear. Hehe.",
+        "pt_br": "{sound}. Uivei na beira da vila ontem à noite. Todas as luzes se apagaram de medo. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. In the old stories, black hounds with fire in their eyes carried souls away. People still believe it. I don't correct them.",
+        "pt_br": "{sound}. Nas histórias antigas, cães negros com fogo nos olhos levavam almas embora. As pessoas ainda acreditam. Eu não corrijo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Smoke and shadow. That's where I hide. That's where I hunt.",
+        "pt_br": "{sound}. Fumaça e sombra. É onde eu me escondo. É onde eu caço."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. My flame doesn't flicker when I'm scared. Because I'm never scared.",
+        "pt_br": "{sound}. Minha chama não treme quando eu tenho medo. Porque eu nunca tenho medo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Everything I touch turns to ash. You're the only thing I'd never burn, {trainer}. Don't ask me why.",
+        "pt_br": "{sound}. Tudo que eu toco vira cinza. Você é a única coisa que eu nunca queimaria, {trainer}. Não me pergunta por quê."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep testing me, {trainer}. Fires don't warn twice.",
+        "pt_br": "{sound}. Continua me testando, {trainer}. Fogo não avisa duas vezes."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I lie between you and the dark every night. You thought the fire kept the wolves away? That was me.",
+        "pt_br": "{sound}. Deito entre você e o escuro toda noite. Achou que a fogueira afastava os lobos? Era eu."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't smile at me. Don't pet me. Don't name me something cute. I bite. I burn. Both.",
+        "pt_br": "{sound}. Não sorri pra mim. Não me faz carinho. Não me dá nome fofo. Eu mordo. Eu queimo. Os dois."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I lit a fire at the Villager's door and vanished. He thinks the dark itself is burning. Hehe.",
+        "pt_br": "{sound}. Acendi um fogo na porta do aldeão e sumi. Ele acha que a própria escuridão tá queimando. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost pup was shivering in the cold. I lay next to it until dawn. Then I left before it woke. It doesn't need to know what kept it warm.",
+        "pt_br": "{sound}. Um filhotinho perdido tava tremendo no frio. Deitei do lado dele até o amanhecer. Fui embora antes de acordar. Ele não precisa saber o que o esquentou."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm restless. Let's hunt something tonight, {trainer}. Something that deserves it.",
+        "pt_br": "{sound}! Tô inquiet{s:o|a|e}. Vamos caçar alguma coisa hoje, {trainer}. Alguma coisa que mereça."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fire makes light. Light makes shadow. I'm both the flame and what it leaves behind.",
+        "pt_br": "{sound}. Fogo faz luz. Luz faz sombra. Eu sou a chama e o que ela deixa pra trás."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My eyes glow, my flame hides. The best hour to be me.",
+        "pt_br": "{sound}~ Noite. Meus olhos brilham, minha chama se esconde. A melhor hora pra ser eu."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. It steals my flame and leaves me only the dark. I'll keep the dark. I'm still dangerous.",
+        "pt_br": "{sound}. Chuva. Rouba minha chama e me deixa só o escuro. Fico com o escuro. Ainda sou perigos{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. My eyes are the only light out here. Stay close, {trainer}. Or don't. Your choice.",
+        "pt_br": "{sound}. Sem lua. Meus olhos são a única luz aqui fora. Fica perto, {trainer}. Ou não. Você escolhe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Fire, ash, screams in the distance. I don't hate it here. That should probably worry you.",
+        "pt_br": "{sound}. Fogo, cinza, gritos ao longe. Não odeio esse lugar. Isso provavelmente devia te preocupar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Dark trees, thick shadows. My flame looks like eyes from far away. Good. Let them stay away.",
+        "pt_br": "{sound}. Árvores escuras, sombras grossas. De longe minha chama parece olhos. Ótimo. Que fiquem longe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "spooky"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That Villager is looking at me like I'm the end of the world. Maybe I am. Hehe.",
+        "pt_br": "{sound}. Aquele aldeão tá me olhando como se eu fosse o fim do mundo. Talvez eu seja. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Smoke rising. Let's make them nervous.",
+        "pt_br": "{sound}. Saí. Fumaça subindo. Vamos deixar eles nervosos."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} is ashes. Figuratively. This time.",
+        "pt_br": "{sound}. {foe} virou cinza. No sentido figurado. Dessa vez."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} doused me. Remember the smell of smoke, {foe}. I'll find you by it.",
+        "pt_br": "{sound}... {foe} me apagou. Lembra do cheiro de fumaça, {foe}. Vou te achar por ele."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... embers only. Don't fuss, {trainer}. Embers still burn.",
+        "pt_br": "{sound}... só brasas. Não faz alvoroço, {trainer}. Brasa ainda queima."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps sparkling near me. I keep smoking near {mate}. It's a standoff.",
+        "pt_br": "{sound}. {mate} fica brilhando perto de mim. Eu fico soltando fumaça perto de {mate}. É um impasse."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. If the world ends in fire, I'll be there. Next to you, if you'll still have me, {trainer}.",
+        "pt_br": "{sound}. Se o mundo acabar em fogo, eu vou tá lá. Do seu lado, se você ainda me quiser, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

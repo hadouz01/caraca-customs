@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "caraca_customs:fire_stone_helmet",
+    "caraca_customs:fire_stone_chestplate",
+    "caraca_customs:fire_stone_leggings",
+    "caraca_customs:fire_stone_boots",
+    "caraca_customs:leaf_stone_helmet",
+    "caraca_customs:leaf_stone_chestplate",
+    "caraca_customs:leaf_stone_leggings",
+    "caraca_customs:leaf_stone_boots",
+    "caraca_customs:water_stone_helmet",
+    "caraca_customs:water_stone_chestplate",
+    "caraca_customs:water_stone_leggings",
+    "caraca_customs:water_stone_boots",
+    "caraca_customs:moon_stone_helmet",
+    "caraca_customs:moon_stone_chestplate",
+    "caraca_customs:moon_stone_leggings",
+    "caraca_customs:moon_stone_boots",
+    "caraca_customs:ice_stone_helmet",
+    "caraca_customs:ice_stone_chestplate",
+    "caraca_customs:ice_stone_leggings",
+    "caraca_customs:ice_stone_boots",
+    "caraca_customs:dusk_stone_helmet",
+    "caraca_customs:dusk_stone_chestplate",
+    "caraca_customs:dusk_stone_leggings",
+    "caraca_customs:dusk_stone_boots",
+    "caraca_customs:dawn_stone_helmet",
+    "caraca_customs:dawn_stone_chestplate",
+    "caraca_customs:dawn_stone_leggings",
+    "caraca_customs:dawn_stone_boots"
+  ]
+}

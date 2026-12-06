@@ -5,7 +5,9 @@
 	"mixins": [
 		"BerryBlockEntityGrowthMixin",
 		"BerryBlockEntityYieldMixin",
-		"BerryMaxYieldMixin"
+		"BerryBlockTickMixin",
+		"BerryMaxYieldMixin",
+		"FarmBlockTrampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 0

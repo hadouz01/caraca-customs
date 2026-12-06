@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Strong roots, strong fists! I train like a tree grows. Slowly, but nothing knocks me down.",
+        "pt_br": "{sound}! Raízes fortes, punhos fortes! Eu treino como uma árvore cresce. Devagar, mas nada me derruba."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Ground, Rock and Dark barely touch me. A strong body and a green heart.",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Terrestre, Pedra e Sombrio mal me atingem. Corpo forte e coração verde."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Flying types. Four times the pain. Wings, and nothing I can punch from the ground.",
+        "pt_br": "{sound}. Tipos Voador. Quatro vezes a dor. Asas, e nada que eu consiga socar do chão."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Bamboo bends in the wind but never breaks. That's how I fight. Flexible. Unbreakable.",
+        "pt_br": "{sound}. O bambu verga no vento mas nunca quebra. É assim que eu luto. Flexível. Inquebrável."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I meditate among the trees every morning. They teach me patience. I teach them nothing. They don't need me to.",
+        "pt_br": "{sound}. Medito entre as árvores toda manhã. Elas me ensinam paciência. Eu não ensino nada pra elas. Elas não precisam."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A hundred kicks to the training log! It's a dead log! It doesn't mind! Hyah!",
+        "pt_br": "{sound}! Cem chutes no tronco de treino! É um tronco seco! Ele não liga! Hyah!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Leaves can cut. Vines can bind. Fists can break. I use all three.",
+        "pt_br": "{sound}. Folhas cortam. Cipós amarram. Punhos quebram. Eu uso os três."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I trained so hard a flower grew on my head. Sweat makes good fertilizer, I guess.",
+        "pt_br": "{sound}~ Treinei tanto que nasceu uma flor na minha cabeça. Suor deve ser um bom adubo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Root yourself, then strike. That's the forest's martial art. I invented it. Probably.",
+        "pt_br": "{sound}. Se enraíza, depois golpeia. Essa é a arte marcial da floresta. Eu que inventei. Provavelmente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Rain makes me grow and training makes me strong! Today we do both! Outside!",
+        "pt_br": "{sound}! Chuva me faz crescer e treino me faz forte! Hoje a gente faz os dois! Lá fora!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My roots are in your soil now, {trainer}. A tree doesn't leave its ground. Neither will I.",
+        "pt_br": "{sound}. Minhas raízes estão no seu solo agora, {trainer}. Árvore não abandona seu chão. Eu também não."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You don't water me, you don't train me. What exactly do you do, {trainer}?",
+        "pt_br": "{sound}. Você não me rega, não me treina. O que exatamente você faz, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You're tired. Rest in my shade. I'll stand guard. A fighter and a tree. Best guard in the forest.",
+        "pt_br": "{sound}. Você tá cansad{t:o|a|e}. Descansa na minha sombra. Eu fico de guarda. Um lutador e uma árvore. Melhor guarda da floresta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Step on my roots again and I'll show you a leaf punch. It's like a punch. With leaves. It hurts.",
+        "pt_br": "{sound}. Pisa nas minhas raízes de novo e eu te mostro um soco de folha. É tipo um soco. Com folha. Dói."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood very still in the Villager's garden. He tried to water me! Then I bowed! Hehe!",
+        "pt_br": "{sound}! Fiquei bem parad{s:o|a|e} no jardim do aldeão. Ele tentou me regar! Aí eu fiz reverência! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Strength should protect the forest, not cut it down. I guard the young trees. They're slow, but they'll be strong.",
+        "pt_br": "{sound}. A força deve proteger a floresta, não derrubar. Eu guardo as árvores jovens. São lentas, mas vão ser fortes."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Kick! Punch! Grow! Kick! Punch! Grow! I'm getting stronger AND taller!",
+        "pt_br": "{sound}! Chuta! Soca! Cresce! Chuta! Soca! Cresce! Tô ficando mais forte E mais alt{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A tree fights the wind its whole life and never moves. Maybe standing still is a kind of fighting too.",
+        "pt_br": "{sound}. Uma árvore luta com o vento a vida toda e nunca sai do lugar. Talvez ficar parado também seja um tipo de luta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Roots happy, muscles ready! Training in the rain is the best training!",
+        "pt_br": "{sound}! Chuva! Raízes felizes, músculos prontos! Treinar na chuva é o melhor treino!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Dawn. Sun on my leaves, stretch in my limbs. A fighter and a plant wake up the same way. Slowly, toward the light.",
+        "pt_br": "{sound}. Amanhecer. Sol nas folhas, alongamento nos membros. Lutador e planta acordam do mesmo jeito. Devagar, na direção da luz."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night watch in the forest. I'll stand among the trees. Nobody sees me. I see everyone.",
+        "pt_br": "{sound}. Vigia noturna na floresta. Fico entre as árvores. Ninguém me vê. Eu vejo todo mundo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Bamboo! The best training equipment in the world! Bends, bounces, never breaks!",
+        "pt_br": "{sound}! Bambu! O melhor equipamento de treino do mundo! Verga, quica, nunca quebra!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "biome": [
+          "bamboo_jungle",
+          "jungle",
+          "forest"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. That iron giant looks strong. But iron can't grow back. I can. Fair fight?",
+        "pt_br": "{sound}. Aquele gigante de ferro parece forte. Mas ferro não cresce de novo. Eu cresço. Luta justa?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Crops. I respect farmers. They grow things and work hard. Fighters of the soil.",
+        "pt_br": "{sound}. Plantação. Respeito fazendeiros. Fazem as coisas crescerem e trabalham pesado. Lutadores do solo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Roots planted, fists up! Let's go!",
+        "pt_br": "{sound}! Saí! Raízes plantadas, punhos erguidos! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} met the forest's fist! Good fight! Bow!",
+        "pt_br": "{sound}! {foe} conheceu o punho da floresta! Boa luta! Reverência!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} attacked from the sky. I can't punch the sky. Yet.",
+        "pt_br": "{sound}... {foe} veio do céu. Não consigo socar o céu. Ainda."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... leaves torn, body sore. Still rooted, {trainer}. Still here.",
+        "pt_br": "{sound}... folhas rasgadas, corpo dolorido. Ainda enraizad{s:o|a|e}, {trainer}. Ainda aqui."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Sparring in the forest! The trees will be our judges!",
+        "pt_br": "{sound}! {mate}! Treino na floresta! As árvores vão ser nossos juízes!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Grow every day. Train every day. Bend, never break. That's the way of the forest, {trainer}.",
+        "pt_br": "{sound}. Cresce todo dia. Treina todo dia. Verga, nunca quebra. Esse é o caminho da floresta, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

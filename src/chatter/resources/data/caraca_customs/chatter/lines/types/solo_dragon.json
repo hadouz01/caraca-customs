@@ -1,0 +1,427 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. Dragons are meant to rule the skies. Someday I will. For now, I'll rule this road.",
+        "pt_br": "{sound}. Dragões nasceram pra reinar nos céus. Um dia eu vou. Por enquanto, reino nessa estrada."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. My heart beats like a war drum before a fight. Hear it? It's ready.",
+        "pt_br": "{sound}. Meu coração bate como um tambor de guerra antes de uma luta. Ouve? Tá pronto."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound_long}. Ancient dragons walked these lands once. I can feel their echo in the stone.",
+        "pt_br": "{sound_long}. Dragões antigos andaram por essas terras um dia. Sinto o eco deles na pedra."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Ice, Fairy and other dragons. The only things I watch carefully. Everything else, I just ignore.",
+        "pt_br": "{sound}. Gelo, Fada e outros dragões. As únicas coisas que eu observo com cuidado. O resto eu só ignoro."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. I've been told dragons hoard gold. I hoard berries. And memories. And you, {trainer}.",
+        "pt_br": "{sound}. Me disseram que dragões guardam ouro. Eu guardo frutas. E lembranças. E você, {trainer}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Fire, water, grass, electric. They barely scratch my scales. Dragon perks.",
+        "pt_br": "{sound}. Fogo, água, planta, elétrico. Mal arranham minhas escamas. Vantagens de dragão."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Dragons grow slowly. Power worth having takes time. I can wait. I'm very old at waiting.",
+        "pt_br": "{sound}. Dragões crescem devagar. Poder que vale a pena leva tempo. Eu posso esperar. Sou muito antig{s:o|a|e} nisso de esperar."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. Not every trainer can handle a dragon. Most shouldn't try. You can, {trainer}. Barely.",
+        "pt_br": "{sound}. Nem todo treinador aguenta um dragão. A maioria nem devia tentar. Você aguenta, {trainer}. Por pouco."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}! My roar can be heard across the valley. Want to hear it? ...Cover your ears first.",
+        "pt_br": "{sound}! Meu rugido dá pra ouvir do outro lado do vale. Quer ouvir? ...Tapa os ouvidos primeiro."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. Dragons choose one partner for life. I chose you, {trainer}. Don't make me regret it.",
+        "pt_br": "{sound}. Dragões escolhem um parceiro pra vida toda. Eu escolhi você, {trainer}. Não me faz me arrepender."
+      },
+      "when": {
+        "type": "dragon",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I let you touch my scales. Do you know how many have done that and walked away? One. You.",
+        "pt_br": "{sound}. Eu deixo você tocar nas minhas escamas. Sabe quantos fizeram isso e saíram andando? Um. Você."
+      },
+      "when": {
+        "type": "dragon",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. A dragon doesn't obey a trainer it doesn't trust. Earn it. I'm watching.",
+        "pt_br": "{sound}. Um dragão não obedece um treinador em quem não confia. Conquista. Tô de olho."
+      },
+      "when": {
+        "type": "dragon",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. I curled around the campfire so the wind wouldn't reach you. Don't thank me. Dragons protect their treasure.",
+        "pt_br": "{sound}. Me enrolei em volta da fogueira pro vento não chegar em você. Não agradece. Dragões protegem o tesouro deles."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Dragons don't take orders. I take suggestions. From you. Sometimes. On good days.",
+        "pt_br": "{sound}. Dragões não aceitam ordens. Eu aceito sugestões. Suas. Às vezes. Nos dias bons."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I roared at the Wooloo just to watch them roll away. Majestic AND funny.",
+        "pt_br": "{sound}. Rugi pros Wooloo só pra ver eles rolando pra longe. Majestos{s:o|a|e} E engraçad{s:o|a|e}."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Big power should come with a soft heart. Otherwise it just breaks things.",
+        "pt_br": "{sound}. Poder grande devia vir com coração gentil. Senão só quebra as coisas."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! My blood is boiling! Find me something big to fight, {trainer}! The bigger the better!",
+        "pt_br": "{sound}! Meu sangue tá fervendo! Arruma alguma coisa grande pra eu enfrentar, {trainer}! Quanto maior, melhor!"
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound_long}. Dragons outlive almost everyone. I try not to count who I'll outlive.",
+        "pt_br": "{sound_long}. Dragões vivem mais que quase todo mundo. Tento não contar quem eu vou ver partir."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! Rawr! I'm a dragon! A big scary dragon! ...A small scary dragon. Still scary!",
+        "pt_br": "{sound}! Rawr! Eu sou um dragão! Um dragão grande e assustador! ...Um dragão pequeno e assustador. Ainda assustador!"
+      },
+      "when": {
+        "type": "dragon",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've had centuries to learn patience. Most dragons never do. That's why most dragons are alone.",
+        "pt_br": "{sound_long}. Tive séculos pra aprender paciência. A maioria dos dragões nunca aprende. É por isso que a maioria vive sozinha."
+      },
+      "when": {
+        "type": "dragon",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Cold. My scales stiffen. My blood slows. Find me a fire, {trainer}. Now.",
+        "pt_br": "{sound}. Frio. Minhas escamas travam. Meu sangue fica lento. Me acha uma fogueira, {trainer}. Agora."
+      },
+      "when": {
+        "type": "dragon",
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! Lightning and wind! The sky is fighting itself! I want to join in!",
+        "pt_br": "{sound}! Raio e vento! O céu tá brigando com ele mesmo! Quero entrar nessa!"
+      },
+      "when": {
+        "type": "dragon",
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Old stars. I know their names. Dragons named them before people did.",
+        "pt_br": "{sound}. Estrelas antigas. Eu sei o nome delas. Os dragões deram nome antes das pessoas."
+      },
+      "when": {
+        "type": "dragon",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. High peaks. Every dragon in the old stories lived somewhere like this.",
+        "pt_br": "{sound}. Picos altos. Todo dragão das histórias antigas morava num lugar assim."
+      },
+      "when": {
+        "type": "dragon",
+        "biome": [
+          "mountain",
+          "frozen_peaks",
+          "jagged_peaks",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Gold nearby. My claws are itching. A hoard has to start somewhere, {trainer}.",
+        "pt_br": "{sound}. Ouro aqui perto. Minhas garras tão coçando. Um tesouro tem que começar de algum lugar, {trainer}."
+      },
+      "when": {
+        "type": "dragon",
+        "block": [
+          "gold",
+          "gems"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Another dragon rules this place. I can feel it. Old, huge, angry. Good. Let's meet it.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Sinto ele. Velho, enorme, furioso. Ótimo. Vamos conhecer."
+      },
+      "when": {
+        "type": "dragon",
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! Out! Let them see a dragon, {trainer}!",
+        "pt_br": "{sound}! Saí! Deixa eles verem um dragão, {trainer}!"
+      },
+      "when": {
+        "type": "dragon",
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} should have known better than to stand in front of a dragon.",
+        "pt_br": "{sound}. {foe} devia ter pensado melhor antes de ficar na frente de um dragão."
+      },
+      "when": {
+        "type": "dragon",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} beat a dragon. Remember that day, {foe}. It won't happen twice.",
+        "pt_br": "{sound}... {foe} venceu um dragão. Lembra desse dia, {foe}. Não vai acontecer duas vezes."
+      },
+      "when": {
+        "type": "dragon",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... wounded. Not beaten. A dragon is never beaten until it says so.",
+        "pt_br": "{sound}... ferid{s:o|a|e}. Não derrotad{s:o|a|e}. Um dragão nunca é derrotado até ele dizer que foi."
+      },
+      "when": {
+        "type": "dragon",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

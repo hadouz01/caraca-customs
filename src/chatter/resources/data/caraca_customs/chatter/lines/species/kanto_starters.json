@@ -1,0 +1,198 @@
+{
+  "lines": [
+    {
+      "id": "bulbasaur_1",
+      "text": {
+        "en_us": "The bulb on my back is tingling. I think it likes you, {trainer}. {sound}~",
+        "pt_br": "O bulbo nas minhas costas tá formigando. Acho que ele gosta de você, {trainer}. {sound}~"
+      },
+      "when": {
+        "species": "bulbasaur"
+      }
+    },
+    {
+      "id": "bulbasaur_2",
+      "text": {
+        "en_us": "I can carry things with my vines! {trainer}, want me to hold your bag? {sound}!",
+        "pt_br": "Eu consigo carregar coisas com meus cipós! {trainer}, quer que eu segure sua mochila? {sound}!"
+      },
+      "when": {
+        "species": "bulbasaur"
+      }
+    },
+    {
+      "id": "bulbasaur_3",
+      "text": {
+        "en_us": "{sound}! Sunlight makes my bulb grow. Let's stay outside a little longer, {trainer}!",
+        "pt_br": "{sound}! A luz do sol faz meu bulbo crescer. Vamos ficar lá fora mais um pouco, {trainer}!"
+      },
+      "when": {
+        "species": [
+          "bulbasaur",
+          "ivysaur"
+        ],
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "ivysaur_1",
+      "text": {
+        "en_us": "My bud is getting heavy. That means I'm close to blooming. {sound}.",
+        "pt_br": "Meu botão tá ficando pesado. Isso quer dizer que tô perto de florescer. {sound}~"
+      },
+      "when": {
+        "species": "ivysaur"
+      }
+    },
+    {
+      "id": "venusaur_1",
+      "text": {
+        "en_us": "My flower releases a calming scent. Breathe in, {trainer}. {sound}~",
+        "pt_br": "Minha flor solta um perfume calmante. Respira fundo, {trainer}. {sound}~"
+      },
+      "when": {
+        "species": "venusaur"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "venusaur_2",
+      "text": {
+        "en_us": "I'm big, but I'm gentle. Most of the time. {sound}.",
+        "pt_br": "{sound_long}... Eu sou grande, mas sou gentil. Na maior parte do tempo."
+      },
+      "when": {
+        "species": "venusaur"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "charmander_1",
+      "text": {
+        "en_us": "My tail flame shows how I feel. Right now it's really bright! {sound}!",
+        "pt_br": "A chama da minha cauda mostra como eu me sinto. Agora ela tá bem forte! {sound}!"
+      },
+      "when": {
+        "species": "charmander"
+      }
+    },
+    {
+      "id": "charmander_2",
+      "text": {
+        "en_us": "If my tail flame goes out... no, never mind. It won't. {sound}.",
+        "pt_br": "Se a chama da minha cauda apagar... não, esquece. Ela não vai apagar. {sound_long}~"
+      },
+      "when": {
+        "species": [
+          "charmander",
+          "charmeleon"
+        ]
+      }
+    },
+    {
+      "id": "charmander_3",
+      "text": {
+        "en_us": "Can you cover my tail, {trainer}? Please? {sound_long}...",
+        "pt_br": "Você cobre minha caudinha, {trainer}? Por favor? {sound_long}..."
+      },
+      "when": {
+        "species": "charmander",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "charmeleon_1",
+      "text": {
+        "en_us": "I'm not a kid anymore. I can handle tougher fights. {sound}.",
+        "pt_br": "{sound}! Eu não sou mais criança. Aguento lutas mais difíceis."
+      },
+      "when": {
+        "species": "charmeleon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "charizard_1",
+      "text": {
+        "en_us": "I only breathe fire at opponents worthy of it. {sound}.",
+        "pt_br": "Eu só cuspo fogo em oponentes que merecem. {sound}."
+      },
+      "when": {
+        "species": "charizard"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "charizard_2",
+      "text": {
+        "en_us": "{sound_twice}... Climb on, {trainer}. Let's see how high we can fly.",
+        "pt_br": "{sound_twice}... Sobe, {trainer}. Vamos ver o quão alto a gente voa."
+      },
+      "when": {
+        "species": "charizard"
+      }
+    },
+    {
+      "id": "squirtle_1",
+      "text": {
+        "en_us": "Watch this! {sound}! Water Gun! Gotcha! Now you're soaked, hehehe, {trainer}!",
+        "pt_br": "Olha isso! {sound}! Jato d'Água! Te peguei de surpresa, {trainer}! Agora você tá encharcad{t:o|a|e}, hehehe!"
+      },
+      "when": {
+        "species": "squirtle"
+      }
+    },
+    {
+      "id": "squirtle_2",
+      "text": {
+        "en_us": "{sound}, my shell is my home. And now you're my home too, {trainer}.",
+        "pt_br": "{sound}, meu casco é minha casa. E agora você também é, {trainer}."
+      },
+      "when": {
+        "species": [
+          "squirtle",
+          "wartortle"
+        ]
+      }
+    },
+    {
+      "id": "wartortle_1",
+      "text": {
+        "en_us": "My tail is fluffier than ever. Thanks for noticing. {sound}~",
+        "pt_br": "Minha cauda tá mais fofa do que nunca. Obrigad{s:o|a|e} por reparar. {sound_long}~"
+      },
+      "when": {
+        "species": "wartortle"
+      }
+    },
+    {
+      "id": "blastoise_1",
+      "text": {
+        "en_us": "My cannons are ready, {trainer}. Just say the word. {sound}.",
+        "pt_br": "Meus canhões tão prontos, {trainer}. É só falar. {sound_twice}!"
+      },
+      "when": {
+        "species": "blastoise"
+      }
+    },
+    {
+      "id": "blastoise_2",
+      "text": {
+        "en_us": "I can tuck into my shell and tank anything. Let them come. {sound_long}~",
+        "pt_br": "Eu me fecho no casco e aguento qualquer coisa. Que venham. {sound_long}~"
+      },
+      "when": {
+        "species": "blastoise"
+      }
+    }
+  ]
+}

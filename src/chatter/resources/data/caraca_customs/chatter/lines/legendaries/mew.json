@@ -1,0 +1,148 @@
+{
+  "lines": [
+    {
+      "id": "play_1",
+      "text": {
+        "en_us": "Mew~! Catch me if you can, {trainer}! Hehe, you can't! {sound}~",
+        "pt_br": "Mew~! Me pega se for capaz, {trainer}! Hehe, não consegue! {sound}~"
+      },
+      "when": {
+        "species": "mew"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "play_2",
+      "text": {
+        "en_us": "I turned invisible for an hour and you didn't notice, {trainer}. Rude! {sound}.",
+        "pt_br": "Fiquei invisível por uma hora e você nem percebeu, {trainer}. Que falta de educação! {sound}."
+      },
+      "when": {
+        "species": "mew"
+      }
+    },
+    {
+      "id": "play_3",
+      "text": {
+        "en_us": "Let's play a game! I'll transform into something and you guess, {trainer}! {sound_twice}~",
+        "pt_br": "Vamos jogar! {trainer}, eu viro alguma coisa e você adivinha! {sound_twice}~"
+      },
+      "when": {
+        "species": "mew"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "float_1",
+      "text": {
+        "en_us": "{sound_long}... Floating is so much better than walking. You should try it, {trainer}!",
+        "pt_br": "{sound_long}... Flutuar é muito melhor que andar. Você devia tentar, {trainer}!"
+      },
+      "when": {
+        "species": "mew"
+      }
+    },
+    {
+      "id": "know_1",
+      "text": {
+        "en_us": "I know every move there is. All of them! Want to see one, {trainer}? Mew~ {sound}~",
+        "pt_br": "Eu sei todos os golpes que existem. Todos! Quer ver um, {trainer}? Mew~ {sound}~"
+      },
+      "when": {
+        "species": "mew"
+      }
+    },
+    {
+      "id": "know_2",
+      "text": {
+        "en_us": "{sound}, some say every Pokémon came from me. Some say. Hehe~",
+        "pt_br": "{sound}, dizem que todos os Pokémon vieram de mim. Dizem. Hehe~"
+      },
+      "when": {
+        "species": "mew"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bubble_1",
+      "text": {
+        "en_us": "Look, a bubble, {trainer}! I can bounce on it! {sound}~",
+        "pt_br": "Olha, uma bolha, {trainer}! Eu consigo quicar nela! {sound}~"
+      },
+      "when": {
+        "species": "mew"
+      }
+    },
+    {
+      "id": "serious_1",
+      "text": {
+        "en_us": "{sound_twice}... Don't let my giggles fool you, {trainer}. If something threatens you, I'll handle it. Mew.",
+        "pt_br": "{sound_twice}... Não deixe minhas risadinhas te enganarem, {trainer}. Se algo te ameaçar, eu resolvo. Mew."
+      },
+      "when": {
+        "species": "mew"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "serious_2",
+      "text": {
+        "en_us": "I'm the strongest here, you know, {trainer}? I just don't like showing off. Much. {sound_twice}!",
+        "pt_br": "Eu sou {s:o|a|e} mais forte aqui, sabia, {trainer}? Só não gosto de me exibir. Muito. {sound_twice}!"
+      },
+      "when": {
+        "species": "mew"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "mewtwo_1",
+      "text": {
+        "en_us": "Mewtwo is so serious all the time. Someone should teach it to have fun! {sound}~",
+        "pt_br": "O Mewtwo é sério o tempo todo. Alguém devia ensinar ele a se divertir! {sound_twice}!"
+      },
+      "when": {
+        "species": "mew"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "You're my favorite human, {trainer}! Don't tell the others! Mew~ {sound}. (◕ᴗ◕✿)",
+        "pt_br": "Você é meu humano favorito, {trainer}! Não conta pros outros! Mew~ {sound}. (◕ᴗ◕✿)"
+      },
+      "when": {
+        "species": "mew",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound}, the stars told me a secret tonight. I won't tell you, {trainer}. Hehe~",
+        "pt_br": "{sound}, as estrelas me contaram um segredo hoje. {trainer}, não vou te contar. Hehe~"
+      },
+      "when": {
+        "species": "mew",
+        "time": "night",
+        "weather": "clear"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

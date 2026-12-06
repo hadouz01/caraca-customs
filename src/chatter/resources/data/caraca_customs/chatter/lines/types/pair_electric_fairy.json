@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Sparkles AND sparks! Everything I touch glows a little brighter! ✧",
+        "pt_br": "{sound}~ Brilho E faísca! Tudo que eu toco brilha um pouquinho mais! ✧"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Bug, Dark, Electric, Flying and Steel barely touch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Lutador, Inseto, Sombrio, Elétrico, Voador e Aço mal me atingem. Dragões nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground and Poison types. One eats my sparks, the other dims my magic. Mean, both of them.",
+        "pt_br": "{sound}. Tipos Terrestre e Venenoso. Um come minhas faíscas, o outro apaga minha magia. Malvados, os dois."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My sparks are pink and they smell like candy. Science can't explain it. Magic can.",
+        "pt_br": "{sound}. Minhas faíscas são rosa e têm cheiro de doce. A ciência não explica. A magia explica."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I zapped a cloud and it rained glitter! Okay, it was just rain. But it sparkled! Hehe~",
+        "pt_br": "{sound}~ Dei choque numa nuvem e choveu purpurina! Tá, era só chuva. Mas brilhou! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I'm so happy my fur is all fluffy with static! Pet me! ...Gently! It tingles!",
+        "pt_br": "{sound}! Tô tão feliz que meu pelo tá todo fofo de estática! Me faz carinho! ...Devagar! Formiga!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A little spark of joy. That's what I try to give everyone. Literally and the other way.",
+        "pt_br": "{sound}. Uma faisquinha de alegria. É isso que eu tento dar pra todo mundo. Literalmente e no outro sentido."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Cute AND electric. Dragons fear me, and everyone else gets zapped. Don't underestimate the fluff.",
+        "pt_br": "{sound}. Fofura E eletricidade. Dragões me temem, e o resto leva choque. Não subestima o fofinho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Rainbows need sun and rain. I need sun and sparks. And friends. Mostly friends, {trainer}.",
+        "pt_br": "{sound}. Arco-íris precisa de sol e chuva. Eu preciso de sol e faísca. E amigos. Principalmente amigos, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}~ I lit up the campfire with a heart-shaped spark! Did you see it, {trainer}? Did you?",
+        "pt_br": "{sound}~ Acendi a fogueira com uma faísca em formato de coração! Você viu, {trainer}? Viu?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You make my heart go zap, {trainer}! Not a big zap! A happy one! ✧",
+        "pt_br": "{sound}~ Você faz meu coração dar choque, {trainer}! Não um choque grande! Um choque feliz! ✧"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my sparkles are dim today. And my sparks are flat. I wonder why, {trainer}. Hmm.",
+        "pt_br": "{sound}... meu brilho tá fraco hoje. E minhas faíscas tão murchas. Será por quê, {trainer}. Hmm."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Dark night? I'll be your nightlight! A pink, sparkly, happy nightlight! Just for you, {trainer}! (◕‿◕)",
+        "pt_br": "{sound}~ Noite escura? Eu sou sua luz de cabeceira! Rosa, brilhante e feliz! Só pra você, {trainer}! (◕‿◕)"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Call me cute one more time. Go on. See what a cute zap feels like.",
+        "pt_br": "{sound}. Me chama de fof{s:o|a|e} mais uma vez. Vai. Vê como é um choque fofo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I made the Villager's lamps glow pink all night! He thinks his house is enchanted! Hehe~",
+        "pt_br": "{sound}~ Fiz as lâmpadas do aldeão brilharem rosa a noite toda! Ele acha que a casa tá encantada! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A tired little Pokémon needed energy. I shared a tiny spark. Not enough to hurt. Just enough to smile.",
+        "pt_br": "{sound}. Um Pokémon pequenininho cansado precisava de energia. Dividi uma faisquinha. Não o bastante pra machucar. Só o bastante pra sorrir."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Zap! Sparkle! Spin! Zap! I'm a pink lightning bolt of happiness! Wheee!",
+        "pt_br": "{sound}! Zap! Brilha! Gira! Zap! Sou um raio rosa de felicidade! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Is electricity magic, or is magic just electricity we don't understand yet? I like not knowing. It keeps things sparkly.",
+        "pt_br": "{sound}. Eletricidade é magia, ou magia é só eletricidade que a gente ainda não entende? Gosto de não saber. Deixa tudo mais brilhante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Lightning! The sky is sparkling for me! I'm going to sparkle back! ✧",
+        "pt_br": "{sound}! Raio! O céu tá brilhando pra mim! Vou brilhar de volta! ✧"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Sunny day! My sparks look like little stars in the light! So pretty!",
+        "pt_br": "{sound}~ Dia de sol! Minhas faíscas parecem estrelinhas na luz! Tão lindo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. I'll glow soft and pink so you can see the path, {trainer}. Follow my sparkle!",
+        "pt_br": "{sound}~ Noite. Vou brilhar rosinha e suave pra você ver o caminho, {trainer}. Segue meu brilho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Pink flowers everywhere! They match my sparks! This place is perfect!",
+        "pt_br": "{sound}! Flores rosa pra todo lado! Combinam com minhas faíscas! Esse lugar é perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "cherry_grove",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! A lamp! Can I make it pink? Please, {trainer}? Just for a minute?",
+        "pt_br": "{sound}! Uma lâmpada! Posso deixar ela rosa? Por favor, {trainer}? Só um minutinho?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "block": [
+          "redstone",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Cake! Pink frosting! Candy sparks! Best day ever!",
+        "pt_br": "{sound}! Bolo! Cobertura rosa! Faísca de doce! Melhor dia de todos!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello, everyone! Sparkle sparkle zap! ✧",
+        "pt_br": "{sound}~ Oi, pessoal! Brilha brilha zap! ✧"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got sparkled AND zapped! Hehe~ Cute power!",
+        "pt_br": "{sound}~ {foe} levou brilho E choque! Hehe~ Poder fofo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} dimmed all my sparkles. That's so mean. I'll recharge. Prettier.",
+        "pt_br": "{sound}... {foe} apagou todo o meu brilho. Isso é tão malvado. Vou recarregar. Mais bonit{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my sparkle is out and my spark is low, {trainer}. Something sweet and some sun, please.",
+        "pt_br": "{sound}... meu brilho apagou e minha faísca tá baixa, {trainer}. Alguma coisa doce e um pouco de sol, por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}! Let's make the sky glow together! You do the lightning, I'll do the sparkle!",
+        "pt_br": "{sound}~ {mate}! Vamos fazer o céu brilhar junto! Você faz o raio, eu faço o brilho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ],
+        "mate_type": "electric"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ A spark for the dark, a sparkle for the heart. That's what I'm here for, {trainer}! ✧",
+        "pt_br": "{sound}~ Uma faísca pro escuro, um brilho pro coração. É pra isso que eu tô aqui, {trainer}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

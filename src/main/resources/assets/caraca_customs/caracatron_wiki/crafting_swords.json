@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:swords",
+  "order": 14,
+  "title": {
+    "en_us": "Sword",
+    "pt_br": "Espada"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "2 of the material on top of 1 stick.",
+        "pt_br": "2 do material em cima de 1 graveto."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every sword the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de espada que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

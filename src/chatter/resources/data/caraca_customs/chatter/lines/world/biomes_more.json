@@ -1,0 +1,730 @@
+{
+  "lines": [
+    {
+      "id": "fo_01",
+      "text": {
+        "en_us": "{sound}~ Birdsong, rustling leaves, soft ground. Forests always sound alive.",
+        "pt_br": "{sound}~ Canto de passarinho, folha farfalhando, chão macio. Floresta sempre parece viva."
+      },
+      "when": {
+        "biome": [
+          "forest",
+          "birch_forest",
+          "old_growth_birch_forest",
+          "flower_forest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fo_02",
+      "text": {
+        "en_us": "{sound}. Something is watching us from the bushes. Probably a Pidgey. Probably.",
+        "pt_br": "{sound}. Tem alguma coisa olhando a gente das moitas. Provavelmente um Pidgey. Provavelmente."
+      },
+      "when": {
+        "biome": [
+          "forest",
+          "birch_forest",
+          "old_growth_birch_forest",
+          "flower_forest"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fo_03",
+      "text": {
+        "en_us": "{sound}! So many trees to hide behind! Bet you can't find me, {trainer}!",
+        "pt_br": "{sound}! Tanta árvore pra se esconder! Aposto que você não me acha, {trainer}!"
+      },
+      "when": {
+        "biome": [
+          "forest",
+          "birch_forest",
+          "old_growth_birch_forest",
+          "flower_forest"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "df_01",
+      "text": {
+        "en_us": "{sound}... the leaves are so thick it's almost night under them. Let's keep moving, {trainer}.",
+        "pt_br": "{sound}... as folhas são tão fechadas que embaixo delas é quase noite. Vamos continuar andando, {trainer}."
+      },
+      "when": {
+        "biome": "dark_forest",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "df_02",
+      "text": {
+        "en_us": "{sound}. Giant mushrooms between the trees. Something big must eat those.",
+        "pt_br": "{sound}. Cogumelos gigantes no meio das árvores. Alguma coisa grande deve comer isso."
+      },
+      "when": {
+        "biome": "dark_forest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tg_01",
+      "text": {
+        "en_us": "{sound}~ Tall pines, cold air, the smell of resin. A quiet forest.",
+        "pt_br": "{sound}~ Pinheiro alto, ar frio, cheiro de resina. Uma floresta quietinha."
+      },
+      "when": {
+        "biome": [
+          "taiga",
+          "old_growth_pine_taiga",
+          "old_growth_spruce_taiga",
+          "snowy_taiga"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tg_02",
+      "text": {
+        "en_us": "{sound}. Sweet berry bushes under the pines. Careful, they prick, {trainer}.",
+        "pt_br": "{sound}. Arbusto de frutinha doce embaixo dos pinheiros. Cuidado, eles espetam, {trainer}."
+      },
+      "when": {
+        "biome": [
+          "taiga",
+          "old_growth_pine_taiga",
+          "old_growth_spruce_taiga",
+          "snowy_taiga"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "jg_01",
+      "text": {
+        "en_us": "{sound}! Vines, giant trees, cocoa pods everywhere! The jungle is so loud!",
+        "pt_br": "{sound}! Cipó, árvore gigante, cacau pra todo lado! A selva é tão barulhenta!"
+      },
+      "when": {
+        "biome": [
+          "jungle",
+          "bamboo_jungle",
+          "sparse_jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "jg_02",
+      "text": {
+        "en_us": "{sound}. Something just swung between the trees. {trainer}, a monkey? An Aipom? Something with a long tail.",
+        "pt_br": "{sound}. Alguma coisa acabou de se balançar entre as árvores. {trainer}, um macaco? Um Aipom? Alguma coisa de cauda comprida."
+      },
+      "when": {
+        "biome": [
+          "jungle",
+          "bamboo_jungle",
+          "sparse_jungle"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "jg_03",
+      "text": {
+        "en_us": "{sound}. Hot, sticky, buzzing. Everything here is damp. Even the air.",
+        "pt_br": "{sound}. Quente, abafado, zumbindo. Tudo aqui é úmido. Até o ar."
+      },
+      "when": {
+        "biome": [
+          "jungle",
+          "bamboo_jungle",
+          "sparse_jungle"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "cg_01",
+      "text": {
+        "en_us": "{sound}~ Pink petals floating down. It's like the trees are smiling at us.",
+        "pt_br": "{sound}~ Pétala rosa caindo devagar. Parece que as árvores tão sorrindo pra gente."
+      },
+      "when": {
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cg_02",
+      "text": {
+        "en_us": "{sound}~ The petals cover the ground like a soft carpet. Let's walk slowly here, {trainer}.",
+        "pt_br": "{sound}~ As pétalas cobrem o chão que nem um tapete macio. {trainer}, vamos andar devagar aqui."
+      },
+      "when": {
+        "biome": "cherry_grove"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mf_01",
+      "text": {
+        "en_us": "{sound}! The ground is purple and the cows are covered in mushrooms! What is this place, {trainer}?",
+        "pt_br": "{sound}! O chão é roxo e as vacas tão cobertas de cogumelo! Que lugar é esse, {trainer}?"
+      },
+      "when": {
+        "biome": "mushroom_fields"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mf_02",
+      "text": {
+        "en_us": "{sound}. No monsters ever come here, they say. Just mushrooms and quiet.",
+        "pt_br": "{sound}. Dizem que monstro nenhum vem pra cá. Só cogumelo e silêncio."
+      },
+      "when": {
+        "biome": "mushroom_fields"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dd_01",
+      "text": {
+        "en_us": "{sound}... shhh. Every step echoes here. Something down here listens.",
+        "pt_br": "{sound}... shhh. Todo passo ecoa aqui. Tem alguma coisa aqui embaixo escutando."
+      },
+      "when": {
+        "biome": "deep_dark"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "dd_02",
+      "text": {
+        "en_us": "{sound}... the walls are breathing. That blue moss is everywhere. Let's go back up, {trainer}.",
+        "pt_br": "{sound}... as paredes tão respirando. Esse musgo azul tá por todo lado. Vamos voltar pra cima, {trainer}."
+      },
+      "when": {
+        "biome": "deep_dark"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lc_01",
+      "text": {
+        "en_us": "{sound}~ A cave full of plants! Glowing berries hanging from the ceiling!",
+        "pt_br": "{sound}~ Uma caverna cheia de planta! Frutinha brilhante pendurada no teto!"
+      },
+      "when": {
+        "biome": "lush_caves"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "lc_02",
+      "text": {
+        "en_us": "{sound}. Moss, little pools, roots hanging down. Caves can be pretty after all.",
+        "pt_br": "{sound}. Musgo, poçinhas, raiz pendurada. Caverna pode ser bonita afinal."
+      },
+      "when": {
+        "biome": "lush_caves"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dc_01",
+      "text": {
+        "en_us": "{sound}. Pointy rocks hanging from the ceiling. Don't stand right under them, {trainer}.",
+        "pt_br": "{sound}. Pedra pontuda pendurada no teto. Não fica bem embaixo delas, {trainer}."
+      },
+      "when": {
+        "biome": "dripstone_caves"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "dc_02",
+      "text": {
+        "en_us": "{sound}... drip... drip... drip. This cave is slowly growing its own teeth.",
+        "pt_br": "{sound}... pinga... pinga... pinga. Essa caverna tá criando os próprios dentes devagar."
+      },
+      "when": {
+        "biome": "dripstone_caves"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bl_01",
+      "text": {
+        "en_us": "{sound}. Red, orange, yellow stripes in the rock. Like the sunset turned to stone.",
+        "pt_br": "{sound}. Listras vermelhas, laranjas e amarelas na pedra. Parece o pôr do sol virado pedra."
+      },
+      "when": {
+        "biome": [
+          "badlands",
+          "eroded_badlands",
+          "wooded_badlands"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bl_02",
+      "text": {
+        "en_us": "{sound}. Dry, hot, dusty. Even the cacti look thirsty here.",
+        "pt_br": "{sound}. Seco, quente, poeirento. Até os cactos parecem com sede aqui."
+      },
+      "when": {
+        "biome": [
+          "badlands",
+          "eroded_badlands",
+          "wooded_badlands"
+        ],
+        "not_likes": "heat"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "oc_01",
+      "text": {
+        "en_us": "{sound}~ The sea goes on forever. Waves after waves after waves.",
+        "pt_br": "{sound}~ O mar não acaba nunca. Onda atrás de onda atrás de onda."
+      },
+      "when": {
+        "biome": [
+          "ocean",
+          "warm_ocean",
+          "lukewarm_ocean",
+          "cold_ocean"
+        ],
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "oc_02",
+      "text": {
+        "en_us": "{sound}. Squids, fish, seagrass... a whole world under those waves.",
+        "pt_br": "{sound}. Lula, peixe, capim marinho... um mundo inteiro debaixo dessas ondas."
+      },
+      "when": {
+        "biome": [
+          "ocean",
+          "warm_ocean",
+          "lukewarm_ocean",
+          "cold_ocean"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "do_01",
+      "text": {
+        "en_us": "{sound}... the water here is so deep it turns black. Something big could be down there.",
+        "pt_br": "{sound}... a água aqui é tão funda que fica preta. Pode ter alguma coisa grande lá embaixo."
+      },
+      "when": {
+        "biome": "deep_ocean"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "do_02",
+      "text": {
+        "en_us": "{sound}. Guardians live near the old temples down there. One-eyed fish that shoot beams. No thanks.",
+        "pt_br": "{sound}. Os Guardiões vivem perto dos templos antigos lá embaixo. Peixe de um olho só que solta raio. Não, obrigad{s:o|a|o}."
+      },
+      "when": {
+        "biome": "deep_ocean"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sw_01",
+      "text": {
+        "en_us": "{sound}. Green water, lily pads, roots in the mud. Lots of frogs croaking somewhere.",
+        "pt_br": "{sound}. Água verde, vitória-régia, raiz na lama. Um monte de sapo coaxando em algum lugar."
+      },
+      "when": {
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sw_02",
+      "text": {
+        "en_us": "{sound}. The mud here grabs your feet, {trainer}. Every step goes squelch.",
+        "pt_br": "{sound}. A lama daqui gruda nos pés, {trainer}. Todo passo faz tchuc."
+      },
+      "when": {
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ],
+        "not_likes": "wet"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sv_01",
+      "text": {
+        "en_us": "{sound}~ Golden grass and flat-topped trees. The sun feels big out here.",
+        "pt_br": "{sound}~ Grama dourada e árvore de copa reta. O sol parece enorme aqui."
+      },
+      "when": {
+        "biome": [
+          "savanna",
+          "savanna_plateau",
+          "windswept_savanna"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sv_02",
+      "text": {
+        "en_us": "{sound}! Horses and llamas run free out here. So much open ground!",
+        "pt_br": "{sound}! Os cavalos e as lhamas correm livres aqui. Quanto chão aberto!"
+      },
+      "when": {
+        "biome": [
+          "savanna",
+          "savanna_plateau",
+          "windswept_savanna"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sv_03",
+      "text": {
+        "en_us": "{sound}! Nothing in the way for miles! Race you to that tree, {trainer}!",
+        "pt_br": "{sound}! Nada no caminho por quilômetros! Aposto corrida até aquela árvore, {trainer}!"
+      },
+      "when": {
+        "biome": [
+          "savanna",
+          "savanna_plateau",
+          "windswept_savanna"
+        ],
+        "moves": "walk"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bc_01",
+      "text": {
+        "en_us": "{sound}~ Waves rolling in, rolling out. The sand is warm.",
+        "pt_br": "{sound}~ Onda chegando, onda indo. A areia tá quentinha."
+      },
+      "when": {
+        "biome": "beach",
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bc_02",
+      "text": {
+        "en_us": "{sound}. Little turtle tracks in the sand. Going straight to the water.",
+        "pt_br": "{sound}. Rastrinho de tartaruga na areia. Indo direto pra água."
+      },
+      "when": {
+        "biome": "beach"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "rv_01",
+      "text": {
+        "en_us": "{sound}~ The water runs and runs. I wonder where it's going.",
+        "pt_br": "{sound}~ A água corre e corre. Fico imaginando pra onde ela vai."
+      },
+      "when": {
+        "biome": "river",
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rv_02",
+      "text": {
+        "en_us": "{sound}. The river bends over there. Let's follow it a little, {trainer}. Rivers always lead somewhere.",
+        "pt_br": "{sound}. O rio faz uma curva ali. Vamos seguir ele um pouco, {trainer}. Rio sempre leva a algum lugar."
+      },
+      "when": {
+        "biome": "river"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sn_01",
+      "text": {
+        "en_us": "{sound}! Everything is white! The snow crunches under every step!",
+        "pt_br": "{sound}! Tá tudo branco! A neve estala a cada passo!"
+      },
+      "when": {
+        "biome": [
+          "snowy_plains",
+          "ice_spikes",
+          "frozen_peaks",
+          "jagged_peaks",
+          "snowy_slopes",
+          "grove",
+          "frozen_river"
+        ],
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sn_02",
+      "text": {
+        "en_us": "{sound}... white everywhere and cold everywhere. Let's not stay long, {trainer}.",
+        "pt_br": "{sound}... branco pra todo lado e frio pra todo lado. Vamos não ficar muito, {trainer}."
+      },
+      "when": {
+        "biome": [
+          "snowy_plains",
+          "ice_spikes",
+          "frozen_peaks",
+          "jagged_peaks",
+          "snowy_slopes",
+          "grove",
+          "frozen_river"
+        ],
+        "dislikes": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sn_03",
+      "text": {
+        "en_us": "{sound}. Look, tracks in the snow, {trainer}. Something small passed here not long ago.",
+        "pt_br": "{sound}. Olha, pegada na neve, {trainer}. Alguma coisa pequena passou aqui faz pouco."
+      },
+      "when": {
+        "biome": [
+          "snowy_plains",
+          "ice_spikes",
+          "frozen_peaks",
+          "jagged_peaks",
+          "snowy_slopes",
+          "grove",
+          "frozen_river"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fl_01",
+      "text": {
+        "en_us": "{sound}~ So many flowers! The bees must love it here. I love it here.",
+        "pt_br": "{sound}~ Quanta flor! As abelhas devem adorar aqui. Eu adoro aqui."
+      },
+      "when": {
+        "biome": [
+          "meadow",
+          "flower_forest",
+          "sunflower_plains"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fl_02",
+      "text": {
+        "en_us": "{sound}~ The air smells sweet. Let's walk slowly and smell everything, {trainer}.",
+        "pt_br": "{sound}~ O ar tem cheiro doce. Vamos andar devagar e cheirar tudo, {trainer}."
+      },
+      "when": {
+        "biome": [
+          "meadow",
+          "flower_forest",
+          "sunflower_plains"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mt_01",
+      "text": {
+        "en_us": "{sound}! So high! The wind up here is strong!",
+        "pt_br": "{sound}! Tão alto! O vento aqui em cima é forte!"
+      },
+      "when": {
+        "biome": [
+          "mountain",
+          "hill",
+          "windswept_hills",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mt_02",
+      "text": {
+        "en_us": "{sound}... it's a long way down from here. Walk on the inside of the path.",
+        "pt_br": "{sound}... daqui é uma queda longa. Anda pelo lado de dentro do caminho."
+      },
+      "when": {
+        "biome": [
+          "mountain",
+          "hill",
+          "windswept_hills",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "de_01",
+      "text": {
+        "en_us": "{sound}. Sand, cacti, and a pyramid in the distance. Who built that, {trainer}?",
+        "pt_br": "{sound}. Areia, cacto e uma pirâmide lá longe. Quem construiu aquilo, {trainer}?"
+      },
+      "when": {
+        "biome": "desert"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "de_02",
+      "text": {
+        "en_us": "{sound}... no shade anywhere. Let's find a village with a well, {trainer}.",
+        "pt_br": "{sound}... nenhuma sombra em lugar nenhum. Vamos achar uma vila com poço, {trainer}."
+      },
+      "when": {
+        "biome": "desert",
+        "not_likes": "heat"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "pn_01",
+      "text": {
+        "en_us": "{sound}~ Grass as far as I can see, and a soft breeze over it.",
+        "pt_br": "{sound}~ Grama até onde dá pra ver, e uma brisa leve por cima."
+      },
+      "when": {
+        "biome": "plains"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pn_02",
+      "text": {
+        "en_us": "{sound}. Cows over there, horses over there. The plains feed everyone.",
+        "pt_br": "{sound}. Vaca ali, cavalo lá. O campo alimenta todo mundo."
+      },
+      "when": {
+        "biome": "plains"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

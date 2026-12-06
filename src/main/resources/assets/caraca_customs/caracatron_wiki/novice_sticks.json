@@ -1,0 +1,37 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "minecraft:stick",
+  "order": 6,
+  "title": {
+    "en_us": "Making Sticks",
+    "pt_br": "Fazendo Gravetos"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Put **2 planks one on top of the other** in any crafting grid and you get **4 sticks**.",
+        "pt_br": "Coloque **2 tábuas uma em cima da outra** em qualquer grade de criação e você ganha **4 gravetos**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": "minecraft:stick"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Sticks are the handle of every tool and weapon, and go into torches, ladders and fences. Leaves and dead bushes sometimes drop them too.",
+        "pt_br": "Gravetos são o cabo de toda ferramenta e arma, e vão em tochas, escadas de mão e cercas. Folhas e arbustos secos às vezes também dão gravetos."
+      }
+    }
+  ]
+}

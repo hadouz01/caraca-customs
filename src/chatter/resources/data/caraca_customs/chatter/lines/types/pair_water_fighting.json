@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Training in the river! The current pushes, I push back! Every day I get stronger!",
+        "pt_br": "{sound}! Treino no rio! A correnteza empurra, eu empurro de volta! Todo dia fico mais forte!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel, Rock, Bug and Dark. Most of them can't break a body trained by waves.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço, Pedra, Inseto e Sombrio. A maioria não quebra um corpo treinado pelas ondas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric, Flying, Psychic, Fairy. Five things that don't care how hard I train.",
+        "pt_br": "{sound}. Planta, Elétrico, Voador, Psíquico, Fada. Cinco coisas que não ligam pro quanto eu treino."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Water is soft, but it carves stone. Fists are hard, but they break. I want to be both.",
+        "pt_br": "{sound}. A água é macia, mas esculpe a pedra. Punhos são resistentes, mas quebram. Quero ser os dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Swimming against the current every morning. It's not about winning. It's about not stopping.",
+        "pt_br": "{sound}. Nadar contra a correnteza toda manhã. Não é sobre vencer. É sobre não parar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A waterfall! Let me stand under it! Best training in the world! Hnnngh!",
+        "pt_br": "{sound}! Uma cachoeira! Me deixa ficar debaixo dela! Melhor treino do mundo! Hnnngh!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Waves don't stop. Neither do I. Hit me again. I'm still here.",
+        "pt_br": "{sound}. As ondas não param. Eu também não. Me acerta de novo. Ainda tô aqui."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I punched the river so hard a fish flew out. It looked very surprised. So did I.",
+        "pt_br": "{sound}~ Soquei o rio tão forte que um peixe voou pra fora. Ele pareceu muito surpreso. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Calm like a lake, strike like a wave. That's what my master said. I'm still working on the calm part.",
+        "pt_br": "{sound}. Calmo como um lago, golpe como uma onda. Foi o que meu mestre disse. Ainda tô trabalhando na parte calma."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Stand on the shore and watch, {trainer}! I'll swim to that rock and back! Twice!",
+        "pt_br": "{sound}! Fica na margem olhando, {trainer}! Vou nadar até aquela pedra e voltar! Duas vezes!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'd swim through any storm to reach you, {trainer}. That's not a promise. That's a fact.",
+        "pt_br": "{sound}. Eu nadaria por qualquer tempestade pra chegar em você, {trainer}. Isso não é promessa. É fato."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You skip training and expect me to win? Get in the river, {trainer}. Then we'll talk.",
+        "pt_br": "{sound}. Você pula o treino e espera que eu vença? Entra no rio, {trainer}. Aí a gente conversa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You're tired. Let me carry you across the river. I need the extra weight for training anyway.",
+        "pt_br": "{sound}. Você tá cansad{t:o|a|e}. Deixa eu te levar pelo rio. Preciso do peso extra pro treino mesmo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Splash me one more time and I'll show you what a real wave feels like.",
+        "pt_br": "{sound}. Joga água em mim mais uma vez e eu te mostro como é uma onda de verdade."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I punched the water next to the Villager's boat. Huge splash! He's soaked! Hehe!",
+        "pt_br": "{sound}! Soquei a água do lado do barco do aldeão. Splash enorme! Ele ficou encharcado! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was drowning in the rapids. I swam in and pulled it out. That's what strength is for.",
+        "pt_br": "{sound}. Um Pokémon tava se afogando na correnteza. Nadei e puxei ele pra fora. É pra isso que serve a força."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Laps! Laps in the lake! A hundred! Then punches underwater! Then more laps!",
+        "pt_br": "{sound}! Voltas! Voltas no lago! Cem! Depois socos debaixo d'água! Depois mais voltas!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A river never fights the rock. It just keeps going until the rock gives up. Maybe that's the strongest kind of fighting.",
+        "pt_br": "{sound}. Um rio nunca briga com a pedra. Só continua até a pedra desistir. Talvez esse seja o tipo mais forte de luta."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! Training in the rain! The sky is my waterfall today!",
+        "pt_br": "{sound}! Chuva! Treino na chuva! O céu é minha cachoeira hoje!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Dawn swim. Cold water, clear head. The best way to start a day.",
+        "pt_br": "{sound}. Nado do amanhecer. Água gelada, cabeça limpa. O melhor jeito de começar o dia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night watch by the water. The sound of the waves keeps me alert. Sleep, {trainer}.",
+        "pt_br": "{sound}. Vigia noturna na beira da água. O som das ondas me mantém alerta. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Water and open space! The perfect dojo! Let's train here, {trainer}!",
+        "pt_br": "{sound}! Água e espaço aberto! O dojô perfeito! Vamos treinar aqui, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "biome": [
+          "beach",
+          "river",
+          "ocean"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! In the water! Every punch is harder here! That's the point!",
+        "pt_br": "{sound}! Na água! Todo soco é mais difícil aqui! É esse o objetivo!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That iron giant looks strong. Iron rusts in water, though. Hehe. Fair fight?",
+        "pt_br": "{sound}. Aquele gigante de ferro parece forte. Mas ferro enferruja na água. Hehe. Luta justa?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Stance ready, splash ready! Bring it on!",
+        "pt_br": "{sound}! Saí! Postura pronta, água pronta! Pode vir!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} met the force of the waves and fell! Good fight! Bow!",
+        "pt_br": "{sound}! {foe} encontrou a força das ondas e caiu! Boa luta! Reverência!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} was stronger today. Tomorrow I swim against a stronger current.",
+        "pt_br": "{sound}... {foe} foi mais forte hoje. Amanhã eu nado contra uma correnteza mais forte."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... sore and soaked. Still standing, {trainer}. Barely. Let me float a bit.",
+        "pt_br": "{sound}... dolorid{s:o|a|e} e encharcad{s:o|a|e}. Ainda de pé, {trainer}. Por pouco. Me deixa boiar um pouco."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Race across the lake and spar on the other side! Loser cooks dinner!",
+        "pt_br": "{sound}! {mate}! Corrida até o outro lado do lago e treino lá! Quem perder faz o jantar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Soft as water, firm as a fist. Every day a little more of both.",
+        "pt_br": "{sound}. Macio como água, firme como um punho. Todo dia um pouco mais dos dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

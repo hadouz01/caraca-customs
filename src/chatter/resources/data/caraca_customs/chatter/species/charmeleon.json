@@ -1,0 +1,10 @@
+{
+  "sounds": [
+    "Char",
+    "Charr",
+    "Meleon"
+  ],
+  "bodies": [
+    "lizard"
+  ]
+}

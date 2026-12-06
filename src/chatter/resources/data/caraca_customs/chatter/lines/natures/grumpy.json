@@ -1,0 +1,411 @@
+{
+  "lines": [
+    {
+      "id": "grump_1",
+      "text": {
+        "en_us": "Ugh. More walking. Great. Couldn't you build a minecart track or something, {trainer}? {sound}.",
+        "pt_br": "Argh, {trainer}. Mais caminhada. Ótimo. Não dava pra construir um trilho de carrinho de mina, não? {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grump_2",
+      "text": {
+        "en_us": "Don't talk to me before I've had my berry, {trainer}. {sound_long}~",
+        "pt_br": "{trainer}, não fala comigo antes de eu comer minha fruta. {sound_long}~"
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "grump_3",
+      "text": {
+        "en_us": "That Pokémon over there looked at me funny. I didn't like it. {sound_long}~",
+        "pt_br": "Aquele Pokémon ali me olhou torto. Não gostei. {sound_long}~"
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "grump_4",
+      "text": {
+        "en_us": "I'm not angry. This is just my face. {sound}.",
+        "pt_br": "Eu não tô brav{s:o|a|e}. Essa é só a minha cara. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "fight_1",
+      "text": {
+        "en_us": "If something attacks us, I'll handle it. Gladly. {sound}.",
+        "pt_br": "Se algo atacar a gente, eu resolvo. Com prazer. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "Rain. Of course it's raining. {sound}.",
+        "pt_br": "Chuva. Claro que tá chovendo. {sound}."
+      },
+      "when": {
+        "nature": "grumpy",
+        "weather": "rain",
+        "not_likes": "rain"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "...Fine. You're not that bad, {trainer}. Don't tell anyone I said that. {sound}.",
+        "pt_br": "...Tá. Você não é tão ruim assim, {trainer}. Não conta pra ninguém que eu disse isso. {sound}."
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "{trainer}, leave me alone for a bit, will you? {sound}.",
+        "pt_br": "Me deixa um pouco em paz, pode ser, {trainer}? {sound}."
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... Too bright. Too loud. Too many Pidgey. Today is a bad day.",
+        "pt_br": "{sound_long}... Claro demais. Barulhento demais. Pidgey demais. Hoje é um dia ruim."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "If you're going to talk, at least say something useful, {trainer}. {sound}.",
+        "pt_br": "Se for falar, pelo menos fala algo útil, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... The others are too noisy. Let's walk ahead, just us, {trainer}.",
+        "pt_br": "{sound_long}... Os outros são barulhentos demais. {trainer}, vamos andar na frente, só a gente."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "I'm not sulking. I'm thinking. Angrily. {sound_long}~",
+        "pt_br": "Não tô emburrad{s:o|a|e}. Tô pensando. Com raiva. {sound_long}~"
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Why is the sun so bright. Nobody asked for that.",
+        "pt_br": "{sound}. Por que o sol tá tão forte. Ninguém pediu isso."
+      },
+      "when": {
+        "nature": "grumpy",
+        "weather": "clear",
+        "time": "day",
+        "not_likes": "sun"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I'm walking. I'm walking. Stop checking on me. {sound}.",
+        "pt_br": "Tô andando. Tô andando. Para de ficar me olhando. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. That Pokémon sang. Badly. I want my ears back.",
+        "pt_br": "{sound}. Aquele Pokémon cantou. Mal. Quero meus ouvidos de volta."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "If one more Zubat flies near me, I'm going to have words with it. {sound}.",
+        "pt_br": "Se mais um Zubat voar perto de mim, vou ter uma conversa séria com ele. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Fine. I'll fight. But I'm complaining the whole time.",
+        "pt_br": "{sound}. Tá. Eu luto. Mas vou reclamar o tempo todo."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "The grass is too wet, the rocks are too hard and my mood is too sour. {sound}.",
+        "pt_br": "A grama tá molhada demais, as pedras duras demais e meu humor azedo demais. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Don't sing, {trainer}. Please. I'm begging.",
+        "pt_br": "{sound}. {trainer}, não canta. Por favor. Tô implorando."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Everyone's so happy. What's the occasion, {trainer}? Nothing? Ugh. {sound}.",
+        "pt_br": "Todo mundo tão feliz. Qual a ocasião, {trainer}? Nenhuma? Argh. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "Five minutes of silence. No Villagers mumbling, no Chickens clucking. Is that so much to ask, {trainer}? {sound}.",
+        "pt_br": "Cinco minutos de silêncio. Sem Aldeão resmungando, sem Galinha cacarejando. É pedir muito, {trainer}? {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I'm not ignoring you, {trainer}. I'm choosing not to respond. Different thing. {sound}.",
+        "pt_br": "{trainer}, não tô te ignorando. Tô escolhendo não responder. É diferente. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. The berries were too sour. Or too sweet. Something was wrong with them.",
+        "pt_br": "{sound}. As frutas tavam azedas demais. Ou doces demais. Alguma coisa tava errada."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Who decided we walk this way, {trainer}? Bad decision. {sound}. Keep going anyway.",
+        "pt_br": "Quem decidiu que a gente vai por aqui, {trainer}? Péssima decisão. {sound}. Continua mesmo assim."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. Yes, I'm frowning. It's my resting face. Leave it.",
+        "pt_br": "{sound}. Sim, tô de cara feia. É minha cara normal. Deixa."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "That trainer's Pokémon looked at me funny. I'm keeping track. {sound}.",
+        "pt_br": "O Pokémon daquele treinador me olhou torto. Tô anotando. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. I'll be in a better mood after food. Maybe. Don't count on it, {trainer}.",
+        "pt_br": "{sound}. Vou ficar de melhor humor depois de comer. Talvez. Não conta com isso, {trainer}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "Loud noises. Bright lights. Cheerful Pokémon. My three enemies. {sound}.",
+        "pt_br": "Barulho alto. Luz forte. Pokémon animado. Meus três inimigos. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound_twice}. I said I'm FINE. Fine. Totally fine. Hmph.",
+        "pt_br": "{sound_twice}. Eu disse que tô BEM. Bem. Totalmente bem. Hunf."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "Wake me if there's a battle. Otherwise, don't. {sound}.",
+        "pt_br": "Me acorda se tiver batalha. Senão, não. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. The bugs here are the worst. Everything here is the worst.",
+        "pt_br": "{sound}. Os insetos daqui são os piores. Tudo aqui é o pior."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I don't do \"fun.\" I do \"results.\" {sound}.",
+        "pt_br": "Eu não faço \"diversão\". Eu faço \"resultado\". {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. You again, {trainer}. ...Fine. You're the least annoying one here.",
+        "pt_br": "{sound}. Você de novo, {trainer}. ...Tá. Você é o menos irritante daqui."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "My patience is short today. Shorter than usual. Which is very short. {sound}.",
+        "pt_br": "Minha paciência tá curta hoje. Mais curta que o normal. Que já é bem curta. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "Next time, pick a path without so much mud. Or so many Slimes. {sound}.",
+        "pt_br": "Da próxima vez, escolhe um caminho com menos lama. Ou menos Slimes. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Someone stepped on my tail earlier. I remember faces. {sound}.",
+        "pt_br": "Alguém pisou na minha cauda mais cedo. Eu lembro de rostos. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "Whatever. Let's just get this over with and go back to the PC, {trainer}. {sound}.",
+        "pt_br": "Tanto faz. {trainer}, vamos acabar logo com isso e voltar pro PC. {sound}."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

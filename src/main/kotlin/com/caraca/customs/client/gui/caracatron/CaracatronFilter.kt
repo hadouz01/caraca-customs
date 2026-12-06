@@ -7,7 +7,7 @@ import net.minecraft.network.chat.MutableComponent
  * A filter of the Caracatron 3000's category bar, picked with its arrows.
  *
  * @author hadouz01
- * @since 1.15.0
+ * @since 1.7.1
  */
 sealed class CaracatronFilter {
 
@@ -72,7 +72,7 @@ sealed class CaracatronFilter {
         override fun accepts(tier: Int): Boolean = tier == this.tier
     }
 
-    private companion object {
-        const val KEY = "text.caraca_customs.caracatron.filter"
+    companion object {
+        private const val KEY = "text.caraca_customs.caracatron.filter"
     }
 }

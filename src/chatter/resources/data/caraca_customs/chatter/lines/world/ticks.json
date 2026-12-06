@@ -1,0 +1,428 @@
+{
+  "lines": [
+    {
+      "id": "f_01",
+      "text": {
+        "en_us": "{sound}~ The plants here grow faster than I'm used to. I could almost watch them sprout.",
+        "pt_br": "{sound}~ As plantas daqui crescem mais rápido do que eu tô acostumad{s:o|a|o}. Quase dá pra ver elas brotando."
+      },
+      "when": {
+        "ticks": "fast",
+        "block": [
+          "crops",
+          "berries"
+        ]
+      }
+    },
+    {
+      "id": "f_02",
+      "text": {
+        "en_us": "{sound}! Everything here grows so fast! The grass, the saplings, the berries! This land has good energy!",
+        "pt_br": "{sound}! Tudo aqui cresce tão rápido! A grama, as mudas, as frutas! Essa terra tem uma energia boa!"
+      },
+      "when": {
+        "ticks": "fast",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "f_03",
+      "text": {
+        "en_us": "{sound_long}. Seasons here seem to hurry along. The saplings don't wait long to become trees.",
+        "pt_br": "{sound_long}. As estações aqui parecem ter pressa. As mudas não esperam muito pra virar árvore."
+      },
+      "when": {
+        "ticks": "fast",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "f_04",
+      "text": {
+        "en_us": "{sound}! Berries ripen faster here! More berries, sooner! Best land ever!",
+        "pt_br": "{sound}! As frutas amadurecem mais rápido aqui! Mais fruta, mais cedo! Melhor terra que existe!"
+      },
+      "when": {
+        "ticks": "fast",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "f_05",
+      "text": {
+        "en_us": "{sound}! {trainer}, did that flower just open? It was closed a second ago! Do it again, flower!",
+        "pt_br": "{sound}! {trainer}, aquela flor acabou de abrir? Tava fechada um segundo atrás! Faz de novo, flor!"
+      },
+      "when": {
+        "ticks": "fast",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "f_06",
+      "text": {
+        "en_us": "{sound}... the grass spreads quickly here. Even the leaves fall sooner. Time feels a little hurried.",
+        "pt_br": "{sound}... a grama se espalha rápido aqui. Até as folhas caem mais cedo. O tempo parece meio apressado."
+      },
+      "when": {
+        "ticks": "fast",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "f_07",
+      "text": {
+        "en_us": "{sound}. The ice here melts quicker than it should. Hmph. I'll have to make more.",
+        "pt_br": "{sound}. O gelo aqui derrete mais rápido do que devia. Hmpf. Vou ter que fazer mais."
+      },
+      "when": {
+        "ticks": "fast",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "r_01",
+      "text": {
+        "en_us": "{sound}! The crops here shoot up like they're racing each other! I blinked and the wheat was ready!",
+        "pt_br": "{sound}! As plantações daqui sobem como se tivessem apostando corrida! Pisquei e o trigo já tava pronto!"
+      },
+      "when": {
+        "ticks": "faster"
+      }
+    },
+    {
+      "id": "r_02",
+      "text": {
+        "en_us": "{sound_twice}! I can feel the soil buzzing! Everything wants to grow, right now! Me too!",
+        "pt_br": "{sound_twice}! Dá pra sentir a terra vibrando! Tudo quer crescer, agora! Eu também!"
+      },
+      "when": {
+        "ticks": "faster",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "r_03",
+      "text": {
+        "en_us": "{sound}! The sugar cane grew taller than me while I was looking! It's cheating! (°o°)",
+        "pt_br": "{sound}! A cana cresceu mais que eu enquanto eu olhava! Isso é trapaça! (°o°)"
+      },
+      "when": {
+        "ticks": "faster",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "r_04",
+      "text": {
+        "en_us": "{sound}. The leaves keep falling on my head. Fast. Every second, another leaf. I'm done with trees.",
+        "pt_br": "{sound}. As folhas não param de cair na minha cabeça. Rápido. Cada segundo, outra folha. Cansei de árvore."
+      },
+      "when": {
+        "ticks": "faster",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "r_05",
+      "text": {
+        "en_us": "{sound}... fire spreads really fast around here. I'm keeping my flame very, very small.",
+        "pt_br": "{sound}... o fogo se espalha rápido demais por aqui. Vou deixar minha chama bem, bem pequenininha."
+      },
+      "when": {
+        "ticks": "faster",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "r_06",
+      "text": {
+        "en_us": "{sound_long}. Saplings become forests in a day here. I've never seen the land so eager. It's beautiful, and a little dizzying.",
+        "pt_br": "{sound_long}. Muda vira floresta num dia aqui. Nunca vi a terra tão ansiosa. É bonito, e meio tonteante."
+      },
+      "when": {
+        "ticks": "faster",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "r_07",
+      "text": {
+        "en_us": "{sound_long}... I lay down for a nap and woke up wrapped in vines. They grow fast here. Too fast.",
+        "pt_br": "{sound_long}... deitei pra um cochilo e acordei enrolad{s:o|a|o} em cipó. Eles crescem rápido aqui. Rápido demais."
+      },
+      "when": {
+        "ticks": "faster",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "r_08",
+      "text": {
+        "en_us": "{sound}. The copper here turns green faster than anywhere. Good thing I'm not made of copper.",
+        "pt_br": "{sound}. O cobre aqui fica verde mais rápido que em qualquer lugar. Ainda bem que eu não sou feito de cobre."
+      },
+      "when": {
+        "ticks": "faster",
+        "type": "steel"
+      }
+    },
+    {
+      "id": "x_01",
+      "text": {
+        "en_us": "{sound}! Everything is growing so fast! The grass is spreading under my feet! I can hear it!",
+        "pt_br": "{sound}! Tá tudo crescendo rápido demais! A grama tá se espalhando debaixo de mim! Dá pra ouvir!"
+      },
+      "when": {
+        "ticks": "fastest"
+      }
+    },
+    {
+      "id": "x_02",
+      "text": {
+        "en_us": "{sound}! The plants keep growing and growing! {trainer}, are they going to eat us?! Hold me! (°ロ°)",
+        "pt_br": "{sound}! As plantas não param de crescer! {trainer}, elas vão comer a gente?! Me segura! (°ロ°)"
+      },
+      "when": {
+        "ticks": "fastest",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "x_03",
+      "text": {
+        "en_us": "{sound_long}! It's like the whole world is in a growth spurt! I feel like I could evolve any second!",
+        "pt_br": "{sound_long}! Parece que o mundo inteiro tá numa fase de crescimento! Sinto que eu podia evoluir a qualquer segundo!"
+      },
+      "when": {
+        "ticks": "fastest",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "x_04",
+      "text": {
+        "en_us": "{sound}. The berries ripen while I breathe. The leaves fall like rain. I'll stand still and let it pass.",
+        "pt_br": "{sound}. As frutas amadurecem enquanto eu respiro. As folhas caem que nem chuva. Vou ficar paradinh{s:o|a|o} e deixar passar."
+      },
+      "when": {
+        "ticks": "fastest",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "x_05",
+      "text": {
+        "en_us": "{sound}! Finally, a world that moves at MY speed! {trainer}, look at those saplings go!",
+        "pt_br": "{sound}! Finalmente, um mundo que anda na MINHA velocidade! {trainer}, olha essas mudas indo!"
+      },
+      "when": {
+        "ticks": "fastest",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "x_06",
+      "text": {
+        "en_us": "{sound}! I pick a berry and another one is already there! I'll never be hungry again! Never!",
+        "pt_br": "{sound}! Eu pego uma fruta e já tem outra no lugar! Nunca mais vou passar fome! Nunca!"
+      },
+      "when": {
+        "ticks": "fastest",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "x_07",
+      "text": {
+        "en_us": "{sound_long}. The land is running like a young Rapidash. I hope it remembers to rest.",
+        "pt_br": "{sound_long}. A terra tá correndo que nem um Rapidash novo. Espero que ela lembre de descansar."
+      },
+      "when": {
+        "ticks": "fastest",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "t_01",
+      "text": {
+        "en_us": "{sound}! Everything is happening way too fast! The trees grow, the leaves fall, the vines climb, all at once! I can't keep up!",
+        "pt_br": "{sound}! Tá tudo acontecendo rápido DEMAIS! As árvores crescem, as folhas caem, os cipós sobem, tudo de uma vez! Não consigo acompanhar!"
+      },
+      "when": {
+        "ticks": "too_fast"
+      }
+    },
+    {
+      "id": "t_02",
+      "text": {
+        "en_us": "{sound_long}! The grass grew over my feet! The flowers are popping like popcorn! Make it stop! (>_<)",
+        "pt_br": "{sound_long}! A grama cresceu por cima dos meus pés! As flores tão estourando que nem pipoca! Faz parar! (>_<)"
+      },
+      "when": {
+        "ticks": "too_fast",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "t_03",
+      "text": {
+        "en_us": "{sound}. I turned around and there's a whole forest behind me. I didn't agree to this. Nobody asked me.",
+        "pt_br": "{sound}. Virei pra trás e tem uma floresta inteira ali. Eu não concordei com isso. Ninguém me perguntou."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "t_04",
+      "text": {
+        "en_us": "{sound_long}. In all my years, I've never seen the world spin like this. Seasons in seconds. Even the stars look rushed.",
+        "pt_br": "{sound_long}. Em todos os meus anos, nunca vi o mundo girar assim. Estações em segundos. Até as estrelas parecem apressadas."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "t_05",
+      "text": {
+        "en_us": "{sound_twice}! I'm sprouting new leaves every second! Look, {trainer}! Another one! Another one! I'm going to be enormous!",
+        "pt_br": "{sound_twice}! Tô brotando folha nova a cada segundo! Olha, {trainer}! Mais uma! Mais uma! Vou ficar enorme!"
+      },
+      "when": {
+        "ticks": "too_fast",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "t_06",
+      "text": {
+        "en_us": "{sound}... if everything grows this fast, does it also get old this fast, {trainer}? ...I'm going to stop thinking about it.",
+        "pt_br": "{sound}... se tudo cresce tão rápido, também envelhece tão rápido, {trainer}? ...Vou parar de pensar nisso."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "t_07",
+      "text": {
+        "en_us": "{sound}... I make ice and it's gone before I can show you, {trainer}. This place melts everything instantly.",
+        "pt_br": "{sound}... eu faço gelo e ele some antes de eu conseguir te mostrar, {trainer}. Esse lugar derrete tudo na hora."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "t_08",
+      "text": {
+        "en_us": "{sound}! I planted a seed behind you and it's already a tree, {trainer}! Surprise! ...It wasn't me, it just grew.",
+        "pt_br": "{sound}! Plantei uma semente atrás de você e ela já virou árvore, {trainer}! Surpresa! ...Não fui eu, ela cresceu sozinha."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "t_09",
+      "text": {
+        "en_us": "{sound_long}... I can't nap here. Every time I close my eyes, a bush grows on top of me.",
+        "pt_br": "{sound_long}... não dá pra cochilar aqui. Toda vez que eu fecho os olhos, nasce uma moita em cima de mim."
+      },
+      "when": {
+        "ticks": "too_fast",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "t_10",
+      "text": {
+        "en_us": "{sound}! Fire jumps from tree to tree in a blink here! I'm not using any fire moves! None!",
+        "pt_br": "{sound}! O fogo pula de árvore em árvore num piscar aqui! Não vou usar golpe de fogo nenhum! Nenhum!"
+      },
+      "when": {
+        "ticks": "too_fast",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

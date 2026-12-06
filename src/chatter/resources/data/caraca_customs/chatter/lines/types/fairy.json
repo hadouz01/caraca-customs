@@ -1,0 +1,238 @@
+{
+  "lines": [
+    {
+      "id": "sparkle_1",
+      "text": {
+        "en_us": "Everything sparkles when I'm happy! {sound}~ ✧",
+        "pt_br": "Tudo brilha quando eu tô feliz! {sound}~ ✧"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "dance_1",
+      "text": {
+        "en_us": "Let's dance! Twirl with me, {trainer}! {sound_twice}~",
+        "pt_br": "Vamos dançar! Gira comigo, {trainer}! {sound_twice}~"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "moon_1",
+      "text": {
+        "en_us": "The moon is so beautiful tonight. It gives me power. {sound}~",
+        "pt_br": "A lua tá tão linda essa noite. Ela me dá poder. {sound}~"
+      },
+      "when": {
+        "type": "fairy",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "dragon_1",
+      "text": {
+        "en_us": "Dragons don't scare me. Not one bit. {sound}.",
+        "pt_br": "{sound}! Dragões não me assustam. Nem um pouquinho."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "sweet_1",
+      "text": {
+        "en_us": "I smell something sweet! Is it a Poffin, {trainer}? A cake? {sound}!",
+        "pt_br": "Sinto cheiro de doce! É um Poffin, {trainer}? Um bolo? {sound}!"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I left a little sparkle on every flower we passed. {sound}~ ✧",
+        "pt_br": "Deixei um brilhinho em cada flor que a gente passou. {sound}~ ✧"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "{trainer}, being cute is a power too, you know. A very strong one. {sound_long}~",
+        "pt_br": "Ser fofo também é um poder, sabia, {trainer}? E dos fortes. {sound_long}~"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I sprinkled sparkles on your bag, {trainer}. It's prettier now! ✧",
+        "pt_br": "{sound}~ Joguei brilhinho na sua mochila, {trainer}. Agora tá mais bonita! ✧"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Poison and steel types are mean to me. {sound}...",
+        "pt_br": "Tipo Venenoso e Aço são malvados comigo. {sound}..."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Dragon moves can't touch me! Isn't that magical, {trainer}?",
+        "pt_br": "{sound}! Golpe de dragão não me atinge! Não é mágico, {trainer}?"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Dragons, dark and fighting types wilt before my charm. {sound}~",
+        "pt_br": "Dragões, Sombrio e Lutador murcham diante do meu charme. {sound}~"
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ The moonlight fills me with energy. {move:moonblast} time!",
+        "pt_br": "{sound_long}~ A luz da lua me enche de energia. Hora de {move:moonblast}!"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I believe in magic. And in you, {trainer}. {sound}~ ♡",
+        "pt_br": "Eu acredito em magia. E em você, {trainer}. {sound}~ ♡"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Cute can be fierce. Underestimate me, I dare you, {trainer}.",
+        "pt_br": "{sound}. Fofo pode ser feroz. {trainer}, me subestima, te desafio."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Let's find a fairy ring in the forest, {trainer}! Mushrooms in a circle! {sound}!",
+        "pt_br": "Vamos achar um círculo de fadas na floresta, {trainer}! Cogumelos em roda! {sound}!"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}~ I made the flowers bloom faster. They said thank you, {trainer}.",
+        "pt_br": "{sound_twice}~ Fiz as flores desabrocharem mais rápido, {trainer}. Elas agradeceram."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Sweets are a fairy's fuel. {trainer}, do you have a Poké Puff? {sound}~",
+        "pt_br": "Doce é o combustível de uma fada. {trainer}, você tem um Poké Puff? {sound}~"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I can feel the joy around us. It tastes like strawberries.",
+        "pt_br": "{sound}. Sinto a alegria ao nosso redor. Tem gosto de morango."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Ribbons, flowers, glitter. That's my battle gear. {sound}!",
+        "pt_br": "Fitas, flores, purpurina. Esse é meu equipamento de batalha. {sound}!"
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ {move:dazzlinggleam}! {trainer}, did it blind you? Sorry! It's just my glow.",
+        "pt_br": "{sound}~ {move:dazzlinggleam}! {trainer}, te ofuscou? Desculpa! É só meu brilho."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Fairies keep promises. That's our oldest rule. {sound}.",
+        "pt_br": "Fadas cumprem promessas. Essa é nossa regra mais antiga. {sound}."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ I promise to keep you happy forever, {trainer}. Fairy promise. ✧",
+        "pt_br": "{sound}~ Prometo te deixar feliz pra sempre, {trainer}. Promessa de fada. ✧"
+      },
+      "when": {
+        "type": "fairy"
+      }
+    }
+  ]
+}

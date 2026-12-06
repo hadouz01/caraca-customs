@@ -1,0 +1,3861 @@
+{
+  "group": "self",
+  "voice": [
+    "mob"
+  ],
+  "requires": [
+    "gunchs-mobmon"
+  ],
+  "lines": [
+    {
+      "id": "allay_1",
+      "text": {
+        "en_us": "La-la-laaa~ ♪",
+        "pt_br": "La-la-laaa~ ♪"
+      },
+      "when": {
+        "species": "allay"
+      }
+    },
+    {
+      "id": "allay_2",
+      "text": {
+        "en_us": "*drops something shiny at {trainer}'s feet*",
+        "pt_br": "*derruba uma coisa brilhante aos pés de {trainer}*"
+      },
+      "when": {
+        "species": "allay"
+      }
+    },
+    {
+      "id": "allay_3",
+      "text": {
+        "en_us": "Hmm-hmm-hmmm ♪",
+        "pt_br": "Hmm-hmm-hmmm ♪"
+      },
+      "when": {
+        "species": "allay"
+      }
+    },
+    {
+      "id": "allay_4",
+      "text": {
+        "en_us": "*twirls around {trainer}* hee~",
+        "pt_br": "*gira em volta de {trainer}* hii~"
+      },
+      "when": {
+        "species": "allay"
+      }
+    },
+    {
+      "id": "allay_5",
+      "text": {
+        "en_us": "Tiii-ri-riii ♪",
+        "pt_br": "Tiii-ri-riii ♪"
+      },
+      "when": {
+        "species": "allay"
+      }
+    },
+    {
+      "id": "alpaca_1",
+      "text": {
+        "en_us": "Mwaaa.",
+        "pt_br": "Mwééé."
+      },
+      "when": {
+        "species": "alpaca"
+      }
+    },
+    {
+      "id": "alpaca_2",
+      "text": {
+        "en_us": "*spits to the side* ptuh!",
+        "pt_br": "*cospe pro lado* ptu!"
+      },
+      "when": {
+        "species": "alpaca"
+      }
+    },
+    {
+      "id": "alpaca_3",
+      "text": {
+        "en_us": "Hmph. Hmph.",
+        "pt_br": "Hmph. Hmph."
+      },
+      "when": {
+        "species": "alpaca"
+      }
+    },
+    {
+      "id": "alpaca_4",
+      "text": {
+        "en_us": "Mwehh!",
+        "pt_br": "Mwehh!"
+      },
+      "when": {
+        "species": "alpaca"
+      }
+    },
+    {
+      "id": "alpaca_5",
+      "text": {
+        "en_us": "*chews slowly, staring at you*",
+        "pt_br": "*mastiga devagar, te encarando*"
+      },
+      "when": {
+        "species": "alpaca"
+      }
+    },
+    {
+      "id": "armadillo_1",
+      "text": {
+        "en_us": "*rolls into a ball*",
+        "pt_br": "*vira uma bolinha*"
+      },
+      "when": {
+        "species": "armadillo"
+      }
+    },
+    {
+      "id": "armadillo_2",
+      "text": {
+        "en_us": "Snf snf.",
+        "pt_br": "Snf snf."
+      },
+      "when": {
+        "species": "armadillo"
+      }
+    },
+    {
+      "id": "armadillo_3",
+      "text": {
+        "en_us": "*peeks out* ...snf?",
+        "pt_br": "*espia pra fora* ...snf?"
+      },
+      "when": {
+        "species": "armadillo"
+      }
+    },
+    {
+      "id": "armadillo_4",
+      "text": {
+        "en_us": "Krrk krrk.",
+        "pt_br": "Krrk krrk."
+      },
+      "when": {
+        "species": "armadillo"
+      }
+    },
+    {
+      "id": "armadillo_5",
+      "text": {
+        "en_us": "*scrapes the dirt* snf snf snf",
+        "pt_br": "*cava a terra* snf snf snf"
+      },
+      "when": {
+        "species": "armadillo"
+      }
+    },
+    {
+      "id": "axolotl_1",
+      "text": {
+        "en_us": "Blup!",
+        "pt_br": "Blup!"
+      },
+      "when": {
+        "species": "axolotl"
+      }
+    },
+    {
+      "id": "axolotl_2",
+      "text": {
+        "en_us": "*smiles with its whole face*",
+        "pt_br": "*sorri com a cara inteira*"
+      },
+      "when": {
+        "species": "axolotl"
+      }
+    },
+    {
+      "id": "axolotl_3",
+      "text": {
+        "en_us": "Blup blup ♪",
+        "pt_br": "Blup blup ♪"
+      },
+      "when": {
+        "species": "axolotl"
+      }
+    },
+    {
+      "id": "axolotl_4",
+      "text": {
+        "en_us": "Squee!",
+        "pt_br": "Iiii!"
+      },
+      "when": {
+        "species": "axolotl"
+      }
+    },
+    {
+      "id": "axolotl_5",
+      "text": {
+        "en_us": "*wiggles its gills*",
+        "pt_br": "*balança as guelras*"
+      },
+      "when": {
+        "species": "axolotl"
+      }
+    },
+    {
+      "id": "bat_1",
+      "text": {
+        "en_us": "Squeak! Squeak!",
+        "pt_br": "Iiic! Iiic!"
+      },
+      "when": {
+        "species": "bat"
+      }
+    },
+    {
+      "id": "bat_2",
+      "text": {
+        "en_us": "Skree...",
+        "pt_br": "Iiiiic..."
+      },
+      "when": {
+        "species": "bat"
+      }
+    },
+    {
+      "id": "bat_3",
+      "text": {
+        "en_us": "*hangs upside down*",
+        "pt_br": "*fica de ponta-cabeça*"
+      },
+      "when": {
+        "species": "bat"
+      }
+    },
+    {
+      "id": "bat_4",
+      "text": {
+        "en_us": "Squeak?",
+        "pt_br": "Iiic?"
+      },
+      "when": {
+        "species": "bat"
+      }
+    },
+    {
+      "id": "bat_5",
+      "text": {
+        "en_us": "*flutters in circles* squeak squeak",
+        "pt_br": "*voa em círculos* iic iic"
+      },
+      "when": {
+        "species": "bat"
+      }
+    },
+    {
+      "id": "bee_1",
+      "text": {
+        "en_us": "Bzzzz...",
+        "pt_br": "Bzzzz..."
+      },
+      "when": {
+        "species": "bee"
+      }
+    },
+    {
+      "id": "bee_2",
+      "text": {
+        "en_us": "Bzz bzz!",
+        "pt_br": "Bzz bzz!"
+      },
+      "when": {
+        "species": "bee"
+      }
+    },
+    {
+      "id": "bee_3",
+      "text": {
+        "en_us": "*does a little dance in the air* bzz",
+        "pt_br": "*faz uma dancinha no ar* bzz"
+      },
+      "when": {
+        "species": "bee"
+      }
+    },
+    {
+      "id": "bee_4",
+      "text": {
+        "en_us": "Bzzzzzz?!",
+        "pt_br": "Bzzzzzz?!"
+      },
+      "when": {
+        "species": "bee"
+      }
+    },
+    {
+      "id": "bee_5",
+      "text": {
+        "en_us": "*sniffs the flowers* bzz~",
+        "pt_br": "*cheira as flores* bzz~"
+      },
+      "when": {
+        "species": "bee"
+      }
+    },
+    {
+      "id": "blaze_1",
+      "text": {
+        "en_us": "Fwoosh... fwoosh...",
+        "pt_br": "Fuuush... fuuush..."
+      },
+      "when": {
+        "species": "blaze"
+      }
+    },
+    {
+      "id": "blaze_2",
+      "text": {
+        "en_us": "Hhhrrr-krrr.",
+        "pt_br": "Hhhrrr-krrr."
+      },
+      "when": {
+        "species": "blaze"
+      }
+    },
+    {
+      "id": "blaze_3",
+      "text": {
+        "en_us": "*its rods spin faster*",
+        "pt_br": "*os bastões giram mais rápido*"
+      },
+      "when": {
+        "species": "blaze"
+      }
+    },
+    {
+      "id": "blaze_4",
+      "text": {
+        "en_us": "Fssshhh!",
+        "pt_br": "Fssshhh!"
+      },
+      "when": {
+        "species": "blaze"
+      }
+    },
+    {
+      "id": "blaze_5",
+      "text": {
+        "en_us": "Krrrk... fwoosh.",
+        "pt_br": "Krrrk... fuuush."
+      },
+      "when": {
+        "species": "blaze"
+      }
+    },
+    {
+      "id": "bogged_1",
+      "text": {
+        "en_us": "Klak klak.",
+        "pt_br": "Klak klak."
+      },
+      "when": {
+        "species": "bogged"
+      }
+    },
+    {
+      "id": "bogged_2",
+      "text": {
+        "en_us": "Kssh... klak.",
+        "pt_br": "Kssh... klak."
+      },
+      "when": {
+        "species": "bogged"
+      }
+    },
+    {
+      "id": "bogged_3",
+      "text": {
+        "en_us": "*rattles, dripping swamp water*",
+        "pt_br": "*chacoalha, pingando água do pântano*"
+      },
+      "when": {
+        "species": "bogged"
+      }
+    },
+    {
+      "id": "bogged_4",
+      "text": {
+        "en_us": "Hrrkk... klak klak.",
+        "pt_br": "Hrrkk... klak klak."
+      },
+      "when": {
+        "species": "bogged"
+      }
+    },
+    {
+      "id": "bogged_5",
+      "text": {
+        "en_us": "Klaaak...",
+        "pt_br": "Klaaak..."
+      },
+      "when": {
+        "species": "bogged"
+      }
+    },
+    {
+      "id": "breeze_1",
+      "text": {
+        "en_us": "Whoooosh!",
+        "pt_br": "Fiuuuush!"
+      },
+      "when": {
+        "species": "breeze"
+      }
+    },
+    {
+      "id": "breeze_2",
+      "text": {
+        "en_us": "Wsh wsh wsh!",
+        "pt_br": "Fsh fsh fsh!"
+      },
+      "when": {
+        "species": "breeze"
+      }
+    },
+    {
+      "id": "breeze_3",
+      "text": {
+        "en_us": "*spins around {trainer}*",
+        "pt_br": "*gira em volta de {trainer}*"
+      },
+      "when": {
+        "species": "breeze"
+      }
+    },
+    {
+      "id": "breeze_4",
+      "text": {
+        "en_us": "Hoo-hoo-hooo!",
+        "pt_br": "Uuh-uuh-uuuh!"
+      },
+      "when": {
+        "species": "breeze"
+      }
+    },
+    {
+      "id": "breeze_5",
+      "text": {
+        "en_us": "Fwip! Fwip!",
+        "pt_br": "Fuip! Fuip!"
+      },
+      "when": {
+        "species": "breeze"
+      }
+    },
+    {
+      "id": "camel_1",
+      "text": {
+        "en_us": "Hrrrmmmph.",
+        "pt_br": "Hrrrmmmph."
+      },
+      "when": {
+        "species": "camel"
+      }
+    },
+    {
+      "id": "camel_2",
+      "text": {
+        "en_us": "*chews and chews*",
+        "pt_br": "*mastiga e mastiga*"
+      },
+      "when": {
+        "species": "camel"
+      }
+    },
+    {
+      "id": "camel_3",
+      "text": {
+        "en_us": "Bwuuurrr.",
+        "pt_br": "Bwuuurrr."
+      },
+      "when": {
+        "species": "camel"
+      }
+    },
+    {
+      "id": "camel_4",
+      "text": {
+        "en_us": "Hrmph? Hrrrm.",
+        "pt_br": "Hrmph? Hrrrm."
+      },
+      "when": {
+        "species": "camel"
+      }
+    },
+    {
+      "id": "camel_5",
+      "text": {
+        "en_us": "*kneels down for a rest*",
+        "pt_br": "*se ajoelha pra descansar*"
+      },
+      "when": {
+        "species": "camel"
+      }
+    },
+    {
+      "id": "cat_1",
+      "text": {
+        "en_us": "Meow.",
+        "pt_br": "Miau."
+      },
+      "when": {
+        "species": "cat"
+      }
+    },
+    {
+      "id": "cat_2",
+      "text": {
+        "en_us": "Mrrrow?",
+        "pt_br": "Mrrrau?"
+      },
+      "when": {
+        "species": "cat"
+      }
+    },
+    {
+      "id": "cat_3",
+      "text": {
+        "en_us": "Purrrr...",
+        "pt_br": "Rrrrr... rrrr..."
+      },
+      "when": {
+        "species": "cat"
+      }
+    },
+    {
+      "id": "cat_4",
+      "text": {
+        "en_us": "*rubs against {trainer}'s leg* mrrp",
+        "pt_br": "*se esfrega na perna de {trainer}* mrrp"
+      },
+      "when": {
+        "species": "cat"
+      }
+    },
+    {
+      "id": "cat_5",
+      "text": {
+        "en_us": "Mew! Mew!",
+        "pt_br": "Miu! Miu!"
+      },
+      "when": {
+        "species": "cat"
+      }
+    },
+    {
+      "id": "cave_spider_1",
+      "text": {
+        "en_us": "Tsk-tsk-tsk.",
+        "pt_br": "Tsk-tsk-tsk."
+      },
+      "when": {
+        "species": "cave_spider"
+      }
+    },
+    {
+      "id": "cave_spider_2",
+      "text": {
+        "en_us": "Ssssk...",
+        "pt_br": "Ssssk..."
+      },
+      "when": {
+        "species": "cave_spider"
+      }
+    },
+    {
+      "id": "cave_spider_3",
+      "text": {
+        "en_us": "*clicks its fangs*",
+        "pt_br": "*bate as presas*"
+      },
+      "when": {
+        "species": "cave_spider"
+      }
+    },
+    {
+      "id": "cave_spider_4",
+      "text": {
+        "en_us": "Krrrk-krrk.",
+        "pt_br": "Krrrk-krrk."
+      },
+      "when": {
+        "species": "cave_spider"
+      }
+    },
+    {
+      "id": "cave_spider_5",
+      "text": {
+        "en_us": "Tssssk!",
+        "pt_br": "Tssssk!"
+      },
+      "when": {
+        "species": "cave_spider"
+      }
+    },
+    {
+      "id": "charged_creeper_1",
+      "text": {
+        "en_us": "Tssss... zzzt.",
+        "pt_br": "Tssss... zzzt."
+      },
+      "when": {
+        "species": "charged_creeper"
+      }
+    },
+    {
+      "id": "charged_creeper_2",
+      "text": {
+        "en_us": "*crackles with sparks*",
+        "pt_br": "*estala com faíscas*"
+      },
+      "when": {
+        "species": "charged_creeper"
+      }
+    },
+    {
+      "id": "charged_creeper_3",
+      "text": {
+        "en_us": "Zzzt! Tsss, tsss.",
+        "pt_br": "Zzzt! Tsss, tsss."
+      },
+      "when": {
+        "species": "charged_creeper"
+      }
+    },
+    {
+      "id": "charged_creeper_4",
+      "text": {
+        "en_us": "Tssss... BZZT... sss.",
+        "pt_br": "Tssss... BZZT... sss."
+      },
+      "when": {
+        "species": "charged_creeper"
+      }
+    },
+    {
+      "id": "charged_creeper_5",
+      "text": {
+        "en_us": "Zzzz... tsss...",
+        "pt_br": "Zzzz... tsss..."
+      },
+      "when": {
+        "species": "charged_creeper"
+      }
+    },
+    {
+      "id": "chicken_1",
+      "text": {
+        "en_us": "Bawk bawk, bagaawk!",
+        "pt_br": "Pó po pó, pooó!"
+      },
+      "when": {
+        "species": "chicken"
+      }
+    },
+    {
+      "id": "chicken_2",
+      "text": {
+        "en_us": "Cluck?",
+        "pt_br": "Pó?"
+      },
+      "when": {
+        "species": "chicken"
+      }
+    },
+    {
+      "id": "chicken_3",
+      "text": {
+        "en_us": "*pecks the ground*",
+        "pt_br": "*bica o chão*"
+      },
+      "when": {
+        "species": "chicken"
+      }
+    },
+    {
+      "id": "chicken_4",
+      "text": {
+        "en_us": "Bok bok bok...",
+        "pt_br": "Có có có..."
+      },
+      "when": {
+        "species": "chicken"
+      }
+    },
+    {
+      "id": "chicken_5",
+      "text": {
+        "en_us": "BAGAAAWK!",
+        "pt_br": "POOOÓ!"
+      },
+      "when": {
+        "species": "chicken"
+      }
+    },
+    {
+      "id": "cod_1",
+      "text": {
+        "en_us": "Blub.",
+        "pt_br": "Blub."
+      },
+      "when": {
+        "species": "cod"
+      }
+    },
+    {
+      "id": "cod_2",
+      "text": {
+        "en_us": "Blub blub.",
+        "pt_br": "Blub blub."
+      },
+      "when": {
+        "species": "cod"
+      }
+    },
+    {
+      "id": "cod_3",
+      "text": {
+        "en_us": "*flaps its fins*",
+        "pt_br": "*bate as nadadeiras*"
+      },
+      "when": {
+        "species": "cod"
+      }
+    },
+    {
+      "id": "cod_4",
+      "text": {
+        "en_us": "Blp?",
+        "pt_br": "Blp?"
+      },
+      "when": {
+        "species": "cod"
+      }
+    },
+    {
+      "id": "cod_5",
+      "text": {
+        "en_us": "Bloop... bloop.",
+        "pt_br": "Bloop... bloop."
+      },
+      "when": {
+        "species": "cod"
+      }
+    },
+    {
+      "id": "cow_1",
+      "text": {
+        "en_us": "Moooo.",
+        "pt_br": "Muuuu."
+      },
+      "when": {
+        "species": "cow"
+      }
+    },
+    {
+      "id": "cow_2",
+      "text": {
+        "en_us": "Moo?",
+        "pt_br": "Muu?"
+      },
+      "when": {
+        "species": "cow"
+      }
+    },
+    {
+      "id": "cow_3",
+      "text": {
+        "en_us": "*chews grass slowly*",
+        "pt_br": "*mastiga capim devagar*"
+      },
+      "when": {
+        "species": "cow"
+      }
+    },
+    {
+      "id": "cow_4",
+      "text": {
+        "en_us": "Mooooooo!",
+        "pt_br": "Muuuuuuu!"
+      },
+      "when": {
+        "species": "cow"
+      }
+    },
+    {
+      "id": "cow_5",
+      "text": {
+        "en_us": "Mm-moo.",
+        "pt_br": "Mm-muu."
+      },
+      "when": {
+        "species": "cow"
+      }
+    },
+    {
+      "id": "creeper_1",
+      "text": {
+        "en_us": "Tssss...",
+        "pt_br": "Tssss..."
+      },
+      "when": {
+        "species": "creeper"
+      }
+    },
+    {
+      "id": "creeper_2",
+      "text": {
+        "en_us": "Tsss, tsss.",
+        "pt_br": "Tsss, tsss."
+      },
+      "when": {
+        "species": "creeper"
+      }
+    },
+    {
+      "id": "creeper_3",
+      "text": {
+        "en_us": "...tssss?",
+        "pt_br": "...tssss?"
+      },
+      "when": {
+        "species": "creeper"
+      }
+    },
+    {
+      "id": "creeper_4",
+      "text": {
+        "en_us": "*stares without blinking*",
+        "pt_br": "*encara sem piscar*"
+      },
+      "when": {
+        "species": "creeper"
+      }
+    },
+    {
+      "id": "creeper_5",
+      "text": {
+        "en_us": "Tssssssss... *stops*",
+        "pt_br": "Tssssssss... *para*"
+      },
+      "when": {
+        "species": "creeper"
+      }
+    },
+    {
+      "id": "dolphin_1",
+      "text": {
+        "en_us": "Eee-eee-eee!",
+        "pt_br": "Iii-iii-iii!"
+      },
+      "when": {
+        "species": "dolphin"
+      }
+    },
+    {
+      "id": "dolphin_2",
+      "text": {
+        "en_us": "*flips in the air*",
+        "pt_br": "*dá uma cambalhota no ar*"
+      },
+      "when": {
+        "species": "dolphin"
+      }
+    },
+    {
+      "id": "dolphin_3",
+      "text": {
+        "en_us": "Ek-ek-ek!",
+        "pt_br": "Ec-ec-ec!"
+      },
+      "when": {
+        "species": "dolphin"
+      }
+    },
+    {
+      "id": "dolphin_4",
+      "text": {
+        "en_us": "Kliiik kliik!",
+        "pt_br": "Kliiik kliik!"
+      },
+      "when": {
+        "species": "dolphin"
+      }
+    },
+    {
+      "id": "dolphin_5",
+      "text": {
+        "en_us": "Eeeeeh ♪",
+        "pt_br": "Iiiiih ♪"
+      },
+      "when": {
+        "species": "dolphin"
+      }
+    },
+    {
+      "id": "donkey_1",
+      "text": {
+        "en_us": "Hee-haw!",
+        "pt_br": "Ió-ió!"
+      },
+      "when": {
+        "species": "donkey"
+      }
+    },
+    {
+      "id": "donkey_2",
+      "text": {
+        "en_us": "Hee... haaaw.",
+        "pt_br": "Iii... óóó."
+      },
+      "when": {
+        "species": "donkey"
+      }
+    },
+    {
+      "id": "donkey_3",
+      "text": {
+        "en_us": "*flicks its ears*",
+        "pt_br": "*mexe as orelhas*"
+      },
+      "when": {
+        "species": "donkey"
+      }
+    },
+    {
+      "id": "donkey_4",
+      "text": {
+        "en_us": "Hrrrmph.",
+        "pt_br": "Hrrrmph."
+      },
+      "when": {
+        "species": "donkey"
+      }
+    },
+    {
+      "id": "donkey_5",
+      "text": {
+        "en_us": "HEE-HAAAW!",
+        "pt_br": "IÓÓÓ-IÓÓÓ!"
+      },
+      "when": {
+        "species": "donkey"
+      }
+    },
+    {
+      "id": "drowned_1",
+      "text": {
+        "en_us": "Gluub glub... glub...",
+        "pt_br": "Gluub glub... glub..."
+      },
+      "when": {
+        "species": "drowned"
+      }
+    },
+    {
+      "id": "drowned_2",
+      "text": {
+        "en_us": "Blrrrgh... glub.",
+        "pt_br": "Blrrrgh... glub."
+      },
+      "when": {
+        "species": "drowned"
+      }
+    },
+    {
+      "id": "drowned_3",
+      "text": {
+        "en_us": "Glub? Gluuub.",
+        "pt_br": "Glub? Gluuub."
+      },
+      "when": {
+        "species": "drowned"
+      }
+    },
+    {
+      "id": "drowned_4",
+      "text": {
+        "en_us": "*drips seaweed* blrrb",
+        "pt_br": "*pinga alga* blrrb"
+      },
+      "when": {
+        "species": "drowned"
+      }
+    },
+    {
+      "id": "drowned_5",
+      "text": {
+        "en_us": "Grrrlub...",
+        "pt_br": "Grrrlub..."
+      },
+      "when": {
+        "species": "drowned"
+      }
+    },
+    {
+      "id": "elder_guardian_1",
+      "text": {
+        "en_us": "Hmmmmmmm...",
+        "pt_br": "Hmmmmmmm..."
+      },
+      "when": {
+        "species": "elder_guardian"
+      }
+    },
+    {
+      "id": "elder_guardian_2",
+      "text": {
+        "en_us": "*its eye follows {trainer}*",
+        "pt_br": "*o olho segue {trainer}*"
+      },
+      "when": {
+        "species": "elder_guardian"
+      }
+    },
+    {
+      "id": "elder_guardian_3",
+      "text": {
+        "en_us": "Vrrrooom...",
+        "pt_br": "Vrrrooom..."
+      },
+      "when": {
+        "species": "elder_guardian"
+      }
+    },
+    {
+      "id": "elder_guardian_4",
+      "text": {
+        "en_us": "Hmmm... *spikes twitch*",
+        "pt_br": "Hmmm... *os espinhos tremem*"
+      },
+      "when": {
+        "species": "elder_guardian"
+      }
+    },
+    {
+      "id": "elder_guardian_5",
+      "text": {
+        "en_us": "Wuuuuummm.",
+        "pt_br": "Vuuuuummm."
+      },
+      "when": {
+        "species": "elder_guardian"
+      }
+    },
+    {
+      "id": "ender_dragon_1",
+      "text": {
+        "en_us": "RAAAWRRR!",
+        "pt_br": "RAAAWRRR!"
+      },
+      "when": {
+        "species": "ender_dragon"
+      }
+    },
+    {
+      "id": "ender_dragon_2",
+      "text": {
+        "en_us": "Grrrhhh...",
+        "pt_br": "Grrrhhh..."
+      },
+      "when": {
+        "species": "ender_dragon"
+      }
+    },
+    {
+      "id": "ender_dragon_3",
+      "text": {
+        "en_us": "*beats its wings slowly*",
+        "pt_br": "*bate as asas devagar*"
+      },
+      "when": {
+        "species": "ender_dragon"
+      }
+    },
+    {
+      "id": "ender_dragon_4",
+      "text": {
+        "en_us": "Hrrrrooaaar.",
+        "pt_br": "Hrrrrooaaar."
+      },
+      "when": {
+        "species": "ender_dragon"
+      }
+    },
+    {
+      "id": "ender_dragon_5",
+      "text": {
+        "en_us": "*breathes purple smoke* hhhhh",
+        "pt_br": "*solta fumaça roxa* hhhhh"
+      },
+      "when": {
+        "species": "ender_dragon"
+      }
+    },
+    {
+      "id": "enderman_1",
+      "text": {
+        "en_us": "*staring into the depths of your soul and being happy for you~*",
+        "pt_br": "*encarando o fundo da sua alma e ficando feliz por você~*"
+      },
+      "when": {
+        "species": "enderman"
+      }
+    },
+    {
+      "id": "enderman_2",
+      "text": {
+        "en_us": "*holds a block up with pride, then puts it back*",
+        "pt_br": "*ergue um bloco com orgulho, depois devolve*"
+      },
+      "when": {
+        "species": "enderman"
+      }
+    },
+    {
+      "id": "enderman_3",
+      "text": {
+        "en_us": "*tilts its head very slowly*",
+        "pt_br": "*inclina a cabeça bem devagar*"
+      },
+      "when": {
+        "species": "enderman"
+      }
+    },
+    {
+      "id": "enderman_4",
+      "text": {
+        "en_us": "*vanishes for a second and comes back with a flower*",
+        "pt_br": "*some por um segundo e volta com uma flor*"
+      },
+      "when": {
+        "species": "enderman"
+      }
+    },
+    {
+      "id": "enderman_5",
+      "text": {
+        "en_us": "*looks up at the clouds, keeping an eye out for rain*",
+        "pt_br": "*olha pras nuvens, de olho na chuva*"
+      },
+      "when": {
+        "species": "enderman"
+      }
+    },
+    {
+      "id": "endermite_1",
+      "text": {
+        "en_us": "Skrrt skrrt.",
+        "pt_br": "Skrrt skrrt."
+      },
+      "when": {
+        "species": "endermite"
+      }
+    },
+    {
+      "id": "endermite_2",
+      "text": {
+        "en_us": "*wiggles*",
+        "pt_br": "*se remexe*"
+      },
+      "when": {
+        "species": "endermite"
+      }
+    },
+    {
+      "id": "endermite_3",
+      "text": {
+        "en_us": "Kik-kik-kik.",
+        "pt_br": "Kik-kik-kik."
+      },
+      "when": {
+        "species": "endermite"
+      }
+    },
+    {
+      "id": "endermite_4",
+      "text": {
+        "en_us": "Skrrrrt?",
+        "pt_br": "Skrrrrt?"
+      },
+      "when": {
+        "species": "endermite"
+      }
+    },
+    {
+      "id": "endermite_5",
+      "text": {
+        "en_us": "Tik... tik.",
+        "pt_br": "Tik... tik."
+      },
+      "when": {
+        "species": "endermite"
+      }
+    },
+    {
+      "id": "evoker_1",
+      "text": {
+        "en_us": "Hmmmrrh.",
+        "pt_br": "Hmmmrrh."
+      },
+      "when": {
+        "species": "evoker"
+      }
+    },
+    {
+      "id": "evoker_2",
+      "text": {
+        "en_us": "Hrrm hrm hm.",
+        "pt_br": "Hrrm hrm hm."
+      },
+      "when": {
+        "species": "evoker"
+      }
+    },
+    {
+      "id": "evoker_3",
+      "text": {
+        "en_us": "*waves its arms dramatically*",
+        "pt_br": "*balança os braços dramaticamente*"
+      },
+      "when": {
+        "species": "evoker"
+      }
+    },
+    {
+      "id": "evoker_4",
+      "text": {
+        "en_us": "Hmph!",
+        "pt_br": "Hmph!"
+      },
+      "when": {
+        "species": "evoker"
+      }
+    },
+    {
+      "id": "evoker_5",
+      "text": {
+        "en_us": "Mmmmhrrr...",
+        "pt_br": "Mmmmhrrr..."
+      },
+      "when": {
+        "species": "evoker"
+      }
+    },
+    {
+      "id": "fox_1",
+      "text": {
+        "en_us": "Yip! Yip!",
+        "pt_br": "Ip! Ip!"
+      },
+      "when": {
+        "species": "fox"
+      }
+    },
+    {
+      "id": "fox_2",
+      "text": {
+        "en_us": "*hides something in its mouth*",
+        "pt_br": "*esconde algo na boca*"
+      },
+      "when": {
+        "species": "fox"
+      }
+    },
+    {
+      "id": "fox_3",
+      "text": {
+        "en_us": "Yiiip?",
+        "pt_br": "Iiip?"
+      },
+      "when": {
+        "species": "fox"
+      }
+    },
+    {
+      "id": "fox_4",
+      "text": {
+        "en_us": "Ackackack!",
+        "pt_br": "Ackackack!"
+      },
+      "when": {
+        "species": "fox"
+      }
+    },
+    {
+      "id": "fox_5",
+      "text": {
+        "en_us": "*curls up with its tail over its nose*",
+        "pt_br": "*se enrola com a cauda no focinho*"
+      },
+      "when": {
+        "species": "fox"
+      }
+    },
+    {
+      "id": "frog_1",
+      "text": {
+        "en_us": "Ribbit.",
+        "pt_br": "Croac."
+      },
+      "when": {
+        "species": "frog"
+      }
+    },
+    {
+      "id": "frog_2",
+      "text": {
+        "en_us": "Ribbit ribbit!",
+        "pt_br": "Croac croac!"
+      },
+      "when": {
+        "species": "frog"
+      }
+    },
+    {
+      "id": "frog_3",
+      "text": {
+        "en_us": "*catches a fly with its tongue*",
+        "pt_br": "*pega uma mosca com a língua*"
+      },
+      "when": {
+        "species": "frog"
+      }
+    },
+    {
+      "id": "frog_4",
+      "text": {
+        "en_us": "Rrrbt?",
+        "pt_br": "Crrrc?"
+      },
+      "when": {
+        "species": "frog"
+      }
+    },
+    {
+      "id": "frog_5",
+      "text": {
+        "en_us": "Brrrrup.",
+        "pt_br": "Brrrrup."
+      },
+      "when": {
+        "species": "frog"
+      }
+    },
+    {
+      "id": "ghast_1",
+      "text": {
+        "en_us": "Wuuuuu...",
+        "pt_br": "Uuuuuu..."
+      },
+      "when": {
+        "species": "ghast"
+      }
+    },
+    {
+      "id": "ghast_2",
+      "text": {
+        "en_us": "*sniffles* hnn... hnn...",
+        "pt_br": "*funga* hnn... hnn..."
+      },
+      "when": {
+        "species": "ghast"
+      }
+    },
+    {
+      "id": "ghast_3",
+      "text": {
+        "en_us": "WAAAAH!",
+        "pt_br": "WAAAAH!"
+      },
+      "when": {
+        "species": "ghast"
+      }
+    },
+    {
+      "id": "ghast_4",
+      "text": {
+        "en_us": "Mrrrrooo...",
+        "pt_br": "Mrrrrooo..."
+      },
+      "when": {
+        "species": "ghast"
+      }
+    },
+    {
+      "id": "ghast_5",
+      "text": {
+        "en_us": "*floats in slow circles*",
+        "pt_br": "*flutua em círculos lentos*"
+      },
+      "when": {
+        "species": "ghast"
+      }
+    },
+    {
+      "id": "glowsquid_1",
+      "text": {
+        "en_us": "Blub~",
+        "pt_br": "Blub~"
+      },
+      "when": {
+        "species": "glowsquid"
+      }
+    },
+    {
+      "id": "glowsquid_2",
+      "text": {
+        "en_us": "*glows a bit brighter*",
+        "pt_br": "*brilha um pouco mais forte*"
+      },
+      "when": {
+        "species": "glowsquid"
+      }
+    },
+    {
+      "id": "glowsquid_3",
+      "text": {
+        "en_us": "Bloop bloop ✧",
+        "pt_br": "Bloop bloop ✧"
+      },
+      "when": {
+        "species": "glowsquid"
+      }
+    },
+    {
+      "id": "glowsquid_4",
+      "text": {
+        "en_us": "Blub... ✧",
+        "pt_br": "Blub... ✧"
+      },
+      "when": {
+        "species": "glowsquid"
+      }
+    },
+    {
+      "id": "glowsquid_5",
+      "text": {
+        "en_us": "*waves its tentacles*",
+        "pt_br": "*balança os tentáculos*"
+      },
+      "when": {
+        "species": "glowsquid"
+      }
+    },
+    {
+      "id": "goat_1",
+      "text": {
+        "en_us": "Mehhh!",
+        "pt_br": "Méééh!"
+      },
+      "when": {
+        "species": "goat"
+      }
+    },
+    {
+      "id": "goat_2",
+      "text": {
+        "en_us": "MEEEEH!",
+        "pt_br": "MÉÉÉÉH!"
+      },
+      "when": {
+        "species": "goat"
+      }
+    },
+    {
+      "id": "goat_3",
+      "text": {
+        "en_us": "*lowers its head, ready to ram*",
+        "pt_br": "*abaixa a cabeça, pronta pra dar uma cabeçada*"
+      },
+      "when": {
+        "species": "goat"
+      }
+    },
+    {
+      "id": "goat_4",
+      "text": {
+        "en_us": "Meh-eh-eh.",
+        "pt_br": "Mé-é-é."
+      },
+      "when": {
+        "species": "goat"
+      }
+    },
+    {
+      "id": "goat_5",
+      "text": {
+        "en_us": "*climbs the highest block around*",
+        "pt_br": "*sobe no bloco mais alto por perto*"
+      },
+      "when": {
+        "species": "goat"
+      }
+    },
+    {
+      "id": "guardian_1",
+      "text": {
+        "en_us": "Vrrrm.",
+        "pt_br": "Vrrrm."
+      },
+      "when": {
+        "species": "guardian"
+      }
+    },
+    {
+      "id": "guardian_2",
+      "text": {
+        "en_us": "*its eye blinks*",
+        "pt_br": "*o olho pisca*"
+      },
+      "when": {
+        "species": "guardian"
+      }
+    },
+    {
+      "id": "guardian_3",
+      "text": {
+        "en_us": "Hmmmm-vrrr.",
+        "pt_br": "Hmmmm-vrrr."
+      },
+      "when": {
+        "species": "guardian"
+      }
+    },
+    {
+      "id": "guardian_4",
+      "text": {
+        "en_us": "Flop flop.",
+        "pt_br": "Flop flop."
+      },
+      "when": {
+        "species": "guardian"
+      }
+    },
+    {
+      "id": "guardian_5",
+      "text": {
+        "en_us": "Vrrrrrm?",
+        "pt_br": "Vrrrrrm?"
+      },
+      "when": {
+        "species": "guardian"
+      }
+    },
+    {
+      "id": "herobrine_1",
+      "text": {
+        "en_us": "...",
+        "pt_br": "..."
+      },
+      "when": {
+        "species": "herobrine"
+      }
+    },
+    {
+      "id": "herobrine_2",
+      "text": {
+        "en_us": "*stares from far away*",
+        "pt_br": "*encara de longe*"
+      },
+      "when": {
+        "species": "herobrine"
+      }
+    },
+    {
+      "id": "herobrine_3",
+      "text": {
+        "en_us": "*it's gone. No, it's back.*",
+        "pt_br": "*sumiu. Não, voltou.*"
+      },
+      "when": {
+        "species": "herobrine"
+      }
+    },
+    {
+      "id": "herobrine_4",
+      "text": {
+        "en_us": "*its white eyes glow*",
+        "pt_br": "*os olhos brancos brilham*"
+      },
+      "when": {
+        "species": "herobrine"
+      }
+    },
+    {
+      "id": "herobrine_5",
+      "text": {
+        "en_us": "*a torch nearby goes out*",
+        "pt_br": "*uma tocha ali perto se apaga*"
+      },
+      "when": {
+        "species": "herobrine"
+      }
+    },
+    {
+      "id": "hoglin_1",
+      "text": {
+        "en_us": "Hrrnk! Hrrnk!",
+        "pt_br": "Hrrnc! Hrrnc!"
+      },
+      "when": {
+        "species": "hoglin"
+      }
+    },
+    {
+      "id": "hoglin_2",
+      "text": {
+        "en_us": "*sniffs the air* snrrk",
+        "pt_br": "*fareja o ar* snrrc"
+      },
+      "when": {
+        "species": "hoglin"
+      }
+    },
+    {
+      "id": "hoglin_3",
+      "text": {
+        "en_us": "GRRRONK!",
+        "pt_br": "GRRRONK!"
+      },
+      "when": {
+        "species": "hoglin"
+      }
+    },
+    {
+      "id": "hoglin_4",
+      "text": {
+        "en_us": "Hnnf hnnf.",
+        "pt_br": "Hnnf hnnf."
+      },
+      "when": {
+        "species": "hoglin"
+      }
+    },
+    {
+      "id": "hoglin_5",
+      "text": {
+        "en_us": "*stomps the ground*",
+        "pt_br": "*bate a pata no chão*"
+      },
+      "when": {
+        "species": "hoglin"
+      }
+    },
+    {
+      "id": "horse_1",
+      "text": {
+        "en_us": "Neeeigh!",
+        "pt_br": "Iiirrííí!"
+      },
+      "when": {
+        "species": "horse"
+      }
+    },
+    {
+      "id": "horse_2",
+      "text": {
+        "en_us": "Pfffrrr.",
+        "pt_br": "Pfffrrr."
+      },
+      "when": {
+        "species": "horse"
+      }
+    },
+    {
+      "id": "horse_3",
+      "text": {
+        "en_us": "*paws the ground*",
+        "pt_br": "*cava o chão com o casco*"
+      },
+      "when": {
+        "species": "horse"
+      }
+    },
+    {
+      "id": "horse_4",
+      "text": {
+        "en_us": "Hrrrnnn.",
+        "pt_br": "Hrrrnnn."
+      },
+      "when": {
+        "species": "horse"
+      }
+    },
+    {
+      "id": "horse_5",
+      "text": {
+        "en_us": "*tosses its mane*",
+        "pt_br": "*balança a crina*"
+      },
+      "when": {
+        "species": "horse"
+      }
+    },
+    {
+      "id": "husk_1",
+      "text": {
+        "en_us": "Hhhrrr... gurrr...",
+        "pt_br": "Hhhrrr... gurrr..."
+      },
+      "when": {
+        "species": "husk"
+      }
+    },
+    {
+      "id": "husk_2",
+      "text": {
+        "en_us": "Kkhh... *coughs sand*",
+        "pt_br": "Kkhh... *tosse areia*"
+      },
+      "when": {
+        "species": "husk"
+      }
+    },
+    {
+      "id": "husk_3",
+      "text": {
+        "en_us": "Gurrr... hhh.",
+        "pt_br": "Gurrr... hhh."
+      },
+      "when": {
+        "species": "husk"
+      }
+    },
+    {
+      "id": "husk_4",
+      "text": {
+        "en_us": "Hhhhhrrrr.",
+        "pt_br": "Hhhhhrrrr."
+      },
+      "when": {
+        "species": "husk"
+      }
+    },
+    {
+      "id": "husk_5",
+      "text": {
+        "en_us": "*shuffles in the sun* grrr",
+        "pt_br": "*se arrasta no sol* grrr"
+      },
+      "when": {
+        "species": "husk"
+      }
+    },
+    {
+      "id": "irongolem_1",
+      "text": {
+        "en_us": "*offers a poppy*",
+        "pt_br": "*oferece uma papoula*"
+      },
+      "when": {
+        "species": "irongolem"
+      }
+    },
+    {
+      "id": "irongolem_2",
+      "text": {
+        "en_us": "Hmmm.",
+        "pt_br": "Hmmm."
+      },
+      "when": {
+        "species": "irongolem"
+      }
+    },
+    {
+      "id": "irongolem_3",
+      "text": {
+        "en_us": "*creaks* krrnk...",
+        "pt_br": "*range* krrnc..."
+      },
+      "when": {
+        "species": "irongolem"
+      }
+    },
+    {
+      "id": "irongolem_4",
+      "text": {
+        "en_us": "Mmmh.",
+        "pt_br": "Mmmh."
+      },
+      "when": {
+        "species": "irongolem"
+      }
+    },
+    {
+      "id": "irongolem_5",
+      "text": {
+        "en_us": "*pats {trainer}'s head very gently*",
+        "pt_br": "*dá tapinhas bem de leve na cabeça de {trainer}*"
+      },
+      "when": {
+        "species": "irongolem"
+      }
+    },
+    {
+      "id": "magmacube_1",
+      "text": {
+        "en_us": "Bloop! Bloop!",
+        "pt_br": "Blop! Blop!"
+      },
+      "when": {
+        "species": "magmacube"
+      }
+    },
+    {
+      "id": "magmacube_2",
+      "text": {
+        "en_us": "*bounces* splat!",
+        "pt_br": "*quica* splat!"
+      },
+      "when": {
+        "species": "magmacube"
+      }
+    },
+    {
+      "id": "magmacube_3",
+      "text": {
+        "en_us": "Hsss... blop.",
+        "pt_br": "Hsss... blop."
+      },
+      "when": {
+        "species": "magmacube"
+      }
+    },
+    {
+      "id": "magmacube_4",
+      "text": {
+        "en_us": "Sploosh!",
+        "pt_br": "Sploosh!"
+      },
+      "when": {
+        "species": "magmacube"
+      }
+    },
+    {
+      "id": "magmacube_5",
+      "text": {
+        "en_us": "*squishes flat and springs back up*",
+        "pt_br": "*se achata e pula de volta*"
+      },
+      "when": {
+        "species": "magmacube"
+      }
+    },
+    {
+      "id": "mooshroom_1",
+      "text": {
+        "en_us": "Moooo~",
+        "pt_br": "Muuuu~"
+      },
+      "when": {
+        "species": "mooshroom"
+      }
+    },
+    {
+      "id": "mooshroom_2",
+      "text": {
+        "en_us": "*a mushroom on its back wobbles*",
+        "pt_br": "*um cogumelo nas costas balança*"
+      },
+      "when": {
+        "species": "mooshroom"
+      }
+    },
+    {
+      "id": "mooshroom_3",
+      "text": {
+        "en_us": "Moo! Moo!",
+        "pt_br": "Muu! Muu!"
+      },
+      "when": {
+        "species": "mooshroom"
+      }
+    },
+    {
+      "id": "mooshroom_4",
+      "text": {
+        "en_us": "Mmmmooo?",
+        "pt_br": "Mmmmuuu?"
+      },
+      "when": {
+        "species": "mooshroom"
+      }
+    },
+    {
+      "id": "mooshroom_5",
+      "text": {
+        "en_us": "*chews on some mycelium*",
+        "pt_br": "*mastiga um pouco de micélio*"
+      },
+      "when": {
+        "species": "mooshroom"
+      }
+    },
+    {
+      "id": "mule_1",
+      "text": {
+        "en_us": "Hee-haw!",
+        "pt_br": "Ió-ió!"
+      },
+      "when": {
+        "species": "mule"
+      }
+    },
+    {
+      "id": "mule_2",
+      "text": {
+        "en_us": "Hrrrnnh-haw.",
+        "pt_br": "Hrrrnnh-ió."
+      },
+      "when": {
+        "species": "mule"
+      }
+    },
+    {
+      "id": "mule_3",
+      "text": {
+        "en_us": "*flicks its long ears*",
+        "pt_br": "*mexe as orelhonas*"
+      },
+      "when": {
+        "species": "mule"
+      }
+    },
+    {
+      "id": "mule_4",
+      "text": {
+        "en_us": "Pfffrrt.",
+        "pt_br": "Pfffrrt."
+      },
+      "when": {
+        "species": "mule"
+      }
+    },
+    {
+      "id": "mule_5",
+      "text": {
+        "en_us": "HEE-HAW!",
+        "pt_br": "IÓ-IÓ!"
+      },
+      "when": {
+        "species": "mule"
+      }
+    },
+    {
+      "id": "ocelot_1",
+      "text": {
+        "en_us": "Mrrp.",
+        "pt_br": "Mrrp."
+      },
+      "when": {
+        "species": "ocelot"
+      }
+    },
+    {
+      "id": "ocelot_2",
+      "text": {
+        "en_us": "*hides behind a bush*",
+        "pt_br": "*se esconde atrás de um arbusto*"
+      },
+      "when": {
+        "species": "ocelot"
+      }
+    },
+    {
+      "id": "ocelot_3",
+      "text": {
+        "en_us": "Mrrraow?",
+        "pt_br": "Mrrrau?"
+      },
+      "when": {
+        "species": "ocelot"
+      }
+    },
+    {
+      "id": "ocelot_4",
+      "text": {
+        "en_us": "Hssss!",
+        "pt_br": "Hssss!"
+      },
+      "when": {
+        "species": "ocelot"
+      }
+    },
+    {
+      "id": "ocelot_5",
+      "text": {
+        "en_us": "*watches {trainer} from a safe distance*",
+        "pt_br": "*observa {trainer} de uma distância segura*"
+      },
+      "when": {
+        "species": "ocelot"
+      }
+    },
+    {
+      "id": "panda_1",
+      "text": {
+        "en_us": "Mmmf mmf.",
+        "pt_br": "Mmmf mmf."
+      },
+      "when": {
+        "species": "panda"
+      }
+    },
+    {
+      "id": "panda_2",
+      "text": {
+        "en_us": "*chews bamboo loudly* crunch crunch",
+        "pt_br": "*mastiga bambu bem alto* crec crec"
+      },
+      "when": {
+        "species": "panda"
+      }
+    },
+    {
+      "id": "panda_3",
+      "text": {
+        "en_us": "*rolls over*",
+        "pt_br": "*rola no chão*"
+      },
+      "when": {
+        "species": "panda"
+      }
+    },
+    {
+      "id": "panda_4",
+      "text": {
+        "en_us": "Ah-CHOO!",
+        "pt_br": "Atchim!"
+      },
+      "when": {
+        "species": "panda"
+      }
+    },
+    {
+      "id": "panda_5",
+      "text": {
+        "en_us": "Hmmmnn~",
+        "pt_br": "Hmmmnn~"
+      },
+      "when": {
+        "species": "panda"
+      }
+    },
+    {
+      "id": "phantom_1",
+      "text": {
+        "en_us": "Skreeeee!",
+        "pt_br": "Iiiiiiic!"
+      },
+      "when": {
+        "species": "phantom"
+      }
+    },
+    {
+      "id": "phantom_2",
+      "text": {
+        "en_us": "*circles overhead*",
+        "pt_br": "*dá voltas lá no alto*"
+      },
+      "when": {
+        "species": "phantom"
+      }
+    },
+    {
+      "id": "phantom_3",
+      "text": {
+        "en_us": "Kreeh... kreeh.",
+        "pt_br": "Criiih... criiih."
+      },
+      "when": {
+        "species": "phantom"
+      }
+    },
+    {
+      "id": "phantom_4",
+      "text": {
+        "en_us": "Skraaa!",
+        "pt_br": "Skraaa!"
+      },
+      "when": {
+        "species": "phantom"
+      }
+    },
+    {
+      "id": "phantom_5",
+      "text": {
+        "en_us": "*flaps silently*",
+        "pt_br": "*bate as asas em silêncio*"
+      },
+      "when": {
+        "species": "phantom"
+      }
+    },
+    {
+      "id": "pig_1",
+      "text": {
+        "en_us": "Oink!",
+        "pt_br": "Óinc!"
+      },
+      "when": {
+        "species": "pig"
+      }
+    },
+    {
+      "id": "pig_2",
+      "text": {
+        "en_us": "Oink oink.",
+        "pt_br": "Óinc óinc."
+      },
+      "when": {
+        "species": "pig"
+      }
+    },
+    {
+      "id": "pig_3",
+      "text": {
+        "en_us": "*sniffs around for carrots*",
+        "pt_br": "*fuça atrás de cenouras*"
+      },
+      "when": {
+        "species": "pig"
+      }
+    },
+    {
+      "id": "pig_4",
+      "text": {
+        "en_us": "Snrrk.",
+        "pt_br": "Snrrc."
+      },
+      "when": {
+        "species": "pig"
+      }
+    },
+    {
+      "id": "pig_5",
+      "text": {
+        "en_us": "OINK!",
+        "pt_br": "ÓINC!"
+      },
+      "when": {
+        "species": "pig"
+      }
+    },
+    {
+      "id": "piglin_1",
+      "text": {
+        "en_us": "Hrrnf! Hrrnf!",
+        "pt_br": "Hrrnf! Hrrnf!"
+      },
+      "when": {
+        "species": "piglin"
+      }
+    },
+    {
+      "id": "piglin_2",
+      "text": {
+        "en_us": "*stares at {trainer}'s gold*",
+        "pt_br": "*encara o ouro de {trainer}*"
+      },
+      "when": {
+        "species": "piglin"
+      }
+    },
+    {
+      "id": "piglin_3",
+      "text": {
+        "en_us": "Hmph-hrrnk!",
+        "pt_br": "Hmph-hrrnk!"
+      },
+      "when": {
+        "species": "piglin"
+      }
+    },
+    {
+      "id": "piglin_4",
+      "text": {
+        "en_us": "Snrrrk... hrrnf?",
+        "pt_br": "Snrrrk... hrrnf?"
+      },
+      "when": {
+        "species": "piglin"
+      }
+    },
+    {
+      "id": "piglin_5",
+      "text": {
+        "en_us": "*admires a gold nugget*",
+        "pt_br": "*admira uma pepita de ouro*"
+      },
+      "when": {
+        "species": "piglin"
+      }
+    },
+    {
+      "id": "pillager_1",
+      "text": {
+        "en_us": "Hrrm.",
+        "pt_br": "Hrrm."
+      },
+      "when": {
+        "species": "pillager"
+      }
+    },
+    {
+      "id": "pillager_2",
+      "text": {
+        "en_us": "Hmph! Hmph!",
+        "pt_br": "Hmph! Hmph!"
+      },
+      "when": {
+        "species": "pillager"
+      }
+    },
+    {
+      "id": "pillager_3",
+      "text": {
+        "en_us": "*checks its crossbow*",
+        "pt_br": "*confere a besta*"
+      },
+      "when": {
+        "species": "pillager"
+      }
+    },
+    {
+      "id": "pillager_4",
+      "text": {
+        "en_us": "Hrrrrhh.",
+        "pt_br": "Hrrrrhh."
+      },
+      "when": {
+        "species": "pillager"
+      }
+    },
+    {
+      "id": "pillager_5",
+      "text": {
+        "en_us": "Hmmm-hrr?",
+        "pt_br": "Hmmm-hrr?"
+      },
+      "when": {
+        "species": "pillager"
+      }
+    },
+    {
+      "id": "polarbear_1",
+      "text": {
+        "en_us": "Grrrrr.",
+        "pt_br": "Grrrrr."
+      },
+      "when": {
+        "species": "polarbear"
+      }
+    },
+    {
+      "id": "polarbear_2",
+      "text": {
+        "en_us": "Rrrawr!",
+        "pt_br": "Rrrawr!"
+      },
+      "when": {
+        "species": "polarbear"
+      }
+    },
+    {
+      "id": "polarbear_3",
+      "text": {
+        "en_us": "*sniffs for fish*",
+        "pt_br": "*fareja peixe*"
+      },
+      "when": {
+        "species": "polarbear"
+      }
+    },
+    {
+      "id": "polarbear_4",
+      "text": {
+        "en_us": "Hmmf... hmmf.",
+        "pt_br": "Hmmf... hmmf."
+      },
+      "when": {
+        "species": "polarbear"
+      }
+    },
+    {
+      "id": "polarbear_5",
+      "text": {
+        "en_us": "*stands up on its back legs*",
+        "pt_br": "*fica em pé nas patas de trás*"
+      },
+      "when": {
+        "species": "polarbear"
+      }
+    },
+    {
+      "id": "pufferfish_1",
+      "text": {
+        "en_us": "Blub!",
+        "pt_br": "Blub!"
+      },
+      "when": {
+        "species": "pufferfish"
+      }
+    },
+    {
+      "id": "pufferfish_2",
+      "text": {
+        "en_us": "*puffs up* PFFF!",
+        "pt_br": "*infla* PFFF!"
+      },
+      "when": {
+        "species": "pufferfish"
+      }
+    },
+    {
+      "id": "pufferfish_3",
+      "text": {
+        "en_us": "Pff... blub.",
+        "pt_br": "Pff... blub."
+      },
+      "when": {
+        "species": "pufferfish"
+      }
+    },
+    {
+      "id": "pufferfish_4",
+      "text": {
+        "en_us": "*deflates slowly*",
+        "pt_br": "*murcha devagar*"
+      },
+      "when": {
+        "species": "pufferfish"
+      }
+    },
+    {
+      "id": "pufferfish_5",
+      "text": {
+        "en_us": "Blub?!",
+        "pt_br": "Blub?!"
+      },
+      "when": {
+        "species": "pufferfish"
+      }
+    },
+    {
+      "id": "rabbit_1",
+      "text": {
+        "en_us": "*twitches its nose*",
+        "pt_br": "*mexe o focinho*"
+      },
+      "when": {
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "rabbit_2",
+      "text": {
+        "en_us": "Eep!",
+        "pt_br": "Iip!"
+      },
+      "when": {
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "rabbit_3",
+      "text": {
+        "en_us": "*hops in a circle*",
+        "pt_br": "*dá pulinhos em círculo*"
+      },
+      "when": {
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "rabbit_4",
+      "text": {
+        "en_us": "Pff pff.",
+        "pt_br": "Pff pff."
+      },
+      "when": {
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "rabbit_5",
+      "text": {
+        "en_us": "*thumps its foot*",
+        "pt_br": "*bate a patinha no chão*"
+      },
+      "when": {
+        "species": "rabbit"
+      }
+    },
+    {
+      "id": "ravager_1",
+      "text": {
+        "en_us": "GRRAAAWR!",
+        "pt_br": "GRRAAAWR!"
+      },
+      "when": {
+        "species": "ravager"
+      }
+    },
+    {
+      "id": "ravager_2",
+      "text": {
+        "en_us": "Hrrrrnnk.",
+        "pt_br": "Hrrrrnnk."
+      },
+      "when": {
+        "species": "ravager"
+      }
+    },
+    {
+      "id": "ravager_3",
+      "text": {
+        "en_us": "*snorts loudly*",
+        "pt_br": "*bufa alto*"
+      },
+      "when": {
+        "species": "ravager"
+      }
+    },
+    {
+      "id": "ravager_4",
+      "text": {
+        "en_us": "Grrhh... grrhh.",
+        "pt_br": "Grrhh... grrhh."
+      },
+      "when": {
+        "species": "ravager"
+      }
+    },
+    {
+      "id": "ravager_5",
+      "text": {
+        "en_us": "*stomps impatiently*",
+        "pt_br": "*pisoteia impaciente*"
+      },
+      "when": {
+        "species": "ravager"
+      }
+    },
+    {
+      "id": "salmon_1",
+      "text": {
+        "en_us": "Blub.",
+        "pt_br": "Blub."
+      },
+      "when": {
+        "species": "salmon"
+      }
+    },
+    {
+      "id": "salmon_2",
+      "text": {
+        "en_us": "*jumps against the current*",
+        "pt_br": "*pula contra a correnteza*"
+      },
+      "when": {
+        "species": "salmon"
+      }
+    },
+    {
+      "id": "salmon_3",
+      "text": {
+        "en_us": "Blub blub!",
+        "pt_br": "Blub blub!"
+      },
+      "when": {
+        "species": "salmon"
+      }
+    },
+    {
+      "id": "salmon_4",
+      "text": {
+        "en_us": "Splish!",
+        "pt_br": "Splish!"
+      },
+      "when": {
+        "species": "salmon"
+      }
+    },
+    {
+      "id": "salmon_5",
+      "text": {
+        "en_us": "Bloop.",
+        "pt_br": "Bloop."
+      },
+      "when": {
+        "species": "salmon"
+      }
+    },
+    {
+      "id": "sheep_1",
+      "text": {
+        "en_us": "Baaaa!",
+        "pt_br": "Meeeeh, meeeeh!"
+      },
+      "when": {
+        "species": "sheep"
+      }
+    },
+    {
+      "id": "sheep_2",
+      "text": {
+        "en_us": "Baa?",
+        "pt_br": "Méé?"
+      },
+      "when": {
+        "species": "sheep"
+      }
+    },
+    {
+      "id": "sheep_3",
+      "text": {
+        "en_us": "*chews grass*",
+        "pt_br": "*mastiga grama*"
+      },
+      "when": {
+        "species": "sheep"
+      }
+    },
+    {
+      "id": "sheep_4",
+      "text": {
+        "en_us": "Baaa-aa-aa.",
+        "pt_br": "Mé-é-é-éh."
+      },
+      "when": {
+        "species": "sheep"
+      }
+    },
+    {
+      "id": "sheep_5",
+      "text": {
+        "en_us": "*shakes its wool*",
+        "pt_br": "*sacode a lã*"
+      },
+      "when": {
+        "species": "sheep"
+      }
+    },
+    {
+      "id": "shulker_1",
+      "text": {
+        "en_us": "*peeks out of its shell* ...pff",
+        "pt_br": "*espia de dentro da concha* ...pff"
+      },
+      "when": {
+        "species": "shulker"
+      }
+    },
+    {
+      "id": "shulker_2",
+      "text": {
+        "en_us": "Klak.",
+        "pt_br": "Klak."
+      },
+      "when": {
+        "species": "shulker"
+      }
+    },
+    {
+      "id": "shulker_3",
+      "text": {
+        "en_us": "*closes its shell with a clack*",
+        "pt_br": "*fecha a concha com um clack*"
+      },
+      "when": {
+        "species": "shulker"
+      }
+    },
+    {
+      "id": "shulker_4",
+      "text": {
+        "en_us": "Hmmm... klak.",
+        "pt_br": "Hmmm... klak."
+      },
+      "when": {
+        "species": "shulker"
+      }
+    },
+    {
+      "id": "shulker_5",
+      "text": {
+        "en_us": "*opens a crack and stares*",
+        "pt_br": "*abre uma frestinha e encara*"
+      },
+      "when": {
+        "species": "shulker"
+      }
+    },
+    {
+      "id": "silverfish_1",
+      "text": {
+        "en_us": "Tsk-tsk-tsk.",
+        "pt_br": "Tsk-tsk-tsk."
+      },
+      "when": {
+        "species": "silverfish"
+      }
+    },
+    {
+      "id": "silverfish_2",
+      "text": {
+        "en_us": "Skrrritch.",
+        "pt_br": "Scrrritch."
+      },
+      "when": {
+        "species": "silverfish"
+      }
+    },
+    {
+      "id": "silverfish_3",
+      "text": {
+        "en_us": "*hides in a crack*",
+        "pt_br": "*se esconde numa rachadura*"
+      },
+      "when": {
+        "species": "silverfish"
+      }
+    },
+    {
+      "id": "silverfish_4",
+      "text": {
+        "en_us": "Kik kik.",
+        "pt_br": "Kik kik."
+      },
+      "when": {
+        "species": "silverfish"
+      }
+    },
+    {
+      "id": "silverfish_5",
+      "text": {
+        "en_us": "Sssskk.",
+        "pt_br": "Sssskk."
+      },
+      "when": {
+        "species": "silverfish"
+      }
+    },
+    {
+      "id": "skeleton_1",
+      "text": {
+        "en_us": "Klak klak.",
+        "pt_br": "Klak klak."
+      },
+      "when": {
+        "species": "skeleton"
+      }
+    },
+    {
+      "id": "skeleton_2",
+      "text": {
+        "en_us": "Krrk... klak.",
+        "pt_br": "Krrk... klak."
+      },
+      "when": {
+        "species": "skeleton"
+      }
+    },
+    {
+      "id": "skeleton_3",
+      "text": {
+        "en_us": "*rattles its bones*",
+        "pt_br": "*chacoalha os ossos*"
+      },
+      "when": {
+        "species": "skeleton"
+      }
+    },
+    {
+      "id": "skeleton_4",
+      "text": {
+        "en_us": "Klaaak?",
+        "pt_br": "Klaaak?"
+      },
+      "when": {
+        "species": "skeleton"
+      }
+    },
+    {
+      "id": "skeleton_5",
+      "text": {
+        "en_us": "*counts its arrows* klak, klak, klak",
+        "pt_br": "*conta as flechas* klak, klak, klak"
+      },
+      "when": {
+        "species": "skeleton"
+      }
+    },
+    {
+      "id": "slime_1",
+      "text": {
+        "en_us": "Sploing!",
+        "pt_br": "Sploing!"
+      },
+      "when": {
+        "species": "slime"
+      }
+    },
+    {
+      "id": "slime_2",
+      "text": {
+        "en_us": "*bounces* boing boing",
+        "pt_br": "*quica* bóing bóing"
+      },
+      "when": {
+        "species": "slime"
+      }
+    },
+    {
+      "id": "slime_3",
+      "text": {
+        "en_us": "Blorp.",
+        "pt_br": "Blorp."
+      },
+      "when": {
+        "species": "slime"
+      }
+    },
+    {
+      "id": "slime_4",
+      "text": {
+        "en_us": "Squish... squish.",
+        "pt_br": "Squish... squish."
+      },
+      "when": {
+        "species": "slime"
+      }
+    },
+    {
+      "id": "slime_5",
+      "text": {
+        "en_us": "*jiggles*",
+        "pt_br": "*treme todo*"
+      },
+      "when": {
+        "species": "slime"
+      }
+    },
+    {
+      "id": "sniffer_1",
+      "text": {
+        "en_us": "Snfff... snfff...",
+        "pt_br": "Snfff... snfff..."
+      },
+      "when": {
+        "species": "sniffer"
+      }
+    },
+    {
+      "id": "sniffer_2",
+      "text": {
+        "en_us": "*digs up something old*",
+        "pt_br": "*desenterra algo antigo*"
+      },
+      "when": {
+        "species": "sniffer"
+      }
+    },
+    {
+      "id": "sniffer_3",
+      "text": {
+        "en_us": "Hrrrmmm-snf.",
+        "pt_br": "Hrrrmmm-snf."
+      },
+      "when": {
+        "species": "sniffer"
+      }
+    },
+    {
+      "id": "sniffer_4",
+      "text": {
+        "en_us": "SNORF!",
+        "pt_br": "SNORF!"
+      },
+      "when": {
+        "species": "sniffer"
+      }
+    },
+    {
+      "id": "sniffer_5",
+      "text": {
+        "en_us": "*sniffs {trainer}* snf snf",
+        "pt_br": "*fareja {trainer}* snf snf"
+      },
+      "when": {
+        "species": "sniffer"
+      }
+    },
+    {
+      "id": "snow_golem_1",
+      "text": {
+        "en_us": "*leaves a trail of snow*",
+        "pt_br": "*deixa um rastro de neve*"
+      },
+      "when": {
+        "species": "snow_golem"
+      }
+    },
+    {
+      "id": "snow_golem_2",
+      "text": {
+        "en_us": "Hmm-hmm!",
+        "pt_br": "Hmm-hmm!"
+      },
+      "when": {
+        "species": "snow_golem"
+      }
+    },
+    {
+      "id": "snow_golem_3",
+      "text": {
+        "en_us": "*throws a snowball in the air*",
+        "pt_br": "*joga uma bola de neve pro alto*"
+      },
+      "when": {
+        "species": "snow_golem"
+      }
+    },
+    {
+      "id": "snow_golem_4",
+      "text": {
+        "en_us": "Brrr!",
+        "pt_br": "Brrr!"
+      },
+      "when": {
+        "species": "snow_golem"
+      }
+    },
+    {
+      "id": "snow_golem_5",
+      "text": {
+        "en_us": "Fwump.",
+        "pt_br": "Fuump."
+      },
+      "when": {
+        "species": "snow_golem"
+      }
+    },
+    {
+      "id": "spider_1",
+      "text": {
+        "en_us": "Tsk-tsk-tsk.",
+        "pt_br": "Tsk-tsk-tsk."
+      },
+      "when": {
+        "species": "spider"
+      }
+    },
+    {
+      "id": "spider_2",
+      "text": {
+        "en_us": "Ssskrrr.",
+        "pt_br": "Ssskrrr."
+      },
+      "when": {
+        "species": "spider"
+      }
+    },
+    {
+      "id": "spider_3",
+      "text": {
+        "en_us": "*climbs the nearest wall*",
+        "pt_br": "*sobe na parede mais próxima*"
+      },
+      "when": {
+        "species": "spider"
+      }
+    },
+    {
+      "id": "spider_4",
+      "text": {
+        "en_us": "Krrrt-krrt.",
+        "pt_br": "Krrrt-krrt."
+      },
+      "when": {
+        "species": "spider"
+      }
+    },
+    {
+      "id": "spider_5",
+      "text": {
+        "en_us": "*its red eyes blink one by one*",
+        "pt_br": "*os olhos vermelhos piscam um por um*"
+      },
+      "when": {
+        "species": "spider"
+      }
+    },
+    {
+      "id": "squid_1",
+      "text": {
+        "en_us": "Blub.",
+        "pt_br": "Blub."
+      },
+      "when": {
+        "species": "squid"
+      }
+    },
+    {
+      "id": "squid_2",
+      "text": {
+        "en_us": "*squirts a little ink*",
+        "pt_br": "*solta um pouquinho de tinta*"
+      },
+      "when": {
+        "species": "squid"
+      }
+    },
+    {
+      "id": "squid_3",
+      "text": {
+        "en_us": "Bloop bloop.",
+        "pt_br": "Bloop bloop."
+      },
+      "when": {
+        "species": "squid"
+      }
+    },
+    {
+      "id": "squid_4",
+      "text": {
+        "en_us": "Bluuub?",
+        "pt_br": "Bluuub?"
+      },
+      "when": {
+        "species": "squid"
+      }
+    },
+    {
+      "id": "squid_5",
+      "text": {
+        "en_us": "*waves its tentacles*",
+        "pt_br": "*balança os tentáculos*"
+      },
+      "when": {
+        "species": "squid"
+      }
+    },
+    {
+      "id": "stray_1",
+      "text": {
+        "en_us": "Klak... brrr... klak.",
+        "pt_br": "Klak... brrr... klak."
+      },
+      "when": {
+        "species": "stray"
+      }
+    },
+    {
+      "id": "stray_2",
+      "text": {
+        "en_us": "Kssshhh.",
+        "pt_br": "Kssshhh."
+      },
+      "when": {
+        "species": "stray"
+      }
+    },
+    {
+      "id": "stray_3",
+      "text": {
+        "en_us": "*its bones shiver*",
+        "pt_br": "*os ossos tremem*"
+      },
+      "when": {
+        "species": "stray"
+      }
+    },
+    {
+      "id": "stray_4",
+      "text": {
+        "en_us": "Klaak... hhhh.",
+        "pt_br": "Klaak... hhhh."
+      },
+      "when": {
+        "species": "stray"
+      }
+    },
+    {
+      "id": "stray_5",
+      "text": {
+        "en_us": "Brrr-klak.",
+        "pt_br": "Brrr-klak."
+      },
+      "when": {
+        "species": "stray"
+      }
+    },
+    {
+      "id": "strider_1",
+      "text": {
+        "en_us": "Brrrrr...",
+        "pt_br": "Brrrrr..."
+      },
+      "when": {
+        "species": "strider"
+      }
+    },
+    {
+      "id": "strider_2",
+      "text": {
+        "en_us": "Hrrrm-hrrm ♪",
+        "pt_br": "Hrrrm-hrrm ♪"
+      },
+      "when": {
+        "species": "strider"
+      }
+    },
+    {
+      "id": "strider_3",
+      "text": {
+        "en_us": "*walks happily on the lava*",
+        "pt_br": "*anda feliz na lava*"
+      },
+      "when": {
+        "species": "strider"
+      }
+    },
+    {
+      "id": "strider_4",
+      "text": {
+        "en_us": "Brrr! Brrr!",
+        "pt_br": "Brrr! Brrr!"
+      },
+      "when": {
+        "species": "strider"
+      }
+    },
+    {
+      "id": "strider_5",
+      "text": {
+        "en_us": "*its legs wobble*",
+        "pt_br": "*as pernas tremem*"
+      },
+      "when": {
+        "species": "strider"
+      }
+    },
+    {
+      "id": "tadpole_1",
+      "text": {
+        "en_us": "Blip!",
+        "pt_br": "Blip!"
+      },
+      "when": {
+        "species": "tadpole"
+      }
+    },
+    {
+      "id": "tadpole_2",
+      "text": {
+        "en_us": "Blip blip!",
+        "pt_br": "Blip blip!"
+      },
+      "when": {
+        "species": "tadpole"
+      }
+    },
+    {
+      "id": "tadpole_3",
+      "text": {
+        "en_us": "*wiggles its tail*",
+        "pt_br": "*balança a caudinha*"
+      },
+      "when": {
+        "species": "tadpole"
+      }
+    },
+    {
+      "id": "tadpole_4",
+      "text": {
+        "en_us": "Blp?",
+        "pt_br": "Blp?"
+      },
+      "when": {
+        "species": "tadpole"
+      }
+    },
+    {
+      "id": "tadpole_5",
+      "text": {
+        "en_us": "Bip-blip ♪",
+        "pt_br": "Bip-blip ♪"
+      },
+      "when": {
+        "species": "tadpole"
+      }
+    },
+    {
+      "id": "tropical_fish_1",
+      "text": {
+        "en_us": "Blub ♪",
+        "pt_br": "Blub ♪"
+      },
+      "when": {
+        "species": "tropical_fish"
+      }
+    },
+    {
+      "id": "tropical_fish_2",
+      "text": {
+        "en_us": "*shows off its colors*",
+        "pt_br": "*exibe suas cores*"
+      },
+      "when": {
+        "species": "tropical_fish"
+      }
+    },
+    {
+      "id": "tropical_fish_3",
+      "text": {
+        "en_us": "Blub-blub-blub!",
+        "pt_br": "Blub-blub-blub!"
+      },
+      "when": {
+        "species": "tropical_fish"
+      }
+    },
+    {
+      "id": "tropical_fish_4",
+      "text": {
+        "en_us": "Bloop?",
+        "pt_br": "Bloop?"
+      },
+      "when": {
+        "species": "tropical_fish"
+      }
+    },
+    {
+      "id": "tropical_fish_5",
+      "text": {
+        "en_us": "Blip.",
+        "pt_br": "Blip."
+      },
+      "when": {
+        "species": "tropical_fish"
+      }
+    },
+    {
+      "id": "turtle_1",
+      "text": {
+        "en_us": "*blinks slowly*",
+        "pt_br": "*pisca devagar*"
+      },
+      "when": {
+        "species": "turtle"
+      }
+    },
+    {
+      "id": "turtle_2",
+      "text": {
+        "en_us": "Hmmm...",
+        "pt_br": "Hmmm..."
+      },
+      "when": {
+        "species": "turtle"
+      }
+    },
+    {
+      "id": "turtle_3",
+      "text": {
+        "en_us": "*pulls its head into its shell*",
+        "pt_br": "*recolhe a cabeça no casco*"
+      },
+      "when": {
+        "species": "turtle"
+      }
+    },
+    {
+      "id": "turtle_4",
+      "text": {
+        "en_us": "Ffff.",
+        "pt_br": "Ffff."
+      },
+      "when": {
+        "species": "turtle"
+      }
+    },
+    {
+      "id": "turtle_5",
+      "text": {
+        "en_us": "*crawls toward the beach*",
+        "pt_br": "*rasteja em direção à praia*"
+      },
+      "when": {
+        "species": "turtle"
+      }
+    },
+    {
+      "id": "vex_1",
+      "text": {
+        "en_us": "Hihihi!",
+        "pt_br": "Hihihi!"
+      },
+      "when": {
+        "species": "vex"
+      }
+    },
+    {
+      "id": "vex_2",
+      "text": {
+        "en_us": "*zips around {trainer}*",
+        "pt_br": "*zune em volta de {trainer}*"
+      },
+      "when": {
+        "species": "vex"
+      }
+    },
+    {
+      "id": "vex_3",
+      "text": {
+        "en_us": "Nyeeeh!",
+        "pt_br": "Nhééé!"
+      },
+      "when": {
+        "species": "vex"
+      }
+    },
+    {
+      "id": "vex_4",
+      "text": {
+        "en_us": "Hehehehe...",
+        "pt_br": "Hehehehe..."
+      },
+      "when": {
+        "species": "vex"
+      }
+    },
+    {
+      "id": "vex_5",
+      "text": {
+        "en_us": "Vwiiiing!",
+        "pt_br": "Vuiiiim!"
+      },
+      "when": {
+        "species": "vex"
+      }
+    },
+    {
+      "id": "villager_1",
+      "text": {
+        "en_us": "Huunf?",
+        "pt_br": "Huunf?"
+      },
+      "when": {
+        "species": "villager"
+      }
+    },
+    {
+      "id": "villager_2",
+      "text": {
+        "en_us": "Hunf.",
+        "pt_br": "Hunf."
+      },
+      "when": {
+        "species": "villager"
+      }
+    },
+    {
+      "id": "villager_3",
+      "text": {
+        "en_us": "Huuunf!",
+        "pt_br": "Huuunf!"
+      },
+      "when": {
+        "species": "villager"
+      }
+    },
+    {
+      "id": "villager_4",
+      "text": {
+        "en_us": "Hmm-hrm-hunf.",
+        "pt_br": "Hmm-hrm-hunf."
+      },
+      "when": {
+        "species": "villager"
+      }
+    },
+    {
+      "id": "villager_5",
+      "text": {
+        "en_us": "*nods with its arms crossed* hunf",
+        "pt_br": "*concorda de braços cruzados* hunf"
+      },
+      "when": {
+        "species": "villager"
+      }
+    },
+    {
+      "id": "vindicator_1",
+      "text": {
+        "en_us": "Hrrrah!",
+        "pt_br": "Hrrrah!"
+      },
+      "when": {
+        "species": "vindicator"
+      }
+    },
+    {
+      "id": "vindicator_2",
+      "text": {
+        "en_us": "Hmph.",
+        "pt_br": "Hmph."
+      },
+      "when": {
+        "species": "vindicator"
+      }
+    },
+    {
+      "id": "vindicator_3",
+      "text": {
+        "en_us": "*swings its axe in the air*",
+        "pt_br": "*gira o machado no ar*"
+      },
+      "when": {
+        "species": "vindicator"
+      }
+    },
+    {
+      "id": "vindicator_4",
+      "text": {
+        "en_us": "Grrrhm.",
+        "pt_br": "Grrrhm."
+      },
+      "when": {
+        "species": "vindicator"
+      }
+    },
+    {
+      "id": "vindicator_5",
+      "text": {
+        "en_us": "Hrrm! Hrrm!",
+        "pt_br": "Hrrm! Hrrm!"
+      },
+      "when": {
+        "species": "vindicator"
+      }
+    },
+    {
+      "id": "wandering_trader_1",
+      "text": {
+        "en_us": "Hrrrm-hmm?",
+        "pt_br": "Hrrrm-hmm?"
+      },
+      "when": {
+        "species": "wandering_trader"
+      }
+    },
+    {
+      "id": "wandering_trader_2",
+      "text": {
+        "en_us": "Huunf, hunf.",
+        "pt_br": "Huunf, hunf."
+      },
+      "when": {
+        "species": "wandering_trader"
+      }
+    },
+    {
+      "id": "wandering_trader_3",
+      "text": {
+        "en_us": "*shows {trainer} an emerald*",
+        "pt_br": "*mostra uma esmeralda para {trainer}*"
+      },
+      "when": {
+        "species": "wandering_trader"
+      }
+    },
+    {
+      "id": "wandering_trader_4",
+      "text": {
+        "en_us": "Hmmm... hunf!",
+        "pt_br": "Hmmm... hunf!"
+      },
+      "when": {
+        "species": "wandering_trader"
+      }
+    },
+    {
+      "id": "wandering_trader_5",
+      "text": {
+        "en_us": "*whistles for its llamas*",
+        "pt_br": "*assobia chamando as lhamas*"
+      },
+      "when": {
+        "species": "wandering_trader"
+      }
+    },
+    {
+      "id": "warden_1",
+      "text": {
+        "en_us": "*sniffs the air deeply*",
+        "pt_br": "*fareja o ar profundamente*"
+      },
+      "when": {
+        "species": "warden"
+      }
+    },
+    {
+      "id": "warden_2",
+      "text": {
+        "en_us": "Hhhrrrrrrr...",
+        "pt_br": "Hhhrrrrrrr..."
+      },
+      "when": {
+        "species": "warden"
+      }
+    },
+    {
+      "id": "warden_3",
+      "text": {
+        "en_us": "*its chest glows* thump... thump...",
+        "pt_br": "*o peito brilha* tum... tum..."
+      },
+      "when": {
+        "species": "warden"
+      }
+    },
+    {
+      "id": "warden_4",
+      "text": {
+        "en_us": "Grrrrrkkk.",
+        "pt_br": "Grrrrrkkk."
+      },
+      "when": {
+        "species": "warden"
+      }
+    },
+    {
+      "id": "warden_5",
+      "text": {
+        "en_us": "*clicks* tk... tk... tk...",
+        "pt_br": "*estala* tc... tc... tc..."
+      },
+      "when": {
+        "species": "warden"
+      }
+    },
+    {
+      "id": "witch_1",
+      "text": {
+        "en_us": "Hehehe!",
+        "pt_br": "Hehehe!"
+      },
+      "when": {
+        "species": "witch"
+      }
+    },
+    {
+      "id": "witch_2",
+      "text": {
+        "en_us": "Hmm-hmm-hm.",
+        "pt_br": "Hmm-hmm-hm."
+      },
+      "when": {
+        "species": "witch"
+      }
+    },
+    {
+      "id": "witch_3",
+      "text": {
+        "en_us": "*stirs an invisible cauldron*",
+        "pt_br": "*mexe um caldeirão invisível*"
+      },
+      "when": {
+        "species": "witch"
+      }
+    },
+    {
+      "id": "witch_4",
+      "text": {
+        "en_us": "Heh!",
+        "pt_br": "Heh!"
+      },
+      "when": {
+        "species": "witch"
+      }
+    },
+    {
+      "id": "witch_5",
+      "text": {
+        "en_us": "*sips a potion* hmm!",
+        "pt_br": "*dá um gole numa poção* hmm!"
+      },
+      "when": {
+        "species": "witch"
+      }
+    },
+    {
+      "id": "wither_1",
+      "text": {
+        "en_us": "HHHRRRAAAA...",
+        "pt_br": "HHHRRRAAAA..."
+      },
+      "when": {
+        "species": "wither"
+      }
+    },
+    {
+      "id": "wither_2",
+      "text": {
+        "en_us": "*its three heads look three ways*",
+        "pt_br": "*as três cabeças olham pra três lados*"
+      },
+      "when": {
+        "species": "wither"
+      }
+    },
+    {
+      "id": "wither_3",
+      "text": {
+        "en_us": "Hhhhsss...",
+        "pt_br": "Hhhhsss..."
+      },
+      "when": {
+        "species": "wither"
+      }
+    },
+    {
+      "id": "wither_4",
+      "text": {
+        "en_us": "Krrraaah!",
+        "pt_br": "Krrraaah!"
+      },
+      "when": {
+        "species": "wither"
+      }
+    },
+    {
+      "id": "wither_5",
+      "text": {
+        "en_us": "*black smoke rises from it*",
+        "pt_br": "*uma fumaça preta sobe dele*"
+      },
+      "when": {
+        "species": "wither"
+      }
+    },
+    {
+      "id": "wither_skeleton_1",
+      "text": {
+        "en_us": "KLAK. KLAK.",
+        "pt_br": "KLAK. KLAK."
+      },
+      "when": {
+        "species": "wither_skeleton"
+      }
+    },
+    {
+      "id": "wither_skeleton_2",
+      "text": {
+        "en_us": "Hhhrk...",
+        "pt_br": "Hhhrk..."
+      },
+      "when": {
+        "species": "wither_skeleton"
+      }
+    },
+    {
+      "id": "wither_skeleton_3",
+      "text": {
+        "en_us": "*scrapes its sword on the ground*",
+        "pt_br": "*arrasta a espada no chão*"
+      },
+      "when": {
+        "species": "wither_skeleton"
+      }
+    },
+    {
+      "id": "wither_skeleton_4",
+      "text": {
+        "en_us": "Klaaak...",
+        "pt_br": "Klaaak..."
+      },
+      "when": {
+        "species": "wither_skeleton"
+      }
+    },
+    {
+      "id": "wither_skeleton_5",
+      "text": {
+        "en_us": "Krrk-klak.",
+        "pt_br": "Krrk-klak."
+      },
+      "when": {
+        "species": "wither_skeleton"
+      }
+    },
+    {
+      "id": "wolf_1",
+      "text": {
+        "en_us": "Woof!",
+        "pt_br": "Au!"
+      },
+      "when": {
+        "species": "wolf"
+      }
+    },
+    {
+      "id": "wolf_2",
+      "text": {
+        "en_us": "Woof woof!",
+        "pt_br": "Au au!"
+      },
+      "when": {
+        "species": "wolf"
+      }
+    },
+    {
+      "id": "wolf_3",
+      "text": {
+        "en_us": "Awoooooo!",
+        "pt_br": "Auuuuuuu!"
+      },
+      "when": {
+        "species": "wolf"
+      }
+    },
+    {
+      "id": "wolf_4",
+      "text": {
+        "en_us": "*wags its tail*",
+        "pt_br": "*abana a cauda*"
+      },
+      "when": {
+        "species": "wolf"
+      }
+    },
+    {
+      "id": "wolf_5",
+      "text": {
+        "en_us": "Grrr... woof.",
+        "pt_br": "Grrr... au."
+      },
+      "when": {
+        "species": "wolf"
+      }
+    },
+    {
+      "id": "zoglin_1",
+      "text": {
+        "en_us": "GRRONK!",
+        "pt_br": "GRRONK!"
+      },
+      "when": {
+        "species": "zoglin"
+      }
+    },
+    {
+      "id": "zoglin_2",
+      "text": {
+        "en_us": "Hrrrnk-hrrnk!",
+        "pt_br": "Hrrrnk-hrrnk!"
+      },
+      "when": {
+        "species": "zoglin"
+      }
+    },
+    {
+      "id": "zoglin_3",
+      "text": {
+        "en_us": "*shakes its head wildly*",
+        "pt_br": "*sacode a cabeça sem parar*"
+      },
+      "when": {
+        "species": "zoglin"
+      }
+    },
+    {
+      "id": "zoglin_4",
+      "text": {
+        "en_us": "Snrrrkk!",
+        "pt_br": "Snrrrkk!"
+      },
+      "when": {
+        "species": "zoglin"
+      }
+    },
+    {
+      "id": "zoglin_5",
+      "text": {
+        "en_us": "Grrrhhh...",
+        "pt_br": "Grrrhhh..."
+      },
+      "when": {
+        "species": "zoglin"
+      }
+    },
+    {
+      "id": "zombie_1",
+      "text": {
+        "en_us": "Gurrr... gur.... tsccc.",
+        "pt_br": "Gurrr... gur.... tsccc."
+      },
+      "when": {
+        "species": "zombie"
+      }
+    },
+    {
+      "id": "zombie_2",
+      "text": {
+        "en_us": "Hhhuuurrr...",
+        "pt_br": "Hhhuuurrr..."
+      },
+      "when": {
+        "species": "zombie"
+      }
+    },
+    {
+      "id": "zombie_3",
+      "text": {
+        "en_us": "Gurr? Gur.",
+        "pt_br": "Gurr? Gur."
+      },
+      "when": {
+        "species": "zombie"
+      }
+    },
+    {
+      "id": "zombie_4",
+      "text": {
+        "en_us": "*sways from side to side* gurrr",
+        "pt_br": "*balança de um lado pro outro* gurrr"
+      },
+      "when": {
+        "species": "zombie"
+      }
+    },
+    {
+      "id": "zombie_5",
+      "text": {
+        "en_us": "Tsccc... gurrrrr.",
+        "pt_br": "Tsccc... gurrrrr."
+      },
+      "when": {
+        "species": "zombie"
+      }
+    },
+    {
+      "id": "zombie_piglin_1",
+      "text": {
+        "en_us": "Hrrrnnf... gurrk.",
+        "pt_br": "Hrrrnnf... gurrk."
+      },
+      "when": {
+        "species": "zombie_piglin"
+      }
+    },
+    {
+      "id": "zombie_piglin_2",
+      "text": {
+        "en_us": "*stares into nothing*",
+        "pt_br": "*encara o nada*"
+      },
+      "when": {
+        "species": "zombie_piglin"
+      }
+    },
+    {
+      "id": "zombie_piglin_3",
+      "text": {
+        "en_us": "Snrrrk-gurr.",
+        "pt_br": "Snrrrk-gurr."
+      },
+      "when": {
+        "species": "zombie_piglin"
+      }
+    },
+    {
+      "id": "zombie_piglin_4",
+      "text": {
+        "en_us": "Hhhrrnf.",
+        "pt_br": "Hhhrrnf."
+      },
+      "when": {
+        "species": "zombie_piglin"
+      }
+    },
+    {
+      "id": "zombie_piglin_5",
+      "text": {
+        "en_us": "Gurrk... hrrnf?",
+        "pt_br": "Gurrk... hrrnf?"
+      },
+      "when": {
+        "species": "zombie_piglin"
+      }
+    },
+    {
+      "id": "zombie_villager_1",
+      "text": {
+        "en_us": "Hhhuunf... gurr.",
+        "pt_br": "Hhhuunf... gurr."
+      },
+      "when": {
+        "species": "zombie_villager"
+      }
+    },
+    {
+      "id": "zombie_villager_2",
+      "text": {
+        "en_us": "Huuurr... hunf?",
+        "pt_br": "Huuurr... hunf?"
+      },
+      "when": {
+        "species": "zombie_villager"
+      }
+    },
+    {
+      "id": "zombie_villager_3",
+      "text": {
+        "en_us": "*looks at a golden apple with hope*",
+        "pt_br": "*olha uma maçã dourada com esperança*"
+      },
+      "when": {
+        "species": "zombie_villager"
+      }
+    },
+    {
+      "id": "zombie_villager_4",
+      "text": {
+        "en_us": "Gurrr-hunf.",
+        "pt_br": "Gurrr-hunf."
+      },
+      "when": {
+        "species": "zombie_villager"
+      }
+    },
+    {
+      "id": "zombie_villager_5",
+      "text": {
+        "en_us": "Hrrrr... huunf.",
+        "pt_br": "Hrrrr... huunf."
+      },
+      "when": {
+        "species": "zombie_villager"
+      }
+    }
+  ]
+}

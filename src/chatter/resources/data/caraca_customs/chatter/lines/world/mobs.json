@@ -1,0 +1,1096 @@
+{
+  "lines": [
+    {
+      "id": "creeper_1",
+      "text": {
+        "en_us": "{sound}! That green thing is hissing! Back away, {trainer}, back away!",
+        "pt_br": "{sound}! Aquela coisa verde tá chiando! Pra trás, {trainer}, pra trás!"
+      },
+      "when": {
+        "near": "creeper"
+      }
+    },
+    {
+      "id": "creeper_2",
+      "text": {
+        "en_us": "{trainer}, why does that green Pokémon look so sad? ...It's not a Pokémon? Oh no. {sound_long}! (°ロ°)",
+        "pt_br": "{trainer}, por que aquele Pokémon verde tem uma cara tão triste? ...Não é Pokémon? Ah, não. {sound_long}! (°ロ°)"
+      },
+      "when": {
+        "near": "creeper",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "creeper_3",
+      "text": {
+        "en_us": "{sound}. A Creeper. Of course. Because today wasn't loud enough already.",
+        "pt_br": "{sound}. Um Creeper. Claro. Porque hoje ainda não tava barulhento o bastante."
+      },
+      "when": {
+        "near": "creeper",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "creeper_4",
+      "text": {
+        "en_us": "{sound_long}. The silent green ones have ruined more homes than any storm. Keep your distance, young one.",
+        "pt_br": "{sound_long}. Os verdes silenciosos já arruinaram mais casas que qualquer tempestade. Mantenha distância, jovem."
+      },
+      "when": {
+        "near": "creeper",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "creeper_5",
+      "text": {
+        "en_us": "{sound}! Stay behind me. {trainer}, if it blows up, it blows up on me, not on you.",
+        "pt_br": "{sound}! Fica atrás de mim. {trainer}, se ele explodir, explode em mim, não em você."
+      },
+      "when": {
+        "near": "creeper",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "creeper_6",
+      "text": {
+        "en_us": "Hehe, I could sneak up on that Creeper and say boo. ...No, {trainer}? Fine. {sound}.",
+        "pt_br": "Hehe, eu podia chegar de fininho naquele Creeper e falar \"bu\". ...Não, {trainer}? Tá bom. {sound}."
+      },
+      "when": {
+        "near": "creeper",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "creeper_7",
+      "text": {
+        "en_us": "{sound}! If that Creeper explodes, I'll put out any fire. You take care of rebuilding, {trainer}.",
+        "pt_br": "{sound}! Se aquele Creeper explodir, eu apago qualquer fogo. Você cuida de reconstruir, {trainer}."
+      },
+      "when": {
+        "near": "creeper",
+        "type": "water"
+      }
+    },
+    {
+      "id": "creeper_8",
+      "text": {
+        "en_us": "{sound}... if lightning hits a Creeper, it gets stronger. I'm keeping my sparks to myself.",
+        "pt_br": "{sound}... se um raio cai num Creeper, ele fica mais forte. Vou guardar minhas faíscas pra mim."
+      },
+      "when": {
+        "near": "creeper",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "zombie_1",
+      "text": {
+        "en_us": "{sound}! Something's grunting over there. It smells awful. Let's not make friends with it, {trainer}.",
+        "pt_br": "{sound}! Tem alguma coisa grunhindo ali. Tá com um cheiro horrível. Melhor não fazer amizade, {trainer}."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "zombie_villager",
+          "husk"
+        ]
+      }
+    },
+    {
+      "id": "zombie_2",
+      "text": {
+        "en_us": "That person walks funny and wants to bite me! I don't like it! {sound_long}! (╥﹏╥)",
+        "pt_br": "Aquela pessoa anda esquisito e quer me morder! Não gosto! {sound_long}! (╥﹏╥)"
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "husk"
+        ],
+        "age": "baby"
+      },
+      "tone": [
+        "scared",
+        "grumpy"
+      ]
+    },
+    {
+      "id": "zombie_3",
+      "text": {
+        "en_us": "{sound}! {trainer}, the walking dead want a fight? They'll get one.",
+        "pt_br": "{sound}! {trainer}, os mortos-vivos querem briga? Vão ter."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "husk",
+          "drowned"
+        ],
+        "temperament": "fierce"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "zombie_4",
+      "text": {
+        "en_us": "{sound}. Zombies hate fire. Lucky for us, fire is my specialty.",
+        "pt_br": "{sound}. Zumbi odeia fogo. Sorte nossa que fogo é minha especialidade."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "husk"
+        ],
+        "type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "zombie_5",
+      "text": {
+        "en_us": "{sound}... there are Zombies out tonight. Can we go inside, {trainer}? Please?",
+        "pt_br": "{sound}... tem Zumbi aqui fora hoje. A gente pode entrar em casa, {trainer}? Por favor?"
+      },
+      "when": {
+        "near": "zombie",
+        "time": "night",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "zombie_6",
+      "text": {
+        "en_us": "{sound}... that Zombie looks like a Villager. I heard a potion and a golden apple can bring them back. {trainer}, could we try?",
+        "pt_br": "{sound}... aquele Zumbi parece um Aldeão. Ouvi dizer que uma poção e uma maçã dourada trazem eles de volta. {trainer}, a gente podia tentar?"
+      },
+      "when": {
+        "near": "zombie_villager",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "zombie_7",
+      "text": {
+        "en_us": "{sound}. Even the Zombies here are dried out. This desert spares no one.",
+        "pt_br": "{sound}. Até os Zumbis daqui tão ressecados. Esse deserto não poupa ninguém."
+      },
+      "when": {
+        "near": "husk",
+        "biome": "desert"
+      }
+    },
+    {
+      "id": "skeleton_1",
+      "text": {
+        "en_us": "{sound}! Arrows! There's a Skeleton with a bow! Get behind something!",
+        "pt_br": "{sound}! Flechas! Tem um Esqueleto com arco! Se protege atrás de alguma coisa!"
+      },
+      "when": {
+        "near": [
+          "skeleton",
+          "stray"
+        ]
+      }
+    },
+    {
+      "id": "skeleton_2",
+      "text": {
+        "en_us": "{sound}. Let it shoot. Its arrows just bounce off me.",
+        "pt_br": "{sound}. Deixa atirar. As flechas dele só quicam em mim."
+      },
+      "when": {
+        "near": [
+          "skeleton",
+          "stray"
+        ],
+        "type": [
+          "steel",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "skeleton_3",
+      "text": {
+        "en_us": "{sound_twice}~ A walking skeleton! Finally, someone who understands me! ...It shot at me. Rude.",
+        "pt_br": "{sound_twice}~ Um esqueleto andando! Finalmente alguém que me entende! ...Ele atirou em mim. Que grosseria."
+      },
+      "when": {
+        "near": "skeleton",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "skeleton_4",
+      "text": {
+        "en_us": "{sound}! I'm going to dodge every arrow! Watch, {trainer}! Left! Right! ...Ow. One.",
+        "pt_br": "{sound}! Vou desviar de todas as flechas! Olha, {trainer}! Esquerda! Direita! ...Ai. Uma."
+      },
+      "when": {
+        "near": [
+          "skeleton",
+          "stray"
+        ],
+        "age": "child"
+      }
+    },
+    {
+      "id": "spider_1",
+      "text": {
+        "en_us": "{sound}! A Spider! A big one with red eyes! {trainer}, is it an Ariados? ...No? Then I don't like it.",
+        "pt_br": "{sound}! Uma Aranha! Das enormes, de olho vermelho! {trainer}, é um Ariados? ...Não? Então não gosto."
+      },
+      "when": {
+        "near": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "spider_2",
+      "text": {
+        "en_us": "{sound}. Those Spiders aren't Bug types. They're just... rude. I checked.",
+        "pt_br": "{sound}. Essas Aranhas não são tipo Inseto. São só... mal-educadas. Eu conferi."
+      },
+      "when": {
+        "near": [
+          "spider",
+          "cave_spider"
+        ],
+        "type": "bug"
+      }
+    },
+    {
+      "id": "spider_3",
+      "text": {
+        "en_us": "Tiny blue spiders! They look angry! Hold me, {trainer}! {sound}! (>_<)",
+        "pt_br": "Aranhinhas azuis! Elas parecem bravas! Me segura, {trainer}! {sound}! (>_<)"
+      },
+      "when": {
+        "near": "cave_spider",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "spider_4",
+      "text": {
+        "en_us": "{sound}~ A cousin! Eight legs, lots of eyes! ...It hissed at me. Distant cousin.",
+        "pt_br": "{sound}~ Um primo! Oito patas, um monte de olho! ...Ele chiou pra mim. Primo distante."
+      },
+      "when": {
+        "near": "spider",
+        "species": [
+          "spinarak",
+          "ariados",
+          "joltik",
+          "galvantula"
+        ]
+      }
+    },
+    {
+      "id": "enderman_1",
+      "text": {
+        "en_us": "{sound}... don't look at that tall skinny one. Don't look. Don't look. ...Did you look, {trainer}?",
+        "pt_br": "{sound}... não olha pra aquele magrelo alto. Não olha. Não olha. ...Você olhou, {trainer}?"
+      },
+      "when": {
+        "near": "enderman"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "enderman_2",
+      "text": {
+        "en_us": "{sound}. That Enderman's mind is pure static. It wants a block. Just one block. Strange creature.",
+        "pt_br": "{sound}. A mente daquele Enderman é pura estática. Ele quer um bloco. Só um bloco. Criatura estranha."
+      },
+      "when": {
+        "near": "enderman",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "enderman_3",
+      "text": {
+        "en_us": "{sound_twice}! It's raining and the Enderman is teleporting everywhere! Water hurts them! Hehe!",
+        "pt_br": "{sound_twice}! Tá chovendo e o Enderman tá se teleportando pra todo lado! Água machuca eles! Hehe!"
+      },
+      "when": {
+        "near": "enderman",
+        "weather": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "enderman_4",
+      "text": {
+        "en_us": "{sound}! I could splash that Enderman and it would vanish. Want to see, {trainer}? ...Better not.",
+        "pt_br": "{sound}! Eu podia jogar água naquele Enderman e ele sumia. Quer ver, {trainer}? ...Melhor não."
+      },
+      "when": {
+        "near": "enderman",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "witch_1",
+      "text": {
+        "en_us": "{sound}! That lady in the pointy hat is throwing bottles! Is she a Gym Leader, {trainer}? Poison type?",
+        "pt_br": "{sound}! Aquela moça de chapéu pontudo tá jogando garrafas! É Líder de Ginásio, {trainer}? Tipo Venenoso?"
+      },
+      "when": {
+        "near": "witch"
+      }
+    },
+    {
+      "id": "witch_2",
+      "text": {
+        "en_us": "{sound}. That Witch brews her poisons in little bottles. Amateur. Mine come naturally.",
+        "pt_br": "{sound}. Aquela Bruxa prepara veneno em garrafinha. Amadora. O meu é natural."
+      },
+      "when": {
+        "near": "witch",
+        "type": "poison"
+      }
+    },
+    {
+      "id": "witch_3",
+      "text": {
+        "en_us": "{sound}~ Her magic smells like sugar and swamp water. Not real magic. Not like ours.",
+        "pt_br": "{sound}~ A magia dela tem cheiro de açúcar e água de pântano. Não é magia de verdade. Não como a nossa."
+      },
+      "when": {
+        "near": "witch",
+        "type": [
+          "fairy",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "slime_1",
+      "text": {
+        "en_us": "{sound_twice}! A bouncy green blob! Is it a Ditto? Ditto, is that you, {trainer}?",
+        "pt_br": "{sound_twice}! Uma bolha verde pulando! É um Ditto? Ditto, é você, {trainer}?"
+      },
+      "when": {
+        "near": "slime"
+      }
+    },
+    {
+      "id": "slime_2",
+      "text": {
+        "en_us": "{sound}~ Another slimy friend! ...It split in two when I bumped into it. Now I have two friends!",
+        "pt_br": "{sound}~ Mais um amigo gosmento! ...Ele se dividiu em dois quando eu esbarrei nele. Agora tenho dois amigos!"
+      },
+      "when": {
+        "near": "slime",
+        "species": [
+          "grimer",
+          "muk",
+          "goomy",
+          "sliggoo",
+          "goodra"
+        ]
+      }
+    },
+    {
+      "id": "phantom_1",
+      "text": {
+        "en_us": "{sound}! Those flying things only come when you skip sleep, {trainer}! Go to bed!",
+        "pt_br": "{sound}! Essas coisas voadoras só aparecem quando você não dorme, {trainer}! Vai dormir!"
+      },
+      "when": {
+        "near": "phantom"
+      }
+    },
+    {
+      "id": "phantom_2",
+      "text": {
+        "en_us": "{sound}. They call that flying, {trainer}? Sloppy wings, sloppy turns. Let me show them how it's done.",
+        "pt_br": "{sound}. Eles chamam isso de voar, {trainer}? Asa desleixada, curva desleixada. Deixa eu mostrar como se faz."
+      },
+      "when": {
+        "near": "phantom",
+        "type": "flying"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "drowned_1",
+      "text": {
+        "en_us": "{sound}... something's moving under the water. It has a trident. That's not a Pokémon.",
+        "pt_br": "{sound}... tem algo se mexendo debaixo d'água. Tá com um tridente. Isso não é Pokémon."
+      },
+      "when": {
+        "near": "drowned"
+      }
+    },
+    {
+      "id": "drowned_2",
+      "text": {
+        "en_us": "{sound}! Those soggy Zombies think the water is theirs. It's MY water.",
+        "pt_br": "{sound}! Esses Zumbis encharcados acham que a água é deles. A água é MINHA."
+      },
+      "when": {
+        "near": "drowned",
+        "type": "water"
+      }
+    },
+    {
+      "id": "raid_1",
+      "text": {
+        "en_us": "{sound}! Grey faces, crossbows, a banner... those are raiders! Stay alert, {trainer}!",
+        "pt_br": "{sound}! Cara cinza, besta, estandarte... são saqueadores! Fica atent{t:o|a|e}, {trainer}!"
+      },
+      "when": {
+        "near": [
+          "pillager",
+          "vindicator",
+          "evoker",
+          "ravager"
+        ]
+      }
+    },
+    {
+      "id": "raid_2",
+      "text": {
+        "en_us": "{sound}. Those raiders won't lay a finger on the village while I'm here.",
+        "pt_br": "{sound}. Esses saqueadores não vão encostar na vila enquanto eu tiver aqui."
+      },
+      "when": {
+        "near": [
+          "pillager",
+          "vindicator"
+        ],
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "raid_3",
+      "text": {
+        "en_us": "{sound}! That one summons fangs from the ground! That's MY kind of move! ...Wait, I'm on the other side.",
+        "pt_br": "{sound}! Aquele invoca presas saindo do chão! Esse golpe é a minha cara! ...Pera, eu tô do outro lado."
+      },
+      "when": {
+        "near": "evoker",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "raid_4",
+      "text": {
+        "en_us": "{sound_long}! That beast is enormous! It's like a Tauros that never stopped being angry!",
+        "pt_br": "{sound_long}! Aquela fera é gigantesca! Parece um Tauros que nunca parou de ficar bravo!"
+      },
+      "when": {
+        "near": "ravager"
+      }
+    },
+    {
+      "id": "golem_1",
+      "text": {
+        "en_us": "{sound}. The metal giant is guarding the village. I like it. It gave a flower to a Villager earlier.",
+        "pt_br": "{sound}. O gigante de metal tá protegendo a vila. Gosto dele. Ele deu uma flor pra um Aldeão agorinha."
+      },
+      "when": {
+        "near": "iron_golem"
+      }
+    },
+    {
+      "id": "golem_2",
+      "text": {
+        "en_us": "{sound}! A fellow Steel type! ...It doesn't battle. It just protects. Respect.",
+        "pt_br": "{sound}! Um colega tipo Aço! ...Ele não batalha. Só protege. Respeito."
+      },
+      "when": {
+        "near": "iron_golem",
+        "type": "steel"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "golem_3",
+      "text": {
+        "en_us": "{sound}~ I wonder if that Iron Golem likes static. Better not find out.",
+        "pt_br": "{sound}~ Será que aquele Golem de Ferro gosta de estática? Melhor não descobrir."
+      },
+      "when": {
+        "near": "iron_golem",
+        "type": "electric"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "golem_4",
+      "text": {
+        "en_us": "The big metal one is holding a flower! {trainer}, for me? For meee? {sound}! (✿◠‿◠)",
+        "pt_br": "O grandão de metal tá segurando uma flor! {trainer}, pra mim? Pra miiim? {sound}! (✿◠‿◠)"
+      },
+      "when": {
+        "near": "iron_golem",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "villager_1",
+      "text": {
+        "en_us": "{sound}! A Villager! Hm? Hmm! Hrrm! ...I don't speak Villager. Do you, {trainer}?",
+        "pt_br": "{sound}! Um Aldeão! Hm? Hmm! Hrrm! ...Eu não falo aldeanês. Você fala, {trainer}?"
+      },
+      "when": {
+        "near": "villager"
+      }
+    },
+    {
+      "id": "villager_2",
+      "text": {
+        "en_us": "Hehe, if I stand really still, that Villager will think I'm a statue. Watch, {trainer}. {sound}.",
+        "pt_br": "Hehe, se eu ficar bem paradinh{s:o|a|e}, aquele Aldeão vai achar que eu sou uma estátua. Olha, {trainer}. {sound}."
+      },
+      "when": {
+        "near": "villager",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "villager_3",
+      "text": {
+        "en_us": "{sound}! That Villager is a farmer! Farmers have bread! {trainer}, can we trade for bread? Please?",
+        "pt_br": "{sound}! Aquele Aldeão é fazendeiro! Fazendeiro tem pão! {trainer}, a gente troca por pão? Por favor?"
+      },
+      "when": {
+        "near": "villager",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "villager_4",
+      "text": {
+        "en_us": "{sound}... that Villager keeps staring at me. Hm, {trainer}? Hrrm. ...I'm going to hide now.",
+        "pt_br": "{sound}... aquele Aldeão não para de me encarar. Hm, {trainer}? Hrrm. ...Vou me esconder agora."
+      },
+      "when": {
+        "near": "villager",
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "villager_5",
+      "text": {
+        "en_us": "{sound_long}. These Villagers have traded emeralds for generations. Humble folk. Remarkable noses.",
+        "pt_br": "{sound_long}. Estes Aldeões trocam esmeraldas há gerações. Gente humilde. Narizes notáveis."
+      },
+      "when": {
+        "near": "villager",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "villager_6",
+      "text": {
+        "en_us": "{sound}~ I waved at the Villager and it nodded back! We're friends now, {trainer}! Right?",
+        "pt_br": "{sound}~ Acenei pro Aldeão e ele balançou a cabeça! {trainer}, agora somos amigos! Né?"
+      },
+      "when": {
+        "near": "villager",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "villager_7",
+      "text": {
+        "en_us": "{sound}! Why does that Villager wear a green robe and that one a white one, {trainer}? Do the colors mean jobs? I need to know!",
+        "pt_br": "{sound}! Por que aquele Aldeão usa roupa verde e aquele outro, branca, {trainer}? As cores são profissões? Eu preciso saber!"
+      },
+      "when": {
+        "near": "villager",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "trader_1",
+      "text": {
+        "en_us": "{sound}! A traveling trader with llamas! Do they sell berries, {trainer}? Poké Balls? Anything shiny?",
+        "pt_br": "{sound}! Um Vendedor Ambulante com lhamas! Será que vende fruta, {trainer}? Pokébola? Alguma coisa brilhante?"
+      },
+      "when": {
+        "near": [
+          "wandering_trader",
+          "trader_llama"
+        ]
+      }
+    },
+    {
+      "id": "trader_2",
+      "text": {
+        "en_us": "{sound}. That llama spat at me. I'm remembering its face. Forever.",
+        "pt_br": "{sound}. Aquela lhama cuspiu em mim. Vou guardar a cara dela na memória. Pra sempre."
+      },
+      "when": {
+        "near": "trader_llama",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "wolf_1",
+      "text": {
+        "en_us": "{sound}! A wolf! It looks like a Lillipup that grew up too fast.",
+        "pt_br": "{sound}! Um lobo! Parece um Lillipup que cresceu rápido demais."
+      },
+      "when": {
+        "near": "wolf"
+      }
+    },
+    {
+      "id": "wolf_2",
+      "text": {
+        "en_us": "{sound}! A cousin! ...It growled at me. Distant cousin.",
+        "pt_br": "{sound}! Um primo! ...Ele rosnou pra mim. Primo distante."
+      },
+      "when": {
+        "near": "wolf",
+        "species": [
+          "rockruff",
+          "lycanroc",
+          "growlithe",
+          "arcanine",
+          "poochyena",
+          "mightyena",
+          "houndour",
+          "houndoom",
+          "lillipup",
+          "herdier",
+          "stoutland"
+        ]
+      }
+    },
+    {
+      "id": "cat_1",
+      "text": {
+        "en_us": "{sound}~ A cat! It's not a Meowth, but it has the same look. The \"I own this place\" look.",
+        "pt_br": "{sound}~ Um gato! Não é um Meowth, mas tem a mesma cara. A cara de \"esse lugar é meu\"."
+      },
+      "when": {
+        "near": [
+          "cat",
+          "ocelot"
+        ]
+      }
+    },
+    {
+      "id": "cat_2",
+      "text": {
+        "en_us": "{sound}... you're looking at that cat a lot, {trainer}. You're not replacing me, right? Right?",
+        "pt_br": "{sound}... você tá olhando muito pra esse gato, {trainer}. Você não vai me trocar, né? Né?"
+      },
+      "when": {
+        "near": "cat",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "fox_1",
+      "text": {
+        "en_us": "{sound}! A little fox with a berry in its mouth! Just like a Nickit. A little thief, I mean.",
+        "pt_br": "{sound}! Uma raposinha com uma frutinha na boca! Igual um Nickit. Uma ladrazinha, quero dizer."
+      },
+      "when": {
+        "near": "fox"
+      }
+    },
+    {
+      "id": "bee_1",
+      "text": {
+        "en_us": "{sound}~ The bees are so busy. A Combee would get along with them. Busy, busy, buzz.",
+        "pt_br": "{sound}~ As abelhas tão tão ocupadas. Um Combee ia se dar bem com elas. Ocupada, ocupada, bzzz."
+      },
+      "when": {
+        "near": "bee"
+      }
+    },
+    {
+      "id": "bee_2",
+      "text": {
+        "en_us": "{sound}~ The bees keep landing on me. I think they like how I smell.",
+        "pt_br": "{sound}~ As abelhas ficam pousando em mim. Acho que elas gostam do meu cheiro."
+      },
+      "when": {
+        "near": "bee",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "farm_1",
+      "text": {
+        "en_us": "{sound}! Look at all the farm animals, {trainer}! The Mareep would be jealous of that Sheep's wool.",
+        "pt_br": "{sound}! Olha quanto bicho de fazenda, {trainer}! Os Mareep iam ficar com ciúme da lã daquela Ovelha."
+      },
+      "when": {
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      }
+    },
+    {
+      "id": "farm_2",
+      "text": {
+        "en_us": "The Chickens go \"bok bok\"! I go {sound_twice}! We're talking, {trainer}! (≧◡≦)",
+        "pt_br": "As Galinhas fazem \"có có\"! Eu faço {sound_twice}! {trainer}, a gente tá conversando! (≧◡≦)"
+      },
+      "when": {
+        "near": "chicken",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "farm_3",
+      "text": {
+        "en_us": "{sound}! That cow makes milk! Not Moomoo Milk, but still! Can we bring a bucket, {trainer}?",
+        "pt_br": "{sound}! Aquela vaca dá leite! Não é Leite Moomoo, mas mesmo assim! A gente traz um balde, {trainer}?"
+      },
+      "when": {
+        "near": [
+          "cow",
+          "mooshroom"
+        ],
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "horse_1",
+      "text": {
+        "en_us": "{sound}~ A horse! It's like a Ponyta, but without the fire. Does it feel cold all the time, {trainer}?",
+        "pt_br": "{sound}~ Um cavalo! Parece um Ponyta, mas sem fogo. Será que ele sente frio o tempo todo, {trainer}?"
+      },
+      "when": {
+        "near": [
+          "horse",
+          "donkey",
+          "mule"
+        ]
+      }
+    },
+    {
+      "id": "axolotl_1",
+      "text": {
+        "en_us": "{sound}~ A little pink axolotl! It looks just like a Wooper! {trainer}, are they related?",
+        "pt_br": "{sound}~ Um axolotezinho rosa! Parece um Wooper! Será que são parentes, {trainer}?"
+      },
+      "when": {
+        "near": "axolotl"
+      }
+    },
+    {
+      "id": "turtle_1",
+      "text": {
+        "en_us": "{sound}. A sea turtle, slow and steady. A Squirtle could learn a lot from that calm.",
+        "pt_br": "{sound}. Uma tartaruga marinha, devagar e sempre. Um Squirtle aprendia muito com essa calma."
+      },
+      "when": {
+        "near": "turtle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "frog_1",
+      "text": {
+        "en_us": "{sound_twice}! That frog just gulped down a tiny Slime! A Croagunk would be proud.",
+        "pt_br": "{sound_twice}! Aquele sapo acabou de engolir um Slime pequenininho! Um Croagunk ia ficar orgulhoso."
+      },
+      "when": {
+        "near": "frog"
+      }
+    },
+    {
+      "id": "allay_1",
+      "text": {
+        "en_us": "{sound}~ A little blue spirit that brings back lost things! It's like a Pokémon. {trainer}, can we catch it? ...No? Okay.",
+        "pt_br": "{sound}~ Um espiritozinho azul que traz de volta as coisas perdidas! Parece Pokémon. {trainer}, a gente pode capturar? ...Não? Tá."
+      },
+      "when": {
+        "near": "allay"
+      }
+    },
+    {
+      "id": "camel_1",
+      "text": {
+        "en_us": "{sound}! A camel! It walks like a Camerupt and stares like a Hippopotas.",
+        "pt_br": "{sound}! Um camelo! Anda igual um Camerupt e encara igual um Hippopotas."
+      },
+      "when": {
+        "near": "camel"
+      }
+    },
+    {
+      "id": "sniffer_1",
+      "text": {
+        "en_us": "{sound}! That mossy giant is sniffing the ground! It's like a Swinub, if a Swinub were the size of a house.",
+        "pt_br": "{sound}! Aquele gigante de musgo tá farejando o chão! Parece um Swinub, se um Swinub fosse do tamanho de uma casa."
+      },
+      "when": {
+        "near": "sniffer"
+      }
+    },
+    {
+      "id": "warden_1",
+      "text": {
+        "en_us": "{sound}... shhh. Don't move, {trainer}. Don't breathe. That thing can't see, but it can hear us.",
+        "pt_br": "{sound}... shhh. {trainer}, não se mexe. Não respira. Aquela coisa não enxerga, mas escuta a gente."
+      },
+      "when": {
+        "near": "warden"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "warden_2",
+      "text": {
+        "en_us": "... (it covers its own mouth with its paws, shaking) {sound_short}...",
+        "pt_br": "... (tapa a própria boca com as patinhas, tremendo) {sound_short}..."
+      },
+      "when": {
+        "near": "warden",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "warden_3",
+      "text": {
+        "en_us": "{sound}... even I know when not to pick a fight. This is one of those times. Quiet. Back away.",
+        "pt_br": "{sound}... até eu sei quando não arrumar briga. É uma dessas vezes. Silêncio. Pra trás."
+      },
+      "when": {
+        "near": "warden",
+        "temperament": "fierce"
+      },
+      "tone": [
+        "brave",
+        "calm"
+      ]
+    },
+    {
+      "id": "piglin_1",
+      "text": {
+        "en_us": "{sound}! Pig-folk with gold everywhere! They seem nicer to anyone wearing gold. {trainer}, do you have golden boots?",
+        "pt_br": "{sound}! Gente-porco com ouro pra todo lado! Parece que eles tratam melhor quem usa ouro. {trainer}, você tem bota de ouro?"
+      },
+      "when": {
+        "not_trainer_armor": "golden",
+        "near": [
+          "piglin",
+          "piglin_brute"
+        ]
+      }
+    },
+    {
+      "id": "piglin_2",
+      "text": {
+        "en_us": "{sound}. Those Piglins worship gold. Amateurs. I shine far brighter.",
+        "pt_br": "{sound}. Esses Piglins adoram ouro. Amadores. Eu brilho muito mais."
+      },
+      "when": {
+        "near": "piglin",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "hoglin_1",
+      "text": {
+        "en_us": "{sound}! That's no Tepig! That's a mountain of angry tusks!",
+        "pt_br": "{sound}! Isso não é um Tepig! É uma montanha de presas furiosas!"
+      },
+      "when": {
+        "near": [
+          "hoglin",
+          "zoglin"
+        ]
+      }
+    },
+    {
+      "id": "ghast_1",
+      "text": {
+        "en_us": "{sound}! A giant floating ghost that cries and spits fire! {trainer}, is that a Ghost type? It sounds so sad. Now I'm sad too.",
+        "pt_br": "{sound}! Um fantasma gigante flutuando que chora e cospe fogo! {trainer}, é tipo Fantasma? Ele parece tão triste. Agora eu também tô."
+      },
+      "when": {
+        "near": "ghast"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ghast_2",
+      "text": {
+        "en_us": "{sound}~ That Ghast is so noisy. Real ghosts are quiet. Like me. Boo.",
+        "pt_br": "{sound}~ Esse Ghast é muito barulhento. Fantasma de verdade é quieto. Que nem eu. Bu."
+      },
+      "when": {
+        "near": "ghast",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm",
+        "playful"
+      ]
+    },
+    {
+      "id": "blaze_1",
+      "text": {
+        "en_us": "{sound}! A spinning thing made of fire and rods! It throws fireballs like a Magmar!",
+        "pt_br": "{sound}! Uma coisa girando feita de fogo e bastões! Joga bolas de fogo que nem um Magmar!"
+      },
+      "when": {
+        "near": "blaze"
+      }
+    },
+    {
+      "id": "blaze_2",
+      "text": {
+        "en_us": "{sound}! That Blaze is all fire and no defense. One Water Gun and it's done. Let me at it!",
+        "pt_br": "{sound}! Aquele Blaze é só fogo e nenhuma defesa. Um Jato d'Água e acabou. Deixa comigo!"
+      },
+      "when": {
+        "near": "blaze",
+        "type": "water"
+      }
+    },
+    {
+      "id": "wither_skeleton_1",
+      "text": {
+        "en_us": "{sound}... a black skeleton with a stone sword. One hit from it makes you wither, {trainer}. Don't let it get close.",
+        "pt_br": "{sound}... um esqueleto preto com espada de pedra. Um golpe dele faz a gente definhar, {trainer}. Não deixa ele chegar perto."
+      },
+      "when": {
+        "near": "wither_skeleton"
+      }
+    },
+    {
+      "id": "strider_1",
+      "text": {
+        "en_us": "{sound}~ That red thing walks on lava like it's a warm bath! And it shivers when it steps out! So cute!",
+        "pt_br": "{sound}~ Aquela coisa vermelha anda na lava como se fosse um banho quentinho! E treme de frio quando sai! Que fofo!"
+      },
+      "when": {
+        "near": "strider"
+      }
+    },
+    {
+      "id": "magma_1",
+      "text": {
+        "en_us": "{sound}! Bouncing cubes of magma! A Slugma would love to play with them!",
+        "pt_br": "{sound}! Cubos de magma pulando! Um Slugma ia adorar brincar com eles!"
+      },
+      "when": {
+        "near": "magma_cube"
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "shulker_1",
+      "text": {
+        "en_us": "{sound}! That purple box just shot something at me and now I'm floating! Put me down! Put me DOWN!",
+        "pt_br": "{sound}! Aquela caixa roxa atirou algo em mim e agora eu tô flutuando! Me põe no chão! No CHÃO!"
+      },
+      "when": {
+        "near": "shulker"
+      }
+    },
+    {
+      "id": "dragon_1",
+      "text": {
+        "en_us": "{sound_long}! A dragon that isn't a Pokémon! It's gigantic, it's angry, and we're going to beat it, {trainer}!",
+        "pt_br": "{sound_long}! Um dragão que não é Pokémon! Ele é gigantesco, tá furioso, e a gente vai vencer, {trainer}!"
+      },
+      "when": {
+        "near": "ender_dragon"
+      }
+    },
+    {
+      "id": "dragon_2",
+      "text": {
+        "en_us": "{sound}! A dragon without a trainer, ruling over nothing. Let me show it what a dragon with a partner can do.",
+        "pt_br": "{sound}! Um dragão sem treinador, reinando sobre o nada. Deixa eu mostrar o que um dragão com parceiro consegue fazer."
+      },
+      "when": {
+        "near": "ender_dragon",
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "dragon_3",
+      "text": {
+        "en_us": "{sound}! Dragons hate my moves! That one is going to hate me SO much!",
+        "pt_br": "{sound}! Dragão odeia meus golpes! Aquele ali vai me odiar MUITO!"
+      },
+      "when": {
+        "near": "ender_dragon",
+        "type": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

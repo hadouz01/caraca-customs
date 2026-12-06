@@ -7,7 +7,7 @@ import java.awt.Color
  * get stretched and blended in HSB, since an RGB blend gets muddy between blue and magenta.
  *
  * @author hadouz01
- * @since 1.15.0
+ * @since 1.7.1
  */
 object CaracatronTierColors {
 

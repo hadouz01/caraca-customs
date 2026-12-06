@@ -14,7 +14,7 @@ import com.cobblemon.mod.common.util.simplify
  * still there by its full id. Nothing changes while [Feature.CUSTOM_BALLS] is off.
  *
  * @author hadouz01
- * @since 1.3.20
+ * @since 1.0.1
  */
 object PokeBallPropertyAliases {
 

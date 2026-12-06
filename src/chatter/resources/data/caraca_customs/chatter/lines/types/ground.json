@@ -1,0 +1,224 @@
+{
+  "lines": [
+    {
+      "id": "dig_1",
+      "text": {
+        "en_us": "I could dig a tunnel right through this hill if you wanted, {trainer}. {sound}.",
+        "pt_br": "Eu cavo um túnel atravessando esse morro se você quiser, {trainer}. {sound}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "dirt_1",
+      "text": {
+        "en_us": "Nothing beats the feel of soft dirt under my feet. {sound}~",
+        "pt_br": "Nada é melhor que terra fofinha debaixo dos pés. {sound}~"
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "{sound}! Mud everywhere. I don't mind, but my fur does.",
+        "pt_br": "{sound}! Lama pra todo lado. Eu não ligo, mas meu pelo liga."
+      },
+      "when": {
+        "type": "ground",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "desert_1",
+      "text": {
+        "en_us": "Sand and sun! This is my kind of place. {sound}!",
+        "pt_br": "Areia e sol! Esse é o meu tipo de lugar. {sound}!"
+      },
+      "when": {
+        "type": "ground",
+        "climate": "hot",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... I can feel the ground shaking far away. Something big is walking.",
+        "pt_br": "{sound_long}... Sinto o chão tremendo bem longe. Tem algo grande andando."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Electric types, {trainer}? Ha. They don't scare me one bit. {sound}.",
+        "pt_br": "{trainer}, tipo Elétrico? Rá. Eles não me assustam nem um pouco. {sound_long}~"
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I can feel footsteps through the ground. Someone's coming.",
+        "pt_br": "{sound}. Sinto passos pelo chão. Tem alguém vindo."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Water and grass types are my worst matchups. {sound}... and ice. Ugh.",
+        "pt_br": "Tipo Água e Planta são meus piores adversários. {sound}... e Gelo. Argh."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Let me dig us a shortcut! ...It might take a while.",
+        "pt_br": "{sound}! Deixa eu cavar um atalho pra gente! ...Pode demorar um pouco."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Electric types can't touch me. {sound}. I'm grounded. Literally.",
+        "pt_br": "Tipo Elétrico não me atinge. {sound}. Eu sou aterrad{s:o|a|e}. Literalmente."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ Sand between my toes. Perfect.",
+        "pt_br": "{sound_long}~ Areia entre os dedos. Perfeito."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I found buried treasure! ...It's a rock. A nice rock, though. {sound}.",
+        "pt_br": "Achei um tesouro enterrado! ...É uma pedra. Uma pedra bonita, pelo menos. {sound}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. {move:earthquake} shakes everyone. I'm careful around friends.",
+        "pt_br": "{sound}. {move:earthquake} sacode todo mundo. Tomo cuidado perto dos amigos."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Fire, electric, rock, steel, poison. All weak to me. {sound_twice}!",
+        "pt_br": "Fogo, elétrico, pedra, aço, veneno. Todos fracos contra mim. {sound_twice}!"
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Mud baths are good for your skin, {trainer}. Trust me.",
+        "pt_br": "{sound}. Banho de lama faz bem pra pele, {trainer}. Confia em mim."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Flying types just float over my best moves. Show-offs. {sound}.",
+        "pt_br": "Tipo Voador flutua por cima dos meus melhores golpes. Exibidos. {sound}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! I made a burrow for us to nap in. It's cozy!",
+        "pt_br": "{sound}! Fiz uma toca pra gente tirar soneca. É aconchegante!"
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "The deeper you dig, the older the stories, {trainer}. {sound}.",
+        "pt_br": "Quanto mais fundo você cava, mais antigas as histórias, {trainer}. {sound}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ The earth is warm today. I can feel it humming.",
+        "pt_br": "{sound}~ A terra tá quentinha hoje. Sinto ela vibrando."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Dust storms don't bother me. I'm used to sand in my eyes. {sound}.",
+        "pt_br": "Tempestade de areia não me incomoda. Já tô acostumad{s:o|a|e} com areia no olho. {sound}."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. Solid as the earth, that's me. You can count on me, {trainer}.",
+        "pt_br": "{sound}. Firme feito a terra, esse sou eu. Pode contar comigo, {trainer}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    }
+  ]
+}

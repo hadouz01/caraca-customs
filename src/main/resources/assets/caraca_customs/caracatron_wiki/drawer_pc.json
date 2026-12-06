@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "PC",
+    "pt_br": "PC"
+  },
+  "subject": "cobblemon:pc",
+  "order": 40
+}

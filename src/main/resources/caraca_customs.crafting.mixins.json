@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.crafting",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"EasyRecipesMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

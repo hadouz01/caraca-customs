@@ -1,0 +1,164 @@
+{
+  "lines": [
+    {
+      "id": "bed_1",
+      "text": {
+        "en_us": "{sound_long}... a bed. Right there. Calling my name. Can we stop for a nap, {trainer}? A small one?",
+        "pt_br": "{sound_long}... uma cama. Bem ali. Chamando meu nome. A gente pode parar pra um cochilo, {trainer}? Um pequenininho?"
+      },
+      "when": {
+        "block": "bed",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "bed_2",
+      "text": {
+        "en_us": "{sound}~ Your bed, {trainer}! Can I sleep at the foot of it tonight? I'll be quiet. Mostly.",
+        "pt_br": "{sound}~ Sua cama, {trainer}! Posso dormir no pezinho dela hoje? Vou ficar quietinh{s:o|a|o}. Quase."
+      },
+      "when": {
+        "block": "bed",
+        "home": "inside",
+        "nature": [
+          "affectionate",
+          "needy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bed_3",
+      "text": {
+        "en_us": "{sound}. It's late and there's a bed right there. Sleep, {trainer}. The Phantoms come for people who don't.",
+        "pt_br": "{sound}. Tá tarde e tem uma cama bem ali. Dorme, {trainer}. Os Phantoms vêm atrás de quem não dorme."
+      },
+      "when": {
+        "block": "bed",
+        "time": "night",
+        "not_temperament": "nocturnal"
+      }
+    },
+    {
+      "id": "chest_1",
+      "text": {
+        "en_us": "{sound}! A chest! What's inside, {trainer}? Can I peek? Just a peek? I won't take anything. Probably.",
+        "pt_br": "{sound}! Um baú! O que tem dentro, {trainer}? Posso espiar? Só uma espiadinha? Não vou levar nada. Provavelmente."
+      },
+      "when": {
+        "block": "chest",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "chest_2",
+      "text": {
+        "en_us": "{sound}! Chests always have something in them! Treasure, bread, old string... let's find out, {trainer}!",
+        "pt_br": "{sound}! Baú sempre tem alguma coisa! Tesouro, pão, barbante velho... vamos descobrir, {trainer}!"
+      },
+      "when": {
+        "block": "chest",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "chest_3",
+      "text": {
+        "en_us": "{sound}. An unguarded chest. I won't say anything. I'm just saying that I noticed.",
+        "pt_br": "{sound}. Um baú sem ninguém vigiando. Não vou falar nada. Só tô dizendo que eu reparei."
+      },
+      "when": {
+        "block": "chest",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "hay_1",
+      "text": {
+        "en_us": "{sound}! A hay bale! Perfect training dummy! {sound_twice}! Hi-yah! ...It's still standing. Respect.",
+        "pt_br": "{sound}! Um fardo de feno! Saco de pancada perfeito! {sound_twice}! Hi-yah! ...Continua de pé. Respeito."
+      },
+      "when": {
+        "block": "hay",
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "hay_2",
+      "text": {
+        "en_us": "{sound_long}... hay. Soft, warm, smells like sunshine. Best bed outside of a bed.",
+        "pt_br": "{sound_long}... feno. Macio, quentinho, cheiro de sol. A melhor cama depois de uma cama."
+      },
+      "when": {
+        "block": "hay",
+        "type": "normal",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "hay_3",
+      "text": {
+        "en_us": "{sound}. Hay bales. The most flammable thing in the village. I'm walking on the other side of the road.",
+        "pt_br": "{sound}. Fardos de feno. A coisa mais inflamável da vila. Vou andar do outro lado da rua."
+      },
+      "when": {
+        "block": "hay",
+        "type": "fire",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "cake_1",
+      "text": {
+        "en_us": "{sound}! A cake! A whole cake! Is it someone's birthday? Is it mine? Let's say it's mine, {trainer}!",
+        "pt_br": "{sound}! Um bolo! Um bolo inteiro! É aniversário de alguém? É o meu? Vamos dizer que é o meu, {trainer}!"
+      },
+      "when": {
+        "block": "cake",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "cake_2",
+      "text": {
+        "en_us": "{sound_twice}! Cake! {trainer}, can I have a slice? A tiny one? With the cherry? (◕‿◕✿)",
+        "pt_br": "{sound_twice}! Bolo! {trainer}, posso um pedaço? Um pedacinho? Com a cereja? (◕‿◕✿)"
+      },
+      "when": {
+        "block": "cake",
+        "not_type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "coral_1",
+      "text": {
+        "en_us": "{sound_long}~ Coral! So many colors! Corsola would love it here! Can we swim around it, {trainer}?",
+        "pt_br": "{sound_long}~ Coral! Tantas cores! A Corsola ia amar aqui! A gente pode nadar em volta, {trainer}?"
+      },
+      "when": {
+        "block": "coral",
+        "type": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "coral_2",
+      "text": {
+        "en_us": "{sound}~ Look at the colors under the water, {trainer}. It's like a garden someone built for the Water types.",
+        "pt_br": "{sound}~ Olha as cores debaixo d'água, {trainer}. Parece um jardim que alguém fez pros tipo Água."
+      },
+      "when": {
+        "block": "coral",
+        "not_type": "water"
+      }
+    }
+  ]
+}

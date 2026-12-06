@@ -1,0 +1,645 @@
+{
+  "lines": [
+    {
+      "id": "ov_01",
+      "text": {
+        "en_us": "{sound}! Our village, {trainer}! I know every path here by smell now.",
+        "pt_br": "{sound}! Nossa vila, {trainer}! Já conheço cada caminho daqui pelo cheiro."
+      },
+      "when": {
+        "home_village": "inside"
+      }
+    },
+    {
+      "id": "ov_02",
+      "text": {
+        "en_us": "{sound}. {trainer}, back in our village. The bell, the chimneys, the noise. It feels right.",
+        "pt_br": "{sound}. {trainer}, de volta à nossa vila. O sino, as chaminés, o barulho. Parece certo."
+      },
+      "when": {
+        "home_village": "inside"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_03",
+      "text": {
+        "en_us": "{sound}~ Our village, {trainer}. Our home is here, and so are our neighbors. I like that.",
+        "pt_br": "{sound}~ Nossa vila, {trainer}. Nossa casa é aqui, e os vizinhos também. Gosto disso."
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ov_04",
+      "text": {
+        "en_us": "{sound}! Village run! Let's go from one end to the other before the sun moves, {trainer}!",
+        "pt_br": "{sound}! Corrida na vila! Vamos de uma ponta à outra antes do sol andar, {trainer}!"
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ov_05",
+      "text": {
+        "en_us": "{sound}. {trainer}, our village. Loud, crowded, smells like hay. ...Still ours, though.",
+        "pt_br": "{sound}. {trainer}, nossa vila. Barulhenta, cheia, cheiro de feno. ...Mas é nossa."
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ov_06",
+      "text": {
+        "en_us": "{sound}! Everyone in our village knows me now, {trainer}. That makes hiding behind their fences way harder.",
+        "pt_br": "{sound}! Todo mundo da nossa vila já me conhece, {trainer}. Isso deixa esconder atrás das cercas bem mais difícil."
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ov_07",
+      "text": {
+        "en_us": "{sound}... I feel safe in our village. Lots of lights at night. You won't leave me outside, right, {trainer}?",
+        "pt_br": "{sound}... Eu me sinto segur{s:o|a|e} na nossa vila. Muita luz à noite. Você não vai me deixar do lado de fora, né, {trainer}?"
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "needy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ov_08",
+      "text": {
+        "en_us": "{sound}. {trainer}, our village. Walls are low, but the golem keeps watch. I'll keep watch too.",
+        "pt_br": "{sound}. {trainer}, nossa vila. Os muros são baixos, mas o golem vigia. Eu vigio também."
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_09",
+      "text": {
+        "en_us": "{sound_long}. The villagers come and go, the crops come and go. The village stays. Strange, isn't it, {trainer}?",
+        "pt_br": "{sound_long}. Os aldeões vêm e vão, as plantações vêm e vão. A vila fica. Estranho, né, {trainer}?"
+      },
+      "when": {
+        "home_village": "inside",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_10",
+      "text": {
+        "en_us": "{sound_twice}! Our village, {trainer}! Can I chase the chickens? Just a little? (≧◡≦)",
+        "pt_br": "{sound_twice}! Nossa vila, {trainer}! Posso correr atrás das galinhas? Só um pouquinho? (≧◡≦)"
+      },
+      "when": {
+        "home_village": "inside",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ov_11",
+      "text": {
+        "en_us": "{sound_long}. A village grows slowly, like a tree. I've watched ours put down roots.",
+        "pt_br": "{sound_long}. Uma vila cresce devagar, que nem árvore. Vi a nossa criar raízes."
+      },
+      "when": {
+        "home_village": "inside",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_12",
+      "text": {
+        "en_us": "{sound}. Everybody in our village knows who protects it, {trainer}. Us. Mostly me.",
+        "pt_br": "{sound}. Todo mundo na nossa vila sabe quem protege ela, {trainer}. A gente. Mais eu."
+      },
+      "when": {
+        "home_village": "inside",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ov_13",
+      "text": {
+        "en_us": "{sound}. Our village at night. Doors shut, torches lit. I'll walk the paths with you, {trainer}.",
+        "pt_br": "{sound}. Nossa vila de noite. Portas fechadas, tochas acesas. Ando pelos caminhos com você, {trainer}."
+      },
+      "when": {
+        "home_village": "inside",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_14",
+      "text": {
+        "en_us": "{sound}! The whole village is up! Everyone's going to their workstations. Busy, busy!",
+        "pt_br": "{sound}! A vila toda acordou! Cada um indo pro seu posto de trabalho. Que movimento!"
+      },
+      "when": {
+        "home_village": "inside",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ov_15",
+      "text": {
+        "en_us": "{sound}. Rain on our village, {trainer}. The villagers ran inside. Only us and the golem left out here.",
+        "pt_br": "{sound}. Chuva na nossa vila, {trainer}. Os aldeões correram pra dentro. Só sobrou a gente e o golem aqui fora."
+      },
+      "when": {
+        "home_village": "inside",
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_16",
+      "text": {
+        "en_us": "{sound}! If anything comes near our village at night, I'll be the brightest torch it ever saw, {trainer}.",
+        "pt_br": "{sound}! Se alguma coisa chegar perto da nossa vila de noite, eu vou ser a tocha mais forte que ela já viu, {trainer}."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ov_17",
+      "text": {
+        "en_us": "{sound}~ The fields of our village make me feel stronger, {trainer}. All that green growing at once!",
+        "pt_br": "{sound}~ Os campos da nossa vila me deixam mais forte, {trainer}. Tanta coisa verde crescendo junto!"
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ov_18",
+      "text": {
+        "en_us": "{sound}. Our village has a well, {trainer}. I check it every time. Still full, still fresh. Good.",
+        "pt_br": "{sound}. Nossa vila tem um poço, {trainer}. Confiro toda vez. Ainda cheio, ainda fresco. Bom."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_19",
+      "text": {
+        "en_us": "{sound}. The villagers still jump when I come out of the shadows. Even in our own village. Hehe.",
+        "pt_br": "{sound}. Os aldeões ainda pulam quando eu saio das sombras. Até na nossa vila. Hehe."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ov_20",
+      "text": {
+        "en_us": "{sound}! {trainer}, our village needs a guard. I'll do my training rounds along the fences.",
+        "pt_br": "{sound}! {trainer}, nossa vila precisa de guarda. Vou fazer meu treino rodeando as cercas."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ov_21",
+      "text": {
+        "en_us": "{sound}! So many little lights in our village, {trainer}! I could light them all at once, if I tried.",
+        "pt_br": "{sound}! Tanta luzinha na nossa vila, {trainer}! Eu conseguiria acender todas de uma vez, se tentasse."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "electric"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ov_22",
+      "text": {
+        "en_us": "{sound}! From up high our village looks like a patchwork of roofs and fields, {trainer}!",
+        "pt_br": "{sound}! Lá de cima a nossa vila parece uma colcha de telhados e campos, {trainer}!"
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "flying"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ov_23",
+      "text": {
+        "en_us": "{sound}. I can feel our village's mood. Calm today. Someone's very happy about a trade.",
+        "pt_br": "{sound}. Consigo sentir o humor da nossa vila. Calmo hoje. Alguém tá muito feliz com uma troca."
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ov_24",
+      "text": {
+        "en_us": "{sound}! The flowers by the houses in our village smell so sweet, {trainer}. Best spot for a snack!",
+        "pt_br": "{sound}! As flores do lado das casas da nossa vila têm um cheiro tão doce, {trainer}. Melhor lugar pra um lanche!"
+      },
+      "when": {
+        "home_village": "inside",
+        "type": "bug"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ov_25",
+      "text": {
+        "en_us": "{sound}~ Living in a village with you, {trainer}. I didn't know a life like this could be mine.",
+        "pt_br": "{sound}~ Morar numa vila com você, {trainer}. Eu não sabia que uma vida assim podia ser minha."
+      },
+      "when": {
+        "home_village": "inside",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ov_26",
+      "text": {
+        "en_us": "{sound}. The villagers here wave at me more than you do, {trainer}. Just saying.",
+        "pt_br": "{sound}. Os aldeões daqui me dão mais atenção que você, {trainer}. Só tô falando."
+      },
+      "when": {
+        "home_village": "inside",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ova_01",
+      "text": {
+        "en_us": "{sound}... We're far from our village, {trainer}. I hope the golem is keeping everyone safe.",
+        "pt_br": "{sound}... A gente tá longe da nossa vila, {trainer}. Espero que o golem esteja cuidando de todo mundo."
+      },
+      "when": {
+        "home_village": "away"
+      }
+    },
+    {
+      "id": "ova_02",
+      "text": {
+        "en_us": "{sound}... I miss our village, {trainer}. The bell, the smell of bread... can we go back soon?",
+        "pt_br": "{sound}... Tô com saudade da nossa vila, {trainer}. O sino, o cheiro de pão... a gente volta logo?"
+      },
+      "when": {
+        "home_village": "away",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ova_03",
+      "text": {
+        "en_us": "{sound}! Away from the village means adventure! {trainer}, the villagers will want stories when we're back!",
+        "pt_br": "{sound}! Longe da vila é aventura! {trainer}, os aldeões vão querer histórias quando a gente voltar!"
+      },
+      "when": {
+        "home_village": "away",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ova_04",
+      "text": {
+        "en_us": "{sound_long}. A good journey always ends at the village gate. Ours will be waiting.",
+        "pt_br": "{sound_long}. Uma boa viagem sempre termina no portão da vila. A nossa vai estar esperando."
+      },
+      "when": {
+        "home_village": "away",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ova_05",
+      "text": {
+        "en_us": "{sound}. No villagers bumping into me out here. At least that's something.",
+        "pt_br": "{sound}. Nenhum aldeão trombando em mim aqui fora. Pelo menos isso."
+      },
+      "when": {
+        "home_village": "away",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ova_06",
+      "text": {
+        "en_us": "{sound}... It's night and we're far from our village, {trainer}. No walls, no golem. Stay close, okay?",
+        "pt_br": "{sound}... {trainer}, é noite e a gente tá longe da nossa vila. Sem muro, sem golem. Fica perto, tá?"
+      },
+      "when": {
+        "home_village": "away",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ova_07",
+      "text": {
+        "en_us": "{sound}... I wonder if the fields back in our village were watered today, {trainer}. They need it.",
+        "pt_br": "{sound}... Será que regaram os campos lá da nossa vila hoje, {trainer}? Eles precisam."
+      },
+      "when": {
+        "home_village": "away",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ova_08",
+      "text": {
+        "en_us": "{sound}... is the village far, {trainer}? My paws are tired. Is it this way? (｡•́︿•̀｡)",
+        "pt_br": "{sound}... a vila tá longe, {trainer}? Minhas patinhas cansaram. É por aqui? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "home_village": "away",
+        "not_type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ovg_01",
+      "text": {
+        "en_us": "{sound}! Our golem is on patrol. Hi, big friend! It didn't wave. It never waves.",
+        "pt_br": "{sound}! Nosso golem tá patrulhando. Oi, amigão! Não acenou. Nunca acena."
+      },
+      "when": {
+        "home_village": "inside",
+        "near": "iron_golem"
+      }
+    },
+    {
+      "id": "ovg_02",
+      "text": {
+        "en_us": "{sound_twice}! The golem gave a flower to a little villager! Will it give me one too, {trainer}?",
+        "pt_br": "{sound_twice}! O golem deu uma flor pra um aldeãozinho! Será que ele me dá uma também, {trainer}?"
+      },
+      "when": {
+        "home_village": "inside",
+        "near": "iron_golem",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ovg_03",
+      "text": {
+        "en_us": "{sound}. Our golem and I are made of tough stuff. We keep this village standing, {trainer}.",
+        "pt_br": "{sound}. Nosso golem e eu somos feitos de coisa resistente. A gente mantém essa vila de pé, {trainer}."
+      },
+      "when": {
+        "home_village": "inside",
+        "near": "iron_golem",
+        "type": [
+          "steel",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ovg_04",
+      "text": {
+        "en_us": "{sound}! If I run circles around our golem, how long until it gets dizzy? Let's find out, {trainer}!",
+        "pt_br": "{sound}! Se eu correr em círculo em volta do nosso golem, quanto tempo até ele ficar tonto? {trainer}, vamos descobrir!"
+      },
+      "when": {
+        "home_village": "inside",
+        "near": "iron_golem",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ovb_01",
+      "text": {
+        "en_us": "{sound}! The village bell! When it rings, everyone runs home. I run too, just in case.",
+        "pt_br": "{sound}! O sino da vila! Quando ele toca, todo mundo corre pra casa. Eu corro também, por via das dúvidas."
+      },
+      "when": {
+        "home_village": "inside",
+        "block": "bell"
+      }
+    },
+    {
+      "id": "ovb_02",
+      "text": {
+        "en_us": "{sound}. Our bell is shiny today. Somebody polished it. Or the rain did.",
+        "pt_br": "{sound}. Nosso sino tá brilhando hoje. Alguém poliu. Ou foi a chuva."
+      },
+      "when": {
+        "home_village": "inside",
+        "block": "bell"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ovb_03",
+      "text": {
+        "en_us": "{sound}! The bell hums when I touch it with a spark. Bzzz... dong! Hehe.",
+        "pt_br": "{sound}! O sino zumbe quando encosto uma faísca nele. Bzzz... blém! Hehe."
+      },
+      "when": {
+        "home_village": "inside",
+        "block": "bell",
+        "type": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ovf_01",
+      "text": {
+        "en_us": "{sound}! The fields of our village are full today, {trainer}. Someone's going to have a big harvest!",
+        "pt_br": "{sound}! Os campos da nossa vila tão cheios hoje, {trainer}. Alguém vai ter uma colheita grande!"
+      },
+      "when": {
+        "home_village": "inside",
+        "farm": "crops"
+      }
+    },
+    {
+      "id": "ovf_02",
+      "text": {
+        "en_us": "{sound}! Our village's fields smell like growing things. My favorite smell in the world!",
+        "pt_br": "{sound}! Os campos da nossa vila têm cheiro de coisa crescendo. Meu cheiro favorito do mundo!"
+      },
+      "when": {
+        "home_village": "inside",
+        "farm": "crops",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ovf_03",
+      "text": {
+        "en_us": "{sound}... I always walk around our fields, never through them. One spark and... no, no.",
+        "pt_br": "{sound}... Eu sempre dou a volta nos nossos campos, nunca passo por dentro. Uma faísca e... não, não."
+      },
+      "when": {
+        "home_village": "inside",
+        "farm": "crops",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ovf_04",
+      "text": {
+        "en_us": "{sound}! The village fields! When they're ripe, the farmers always drop a few. For me. Obviously.",
+        "pt_br": "{sound}! Os campos da vila! Quando amadurecem, os fazendeiros sempre deixam cair uns. Pra mim. Óbvio."
+      },
+      "when": {
+        "home_village": "inside",
+        "farm": "crops",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

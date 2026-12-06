@@ -1,0 +1,157 @@
+{
+  "lines": [
+    {
+      "id": "proud_1",
+      "text": {
+        "en_us": "Make way. I'm walking here. Yes, you too, Iron Golem, {trainer}. {sound}.",
+        "pt_br": "Abram caminho. Tô passando. Sim, você também, Golem de Ferro, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "proud_2",
+      "text": {
+        "en_us": "Of course I won. Were you expecting anything else, {trainer}? {sound}~",
+        "pt_br": "É claro que eu venci. Você esperava outra coisa, {trainer}? {sound}~"
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "proud_3",
+      "text": {
+        "en_us": "{sound_long}... Admire me all you want, {trainer}. I'm used to it.",
+        "pt_br": "{sound_long}... Pode me admirar à vontade, {trainer}. Eu tô acostumad{s:o|a|e}."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "proud_4",
+      "text": {
+        "en_us": "I don't bow to anyone. {trainer}, but I'll walk beside you. That's an honor, you know. {sound_twice}!",
+        "pt_br": "Eu não me curvo pra ninguém. {trainer}, mas ando do seu lado. Isso é uma honra, sabia? {sound_twice}!"
+      },
+      "when": {
+        "temperament": "proud",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Naturally, I was the star of that battle.",
+        "pt_br": "{sound}. Naturalmente, eu fui a estrela daquela batalha."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Lesser Pokémon look at me with envy. Understandable. {sound}.",
+        "pt_br": "Pokémon inferiores me olham com inveja. Compreensível. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. My posture is perfect. My stance is flawless. My fur is magnificent.",
+        "pt_br": "{sound}. Minha postura é perfeita. Minha base é impecável. Meu pelo é magnífico."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "You're lucky to have me, {trainer}. I say this with love. Mostly. {sound}.",
+        "pt_br": "Você tem sorte de me ter, {trainer}. Digo isso com carinho. Quase sempre. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. A champion's walk. Watch and learn, wild Pokémon.",
+        "pt_br": "{sound}. Um andar de campeão. Olhem e aprendam, Pokémon selvagens."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I don't lose. I occasionally allow others to win. {sound}.",
+        "pt_br": "Eu não perco. Ocasionalmente permito que os outros vençam. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Polish my portrait into a statue someday. I'll pose.",
+        "pt_br": "{sound}. Um dia faz uma estátua minha. Eu poso."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Others train. I refine. {sound}.",
+        "pt_br": "Os outros treinam. Eu aperfeiçoo. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Did you see how the wild Pokémon bowed? ...They were eating. Still counts.",
+        "pt_br": "{sound}. Viu como os Pokémon selvagens se curvaram? ...Tavam comendo. Conta mesmo assim."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "My pride is earned. Every scale, every feather, every win. {sound}.",
+        "pt_br": "Meu orgulho é merecido. Cada escama, cada pena, cada vitória. {sound}."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    }
+  ]
+}

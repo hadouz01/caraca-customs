@@ -1,0 +1,800 @@
+{
+  "lines": [
+    {
+      "id": "gentle_dark",
+      "text": {
+        "en_us": "{sound}. Little ones are afraid of me. So I lie still and let them come to me. They always do, in the end.",
+        "pt_br": "{sound}. Os pequenos têm medo de mim. Então eu fico paradinh{s:o|a|e} e deixo eles virem até mim. No fim, eles sempre vêm."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_poison",
+      "text": {
+        "en_us": "{sound}. I walk around the flowers, {trainer}. They don't know I'm dangerous. I'd rather they never find out.",
+        "pt_br": "{sound}. Eu passo em volta das flores, {trainer}. Elas não sabem que eu sou perigos{s:o|a|e}. Prefiro que nunca descubram."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_ghost",
+      "text": {
+        "en_us": "{sound}. Lost spirits are scared, not scary. I just sit with them until they remember where to go.",
+        "pt_br": "{sound}. Espíritos perdidos estão assustados, não são assustadores. Eu só fico com eles até lembrarem pra onde ir."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_steel",
+      "text": {
+        "en_us": "{sound}. I'm heavy and sharp. So I move slowly around the little ones. Strong things should be careful things.",
+        "pt_br": "{sound}. Eu sou pesad{s:o|a|e} e afiad{s:o|a|e}. Então ando devagar perto dos pequenos. Coisas fortes têm que ser coisas cuidadosas."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "gentle_ice",
+      "text": {
+        "en_us": "{sound}. I breathe away from you when I talk, {trainer}. So my breath doesn't frost your face.",
+        "pt_br": "{sound}. Eu viro o rosto quando falo com você, {trainer}. Pra minha respiração não congelar o seu rosto."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_electric",
+      "text": {
+        "en_us": "{sound}. I let the static out into the ground before I come close, {trainer}. No shocks for you.",
+        "pt_br": "{sound}. Eu solto a estática no chão antes de chegar perto, {trainer}. Nada de choque pra você."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_rock",
+      "text": {
+        "en_us": "{sound}. I sit at the edge of the river, so the little Pokémon can cross on my back.",
+        "pt_br": "{sound}. Eu fico na beira do rio, pros Pokémon pequenos atravessarem nas minhas costas."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_psychic",
+      "text": {
+        "en_us": "{sound}. Someone nearby is sad. I sent them a calm thought. I hope it helped.",
+        "pt_br": "{sound}. Tem alguém triste aqui perto. Mandei um pensamento calmo. Espero que tenha ajudado."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "gentle_bug",
+      "text": {
+        "en_us": "{sound}. I take only what the flower can spare. The flower lives, I live. That's the deal.",
+        "pt_br": "{sound}. Eu só levo o que a flor pode dar. A flor vive, eu vivo. Esse é o acordo."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gentle_fire",
+      "text": {
+        "en_us": "{sound}. I keep my flame low around the trees, {trainer}. Fire is a guest in a forest. A guest should behave.",
+        "pt_br": "{sound}. Eu deixo minha chama baixa perto das árvores, {trainer}. O fogo é visita na floresta. Visita tem que se comportar."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "energetic_dark",
+      "text": {
+        "en_us": "{sound}. Restless tonight. Let's go looking for trouble, {trainer}. Quietly. Then not so quietly.",
+        "pt_br": "{sound}. Tô inquiet{s:o|a|e} hoje. Vamos procurar encrenca, {trainer}. Em silêncio. Depois, nem tanto."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "energetic_ghost",
+      "text": {
+        "en_us": "{sound}! Through the wall, through the tree, through the rock! Ha! Catch me if you can, {trainer}!",
+        "pt_br": "{sound}! Pela parede, pela árvore, pela pedra! Há! Me alcança se puder, {trainer}!"
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "energetic_poison",
+      "text": {
+        "en_us": "{sound}! I'm so excited I'm bubbling! For real! Stand back, {trainer}! Hehe!",
+        "pt_br": "{sound}! Tô tão animad{s:o|a|e} que tô borbulhando! De verdade! Fica pra trás, {trainer}! Hehe!"
+      },
+      "when": {
+        "type": "poison",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_steel",
+      "text": {
+        "en_us": "{sound}! Clang, clang, clang! I'm running! It's loud! I love it!",
+        "pt_br": "{sound}! Clang, clang, clang! Tô correndo! Faz barulho! Eu adoro!"
+      },
+      "when": {
+        "type": "steel",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_ice",
+      "text": {
+        "en_us": "{sound}! I froze the whole pond so we can slide on it! Last one across is a Slowpoke, {trainer}!",
+        "pt_br": "{sound}! Congelei o lago inteiro pra gente deslizar! O último a atravessar é um Slowpoke, {trainer}!"
+      },
+      "when": {
+        "type": "ice",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_rock",
+      "text": {
+        "en_us": "{sound}! Rolling downhill is the fastest a rock can go! Wheee! Out of the way, {trainer}!",
+        "pt_br": "{sound}! Rolar morro abaixo é o mais rápido que uma pedra consegue ir! Uhuul! Sai da frente, {trainer}!"
+      },
+      "when": {
+        "type": "rock",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_dragon",
+      "text": {
+        "en_us": "{sound}! My blood is boiling! Find me something big to fight, {trainer}! The bigger the better!",
+        "pt_br": "{sound}! Meu sangue tá fervendo! Arruma alguma coisa grande pra eu enfrentar, {trainer}! Quanto maior, melhor!"
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "energetic_psychic",
+      "text": {
+        "en_us": "{sound}! My head is full of ideas, all at once! Let's do all of them, {trainer}! At the same time!",
+        "pt_br": "{sound}! Minha cabeça tá cheia de ideias, todas de uma vez! Vamos fazer todas, {trainer}! Ao mesmo tempo!"
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_fairy",
+      "text": {
+        "en_us": "{sound}! Dance with me! Spin! Faster! The sparkles only come out when we go faster, {trainer}!",
+        "pt_br": "{sound}! Dança comigo! Gira! Mais rápido! O brilho só aparece quando a gente vai mais rápido, {trainer}!"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_water",
+      "text": {
+        "en_us": "{sound}! The river is fast today! Let's race it, {trainer}! I'll win! I'm part river!",
+        "pt_br": "{sound}! O rio tá rápido hoje! Vamos apostar corrida com ele, {trainer}! Eu ganho! Eu sou meio rio!"
+      },
+      "when": {
+        "type": "water",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "trickster_steel",
+      "text": {
+        "en_us": "{sound}. I stood very still by the wall and a villager thought I was a suit of armor. It talked to me. Hehe.",
+        "pt_br": "{sound}. Fiquei bem paradinh{s:o|a|e} do lado da parede e um aldeão achou que eu era uma armadura. Ele conversou comigo. Hehe."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_rock",
+      "text": {
+        "en_us": "{sound}. I pretended to be a plain old rock. You sat down to rest right next to me, {trainer}. Hehe. You never knew.",
+        "pt_br": "{sound}. Fingi que era uma pedra comum. Você sentou pra descansar bem do meu lado, {trainer}. Hehe. Nem percebeu."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_bug",
+      "text": {
+        "en_us": "{sound}. I hid in your hood, {trainer}. You've been carrying me for an hour. Hehe.",
+        "pt_br": "{sound}. Me escondi no seu capuz, {trainer}. Você tá me carregando faz uma hora. Hehe."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_dragon",
+      "text": {
+        "en_us": "{sound}. I roared at the Wooloo just to watch them roll away. Majestic AND funny.",
+        "pt_br": "{sound}. Rugi pros Wooloo só pra ver eles rolando pra longe. Majestos{s:o|a|e} E engraçad{s:o|a|e}."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_fairy",
+      "text": {
+        "en_us": "{sound}~ I made the flowers sneeze glitter on that trainer. Sparkly forever! Hehe~",
+        "pt_br": "{sound}~ Fiz as flores espirrarem purpurina naquele treinador. Brilhando pra sempre! Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_fighting",
+      "text": {
+        "en_us": "{sound}! I faked a punch at that tree and the bird on it fell off! Pure technique, {trainer}!",
+        "pt_br": "{sound}! Fingi um golpe naquela árvore e o pássaro caiu dela! Pura técnica, {trainer}!"
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_flying",
+      "text": {
+        "en_us": "{sound}! I took a feather from a Pidgey and stuck it in your hat, {trainer}. Very stylish. Hehe.",
+        "pt_br": "{sound}! Tirei uma pena de um Pidgey e coloquei no seu chapéu, {trainer}. Super estiloso. Hehe."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_normal",
+      "text": {
+        "en_us": "{sound}. I learned to copy your walk, {trainer}. Watch. ...Was that rude? It was good, though.",
+        "pt_br": "{sound}. Aprendi a imitar seu jeito de andar, {trainer}. Olha. ...Foi falta de educação? Ficou bom, né?"
+      },
+      "when": {
+        "type": "normal",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "grumpy_dark",
+      "text": {
+        "en_us": "{sound}. Don't talk to me before the sun goes down. Don't talk to me after, either.",
+        "pt_br": "{sound}. Não fala comigo antes do sol se pôr. Nem depois."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_ghost",
+      "text": {
+        "en_us": "{sound}. Living things are so loud. Breathing, chewing, talking. Hush.",
+        "pt_br": "{sound}. Os vivos são tão barulhentos. Respirando, mastigando, falando. Silêncio."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_poison",
+      "text": {
+        "en_us": "{sound}. Yes, I smell. Yes, I'm toxic. Say it again and find out how toxic, {trainer}.",
+        "pt_br": "{sound}. Sim, eu tenho cheiro. Sim, eu sou tóxic{s:o|a|e}. Fala de novo e descobre o quanto, {trainer}."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_steel",
+      "text": {
+        "en_us": "{sound}. Stop knocking on my armor to see if I'm hollow. I'm not. You'll find out.",
+        "pt_br": "{sound}. Para de bater na minha armadura pra ver se eu sou oc{s:o|a|e}. Não sou. Você vai descobrir."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_psychic",
+      "text": {
+        "en_us": "{sound}. Everyone here is thinking at once. Loudly. About nothing. Make it stop, {trainer}.",
+        "pt_br": "{sound}. Todo mundo aqui tá pensando ao mesmo tempo. Alto. Sobre nada. Faz parar, {trainer}."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_bug",
+      "text": {
+        "en_us": "{sound}. Step on my leaf one more time, {trainer}. One more. I'm counting.",
+        "pt_br": "{sound}. Pisa na minha folha mais uma vez, {trainer}. Mais uma. Tô contando."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_ground",
+      "text": {
+        "en_us": "{sound}. Rain. Mud. Now I'm half a puddle. Wonderful.",
+        "pt_br": "{sound}. Chuva. Lama. Agora eu sou meia poça. Maravilha."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "grumpy",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_flying",
+      "text": {
+        "en_us": "{sound}. Walking again. Like a common Diglett. Can I fly now, {trainer}?",
+        "pt_br": "{sound}. Andando de novo. Igual um Diglett qualquer. Posso voar agora, {trainer}?"
+      },
+      "when": {
+        "type": "flying",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_grass",
+      "text": {
+        "en_us": "{sound}. You're standing in my sun, {trainer}. Move. ...Thank you.",
+        "pt_br": "{sound}. Você tá na frente do meu sol, {trainer}. Sai. ...Obrigad{s:o|a|e}."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "grumpy",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_ice",
+      "text": {
+        "en_us": "{sound}. It's warm. Everybody's sweating. Nobody's happy. Least of all me.",
+        "pt_br": "{sound}. Tá quente. Todo mundo suando. Ninguém feliz. Eu menos ainda."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "grumpy",
+        "climate": "hot"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "stoic_dark",
+      "text": {
+        "en_us": "{sound}. I see everything and say little. Saying less keeps the shadows honest.",
+        "pt_br": "{sound}. Eu vejo tudo e falo pouco. Falar menos mantém as sombras honestas."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_ghost",
+      "text": {
+        "en_us": "{sound}. Everything ends, {trainer}. That's not sad. That's why today matters.",
+        "pt_br": "{sound}. Tudo acaba, {trainer}. Isso não é triste. É por isso que hoje importa."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_poison",
+      "text": {
+        "en_us": "{sound}. Poison is only patience in a drop. I'm very patient.",
+        "pt_br": "{sound}. Veneno é só paciência numa gota. Eu sou muito paciente."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_rock",
+      "text": {
+        "en_us": "{sound}. Wind, rain, years. All of it passes over me. I stay.",
+        "pt_br": "{sound}. Vento, chuva, anos. Tudo passa por cima de mim. Eu fico."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_dragon",
+      "text": {
+        "en_us": "{sound}. A dragon that shows all its power is a young dragon. I show what's needed.",
+        "pt_br": "{sound}. Um dragão que mostra todo o seu poder é um dragão jovem. Eu mostro o que é preciso."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_psychic",
+      "text": {
+        "en_us": "{sound}. A quiet mind wins before the battle starts. Mine is quiet now.",
+        "pt_br": "{sound}. Uma mente quieta vence antes da batalha começar. A minha tá quieta agora."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_fighting",
+      "text": {
+        "en_us": "{sound}. Breathe in. Stance. Breathe out. Strike. Everything else is noise.",
+        "pt_br": "{sound}. Inspira. Postura. Expira. Golpe. O resto é barulho."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "stoic_fairy",
+      "text": {
+        "en_us": "{sound}. Old magic doesn't sparkle, {trainer}. It just works.",
+        "pt_br": "{sound}. Magia antiga não brilha, {trainer}. Ela só funciona."
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_dark",
+      "text": {
+        "en_us": "{sound}. A shadow only exists because there's light. So what am I without you, {trainer}? Don't answer.",
+        "pt_br": "{sound}. Uma sombra só existe porque existe luz. Então o que eu sou sem você, {trainer}? Não responde."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_ghost",
+      "text": {
+        "en_us": "{sound_long}. I don't remember what I was before. Maybe that's why I hold on so tight to now.",
+        "pt_br": "{sound_long}. Eu não lembro o que eu era antes. Talvez seja por isso que eu me agarro tanto ao agora."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "existential_poison",
+      "text": {
+        "en_us": "{sound}. Medicine and poison are the same thing in different amounts. Which one am I, {trainer}?",
+        "pt_br": "{sound}. Remédio e veneno são a mesma coisa em quantidades diferentes. Qual dos dois eu sou, {trainer}?"
+      },
+      "when": {
+        "type": "poison",
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "existential_steel",
+      "text": {
+        "en_us": "{sound}. If my plates were swapped one by one, would I still be me? I think about that a lot.",
+        "pt_br": "{sound}. Se trocassem minhas placas uma por uma, eu ainda seria eu? Penso muito nisso."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_dragon",
+      "text": {
+        "en_us": "{sound_long}. Dragons outlive almost everyone. I try not to count who I'll outlive.",
+        "pt_br": "{sound_long}. Dragões vivem mais que quase todo mundo. Eu tento não contar quem eu vou ver partir."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_fire",
+      "text": {
+        "en_us": "{sound}. Every flame eats what feeds it. I try to burn without taking anything. Is that possible, {trainer}?",
+        "pt_br": "{sound}. Toda chama consome o que a alimenta. Eu tento queimar sem tirar nada de ninguém. Será que dá, {trainer}?"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_ice",
+      "text": {
+        "en_us": "{sound}. Every snowflake is different, and they all melt. Maybe being different is enough.",
+        "pt_br": "{sound}. Todo floco de neve é diferente, e todos derretem. Talvez ser diferente já seja o bastante."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_bug",
+      "text": {
+        "en_us": "{sound}. When I change forms, will I remember this road, {trainer}? I hope so. I like this road.",
+        "pt_br": "{sound}. Quando eu mudar de forma, será que vou lembrar desta estrada, {trainer}? Espero que sim. Eu gosto desta estrada."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "existential_rock",
+      "text": {
+        "en_us": "{sound}. I'm made of older stones. Someday I'll be part of newer ones. I don't mind.",
+        "pt_br": "{sound}. Eu sou feit{s:o|a|e} de pedras mais velhas. Um dia vou fazer parte de pedras mais novas. Não me importo."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_water",
+      "text": {
+        "en_us": "{sound}. The water in me was rain, then river, then sea. Where does it go when I'm gone?",
+        "pt_br": "{sound}. A água em mim já foi chuva, depois rio, depois mar. Pra onde ela vai quando eu não estiver mais aqui?"
+      },
+      "when": {
+        "type": "water",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "existential_electric",
+      "text": {
+        "en_us": "{sound}. A spark is there and then it isn't. Fast things think about that more than slow ones.",
+        "pt_br": "{sound}. Uma faísca existe e depois não existe mais. Quem é rápido pensa nisso mais do que quem é devagar."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

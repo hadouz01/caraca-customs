@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultralimeball/ballsparkle",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultralimeball/ballsparkle"
+                "texture": "caraca_customs:textures/particles/balls/ultralimeball/ballsparkle"
             }
         },
         "components": {

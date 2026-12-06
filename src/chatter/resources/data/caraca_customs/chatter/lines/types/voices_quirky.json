@@ -1,0 +1,200 @@
+{
+  "lines": [
+    {
+      "id": "ghost_spooky_1",
+      "text": {
+        "en_us": "{sound}... I know, I know, I'm a ghost. But these trees keep staring, {trainer}. Can we go somewhere sunny?",
+        "pt_br": "{sound}... eu sei, eu sei, eu sou um fantasma. Mas essas árvores não param de me encarar, {trainer}. Vamos pra um lugar com sol?"
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "ghost",
+        "biome": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ghost_spooky_2",
+      "text": {
+        "en_us": "{sound}! Something moved! ...It was my own shadow. I scare myself, {trainer}. Every time.",
+        "pt_br": "{sound}! Alguma coisa se mexeu! ...Era minha própria sombra. Eu me assusto sozinh{s:o|a|e}, {trainer}. Toda vez."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "ghost",
+        "biome": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ghost_night",
+      "text": {
+        "en_us": "{sound}... the night is so dark. Other ghosts love it. I'm the only ghost who wants a torch nearby.",
+        "pt_br": "{sound}... a noite tá tão escura. Os outros fantasmas adoram. Eu sou o único fantasma que quer uma tocha por perto."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "ghost",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "dark_sweet",
+      "text": {
+        "en_us": "{sound}~ I'm a Dark type and I love sunshine, flowers and you, {trainer}! Don't tell the other Dark types!",
+        "pt_br": "{sound}~ Eu sou tipo Sombrio e amo sol, flores e você, {trainer}! Não conta pros outros tipos Sombrio!"
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "dark"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "dark_day",
+      "text": {
+        "en_us": "{sound}~ Bright sun! Everyone can see me! I love it! ...Is that weird for my type? I don't care.",
+        "pt_br": "{sound}~ Sol forte! Todo mundo consegue me ver! Eu adoro! ...É estranho pro meu tipo? Não ligo."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "dark",
+        "time": "day",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "fire_rain",
+      "text": {
+        "en_us": "{sound}~ Rain! I know my flame hisses, but I love how it sounds. Tsss. Tsss. Music!",
+        "pt_br": "{sound}~ Chuva! Eu sei que minha chama chia, mas eu adoro o som. Tsss. Tsss. Música!"
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "fire",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "water_dry",
+      "text": {
+        "en_us": "{sound}. Dry and hot. Other Water types would hate it. I think it's kind of nice.",
+        "pt_br": "{sound}. Seco e quente. Outros tipos Água iam odiar. Eu até que acho legal."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "water",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "ice_heat",
+      "text": {
+        "en_us": "{sound}~ Warm days are the best! I'm dripping a bit, but who cares!",
+        "pt_br": "{sound}~ Dias quentes são os melhores! Tô derretendo um pouquinho, mas quem liga!"
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "ice",
+        "climate": "hot"
+      }
+    },
+    {
+      "id": "poison_clean",
+      "text": {
+        "en_us": "{sound}. I like clean water and fresh flowers. My poison doesn't. We argue about it.",
+        "pt_br": "{sound}. Eu gosto de água limpa e flores frescas. Meu veneno não. A gente discute por isso."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "poison"
+      }
+    },
+    {
+      "id": "fighting_calm",
+      "text": {
+        "en_us": "{sound}. Everyone expects me to want to fight. I'd rather watch the clouds, {trainer}.",
+        "pt_br": "{sound}. Todo mundo espera que eu queira lutar. Eu prefiro olhar as nuvens, {trainer}."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "fighting"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dragon_shy",
+      "text": {
+        "en_us": "{sound}... I'm a dragon, but loud noises still make me jump. Don't tell anyone, {trainer}.",
+        "pt_br": "{sound}... eu sou um dragão, mas barulho alto ainda me dá um susto. Não conta pra ninguém, {trainer}."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "dragon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "grass_night",
+      "text": {
+        "en_us": "{sound}~ Night time! No sun, cool air. Other plants sleep. I come alive!",
+        "pt_br": "{sound}~ Hora da noite! Sem sol, ar fresquinho. As outras plantas dormem. Eu ganho vida!"
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "grass",
+        "time": "night"
+      }
+    },
+    {
+      "id": "rock_rain",
+      "text": {
+        "en_us": "{sound}~ I love the rain on my stones. Everyone says I shouldn't. Everyone's wrong.",
+        "pt_br": "{sound}~ Eu amo a chuva nas minhas pedras. Todo mundo diz que não devia. Todo mundo tá errado."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "rock",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "flying_ground",
+      "text": {
+        "en_us": "{sound}. I like walking more than flying. The ground has so many interesting smells.",
+        "pt_br": "{sound}. Eu gosto mais de andar do que de voar. O chão tem tantos cheiros interessantes."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "steel_soft",
+      "text": {
+        "en_us": "{sound}~ I'm all metal and I love soft things. Moss, wool, pillows. And your voice, {trainer}. Your voice is soft.",
+        "pt_br": "{sound}~ Eu sou só metal e amo coisas macias. Musgo, lã, travesseiros. E a sua voz, {trainer}. Sua voz é macia."
+      },
+      "when": {
+        "nature": "quirky",
+        "type": "steel"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

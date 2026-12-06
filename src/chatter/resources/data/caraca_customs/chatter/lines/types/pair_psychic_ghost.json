@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I'm the voice you hear in an empty room. The thought that isn't yours. Hello.",
+        "pt_br": "{sound}. Sou a voz que você ouve num quarto vazio. O pensamento que não é seu. Oi."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting can't touch me. Poison and Psychic barely do. A mind without a body is hard to hit.",
+        "pt_br": "{sound}. Normal e Lutador nem encostam em mim. Veneno e Psíquico mal atingem. Mente sem corpo é difícil de acertar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ghost and Dark types. They're the ones I fear. The only ones who see all of me.",
+        "pt_br": "{sound}. Tipos Fantasma e Sombrio. São eles que eu temo. Os únicos que me enxergam por inteiro."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I read the thoughts of the dead as easily as the living. The dead think slower. And sadder.",
+        "pt_br": "{sound}. Leio o pensamento dos mortos tão fácil quanto o dos vivos. Os mortos pensam mais devagar. E mais triste."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Dreams are a bridge between the living and the gone. I walk on that bridge every night.",
+        "pt_br": "{sound}. Sonho é uma ponte entre os vivos e os que se foram. Ando nessa ponte toda noite."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I whispered the Villager's name in his sleep. Every night for a week. He's moved his bed three times. Hehe.",
+        "pt_br": "{sound}. Sussurrei o nome do aldeão enquanto ele dormia. Toda noite por uma semana. Ele mudou a cama de lugar três vezes. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. When someone forgets something, where does the memory go? I think I find some of them. Floating. Lost.",
+        "pt_br": "{sound}. Quando alguém esquece uma coisa, pra onde vai a memória? Acho que encontro algumas. Flutuando. Perdidas."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I don't have a body, really. Just a mind wrapped in mist. It's freeing. And lonely.",
+        "pt_br": "{sound}. Não tenho corpo, na verdade. Só uma mente embrulhada em névoa. É libertador. E solitário."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A ghost that reads minds. I know your fears before you do. Don't worry. I don't use them. Usually.",
+        "pt_br": "{sound}. Um fantasma que lê mente. Sei seus medos antes de você. Não se preocupa. Não uso. Geralmente."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... the spirits I meet in dreams ask me to tell people things. I try. Nobody believes a ghost.",
+        "pt_br": "{sound}... os espíritos que eu encontro nos sonhos me pedem pra contar coisas pras pessoas. Eu tento. Ninguém acredita em fantasma."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Your mind is a warm room, {trainer}. I like to sit in a corner of it. Quietly. Is that okay?",
+        "pt_br": "{sound}. Sua mente é um quarto quentinho, {trainer}. Gosto de sentar num cantinho dela. Quietinh{s:o|a|e}. Tudo bem?"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I know what you dream about, {trainer}. Every night. Be nice to me, or I'll start visiting.",
+        "pt_br": "{sound}. Sei com o que você sonha, {trainer}. Toda noite. Seja legal comigo, ou eu começo a visitar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. A nightmare was coming for you last night. I stood in the doorway of your dream. It turned around.",
+        "pt_br": "{sound}. Um pesadelo tava vindo atrás de você ontem. Fiquei na porta do seu sonho. Ele deu meia-volta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too many thoughts from the living. Too many whispers from the dead. Everyone's talking. Nobody listens. Quiet.",
+        "pt_br": "{sound}. Pensamento demais dos vivos. Sussurro demais dos mortos. Todo mundo falando. Ninguém escutando. Silêncio."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager dream his house was talking to him! He woke up and said good morning to the wall! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão sonhar que a casa falava com ele! Ele acordou e deu bom dia pra parede! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A spirit couldn't rest. It had something left to say. I listened. That was all it needed. It's gone now. At peace.",
+        "pt_br": "{sound}. Um espírito não conseguia descansar. Tinha algo pra dizer. Eu escutei. Era só disso que ele precisava. Se foi agora. Em paz."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Mind to mind! Dream to dream! I'm everywhere tonight! Hehe!",
+        "pt_br": "{sound}! De mente em mente! De sonho em sonho! Tô em todo lugar hoje! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If a mind stays after the body goes, what was the body for? Maybe just to carry it for a while. Like a lantern.",
+        "pt_br": "{sound}. Se a mente fica depois que o corpo vai, pra que servia o corpo? Talvez só pra carregar ela por um tempo. Tipo uma lanterna."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Dreams open like doors. I can walk through any of them. Sleep well, {trainer}. I'll keep watch inside.",
+        "pt_br": "{sound}~ Noite. Os sonhos se abrem feito portas. Consigo passar por qualquer um. Dorme bem, {trainer}. Fico de vigia lá dentro."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright day. Everyone awake. Minds loud, spirits hiding. I'm tired. Wake me at dusk.",
+        "pt_br": "{sound}. Dia claro. Todo mundo acordado. Mente barulhenta, espírito escondido. Tô cansad{s:o|a|e}. Me acorda no anoitecer."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Full moon. Dreams are vivid tonight. Spirits are close. I can hear them laughing. And crying.",
+        "pt_br": "{sound}. Lua cheia. Os sonhos tão vívidos hoje. Os espíritos tão perto. Consigo ouvir eles rindo. E chorando."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. A place full of lost minds. They all want to talk at once. I'll listen to one. Just one. That's all I can do.",
+        "pt_br": "{sound}. Um lugar cheio de mente perdida. Todas querem falar de uma vez. Vou escutar uma. Só uma. É o que eu consigo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Living minds, loud and bright. And under them, old spirits nobody remembers. I remember.",
+        "pt_br": "{sound}. Uma vila. Mentes vivas, barulhentas e brilhantes. E debaixo delas, espíritos antigos que ninguém lembra. Eu lembro."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. Minds that stayed behind on paper. A kind of ghost. Like me. I'll read one. Through you.",
+        "pt_br": "{sound}. Livros. Mentes que ficaram no papel. Um tipo de fantasma. Igual eu. Vou ler um. Através de você."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I knew you'd call. I heard you think it.",
+        "pt_br": "{sound}. Saí. Sabia que você ia chamar. Ouvi você pensar."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. I was in {foe}'s mind before the fight started. {foe} never had a chance.",
+        "pt_br": "{sound}. Eu tava na mente de {foe} antes da luta começar. {foe} nunca teve chance."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe}'s mind was dark and closed. I couldn't get in. It happens. I'll find a door next time.",
+        "pt_br": "{sound}. A mente de {foe} era escura e fechada. Não consegui entrar. Acontece. Da próxima vez acho uma porta."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm fading, {trainer}. Mind and mist. Somewhere dark and quiet. Let me gather myself.",
+        "pt_br": "{sound}... tô sumindo, {trainer}. Mente e névoa. Um lugar escuro e quieto. Me deixa me recompor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind is a locked door. The only one I can't open. I keep knocking. {mate} keeps ignoring me.",
+        "pt_br": "{sound}. A mente de {mate} é uma porta trancada. A única que eu não abro. Continuo batendo. {mate} continua me ignorando."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I live between minds and between worlds. The one place I always want to return to is next to you, {trainer}.",
+        "pt_br": "{sound}. Vivo entre mentes e entre mundos. O único lugar pra onde eu sempre quero voltar é do seu lado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

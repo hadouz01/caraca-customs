@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A plain body with a fire inside. People see the first and forget the second. Once.",
+        "pt_br": "{sound}. Um corpo comum com fogo por dentro. As pessoas veem o primeiro e esquecem o segundo. Uma vez."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. I'm the campfire everyone gathers around. Simple, warm, there every night.",
+        "pt_br": "{sound}. Eu sou a fogueira em volta da qual todo mundo se reúne. Simples, quente, presente toda noite."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}! No fancy tricks. Just heat and stubbornness. That's my whole fighting style.",
+        "pt_br": "{sound}! Nada de truque chique. Só calor e teimosia. Esse é todo o meu estilo de luta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My mane gets brighter when I'm proud. It's very bright today, {trainer}. Notice it.",
+        "pt_br": "{sound}. Minha juba fica mais brilhante quando eu tô orgulhos{s:o|a|e}. Tá bem brilhante hoje, {trainer}. Repara."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Water types think one splash ruins my day. It does. But I don't let them see that.",
+        "pt_br": "{sound}. Os tipos Água acham que um respingo estraga meu dia. Estraga. Mas eu não deixo eles verem isso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I can toast bread AND carry the bag. Very useful Pokémon. Hire me.",
+        "pt_br": "{sound}~ Eu tosto pão E carrego a bolsa. Pokémon muito útil. Me contrata."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A lion doesn't roar all the time. Just when it matters. I'm saving mine.",
+        "pt_br": "{sound}. Um leão não ruge o tempo todo. Só quando importa. Tô guardando o meu."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! The sun is up and my fur is warm and my flame is warm! Everything is warm!",
+        "pt_br": "{sound}! O sol nasceu e meu pelo tá quente e minha chama tá quente! Tudo tá quente!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Ghost moves pass through me and my fire keeps them away. Not many types can say that.",
+        "pt_br": "{sound}. Golpes Fantasma passam por mim e meu fogo mantém eles longe. Poucos tipos podem dizer isso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. I like ordinary days with a little spark. A walk, a berry, a warm nap by the fire.",
+        "pt_br": "{sound}. Gosto de dias comuns com uma faísca. Uma caminhada, uma fruta, uma soneca quentinha perto do fogo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      }
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ My flame was small and plain when we met, {trainer}. Now it's big and plain. Because of you.",
+        "pt_br": "{sound}~ Minha chama era pequena e simples quando a gente se conheceu, {trainer}. Agora é grande e simples. Por sua causa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep your distance, {trainer}. My temper is short and my fur is warm. Bad mix today.",
+        "pt_br": "{sound}. Mantém distância, {trainer}. Meu pavio tá curto e meu pelo tá quente. Combinação ruim hoje."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Cold night. Lean on my mane, {trainer}. It's warm but it won't burn you. I made sure.",
+        "pt_br": "{sound}~ Noite fria. Encosta na minha juba, {trainer}. Tá quente mas não queima. Eu garanti."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Pride is not a flaw. It's fuel. Mind your words around a proud flame.",
+        "pt_br": "{sound}. Orgulho não é defeito. É combustível. Cuidado com as palavras perto de uma chama orgulhosa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I warmed the Villager's chair before he sat. He jumped so high! Hehe!",
+        "pt_br": "{sound}! Esquentei a cadeira do aldeão antes dele sentar. Ele pulou tão alto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A steady flame on a steady body. Nothing to prove. Just here, burning.",
+        "pt_br": "{sound}. Uma chama firme num corpo firme. Nada a provar. Só aqui, queimando."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I want to run until my flame trails behind me like a comet! Watch, {trainer}!",
+        "pt_br": "{sound}! Quero correr até minha chama ficar pra trás feito um cometa! Olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Am I a normal Pokémon that burns, or a fire that learned to walk? I've never decided.",
+        "pt_br": "{sound}. Eu sou um Pokémon comum que queima, ou um fogo que aprendeu a andar? Nunca decidi."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on my mane. My fur gets heavy and my flame gets small. Double insult.",
+        "pt_br": "{sound}. Chuva na minha juba. Meu pelo fica pesado e minha chama fica pequena. Ofensa dupla."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sun on my mane! I feel like the king of this field! Bow, little grass!",
+        "pt_br": "{sound}! Sol na minha juba! Me sinto rei desse campo! Se curva, gramadinha!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my mane glows. Stay in its light, {trainer}. The dark doesn't come close to fire.",
+        "pt_br": "{sound}. À noite minha juba brilha. Fica na luz dela, {trainer}. O escuro não chega perto do fogo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Tall dry grass, open sky. A pride could live here. I could rule here.",
+        "pt_br": "{sound}. Mato alto e seco, céu aberto. Um bando podia viver aqui. Eu podia reinar aqui."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "biome": [
+          "savanna",
+          "plains"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ A campfire. Little cousin. Let's sit by it together, {trainer}. Two flames are cozier than one.",
+        "pt_br": "{sound}~ Uma fogueira. Priminha. Vamos sentar perto dela, {trainer}. Duas chamas são mais aconchegantes que uma."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "block": "campfire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fields nearby. I'll keep my mane low and my steps careful. I'm a guest here.",
+        "pt_br": "{sound}. Plantação aqui perto. Vou deixar a juba baixa e os passos cuidadosos. Sou visita aqui."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out, and burning bright! Let everyone see who you've got, {trainer}!",
+        "pt_br": "{sound}! Fora, e queimando forte! Deixa todo mundo ver quem você tem, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} took on a proud flame and lost. Roar!",
+        "pt_br": "{sound}! {foe} enfrentou uma chama orgulhosa e perdeu. Roar!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} hurt my pride more than my body. Both will heal. Pride heals slower.",
+        "pt_br": "{sound}... {foe} feriu mais meu orgulho que meu corpo. Os dois saram. O orgulho sara mais devagar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my mane is barely glowing, {trainer}. Let me lie by a fire and rest.",
+        "pt_br": "{sound}... minha juba mal tá brilhando, {trainer}. Me deixa deitar perto de uma fogueira e descansar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}, keep your splashing over there. My mane took an hour to dry last time.",
+        "pt_br": "{sound}. {mate}, deixa teus respingos pra lá. Minha juba levou uma hora pra secar da última vez."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ],
+        "mate_type": "water",
+        "mate_out": true
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Sometimes I just sit in the sun and let my flame breathe. Join me, {trainer}?",
+        "pt_br": "{sound}~ Às vezes eu só sento no sol e deixo minha chama respirar. Senta comigo, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fire"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

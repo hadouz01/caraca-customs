@@ -1,0 +1,424 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}~ Everything sparkles when I'm happy! And I'm happy now, so everything sparkles! ✧",
+        "pt_br": "{sound}~ Tudo brilha quando eu tô feliz! E eu tô feliz agora, então tudo brilha! ✧"
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Cute can be fierce. Underestimate me. I dare you.",
+        "pt_br": "{sound}. Fofura pode ser feroz. Me subestima. Eu desafio."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}! Dragon moves can't touch me! Dragons, Darks and Fightings all wilt before my charm!",
+        "pt_br": "{sound}! Golpes de Dragão não me atingem! Dragões, Sombrios e Lutadores murcham diante do meu charme!"
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Poison and Steel types are mean to me. And they smell like metal and swamp.",
+        "pt_br": "{sound}. Os tipos Venenoso e Aço são malvados comigo. E têm cheiro de metal e pântano."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Fairies keep promises. That's our oldest rule. Be careful what you promise me, {trainer}.",
+        "pt_br": "{sound}. Fadas cumprem promessas. Essa é nossa regra mais antiga. Cuidado com o que você me promete, {trainer}."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}~ I sprinkled sparkles on your bag. It's prettier now. You're welcome! ✧",
+        "pt_br": "{sound}~ Joguei brilho na sua bolsa. Agora tá mais bonita. De nada! ✧"
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. I can feel the joy around us. It tastes a little like strawberries. Yours tastes like honey, {trainer}.",
+        "pt_br": "{sound}. Sinto a alegria em volta da gente. Tem um gostinho de morango. A sua tem gosto de mel, {trainer}."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}~ The flowers bloomed faster when I walked by. They said thank you. I said you're welcome.",
+        "pt_br": "{sound}~ As flores desabrocharam mais rápido quando eu passei. Elas agradeceram. Eu disse de nada."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Ribbons, flowers, glitter. That's my battle gear. Don't laugh. It works.",
+        "pt_br": "{sound}. Laços, flores, brilho. Esse é meu equipamento de batalha. Não ri. Funciona."
+      },
+      "when": {
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ Being with you makes everything sparkle, {trainer}! Even the rainy days! Even the boring roads!",
+        "pt_br": "{sound}~ Ficar com você faz tudo brilhar, {trainer}! Até os dias de chuva! Até as estradas chatas!"
+      },
+      "when": {
+        "type": "fairy",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}~ I put a tiny blessing on you while you slept. Good dreams for a whole week! ✧",
+        "pt_br": "{sound}~ Coloquei uma bênção pequenininha em você enquanto dormia. Sonhos bons por uma semana inteira! ✧"
+      },
+      "when": {
+        "type": "fairy",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}... my sparkle has been dull lately. I wonder why. Hmm. I really, really wonder.",
+        "pt_br": "{sound}... meu brilho anda fraco ultimamente. Será por quê. Hmm. Será mesmo por quê."
+      },
+      "when": {
+        "type": "fairy",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I can feel your happiness like warm sunlight, {trainer}. So I'll make sure it never sets! (◕‿◕)",
+        "pt_br": "{sound}~ Sinto sua felicidade como sol quentinho, {trainer}. Então vou garantir que ela nunca se ponha! (◕‿◕)"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Everyone thinks Fairy types are sweet. Say it one more time and see how sweet I am.",
+        "pt_br": "{sound}. Todo mundo acha que tipo Fada é fofo. Fala mais uma vez e vê o quanto eu sou fof{s:o|a|e}."
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}~ I made the flowers sneeze glitter on that trainer. They'll be sparkly for weeks! Hehe~",
+        "pt_br": "{sound}~ Fiz as flores espirrarem purpurina naquele treinador. Vai ficar brilhando por semanas! Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. A wild Pokémon was crying back there. I left it a little light. It stopped.",
+        "pt_br": "{sound}. Um Pokémon selvagem tava chorando lá atrás. Deixei uma luzinha pra ele. Parou."
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Dance with me! Spin! Faster! The sparkles only come out when we go faster, {trainer}!",
+        "pt_br": "{sound}! Dança comigo! Gira! Mais rápido! O brilho só aparece quando a gente vai mais rápido, {trainer}!"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. People only believe in magic when they see it. I'm magic every day. Does it count if nobody's looking?",
+        "pt_br": "{sound}. As pessoas só acreditam em magia quando veem. Eu sou magia todo dia. Conta se ninguém tá olhando?"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}~ I want to make everyone happy! Even the grumpy ones! Especially the grumpy ones! (◕‿◕✿)",
+        "pt_br": "{sound}~ Quero deixar todo mundo feliz! Até os ranzinzas! Principalmente os ranzinzas! (◕‿◕✿)"
+      },
+      "when": {
+        "type": "fairy",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. The magic of small things is the one that lasts. A smile, a song, a flower left on a step.",
+        "pt_br": "{sound_long}. A magia das coisas pequenas é a que dura. Um sorriso, uma música, uma flor deixada num degrau."
+      },
+      "when": {
+        "type": "fairy",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}~ After the rain there might be a rainbow! Let's look for it together, {trainer}!",
+        "pt_br": "{sound}~ Depois da chuva pode ter arco-íris! Vamos procurar, {trainer}!"
+      },
+      "when": {
+        "type": "fairy",
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}~ Full moon! It fills me with light! I feel like I could make the whole forest glow!",
+        "pt_br": "{sound}~ Lua cheia! Ela me enche de luz! Sinto que conseguiria fazer a floresta toda brilhar!"
+      },
+      "when": {
+        "type": "fairy",
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}! So many flowers! It's like the whole world dressed up for me!",
+        "pt_br": "{sound}! Tantas flores! É como se o mundo inteiro tivesse se arrumado pra mim!"
+      },
+      "when": {
+        "type": "fairy",
+        "biome": [
+          "flower_forest",
+          "cherry_grove",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}! Giant mushrooms! This place is straight out of a fairy tale! Like me!",
+        "pt_br": "{sound}! Cogumelos gigantes! Esse lugar saiu direto de um conto de fadas! Igual eu!"
+      },
+      "when": {
+        "type": "fairy",
+        "biome": "mushroom_fields"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. This place drinks the light. I'll glow a little brighter. Stay close, {trainer}.",
+        "pt_br": "{sound}. Esse lugar bebe a luz. Vou brilhar um pouco mais forte. Fica perto, {trainer}."
+      },
+      "when": {
+        "type": "fairy",
+        "biome": "spooky"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}! Cake! Sweets are a fairy's fuel! Can I have a slice, {trainer}? A big one?",
+        "pt_br": "{sound}! Bolo! Doce é o combustível das fadas! Posso comer uma fatia, {trainer}? Uma grande?"
+      },
+      "when": {
+        "type": "fairy",
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}~ Hello, world! Did you miss my sparkle? Of course you did! ✧",
+        "pt_br": "{sound}~ Oi, mundo! Sentiu falta do meu brilho? Claro que sentiu! ✧"
+      },
+      "when": {
+        "type": "fairy",
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}~ {foe} thought I was just cute! Surprise! Cute AND strong! Hehe~",
+        "pt_br": "{sound}~ {foe} achou que eu era só fof{s:o|a|e}! Surpresa! Fofura E força! Hehe~"
+      },
+      "when": {
+        "type": "fairy",
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} was mean. Really mean. I'll forgive them. Later. Much later.",
+        "pt_br": "{sound}... {foe} foi cruel. Muito cruel. Vou perdoar. Depois. Muito depois."
+      },
+      "when": {
+        "type": "fairy",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my glow is so dim, {trainer}. Something sweet would help. And a little rest.",
+        "pt_br": "{sound}... meu brilho tá tão fraquinho, {trainer}. Alguma coisa doce ajudaria. E um pouco de descanso."
+      },
+      "when": {
+        "type": "fairy",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

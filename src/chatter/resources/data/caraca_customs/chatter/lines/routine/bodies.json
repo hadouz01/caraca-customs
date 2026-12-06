@@ -1,0 +1,763 @@
+{
+  "lines": [
+    {
+      "id": "dog_01",
+      "text": {
+        "en_us": "{sound}! Something smells interesting over here! {trainer}, wait, let me sniff it properly. ...Berries! And a Rattata was here!",
+        "pt_br": "{sound}! Tem um cheiro interessante aqui! Peraí, deixa eu farejar direito, {trainer}. ...Fruta! E um Rattata passou por aqui!"
+      },
+      "when": {
+        "body": "canine"
+      }
+    },
+    {
+      "id": "dog_02",
+      "text": {
+        "en_us": "{sound_twice}! Throw a stick, {trainer}! Any stick! I'll bring it back! I always bring it back!",
+        "pt_br": "{sound_twice}! Joga um graveto, {trainer}! Qualquer graveto! Eu trago de volta! Eu sempre trago de volta!"
+      },
+      "when": {
+        "body": "canine"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dog_03",
+      "text": {
+        "en_us": "{sound}! The ground here is so soft! I want to dig! Just a small hole! ...A medium hole.",
+        "pt_br": "{sound}! A terra aqui é tão fofinha! Quero cavar! Só uma covinha! ...Uma cova média."
+      },
+      "when": {
+        "body": "canine",
+        "block": [
+          "crops",
+          "flowers"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dog_04",
+      "text": {
+        "en_us": "{sound_long}~ The moon is out. I feel like howling. Just a short one. Awoo~",
+        "pt_br": "{sound_long}~ A lua tá aí. Deu vontade de uivar. Só um pouquinho. Auuu~"
+      },
+      "when": {
+        "body": "canine",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dog_05",
+      "text": {
+        "en_us": "{sound}~ My tail won't stop wagging. It's your fault, {trainer}. You're right there being my trainer.",
+        "pt_br": "{sound}~ Minha cauda não para de abanar. A culpa é sua, {trainer}. Você fica aí, todo dia do meu lado."
+      },
+      "when": {
+        "body": "canine",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "dog_06",
+      "text": {
+        "en_us": "{sound}. I heard a noise. I'll growl at it. Grrr. ...It was a leaf. I'm still growling.",
+        "pt_br": "{sound}. Ouvi um barulho. Vou rosnar pra ele. Grrr. ...Era uma folha. Continuo rosnando."
+      },
+      "when": {
+        "body": "canine",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "dog_07",
+      "text": {
+        "en_us": "{sound}! I'm soaked! Stand back, I'm going to shake! ...Too late. Sorry, {trainer}!",
+        "pt_br": "{sound}! Tô encharcad{s:o|a|o}! Sai de perto que eu vou me sacudir! ...Tarde demais. Desculpa, {trainer}!"
+      },
+      "when": {
+        "body": "canine",
+        "weather": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dog_08",
+      "text": {
+        "en_us": "{sound}. That wolf has my nose and my ears, but not my trainer. I win.",
+        "pt_br": "{sound}. Aquele lobo tem meu focinho e minhas orelhas, mas não tem meu treinador. Eu ganho."
+      },
+      "when": {
+        "body": "canine",
+        "near": "wolf"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "dog_09",
+      "text": {
+        "en_us": "{sound}! I'm chasing my tail! I almost got it! Almost! Why is it so fast, {trainer}?!",
+        "pt_br": "{sound}! Tô correndo atrás da minha cauda! Quase peguei! Quase! Por que ela é tão rápida, {trainer}?!"
+      },
+      "when": {
+        "body": "canine",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dog_10",
+      "text": {
+        "en_us": "{sound}. I'll walk a little ahead and sniff the path. If anything's hiding, my nose will find it first.",
+        "pt_br": "{sound}. Vou andar um pouco na frente e farejar o caminho. Se tiver alguma coisa escondida, meu focinho acha primeiro."
+      },
+      "when": {
+        "body": "canine",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "cat_01",
+      "text": {
+        "en_us": "{sound}. Wake me in an hour. This patch of sun is mine now.",
+        "pt_br": "{sound}. Me acorda daqui a uma hora. Esse cantinho de sol agora é meu."
+      },
+      "when": {
+        "body": "feline"
+      }
+    },
+    {
+      "id": "cat_02",
+      "text": {
+        "en_us": "{sound}! Something moved in the grass! I'm going to pounce. Wiggle, wiggle... POUNCE! ...It was your shoelace, {trainer}.",
+        "pt_br": "{sound}! Alguma coisa mexeu na grama! Vou dar o bote. Rebola, rebola... BOTE! ...Era o seu cadarço, {trainer}."
+      },
+      "when": {
+        "body": "feline"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "cat_03",
+      "text": {
+        "en_us": "{sound}. Water. Falling from the sky. On my fur. I'm going to need a very long nap after this.",
+        "pt_br": "{sound}. Água. Caindo do céu. No meu pelo. Vou precisar de um cochilo bem longo depois disso."
+      },
+      "when": {
+        "body": "feline",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "cat_04",
+      "text": {
+        "en_us": "{sound}~ I'm going to rub my head on your leg now, {trainer}. That means you belong to me. Don't argue.",
+        "pt_br": "{sound}~ Agora eu vou esfregar a cabeça na sua perna, {trainer}. Isso quer dizer que você me pertence. Não discute."
+      },
+      "when": {
+        "body": "feline",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cat_05",
+      "text": {
+        "en_us": "{sound}. I'll come when I'm called. Eventually. Maybe. If I feel like it.",
+        "pt_br": "{sound}. Eu venho quando chamar. Uma hora. Talvez. Se eu tiver vontade."
+      },
+      "when": {
+        "body": "feline",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "cat_06",
+      "text": {
+        "en_us": "{sound}! A box! {trainer}, can I sit in the box? I fit. I definitely fit. Watch me fit.",
+        "pt_br": "{sound}! Uma caixa! {trainer}, posso sentar na caixa? Eu caibo. Com certeza eu caibo. Olha eu cabendo."
+      },
+      "when": {
+        "body": "feline",
+        "block": "chest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cat_07",
+      "text": {
+        "en_us": "{sound}. Night is the best time. My eyes see everything, and everyone else is half asleep.",
+        "pt_br": "{sound}. A noite é a melhor hora. Meus olhos enxergam tudo, e todo mundo tá meio dormindo."
+      },
+      "when": {
+        "body": "feline",
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cat_08",
+      "text": {
+        "en_us": "{sound}. That cat and I understand each other. We both know who really runs this place.",
+        "pt_br": "{sound}. Aquele gato e eu nos entendemos. A gente sabe quem manda de verdade por aqui."
+      },
+      "when": {
+        "body": "feline",
+        "near": [
+          "cat",
+          "ocelot"
+        ]
+      }
+    },
+    {
+      "id": "cat_09",
+      "text": {
+        "en_us": "{sound}! I climbed up the tree! ...Now how do I climb down? {trainer}? {trainer}! (・o・)",
+        "pt_br": "{sound}! Subi na árvore! ...E agora, como eu desço? {trainer}? {trainer}! (・o・)"
+      },
+      "when": {
+        "body": "feline",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "snake_01",
+      "text": {
+        "en_us": "{sound}... my skin feels tight and dull. I think I'm going to shed soon. Don't look, it's not pretty, {trainer}.",
+        "pt_br": "{sound}... minha pele tá apertada e opaca. Acho que vou trocar de pele logo. Não olha, não é bonito, {trainer}."
+      },
+      "when": {
+        "body": "serpent",
+        "not_type": [
+          "rock",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "snake_02",
+      "text": {
+        "en_us": "{sound}~ Fresh skin, all shiny. I shed last night. Look how I gleam now, {trainer}.",
+        "pt_br": "{sound}~ Pele nova, toda brilhante. Troquei ontem à noite. Olha como eu brilho agora, {trainer}."
+      },
+      "when": {
+        "body": "serpent",
+        "not_type": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "snake_03",
+      "text": {
+        "en_us": "{sound}... it's cold. My whole body is slowing down. {trainer}, can we find a warm rock? A campfire? Anything warm?",
+        "pt_br": "{sound}... tá frio. Meu corpo inteiro tá ficando lento. {trainer}, a gente acha uma pedra quente? Uma fogueira? Qualquer coisa quente?"
+      },
+      "when": {
+        "body": "serpent",
+        "climate": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "snake_04",
+      "text": {
+        "en_us": "{sound_long}~ Sun-warmed stone. I'm going to coil up right here and soak it in.",
+        "pt_br": "{sound_long}~ Pedra quentinha de sol. Vou me enrolar bem aqui e aproveitar."
+      },
+      "when": {
+        "body": "serpent",
+        "time": "day",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "snake_05",
+      "text": {
+        "en_us": "{sound}! I left my old skin by the path. Someone's going to think there's a giant {self} around. Hehe.",
+        "pt_br": "{sound}! Deixei minha pele velha do lado do caminho. Alguém vai achar que tem um {self} gigante por aqui. Hehe."
+      },
+      "when": {
+        "body": "serpent",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "snake_06",
+      "text": {
+        "en_us": "{sound}. My tongue keeps flicking. I'm tasting the air. There's a Rattata nearby. {trainer}, and your lunch.",
+        "pt_br": "{sound}. Minha língua não para de sair. Tô sentindo o gosto do ar. Tem um Rattata aqui perto. {trainer}, e o seu lanche."
+      },
+      "when": {
+        "body": "serpent",
+        "not_type": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sal_01",
+      "text": {
+        "en_us": "{sound}~ My skin likes it damp. Puddles, mud, morning dew, I'll take any of them.",
+        "pt_br": "{sound}~ Minha pele gosta de umidade. Poça, lama, orvalho, aceito qualquer um."
+      },
+      "when": {
+        "body": "salamander",
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "sal_02",
+      "text": {
+        "en_us": "{sound}! I shed my old skin this morning. Look how fresh I am!",
+        "pt_br": "{sound}! Troquei a pele velha hoje de manhã. Olha como eu tô novinh{s:o|a|o}!"
+      },
+      "when": {
+        "body": "salamander"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sal_03",
+      "text": {
+        "en_us": "{sound}... my skin is drying out. {trainer}, can we find some water? Or shade? Or both? Both would be good.",
+        "pt_br": "{sound}... minha pele tá ressecando. {trainer}, a gente acha uma água? Ou uma sombra? Ou os dois? Os dois seria bom."
+      },
+      "when": {
+        "body": "salamander",
+        "not_type": "fire",
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sal_04",
+      "text": {
+        "en_us": "{sound_twice}~ Rain! My skin is drinking it all in! Best weather!",
+        "pt_br": "{sound_twice}~ Chuva! Minha pele tá bebendo tudinho! Melhor clima!"
+      },
+      "when": {
+        "body": "salamander",
+        "not_type": "fire",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "liz_01",
+      "text": {
+        "en_us": "{sound}~ I'm going to lie on this warm rock until my tail feels toasty. Then we can go, {trainer}.",
+        "pt_br": "{sound}~ Vou deitar nessa pedra quentinha até minha cauda ficar bem quentinha. Aí a gente vai, {trainer}."
+      },
+      "when": {
+        "body": "lizard",
+        "time": "day",
+        "sky": "open",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "liz_02",
+      "text": {
+        "en_us": "{sound}... my legs are slow in the cold. Everything's slow. {trainer}, carry me? Just to the next warm spot?",
+        "pt_br": "{sound}... minhas pernas ficam lentas no frio. Tudo fica lento. {trainer}, me carrega? Só até o próximo lugar quentinho?"
+      },
+      "when": {
+        "body": "lizard",
+        "climate": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "liz_03",
+      "text": {
+        "en_us": "{sound}! A bug just landed right there! Watch my tongue, {trainer}. ...Missed. Watch again.",
+        "pt_br": "{sound}! Um bichinho pousou bem ali! Olha a minha língua, {trainer}. ...Errei. Olha de novo."
+      },
+      "when": {
+        "body": "lizard"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "liz_04",
+      "text": {
+        "en_us": "{sound}. I could climb that wall in three seconds. Two, if you cheer for me, {trainer}.",
+        "pt_br": "{sound}. Eu subo naquela parede em três segundos. Dois, se você torcer por mim, {trainer}."
+      },
+      "when": {
+        "body": "lizard",
+        "block": [
+          "ore",
+          "dripstone"
+        ]
+      }
+    },
+    {
+      "id": "bird_01",
+      "text": {
+        "en_us": "{sound}! It's dawn! I have to sing! It's the rule! Birds sing at dawn! {sound_twice}~",
+        "pt_br": "{sound}! Amanheceu! Eu tenho que cantar! É a regra! Passarinho canta de manhã! {sound_twice}~"
+      },
+      "when": {
+        "body": "bird",
+        "time": "dawn"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bird_02",
+      "text": {
+        "en_us": "{sound}. Let me preen my feathers a second. A messy wing is a slow wing.",
+        "pt_br": "{sound}. Deixa eu ajeitar minhas penas um segundinho. Asa bagunçada é asa lenta."
+      },
+      "when": {
+        "body": "bird"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bird_03",
+      "text": {
+        "en_us": "{sound}... so many seeds in that field. I'm not going to peck at them. I'm not. ...One seed.",
+        "pt_br": "{sound}... quanta semente naquela plantação. Não vou bicar. Não vou. ...Uma semente."
+      },
+      "when": {
+        "body": "bird",
+        "block": "crops"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bird_04",
+      "text": {
+        "en_us": "{sound}. Wet feathers are heavy feathers. No flying today. I'll just hop next to you, grumpily, {trainer}.",
+        "pt_br": "{sound}. Pena molhada é pena pesada. Nada de voar hoje. {trainer}, vou só pulando do seu lado, de mau humor."
+      },
+      "when": {
+        "body": "bird",
+        "moves": "fly",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "bird_05",
+      "text": {
+        "en_us": "{sound}! The wind up here is perfect! I could glide all day without flapping once!",
+        "pt_br": "{sound}! O vento aqui em cima tá perfeito! Eu planava o dia inteiro sem bater a asa uma vez!"
+      },
+      "when": {
+        "body": "bird",
+        "moves": "fly",
+        "biome": [
+          "mountain",
+          "hill"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bird_06",
+      "text": {
+        "en_us": "{sound}. Chickens. Birds that forgot how to fly. Embarrassing for all of us.",
+        "pt_br": "{sound}. Galinhas. Pássaros que esqueceram como se voa. Vergonhoso pra todos nós."
+      },
+      "when": {
+        "body": "bird",
+        "moves": "fly",
+        "near": "chicken"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "bird_07",
+      "text": {
+        "en_us": "{sound}! That parrot repeated my call! I said {sound}, it said {sound}! Say it again!",
+        "pt_br": "{sound}! Aquele papagaio repetiu meu chamado! Eu disse {sound}, ele disse {sound}! Fala de novo!"
+      },
+      "when": {
+        "body": "bird",
+        "near": "parrot"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fish_01",
+      "text": {
+        "en_us": "{sound}~ Water! Real water! Everything is easier in here. I can finally move how I'm made to.",
+        "pt_br": "{sound}~ Água! Água de verdade! Tudo é mais fácil aqui dentro. Finalmente posso me mexer do jeito que eu fui feit{s:o|a|o}."
+      },
+      "when": {
+        "body": "fish",
+        "place": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fish_02",
+      "text": {
+        "en_us": "{sound}... I'm a fish out of water. Literally. Can we go back to the river soon, {trainer}?",
+        "pt_br": "{sound}... sou um peixe fora d'água. Literalmente. A gente pode voltar pro rio logo, {trainer}?"
+      },
+      "when": {
+        "body": "fish",
+        "not_place": "water"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fish_03",
+      "text": {
+        "en_us": "{sound}. The current here is gentle. I can feel every pebble moving under me.",
+        "pt_br": "{sound}. A correnteza aqui é tranquila. Sinto cada pedrinha se mexendo embaixo de mim."
+      },
+      "when": {
+        "body": "fish",
+        "place": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fish_04",
+      "text": {
+        "en_us": "{sound}! I can smell water close by! Two blocks away! Can we go, {trainer}? Can we go?",
+        "pt_br": "{sound}! Sinto cheiro de água aqui perto! Dois blocos! A gente pode ir, {trainer}? Pode?"
+      },
+      "when": {
+        "body": "fish",
+        "block": "water",
+        "not_place": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fish_05",
+      "text": {
+        "en_us": "{sound}. Those little fish don't talk. I tried. They just swam away.",
+        "pt_br": "{sound}. Esses peixinhos não falam. Eu tentei. Eles só foram embora nadando."
+      },
+      "when": {
+        "body": "fish",
+        "near": [
+          "cod",
+          "salmon",
+          "tropical_fish",
+          "pufferfish"
+        ]
+      }
+    },
+    {
+      "id": "rat_01",
+      "text": {
+        "en_us": "{sound}! I'm hiding a berry in my cheek for later. Two berries. Okay, five. My cheeks are full.",
+        "pt_br": "{sound}! Tô guardando uma fruta na bochecha pra depois. Duas frutas. Tá, cinco. Minhas bochechas tão cheias."
+      },
+      "when": {
+        "body": "rodent",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rat_02",
+      "text": {
+        "en_us": "{sound}! I squeezed through that little gap in the fence! You can't follow me, {trainer}. Ha! ...Wait for me?",
+        "pt_br": "{sound}! Passei por aquele buraquinho na cerca! Você não consegue me seguir, {trainer}. Rá! ...Me espera?"
+      },
+      "when": {
+        "body": "rodent"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "rat_03",
+      "text": {
+        "en_us": "{sound}... something in that chest smells like bread. I could chew through the corner. Just a little.",
+        "pt_br": "{sound}... tem alguma coisa nesse baú com cheiro de pão. Eu podia roer o cantinho. Só um pouquinho."
+      },
+      "when": {
+        "body": "rodent",
+        "block": "chest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "rat_04",
+      "text": {
+        "en_us": "{sound}! A cat! I'm staying right behind your boots until it's gone, {trainer}!",
+        "pt_br": "{sound}! Um gato! {trainer}, vou ficar bem atrás das suas botas até ele ir embora!"
+      },
+      "when": {
+        "body": "rodent",
+        "near": [
+          "cat",
+          "ocelot"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "bear_01",
+      "text": {
+        "en_us": "{sound}! A beehive! Honey! The bees will be angry, but honey!",
+        "pt_br": "{sound}! Uma colmeia! Mel! As abelhas vão ficar bravas, mas é mel!"
+      },
+      "when": {
+        "body": "bear",
+        "block": "beehive"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bear_02",
+      "text": {
+        "en_us": "{sound_long}... the cold makes me want to find a cave and sleep until spring. Just a short one. A month, maybe.",
+        "pt_br": "{sound_long}... o frio me dá vontade de achar uma caverna e dormir até a primavera. Só um pouquinho. Um mês, talvez."
+      },
+      "when": {
+        "body": "bear",
+        "not_type": "ice",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bear_03",
+      "text": {
+        "en_us": "{sound}! A whole bush of berries! I'll just stand up on my back legs and... got them! All of them!",
+        "pt_br": "{sound}! Um arbusto inteiro de fruta! Vou só levantar nas patas de trás e... peguei! Todas!"
+      },
+      "when": {
+        "body": "bear",
+        "block": "berries",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bear_04",
+      "text": {
+        "en_us": "{sound}~ Come here, {trainer}. I'll give you a hug. A careful one. I know how strong I am.",
+        "pt_br": "{sound}~ Vem cá, {trainer}. Vou te dar um abraço. Com cuidado. Eu sei o quanto eu sou forte."
+      },
+      "when": {
+        "body": "bear"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

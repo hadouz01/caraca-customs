@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "H",
+    "P"
+  ],
+  "key": {
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "P": {
+      "item": "cobblemon:pasture"
+    }
+  },
+  "result": {
+    "id": "caraca_customs:portable_collector",
+    "count": 1
+  }
+}

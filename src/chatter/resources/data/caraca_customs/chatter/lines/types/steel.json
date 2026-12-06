@@ -1,0 +1,221 @@
+{
+  "lines": [
+    {
+      "id": "strong_1",
+      "text": {
+        "en_us": "My body is harder than any blade. Let them try. {sound}.",
+        "pt_br": "{sound}! Meu corpo é mais duro que qualquer lâmina. Que tentem."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "rust_1",
+      "text": {
+        "en_us": "Rain... I hope I don't rust. {trainer}, do you have a cloth? {sound}~",
+        "pt_br": "Chuva... espero não enferrujar. {trainer}, você tem um paninho? {sound}~"
+      },
+      "when": {
+        "type": "steel",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "metal_1",
+      "text": {
+        "en_us": "I can hear metal humming underground. There's ore nearby, {trainer}. {sound_long}~",
+        "pt_br": "Ouço metal zumbindo debaixo da terra. Tem minério por perto, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "polish_1",
+      "text": {
+        "en_us": "Do I look shiny today, {trainer}? I polished myself. {sound}.",
+        "pt_br": "Eu tô brilhante hoje, {trainer}? Me lustrei. {sound}."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "My body clanks when I walk. It's a feature, not a bug. {sound}.",
+        "pt_br": "{sound_long}... Meu corpo faz barulho de metal quando eu ando. É qualidade, não defeito."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Fire types make me sweat. And I don't even have sweat. {sound_long}~",
+        "pt_br": "Tipo Fogo me faz suar. E eu nem tenho suor. {sound_long}~"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. My body is armor. My heart is softer. Don't tell anyone, {trainer}.",
+        "pt_br": "{sound}. Meu corpo é armadura. Meu coração é mais mole. {trainer}, não conta pra ninguém."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Fire, fighting and ground types worry me. {sound}...",
+        "pt_br": "Tipo Fogo, Lutador e Terra me preocupam. {sound}..."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Poison does nothing to me. Immune! Shiny and immune!",
+        "pt_br": "{sound}! Veneno não faz nada comigo. Imune! Brilhante e imune!"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "So many types barely dent me. Ten, actually. {sound}. I counted.",
+        "pt_br": "Tanto tipo mal me amassa. Dez, na verdade. {sound}. Contei."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}. {move:irondefense}. Nothing gets through. Nothing.",
+        "pt_br": "{sound_long}. {move:irondefense}. Nada passa. Nada."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I can hear the hum of ore deep underground. Iron sings. {sound}~",
+        "pt_br": "Ouço o zumbido do minério lá embaixo. O ferro canta. {sound}~"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. {trainer}, please keep me dry. Rust is my secret fear.",
+        "pt_br": "{sound}. {trainer}, por favor, me mantém sec{s:o|a|e}. Ferrugem é meu medo secreto."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Ice, rock and fairy types shatter against me. {sound}. Clang!",
+        "pt_br": "Tipo Gelo, Pedra e Fada se despedaçam contra mim. {sound}. Clang!"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}. I make a nice clank when I walk. It's my music.",
+        "pt_br": "{sound_twice}. Faço um barulhinho de metal quando ando. É minha música."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Magnets follow me sometimes. It's awkward. {sound}.",
+        "pt_br": "Ímãs me seguem às vezes. É constrangedor. {sound}."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! {move:flashcannon}! Shiny AND dangerous!",
+        "pt_br": "{sound}! {move:flashcannon}! Brilhante E perigos{s:o|a|e}!"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I'm heavy, so I walk carefully on wooden bridges. {sound}.",
+        "pt_br": "Sou pesad{s:o|a|e}, então ando com cuidado em ponte de madeira. {sound}."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. A little oil and I'm good as new. {trainer}, want to help?",
+        "pt_br": "{sound}. Um pouco de óleo e fico nov{s:o|a|e} em folha. {trainer}, quer ajudar?"
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Steel is forged in fire. So was my resolve. {sound}.",
+        "pt_br": "O aço é forjado no fogo. Minha determinação também. {sound}."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. My shell is your shield, {trainer}. Always.",
+        "pt_br": "{sound}. Minha carapaça é seu escudo, {trainer}. Sempre."
+      },
+      "when": {
+        "type": "steel"
+      }
+    }
+  ]
+}

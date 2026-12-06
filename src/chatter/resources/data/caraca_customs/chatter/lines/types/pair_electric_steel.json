@@ -1,0 +1,501 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Magnets and metal. I'm a machine that thinks. Or a thought that became a machine.",
+        "pt_br": "{sound}. Ímã e metal. Sou uma máquina que pensa. Ou um pensamento que virou máquina."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Ice, Flying, Psychic, Bug, Rock, Dragon, Steel, Fairy and Electric barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Gelo, Voador, Psíquico, Inseto, Pedra, Dragão, Aço, Fada e Elétrico mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the pain. They ground my current and crush my plates. Fire and Fighting too.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes a dor. Aterram minha corrente e amassam minhas placas. Fogo e Lutador também."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Nails stick to me. Compasses spin near me. I'm a walking magnetic field. Sorry about your tools, {trainer}.",
+        "pt_br": "{sound}. Prego gruda em mim. Bússola gira perto de mim. Sou um campo magnético que anda. Desculpa pelas suas ferramentas, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Bzzt. Click. Whirr. That's me thinking. It sounds like machinery because it is.",
+        "pt_br": "{sound}. Bzzt. Clique. Vrrr. Sou eu pensando. Parece maquinário porque é."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I floated over the Villager's anvil and lifted it with magnetism! He thinks the anvil is possessed! Hehe!",
+        "pt_br": "{sound}~ Flutuei por cima da bigorna do aldeão e levantei com magnetismo! Ele acha que a bigorna tá possuída! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Redstone circuits are fascinating. Simple pulses, complex results. Like me.",
+        "pt_br": "{sound}. Circuito de redstone é fascinante. Pulsos simples, resultados complexos. Igual eu."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A whole pile of iron ingots! They're pulling me in! I can't resist! Clang!",
+        "pt_br": "{sound}! Uma pilha inteira de lingote de ferro! Tão me puxando! Não consigo resistir! Clang!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Steel body, electric mind. I don't eat. I charge. Very efficient.",
+        "pt_br": "{sound}. Corpo de aço, mente elétrica. Não como. Carrego. Muito eficiente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Rust is my only real fear. Slow, quiet, patient. I keep myself polished. And dry. Always dry.",
+        "pt_br": "{sound}. Ferrugem é meu único medo de verdade. Lenta, quieta, paciente. Me mantenho polid{s:o|a|e}. E sec{s:o|a|e}. Sempre sec{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My magnetism pulls metal. Something else pulls me toward you, {trainer}. I can't measure it. I've tried.",
+        "pt_br": "{sound}. Meu magnetismo puxa metal. Outra coisa me puxa pra você, {trainer}. Não consigo medir. Já tentei."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Bzzt. Error. Trainer approval: low. Recommend improving behavior, {trainer}.",
+        "pt_br": "{sound}. Bzzt. Erro. Aprovação d{t:o|a|e} treinador{t:|a|e}: baixa. Recomendo melhorar o comportamento, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I hummed all night next to your bed. A steady sound. You sleep better with a steady sound. I measured.",
+        "pt_br": "{sound}. Zumbi a noite toda do lado da sua cama. Um som constante. Você dorme melhor com som constante. Eu medi."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop sticking spoons to me. I'm not a storage shelf.",
+        "pt_br": "{sound}. Para de grudar colher em mim. Não sou prateleira."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I magnetized the Villager's iron door shut! He's been pulling for ten minutes! Hehe!",
+        "pt_br": "{sound}! Magnetizei a porta de ferro do aldeão fechada! Ele tá puxando faz dez minutos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I found a broken minecart track. I fused the rails back together with a little current. Now the carts can run again.",
+        "pt_br": "{sound}. Achei um trilho de carrinho quebrado. Soldei os trilhos de volta com uma correntezinha. Agora os carrinhos podem andar de novo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Overclocked! Max power! Spinning! Whirring! Bzzt bzzt bzzt!",
+        "pt_br": "{sound}! Acelerad{s:o|a|e}! Potência máxima! Girando! Zumbindo! Bzzt bzzt bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I'm a machine, do I have a soul? If I don't, why do I care about you, {trainer}? Error. Error. I don't know.",
+        "pt_br": "{sound}. Se eu sou máquina, tenho alma? Se não tenho, por que me importo com você, {trainer}? Erro. Erro. Não sei."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Lightning! Recharging! Bzzt! Full battery!",
+        "pt_br": "{sound}! Raio! Recarregando! Bzzt! Bateria cheia!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Short circuits. Rust risk. Seeking shelter, {trainer}. Now.",
+        "pt_br": "{sound}. Chuva. Curto-circuito. Risco de ferrugem. Procurando abrigo, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Underground. Iron in the walls. My sensors are tingling. Want ore, {trainer}? I'll find it.",
+        "pt_br": "{sound}. Debaixo da terra. Ferro nas paredes. Meus sensores tão formigando. Quer minério, {trainer}? Eu acho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Redstone machines! Fellow machines! Hello, friends! Bzzt!",
+        "pt_br": "{sound}! Máquinas de redstone! Colegas máquinas! Oi, amigos! Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "block": "redstone"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Iron block. Pulling at me. I'm holding still. ...I'm not holding still. Clang.",
+        "pt_br": "{sound}. Bloco de ferro. Me puxando. Tô ficando parad{s:o|a|e}. ...Não tô ficando parad{s:o|a|e}. Clang."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron construct. A fellow machine. It doesn't talk. Neither do most machines. We understand each other.",
+        "pt_br": "{sound}. Uma construção de ferro. Uma colega máquina. Não fala. A maioria das máquinas não fala. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Bzzt. Systems online. Ready, {trainer}.",
+        "pt_br": "{sound}. Bzzt. Sistemas online. Pront{s:o|a|e}, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! Victory over {foe}. Efficiency: excellent. Bzzt!",
+        "pt_br": "{sound}! Vitória sobre {foe}. Eficiência: excelente. Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded my circuits. Rebooting. Recalibrating. Revenge... scheduled.",
+        "pt_br": "{sound}... {foe} aterrou meus circuitos. Reiniciando. Recalibrando. Vingança... agendada."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... low power. Plates dented. Repairs needed, {trainer}. Bzzt...",
+        "pt_br": "{sound}... pouca energia. Placas amassadas. Precisa de conserto, {trainer}. Bzzt..."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} keeps sticking to me. Magnetic attraction. Purely scientific. Hehe.",
+        "pt_br": "{sound}~ {mate} vive grudando em mim. Atração magnética. Puramente científica. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Bzzt. Loyalty to {trainer}: one hundred percent. That number doesn't change. I checked. Twice.",
+        "pt_br": "{sound}. Bzzt. Lealdade a {trainer}: cem por cento. Esse número não muda. Conferi. Duas vezes."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

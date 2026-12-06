@@ -1,0 +1,272 @@
+{
+  "lines": [
+    {
+      "id": "tim_01",
+      "text": {
+        "en_us": "{sound}... too many Villagers looking at me... can we take the long way around the village, {trainer}?",
+        "pt_br": "{sound}... Aldeão demais olhando pra mim... a gente pode dar a volta pela vila, {trainer}?"
+      },
+      "when": {
+        "nature": "timid",
+        "near": "villager"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tim_02",
+      "text": {
+        "en_us": "{sound}! Thunder! I'm hiding behind your leg, {trainer}! Don't move!",
+        "pt_br": "{sound}! Trovão! Vou me esconder atrás da sua perna, {trainer}! Não se mexe!"
+      },
+      "when": {
+        "nature": "timid",
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tim_03",
+      "text": {
+        "en_us": "{sound}... that {wild} looked at me. It looked right at me. I'm going back in the ball now, okay?",
+        "pt_br": "{sound}... aquele {wild} olhou pra mim. Olhou bem pra mim. Vou voltar pra pokébola agora, tá?"
+      },
+      "when": {
+        "nature": "timid",
+        "wild_vs": "stronger"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "jol_01",
+      "text": {
+        "en_us": "{sound_twice}! Sunny day, open road, and {trainer} right beside me! Everything is great!",
+        "pt_br": "{sound_twice}! Dia de sol, estrada aberta e {trainer} do meu lado! Tá tudo ótimo!"
+      },
+      "when": {
+        "nature": "jolly",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "jol_02",
+      "text": {
+        "en_us": "{sound}! Hi, Villager! Hi! You look great today, {trainer}! ...It didn't answer, but I think it was happy!",
+        "pt_br": "{sound}! Oi, Aldeão! Oi! Você tá ótimo hoje, {trainer}! ...Ele não respondeu, mas acho que ficou feliz!"
+      },
+      "when": {
+        "nature": "jolly",
+        "near": "villager"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "jol_03",
+      "text": {
+        "en_us": "{sound}! Rain! Let's dance in it! Come on, {trainer}, one little dance!",
+        "pt_br": "{sound}! Chuva! Vamos dançar nela! Vem, {trainer}, uma dancinha só!"
+      },
+      "when": {
+        "nature": "jolly",
+        "weather": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sas_01",
+      "text": {
+        "en_us": "{sound}. That Villager wants an emerald for one loaf of bread. Highway robbery.",
+        "pt_br": "{sound}. Aquele Aldeão quer uma esmeralda por um pão. Um roubo."
+      },
+      "when": {
+        "nature": "sassy",
+        "near": "villager"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sas_02",
+      "text": {
+        "en_us": "{sound}. Oh, rain. Lovely. My favorite. Said no one.",
+        "pt_br": "{sound}. Ah, chuva. Que lindo. Minha favorita. Disse ninguém."
+      },
+      "when": {
+        "nature": "sassy",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sas_03",
+      "text": {
+        "en_us": "{sound}. That {wild} thinks it's tough. Cute.",
+        "pt_br": "{sound}. Aquele {wild} se acha forte. Fofo."
+      },
+      "when": {
+        "nature": "sassy",
+        "wild_vs": "weaker"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rel_01",
+      "text": {
+        "en_us": "{sound_long}~ Water sounds, soft ground... let's sit for a while, {trainer}. The adventure can wait.",
+        "pt_br": "{sound_long}~ Barulho de água, chão macio... vamos sentar um pouco, {trainer}. A aventura pode esperar."
+      },
+      "when": {
+        "nature": "relaxed",
+        "not_dislikes": "wet",
+        "biome": [
+          "river",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rel_02",
+      "text": {
+        "en_us": "{sound}. Rain's fine. Rain's just water taking its time. Like me.",
+        "pt_br": "{sound}. Chuva tá ok. Chuva é só água sem pressa. Que nem eu."
+      },
+      "when": {
+        "nature": "relaxed",
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "has_01",
+      "text": {
+        "en_us": "{sound}! Come on, come on! What's next? Where are we going, {trainer}? Let's go!",
+        "pt_br": "{sound}! Vamos, vamos! O que vem agora? Pra onde a gente vai, {trainer}? Vamos!"
+      },
+      "when": {
+        "nature": "hasty"
+      }
+    },
+    {
+      "id": "has_02",
+      "text": {
+        "en_us": "{sound}! A {wild}! Battle it! Catch it! Something! Quick, before it leaves!",
+        "pt_br": "{sound}! Um {wild}! Batalha! Captura! Qualquer coisa! Rápido, antes que ele vá embora!"
+      },
+      "when": {
+        "nature": "hasty",
+        "wild_moves": "walk"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "car_01",
+      "text": {
+        "en_us": "{sound}... lava. Two blocks from us. Let's walk on this side, {trainer}. Slowly. Watch your step.",
+        "pt_br": "{sound}... lava. A dois blocos da gente. Vamos andar desse lado, {trainer}. Devagar. Olha onde pisa."
+      },
+      "when": {
+        "nature": "careful",
+        "block": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "car_02",
+      "text": {
+        "en_us": "{sound}. Let's place a torch here, {trainer}. And one there. We'll find our way back.",
+        "pt_br": "{sound}. Vamos colocar uma tocha aqui, {trainer}. E outra ali. A gente acha o caminho de volta."
+      },
+      "when": {
+        "nature": "careful",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nai_01",
+      "text": {
+        "en_us": "{sound}? That green one looks lonely. Can I give it a hug? {trainer}, why are you pulling me away?",
+        "pt_br": "{sound}? Aquele verdinho parece sozinho. Posso dar um abraço nele? {trainer}, por que você tá me puxando?"
+      },
+      "when": {
+        "nature": "naive",
+        "not_type": "dark",
+        "near": "creeper"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nai_02",
+      "text": {
+        "en_us": "{sound}! That tall one is carrying a block! Hi! ...Why did it scream, {trainer}? I only looked at it.",
+        "pt_br": "{sound}! Aquele alto tá carregando um bloco! Oi! ...Por que ele gritou, {trainer}? Eu só olhei pra ele."
+      },
+      "when": {
+        "nature": "naive",
+        "near": "enderman"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "lon_01",
+      "text": {
+        "en_us": "{sound}... it's just the two of us out here, {trainer}. That's okay. Two is better than one.",
+        "pt_br": "{sound}... somos só eu e você aqui fora, {trainer}. Tudo bem. Dois é melhor que um."
+      },
+      "when": {
+        "nature": "lonely",
+        "mate_out": false
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "lon_02",
+      "text": {
+        "en_us": "{sound}... all the Villagers have each other. I have you, {trainer}. Don't leave, okay?",
+        "pt_br": "{sound}... os Aldeões têm uns aos outros. {trainer}, eu tenho você. Não vai embora, tá?"
+      },
+      "when": {
+        "nature": "lonely",
+        "near": "villager"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

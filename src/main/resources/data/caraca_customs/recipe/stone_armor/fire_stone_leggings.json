@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_leggings"
+  },
+  "addition": {
+    "item": "cobblemon:fire_stone"
+  },
+  "result": {
+    "id": "caraca_customs:fire_stone_leggings",
+    "count": 1
+  }
+}

@@ -1,5 +1,6 @@
 package com.caraca.customs.mixin.berry;
 
+import com.caraca.customs.berry.BerryStageClock;
 import com.caraca.customs.config.BerryConfigEntry;
 import com.caraca.customs.config.DynamicConfig;
 import com.caraca.customs.config.Feature;
@@ -11,6 +12,7 @@ import com.cobblemon.mod.common.block.entity.BerryBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.Mixin;
@@ -23,8 +25,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
- * Hooks into Cobblemon's {@link BerryBlockEntity} for the custom growth stage times, Growth Mulch and the mulch
- * harvest counter.
+ * Hooks into Cobblemon's {@link BerryBlockEntity} for the custom growth stage times (scheduling a block tick for the end of
+ * each stage, see {@link BerryStageClock}), Growth Mulch and the mulch harvest counter.
  * <p>
  * Vanilla methods are remapped, Cobblemon ones use {@code remap = false}.
  *
@@ -32,19 +34,16 @@ import java.util.concurrent.ThreadLocalRandom;
  * @since 1.0.0
  */
 @Mixin(BerryBlockEntity.class)
-public abstract class BerryBlockEntityGrowthMixin implements MulchTracker {
+public abstract class BerryBlockEntityGrowthMixin implements MulchTracker, BerryStageClock {
 
     @Unique
     private static final int TICKS_PER_MINUTE = 1200;
 
     @Unique
-    private static final int LOWER_BOUND_OFFSET = 1000;
+    private static final int MIN_STAGE_TICKS = 60;
 
     @Unique
-    private static final int MIN_STAGE_TICKS = 200;
-
-    @Unique
-    private static final int MIN_GROWTH_MULCH_STAGE_TICKS = 100;
+    private static final int MIN_GROWTH_MULCH_STAGE_TICKS = 20;
 
     @Unique
     private static final int GROWTH_MULCH_DIVISOR = 3;
@@ -53,10 +52,18 @@ public abstract class BerryBlockEntityGrowthMixin implements MulchTracker {
     private static final String HARVEST_KEY = "CaracaMulchHarvests";
 
     @Unique
-    private int caraca$lastCalculatedTicks = 0;
+    private static final String STAGE_END_KEY = "CaracaStageEndsAt";
 
     @Unique
     private int caraca$mulchHarvests = MulchTracker.MULCH_HARVEST_USES;
+
+    @Unique
+    private long caraca$stageEndsAt = 0L;
+
+    @Override
+    public long caraca$stageEndsAt() {
+        return this.caraca$stageEndsAt;
+    }
 
     @Shadow(remap = false)
     private MulchVariant mulchVariant;
@@ -111,24 +118,25 @@ public abstract class BerryBlockEntityGrowthMixin implements MulchTracker {
     }
 
     /**
-     * Serializes the custom mulch harvest counter into the block entity compound tag.
+     * Saves the mulch uses left and when the stage ends.
      */
     @Inject(method = "saveAdditional", at = @At("TAIL"))
-    private void caraca$writeMulchHarvests(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
+    private void caraca$writeExtraData(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
         tag.putInt(HARVEST_KEY, this.caraca$mulchHarvests);
+        tag.putLong(STAGE_END_KEY, this.caraca$stageEndsAt);
     }
 
     /**
-     * Deserializes the custom mulch harvest counter from the block entity compound tag.
+     * Reads back the mulch uses left and when the stage ends.
      */
     @Inject(method = "loadAdditional", at = @At("TAIL"))
-    private void caraca$readMulchHarvests(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
+    private void caraca$readExtraData(CompoundTag tag, HolderLookup.Provider registries, CallbackInfo ci) {
         this.caraca$mulchHarvests = tag.contains(HARVEST_KEY) ? tag.getInt(HARVEST_KEY) : MulchTracker.MULCH_HARVEST_USES;
+        this.caraca$stageEndsAt = tag.getLong(STAGE_END_KEY);
     }
 
     /**
-     * Replaces Cobblemon's stage timer calculation with configuration-driven durations,
-     * dividing the result when Growth Mulch is active.
+     * Rolls the stage time from the berry's settings instead of Cobblemon's, a third of it with Growth Mulch.
      */
     @Inject(method = "goToNextStageTimer", at = @At("HEAD"), cancellable = true, remap = false)
     private void caraca$normalizeStageTimer(int stagesLeft, CallbackInfo ci) {
@@ -142,58 +150,52 @@ public abstract class BerryBlockEntityGrowthMixin implements MulchTracker {
         }
 
         MulchVariant activeMulch = caraca$getSafeMulch();
-        int nextStageTicks = caraca$calculateRandomStageTicks(currentBerry, this.caraca$lastCalculatedTicks);
+        int nextStageTicks = caraca$calculateRandomStageTicks(currentBerry);
 
         if (activeMulch == MulchVariant.GROWTH) {
             nextStageTicks = Math.max(MIN_GROWTH_MULCH_STAGE_TICKS, nextStageTicks / GROWTH_MULCH_DIVISOR);
         }
 
-        this.caraca$lastCalculatedTicks = nextStageTicks;
         this.setStageTimer(nextStageTicks);
         this.setGrowthTimer(nextStageTicks);
+        caraca$scheduleStageEnd(nextStageTicks);
 
         caraca$dispatchDebugNotification(currentBerry, nextStageTicks, activeMulch);
         ci.cancel();
     }
 
     /**
-     * Generates a random tick duration for a growth stage within the berry's configured bounds.
+     * Remembers when the new stage ends and schedules a block tick for then, so the tree grows on time instead of
+     * waiting for its next random tick.
      */
     @Unique
-    private int caraca$calculateRandomStageTicks(Berry berry, int previousTicks) {
+    private void caraca$scheduleStageEnd(int ticks) {
+        BerryBlockEntity self = (BerryBlockEntity) (Object) this;
+        if (!(self.getLevel() instanceof ServerLevel level)) {
+            return;
+        }
+        this.caraca$stageEndsAt = level.getGameTime() + ticks;
+        level.scheduleTick(self.getBlockPos(), self.getBlockState().getBlock(), ticks);
+    }
+
+    /**
+     * Rolls a stage time in ticks between the berry's min and max minutes.
+     */
+    @Unique
+    private int caraca$calculateRandomStageTicks(Berry berry) {
         BerryConfigEntry config = DynamicConfig.getConfigFor(berry.getIdentifier().toString());
 
-        int safeMinMinutes = Math.max(1, config.getMinGrowthTime());
-        int safeMaxMinutes = Math.max(safeMinMinutes, config.getMaxGrowthTime());
-
-        int upperBoundTicks = (safeMinMinutes == safeMaxMinutes)
-                ? (safeMaxMinutes * TICKS_PER_MINUTE) / 2
-                : (safeMaxMinutes * TICKS_PER_MINUTE);
-        int lowerBoundTicks = Math.max(MIN_STAGE_TICKS, (safeMinMinutes * TICKS_PER_MINUTE) - LOWER_BOUND_OFFSET);
+        int lowerBoundTicks = Math.max(MIN_STAGE_TICKS, Math.round(config.getMinGrowthTime() * TICKS_PER_MINUTE));
+        int upperBoundTicks = Math.max(lowerBoundTicks, Math.round(config.getMaxGrowthTime() * TICKS_PER_MINUTE));
 
         if (lowerBoundTicks >= upperBoundTicks) {
             return lowerBoundTicks;
         }
-
-        int targetUpperBound = caraca$resolveDynamicUpperBound(lowerBoundTicks, upperBoundTicks, previousTicks);
-        return ThreadLocalRandom.current().nextInt(lowerBoundTicks, Math.max(lowerBoundTicks + 1, targetUpperBound + 1));
+        return ThreadLocalRandom.current().nextInt(lowerBoundTicks, upperBoundTicks + 1);
     }
 
     /**
-     * Lowers the upper bound to the average when the previous stage was already above it,
-     * avoiding consecutive long stages.
-     */
-    @Unique
-    private int caraca$resolveDynamicUpperBound(int lowerBound, int upperBound, int previousTicks) {
-        int averageTicks = (lowerBound + upperBound) / 2;
-        if (previousTicks > averageTicks && averageTicks > lowerBound) {
-            return averageTicks;
-        }
-        return upperBound;
-    }
-
-    /**
-     * Broadcasts the calculated stage duration when the growth tick debugger is enabled.
+     * Tells the players in the dimension how long the stage takes, while the growth debugger is on.
      */
     @Unique
     private void caraca$dispatchDebugNotification(Berry berry, int ticks, MulchVariant activeMulch) {

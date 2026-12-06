@@ -1,0 +1,1054 @@
+{
+  "lines": [
+    {
+      "id": "nm_creeper_1",
+      "text": {
+        "en_us": "{sound}! That green one is hissing! Move away, now!",
+        "pt_br": "{sound}! Aquele verde tá chiando! Sai de perto, agora!"
+      },
+      "when": {
+        "near": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_creeper_2",
+      "text": {
+        "en_us": "{sound}. A Creeper. Quiet, slow, dangerous. Keep your distance, {trainer}.",
+        "pt_br": "{sound}. Um Creeper. Quieto, lento, perigoso. Mantém distância, {trainer}."
+      },
+      "when": {
+        "near": "creeper"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_zombie_1",
+      "text": {
+        "en_us": "{sound}. Groaning, shuffling... a Zombie. Let's not let it get close, {trainer}.",
+        "pt_br": "{sound}. Gemendo, arrastando os pés... um Zumbi. {trainer}, vamos não deixar ele chegar perto."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "husk",
+          "zombie_villager"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_zombie_2",
+      "text": {
+        "en_us": "{sound}! A Zombie! Slow and clumsy. I can handle it.",
+        "pt_br": "{sound}! Um Zumbi! Lento e desajeitado. Eu dou conta."
+      },
+      "when": {
+        "near": [
+          "zombie",
+          "husk",
+          "zombie_villager"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_skeleton_1",
+      "text": {
+        "en_us": "{sound}. Rattling bones and a bow. Stay behind something solid, {trainer}.",
+        "pt_br": "{sound}. Osso chacoalhando e um arco. Fica atrás de alguma coisa firme, {trainer}."
+      },
+      "when": {
+        "near": [
+          "skeleton",
+          "stray"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_skeleton_2",
+      "text": {
+        "en_us": "{sound}. Skeletons hate the sun. If we wait for morning, it'll burn.",
+        "pt_br": "{sound}. Esqueleto odeia sol. Se a gente esperar a manhã, ele queima."
+      },
+      "when": {
+        "near": [
+          "skeleton",
+          "stray"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_spider_1",
+      "text": {
+        "en_us": "{sound}. Eight legs, red eyes, and it climbs walls. Let's go, {trainer}.",
+        "pt_br": "{sound}. Oito pernas, olho vermelho e sobe parede. Vamos embora, {trainer}."
+      },
+      "when": {
+        "near": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_spider_2",
+      "text": {
+        "en_us": "{sound}. That spider isn't attacking. In daylight they leave you alone, mostly, {trainer}.",
+        "pt_br": "{sound}. Aquela aranha não tá atacando. De dia elas te deixam em paz, quase sempre, {trainer}."
+      },
+      "when": {
+        "near": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_enderman_1",
+      "text": {
+        "en_us": "{sound}... don't look at its eyes, {trainer}. Look at the ground. Just the ground.",
+        "pt_br": "{sound}... não olha nos olhos dele, {trainer}. Olha pro chão. Só pro chão."
+      },
+      "when": {
+        "near": "enderman"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_enderman_2",
+      "text": {
+        "en_us": "{sound}. That tall one makes a strange noise, like a broken echo.",
+        "pt_br": "{sound}. Aquele alto faz um barulho estranho, que nem um eco quebrado."
+      },
+      "when": {
+        "near": "enderman"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_witch_1",
+      "text": {
+        "en_us": "{sound}. That one throws bottles. Bad bottles. Keep moving, {trainer}.",
+        "pt_br": "{sound}. Aquela joga garrafa. Garrafa ruim. Continua andando, {trainer}."
+      },
+      "when": {
+        "near": "witch"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_witch_2",
+      "text": {
+        "en_us": "{sound}. She keeps mumbling and laughing. What's she brewing, {trainer}?",
+        "pt_br": "{sound}. Ela fica resmungando e rindo. {trainer}, o que ela tá preparando?"
+      },
+      "when": {
+        "near": "witch"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_slime_1",
+      "text": {
+        "en_us": "{sound}! A bouncy green cube! Boing, boing!",
+        "pt_br": "{sound}! Um cubo verde pulando! Boing, boing!"
+      },
+      "when": {
+        "near": "slime"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_slime_2",
+      "text": {
+        "en_us": "{sound}. Hit it and it splits into little ones. Strange creature.",
+        "pt_br": "{sound}. Bate nele e ele vira vários pequenos. Criatura estranha."
+      },
+      "when": {
+        "near": "slime"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_phantom_1",
+      "text": {
+        "en_us": "{sound}! Something is swooping from the sky! Get under a roof!",
+        "pt_br": "{sound}! Alguma coisa tá mergulhando do céu! Vai pra debaixo de um telhado!"
+      },
+      "when": {
+        "near": "phantom"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_phantom_2",
+      "text": {
+        "en_us": "{sound}. Those flying ones come when you skip sleep, {trainer}. Bed tonight, okay?",
+        "pt_br": "{sound}. Aqueles voadores vêm quando você não dorme, {trainer}. Cama hoje, tá?"
+      },
+      "when": {
+        "near": "phantom"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_wolf_1",
+      "text": {
+        "en_us": "{sound}. A wolf. It sniffs the air just like I do.",
+        "pt_br": "{sound}. Um lobo. Ele fareja o ar igualzinho eu."
+      },
+      "when": {
+        "near": "wolf"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_wolf_2",
+      "text": {
+        "en_us": "{sound}. Wolves travel in packs. Where there's one, there are more.",
+        "pt_br": "{sound}. Lobo anda em bando. Onde tem um, tem mais."
+      },
+      "when": {
+        "near": "wolf"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_cat_1",
+      "text": {
+        "en_us": "{sound}. A cat watching us from over there. Not blinking.",
+        "pt_br": "{sound}. Um gato olhando a gente dali. Sem piscar."
+      },
+      "when": {
+        "near": [
+          "cat",
+          "ocelot"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_cat_2",
+      "text": {
+        "en_us": "{sound}. Cats scare away Creepers, they say. Good to have one around.",
+        "pt_br": "{sound}. Dizem que gato espanta Creeper. Bom ter um por perto."
+      },
+      "when": {
+        "near": [
+          "cat",
+          "ocelot"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_fox_1",
+      "text": {
+        "en_us": "{sound}. A little fox carrying something in its mouth. {trainer}, a berry?",
+        "pt_br": "{sound}. Uma raposinha carregando alguma coisa na boca. {trainer}, uma fruta?"
+      },
+      "when": {
+        "near": "fox"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_fox_2",
+      "text": {
+        "en_us": "{sound}! The fox jumped into the snow headfirst! Pounce!",
+        "pt_br": "{sound}! A raposa pulou de cabeça na neve! Bote!"
+      },
+      "when": {
+        "near": "fox"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_bee_1",
+      "text": {
+        "en_us": "{sound}~ Bees buzzing from flower to flower. Busy little things.",
+        "pt_br": "{sound}~ Abelha zumbindo de flor em flor. Bichinhos ocupados."
+      },
+      "when": {
+        "near": "bee"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_bee_2",
+      "text": {
+        "en_us": "{sound}. Don't swat at the bees, {trainer}. They sting, and their friends come too.",
+        "pt_br": "{sound}. {trainer}, não espanta as abelhas. Elas picam, e as amigas vêm junto."
+      },
+      "when": {
+        "near": "bee"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_horse_1",
+      "text": {
+        "en_us": "{sound}. A horse. Strong legs, long mane. It snorted at me.",
+        "pt_br": "{sound}. Um cavalo. Perna forte, crina comprida. Ele bufou pra mim."
+      },
+      "when": {
+        "near": [
+          "horse",
+          "donkey",
+          "mule"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_horse_2",
+      "text": {
+        "en_us": "{sound}~ The horses are grazing. They don't mind us at all.",
+        "pt_br": "{sound}~ Os cavalos tão pastando. Nem ligam pra gente."
+      },
+      "when": {
+        "near": [
+          "horse",
+          "donkey",
+          "mule"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_axolotl_1",
+      "text": {
+        "en_us": "{sound}~ A little axolotl smiling in the water. It's always smiling.",
+        "pt_br": "{sound}~ Um axolotezinho sorrindo na água. Ele tá sempre sorrindo."
+      },
+      "when": {
+        "near": "axolotl"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nm_axolotl_2",
+      "text": {
+        "en_us": "{sound}. Those frilly things on its head wiggle when it swims.",
+        "pt_br": "{sound}. Aquelas franjinhas na cabeça dele balançam quando ele nada."
+      },
+      "when": {
+        "near": "axolotl"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_turtle_1",
+      "text": {
+        "en_us": "{sound}~ A turtle, slow and sure. It always finds its way back to its beach.",
+        "pt_br": "{sound}~ Uma tartaruga, devagar e certeira. Ela sempre acha o caminho de volta pra praia dela."
+      },
+      "when": {
+        "near": "turtle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_turtle_2",
+      "text": {
+        "en_us": "{sound}. Its shell is covered in little scratches. It's been around a while.",
+        "pt_br": "{sound}. O casco dela é cheio de arranhãozinho. Ela tá por aí faz tempo."
+      },
+      "when": {
+        "near": "turtle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_frog_1",
+      "text": {
+        "en_us": "{sound}! A frog! It went ribbit! It's looking at me! Ribbit back!",
+        "pt_br": "{sound}! Um sapo! Ele fez croac! Tá olhando pra mim! Croac de volta!"
+      },
+      "when": {
+        "near": "frog"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_frog_2",
+      "text": {
+        "en_us": "{sound}. That frog's tongue is so fast. A firefly was there, and then it wasn't.",
+        "pt_br": "{sound}. A língua daquele sapo é tão rápida. Tinha um vagalume ali, e depois não tinha mais."
+      },
+      "when": {
+        "near": "frog"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_allay_1",
+      "text": {
+        "en_us": "{sound}~ The little blue one is humming a song. It sounds happy.",
+        "pt_br": "{sound}~ O azulzinho tá cantarolando. Parece feliz."
+      },
+      "when": {
+        "near": "allay"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nm_allay_2",
+      "text": {
+        "en_us": "{sound}. It's carrying something shiny. It likes to bring things back.",
+        "pt_br": "{sound}. Tá carregando alguma coisa brilhante. Ele gosta de trazer as coisas de volta."
+      },
+      "when": {
+        "near": "allay"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_camel_1",
+      "text": {
+        "en_us": "{sound}. A camel. Two humps and a slow, proud walk.",
+        "pt_br": "{sound}. Um camelo. Duas corcovas e um andar lento e orgulhoso."
+      },
+      "when": {
+        "near": "camel"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_camel_2",
+      "text": {
+        "en_us": "{sound}. Camels can walk the desert for days. Good for them.",
+        "pt_br": "{sound}. Camelo anda no deserto por dias. Bom pra ele."
+      },
+      "when": {
+        "near": "camel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_sniffer_1",
+      "text": {
+        "en_us": "{sound}. The big mossy one is digging up seeds. Old seeds. Ancient ones!",
+        "pt_br": "{sound}. O grandão musgoso tá desenterrando semente. Semente antiga. Antiquíssima!"
+      },
+      "when": {
+        "near": "sniffer"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_sniffer_2",
+      "text": {
+        "en_us": "{sound}~ It sniffs so slowly and carefully. A gentle giant.",
+        "pt_br": "{sound}~ Ele fareja tão devagar e com cuidado. Um gigante gentil."
+      },
+      "when": {
+        "near": "sniffer"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_piglin_1",
+      "text": {
+        "en_us": "{sound}. Those pig-folk look angry. Don't make them angrier, {trainer}.",
+        "pt_br": "{sound}. Esse povo porco parece bravo. {trainer}, não deixa eles mais bravos."
+      },
+      "when": {
+        "near": [
+          "piglin",
+          "piglin_brute"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_piglin_2",
+      "text": {
+        "en_us": "{sound}. They keep staring at shiny things. They really love gold.",
+        "pt_br": "{sound}. Eles não param de olhar pra coisa brilhante. Eles amam ouro mesmo."
+      },
+      "when": {
+        "near": [
+          "piglin",
+          "piglin_brute"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_hoglin_1",
+      "text": {
+        "en_us": "{sound}! Tusks! Huge tusks! It's charging!",
+        "pt_br": "{sound}! Presas! Presas enormes! Tá vindo pra cima!"
+      },
+      "when": {
+        "near": [
+          "hoglin",
+          "zoglin"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_hoglin_2",
+      "text": {
+        "en_us": "{sound}. Hoglins hate those blue mushrooms, they say. Remember that.",
+        "pt_br": "{sound}. Dizem que Hoglin odeia aquele cogumelo azul. Lembra disso."
+      },
+      "when": {
+        "near": [
+          "hoglin",
+          "zoglin"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_ghast_1",
+      "text": {
+        "en_us": "{sound}! A big floating thing spitting fire! Duck, {trainer}!",
+        "pt_br": "{sound}! Uma coisa grande flutuando e cuspindo fogo! Abaixa, {trainer}!"
+      },
+      "when": {
+        "near": "ghast"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_ghast_2",
+      "text": {
+        "en_us": "{sound}... it cries like a lost Pokémon. It sounds so lonely.",
+        "pt_br": "{sound}... ele chora que nem um Pokémon perdido. Parece tão solitário."
+      },
+      "when": {
+        "near": "ghast"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nm_blaze_1",
+      "text": {
+        "en_us": "{sound}. Spinning fire and fireballs. Find cover.",
+        "pt_br": "{sound}. Fogo girando e bola de fogo. Procura cobertura."
+      },
+      "when": {
+        "near": "blaze"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_blaze_2",
+      "text": {
+        "en_us": "{sound}. It breathes smoke and its rods spin around it. Strange creature.",
+        "pt_br": "{sound}. Ele solta fumaça e as varetas giram em volta. Criatura estranha."
+      },
+      "when": {
+        "near": "blaze"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_wither_skeleton_1",
+      "text": {
+        "en_us": "{sound}. A black skeleton. One hit and you feel weak for a while, {trainer}. Stay away.",
+        "pt_br": "{sound}. Um esqueleto preto. Um golpe e você fica fraco por um tempo, {trainer}. Fica longe."
+      },
+      "when": {
+        "near": "wither_skeleton"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_wither_skeleton_2",
+      "text": {
+        "en_us": "{sound}. Tall and dark, guarding the fortress. Let's be careful here, {trainer}.",
+        "pt_br": "{sound}. Alto e escuro, guardando a fortaleza. {trainer}, vamos tomar cuidado aqui."
+      },
+      "when": {
+        "near": "wither_skeleton"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_strider_1",
+      "text": {
+        "en_us": "{sound}! It walks on lava like a warm bath!",
+        "pt_br": "{sound}! Ele anda na lava que nem num banho quente!"
+      },
+      "when": {
+        "near": "strider"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_strider_2",
+      "text": {
+        "en_us": "{sound}. Out of the lava it turns purple and shivers. Poor thing gets cold.",
+        "pt_br": "{sound}. Fora da lava ele fica roxo e treme. Coitado, sente frio."
+      },
+      "when": {
+        "near": "strider"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_magma_1",
+      "text": {
+        "en_us": "{sound}. Bouncing cubes of fire. {trainer}, don't let them land on you.",
+        "pt_br": "{sound}. Cubo de fogo pulando. {trainer}, não deixa eles caírem em você."
+      },
+      "when": {
+        "near": "magma_cube"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_magma_2",
+      "text": {
+        "en_us": "{sound}. It squishes and stretches when it jumps. Like a Ditto made of lava.",
+        "pt_br": "{sound}. Ele amassa e estica quando pula. Que nem um Ditto de lava."
+      },
+      "when": {
+        "near": "magma_cube"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_shulker_1",
+      "text": {
+        "en_us": "{sound}. That box shoots things that make you float, {trainer}. Keep away!",
+        "pt_br": "{sound}. Aquela caixa atira coisa que faz você flutuar, {trainer}. Fica longe!"
+      },
+      "when": {
+        "near": "shulker"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_shulker_2",
+      "text": {
+        "en_us": "{sound}. It peeks out of its shell and hides again. Shy and dangerous.",
+        "pt_br": "{sound}. Ele espia de dentro da casca e se esconde de novo. Tímido e perigoso."
+      },
+      "when": {
+        "near": "shulker"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_dragon_1",
+      "text": {
+        "en_us": "{sound}... the biggest thing I've ever seen. And it's flying right at us.",
+        "pt_br": "{sound}... a maior coisa que eu já vi. E tá voando direto pra gente."
+      },
+      "when": {
+        "near": "ender_dragon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_dragon_2",
+      "text": {
+        "en_us": "{sound}! It rules this place. Not for long. Let's do this together, {trainer}.",
+        "pt_br": "{sound}! Ele manda nesse lugar. Não por muito tempo. Vamos fazer isso juntos, {trainer}."
+      },
+      "when": {
+        "near": "ender_dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_warden_1",
+      "text": {
+        "en_us": "{sound}... ... (it doesn't make a single sound, just stares at you, wide eyed)",
+        "pt_br": "{sound}... ... (não faz nenhum barulho, só te encara de olhos arregalados)"
+      },
+      "when": {
+        "near": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_warden_2",
+      "text": {
+        "en_us": "{sound}... it can't see. It hears. Move only when it's far.",
+        "pt_br": "{sound}... ele não enxerga. Ele escuta. Só se mexe quando ele tiver longe."
+      },
+      "when": {
+        "near": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_raid_1",
+      "text": {
+        "en_us": "{sound}. Raiders. They're looking for the village. Be ready.",
+        "pt_br": "{sound}. Saqueadores. Eles tão procurando a vila. Fica pront{t:o|a|e}."
+      },
+      "when": {
+        "near": [
+          "pillager",
+          "vindicator",
+          "evoker",
+          "ravager"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_raid_2",
+      "text": {
+        "en_us": "{sound}! They won't take this village. {trainer}, not while we're here.",
+        "pt_br": "{sound}! Eles não vão tomar essa vila. {trainer}, não com a gente aqui."
+      },
+      "when": {
+        "near": [
+          "pillager",
+          "vindicator",
+          "evoker",
+          "ravager"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_ravager_1",
+      "text": {
+        "en_us": "{sound}! That beast is huge! It knocks everything down!",
+        "pt_br": "{sound}! Aquela fera é enorme! Derruba tudo!"
+      },
+      "when": {
+        "near": "ravager"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_villager_1",
+      "text": {
+        "en_us": "{sound}. The Villager nodded at me. Hm. Friendly.",
+        "pt_br": "{sound}. O Aldeão balançou a cabeça pra mim. Hm. Simpático."
+      },
+      "when": {
+        "near": "villager"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_villager_2",
+      "text": {
+        "en_us": "{sound}. Villagers go about their day, work, chat, sleep. Simple life.",
+        "pt_br": "{sound}. Os Aldeões seguem o dia, trabalham, conversam, dormem. Vida simples."
+      },
+      "when": {
+        "near": "villager"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_npc_1",
+      "text": {
+        "en_us": "{sound}. Another trainer around here. I can smell their Pokémon.",
+        "pt_br": "{sound}. Mais um treinador por aqui. Sinto o cheiro dos Pokémon dele."
+      },
+      "when": {
+        "near": "npc"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_npc_2",
+      "text": {
+        "en_us": "{sound}. A trainer. Want to battle? I'm ready if you are, {trainer}.",
+        "pt_br": "{sound}. Um treinador. Quer batalhar? Tô pront{s:o|a|o} se você tiver, {trainer}."
+      },
+      "when": {
+        "near": "npc"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_trader_1",
+      "text": {
+        "en_us": "{sound}. The traveling trader. He always has strange things to trade.",
+        "pt_br": "{sound}. O mercador viajante. Ele sempre tem coisa estranha pra trocar."
+      },
+      "when": {
+        "near": [
+          "wandering_trader",
+          "trader_llama"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_trader_2",
+      "text": {
+        "en_us": "{sound}. Those llamas carry his whole shop on their backs. Hard workers.",
+        "pt_br": "{sound}. Essas lhamas carregam a loja inteira dele nas costas. Trabalhadoras."
+      },
+      "when": {
+        "near": [
+          "wandering_trader",
+          "trader_llama"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_farm_1",
+      "text": {
+        "en_us": "{sound}~ Farm animals grazing. Peaceful.",
+        "pt_br": "{sound}~ Bicho de fazenda pastando. Tranquilo."
+      },
+      "when": {
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_farm_2",
+      "text": {
+        "en_us": "{sound}. They never look worried. Must be nice.",
+        "pt_br": "{sound}. Eles nunca parecem preocupados. Deve ser bom."
+      },
+      "when": {
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_chicken_1",
+      "text": {
+        "en_us": "{sound}! The Chickens are pecking at the ground! Peck, peck!",
+        "pt_br": "{sound}! As Galinhas tão bicando o chão! Toc, toc!"
+      },
+      "when": {
+        "near": "chicken"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_cow_1",
+      "text": {
+        "en_us": "{sound}~ The cow is chewing slowly. It's in no hurry at all.",
+        "pt_br": "{sound}~ A vaca tá ruminando devagar. Sem pressa nenhuma."
+      },
+      "when": {
+        "near": [
+          "cow",
+          "mooshroom"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_iron_golem_1",
+      "text": {
+        "en_us": "{sound}. The iron giant walks slowly around the village. It keeps everyone safe.",
+        "pt_br": "{sound}. O gigante de ferro anda devagar pela vila. Ele protege todo mundo."
+      },
+      "when": {
+        "near": "iron_golem"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_iron_golem_2",
+      "text": {
+        "en_us": "{sound}. It creaks when it walks. Does it ever get tired, {trainer}?",
+        "pt_br": "{sound}. Ele range quando anda. Será que ele cansa, {trainer}?"
+      },
+      "when": {
+        "near": "iron_golem"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nm_drowned_1",
+      "text": {
+        "en_us": "{sound}. Something with a trident in the water. Let's stay on land, {trainer}.",
+        "pt_br": "{sound}. Tem alguma coisa com tridente na água. Vamos ficar em terra, {trainer}."
+      },
+      "when": {
+        "near": "drowned"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_drowned_2",
+      "text": {
+        "en_us": "{sound}. Soggy Zombies. They walk on the bottom of the river. Gross.",
+        "pt_br": "{sound}. Zumbi encharcado. Eles andam no fundo do rio. Que nojo."
+      },
+      "when": {
+        "near": "drowned"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

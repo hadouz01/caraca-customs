@@ -1,0 +1,439 @@
+{
+  "lines": [
+    {
+      "id": "s_01",
+      "text": {
+        "en_us": "{sound}. I don't have any particular reason, but I still don't know if I can trust {mate}...",
+        "pt_br": "{sound}. Não tenho nenhum motivo específico, mas ainda não sei se posso confiar n{m:o|a|o} {mate}..."
+      },
+      "when": {
+        "species": "zangoose",
+        "mate_species": "seviper"
+      }
+    },
+    {
+      "id": "s_02",
+      "text": {
+        "en_us": "{sound}... {mate} keeps glaring at me. I keep glaring back. It's a whole tradition now.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} vive me encarando. Eu encaro de volta. Já virou tradição."
+      },
+      "when": {
+        "species": "seviper",
+        "mate_species": "zangoose"
+      }
+    },
+    {
+      "id": "s_03",
+      "text": {
+        "en_us": "{sound}... {mate} smells very appetizing. I am being VERY good. Please notice how good I'm being.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} tem um cheiro muito apetitoso. Tô me comportando MUITO bem. Por favor, repara como eu tô me comportando bem."
+      },
+      "when": {
+        "species": "heatmor",
+        "mate_species": "durant"
+      }
+    },
+    {
+      "id": "s_04",
+      "text": {
+        "en_us": "{sound}! {mate} keeps looking at me with that long nose. I'm sleeping with one eye open.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} vive me olhando com aquele narigão. Tô dormindo com um olho aberto."
+      },
+      "when": {
+        "species": "durant",
+        "mate_species": "heatmor"
+      }
+    },
+    {
+      "id": "s_05",
+      "text": {
+        "en_us": "{sound}. {mate} and I train every morning. I'm faster. {mate} says {mate} is stronger. We'll see.",
+        "pt_br": "{sound}. Eu e {m:o|a|o} {mate} treinamos toda manhã. Eu sou mais rápido. {m:Ele|Ela|Ele} diz que é mais fort{m:e|e|e}. Veremos."
+      },
+      "when": {
+        "species": "sawk",
+        "mate_species": "throh"
+      }
+    },
+    {
+      "id": "s_06",
+      "text": {
+        "en_us": "{sound}. {mate} is quick, I'll give {mate} that. But a good throw beats a fast punch. Every time.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} é rápid{m:o|a|o}, isso eu admito. Mas um bom arremesso vence um soco rápido. Sempre."
+      },
+      "when": {
+        "species": "throh",
+        "mate_species": "sawk"
+      }
+    },
+    {
+      "id": "s_07",
+      "text": {
+        "en_us": "{sound}... I just wanted to play with {mate}, but {mate} was really mean to me... (◞‸◟；)",
+        "pt_br": "{sound}... eu só queria brincar com {m:o|a|o} {mate}, mas {m:ele|ela|ele} me tratou muito mal... (◞‸◟；)"
+      },
+      "when": {
+        "nature": "gentle",
+        "age": [
+          "baby",
+          "child",
+          "teen"
+        ],
+        "mate_type": [
+          "ghost",
+          "dark"
+        ],
+        "mate_nature": [
+          "trickster",
+          "grumpy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s_08",
+      "text": {
+        "en_us": "{sound}... everyone loves {mate}. I don't hate {mate}. I just... want to be loved like that too.",
+        "pt_br": "{sound}... todo mundo ama {m:o|a|o} {mate}. Eu não odeio {m:ele|ela|ele}. Eu só... queria ser amad{s:o|a|e} assim também."
+      },
+      "when": {
+        "species": "mimikyu",
+        "mate_species": [
+          "pikachu",
+          "raichu"
+        ]
+      },
+      "tone": [
+        "grumpy",
+        "sweet"
+      ]
+    },
+    {
+      "id": "s_09",
+      "text": {
+        "en_us": "{sound}? {mate} keeps dressing up like me. It's a little strange. But {mate} seems lonely, so I'll be nice.",
+        "pt_br": "{sound}? {m:O|A|O} {mate} vive se fantasiando de mim. É meio estranho. Mas {m:ele|ela|ele} parece sozinh{m:o|a|o}, então vou ser legal."
+      },
+      "when": {
+        "species": [
+          "pikachu",
+          "raichu"
+        ],
+        "mate_species": "mimikyu"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s_10",
+      "text": {
+        "en_us": "{sound}... {mate} is sweet, but I keep my leaves away from {mate}'s back. You know why, {trainer}.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} é um doce, mas mantenho minhas folhas longe das costas d{m:ele|ela|ele}. Você sabe por quê, {trainer}."
+      },
+      "when": {
+        "species": [
+          "chikorita",
+          "bayleef",
+          "meganium"
+        ],
+        "mate_species": [
+          "cyndaquil",
+          "quilava",
+          "typhlosion"
+        ]
+      }
+    },
+    {
+      "id": "s_11",
+      "text": {
+        "en_us": "{sound}! {mate} and I started out the same way, in a lab, waiting for a trainer. Starter buddies!",
+        "pt_br": "{sound}! Eu e {m:o|a|o} {mate} começamos do mesmo jeito, num laboratório, esperando um treinador. Parceiros de inicial!"
+      },
+      "when": {
+        "species": [
+          "bulbasaur",
+          "ivysaur",
+          "venusaur",
+          "charmander",
+          "charmeleon",
+          "charizard",
+          "squirtle",
+          "wartortle",
+          "blastoise"
+        ],
+        "mate_species": [
+          "bulbasaur",
+          "ivysaur",
+          "venusaur",
+          "charmander",
+          "charmeleon",
+          "charizard",
+          "squirtle",
+          "wartortle",
+          "blastoise"
+        ]
+      }
+    },
+    {
+      "id": "s_12",
+      "text": {
+        "en_us": "{sound}... {mate} ate everything in the bag again. Every. Single. Berry.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} acabou com tudo da mochila de novo. Cada. Uma. Das. Frutas."
+      },
+      "when": {
+        "mate_species": [
+          "snorlax",
+          "munchlax"
+        ]
+      }
+    },
+    {
+      "id": "s_13",
+      "text": {
+        "en_us": "{sound}~ I wonder what {mate} will evolve into. I hope {mate} picks something cool. Like me.",
+        "pt_br": "{sound}~ Fico pensando em quem {m:o|a|o} {mate} vai virar quando evoluir. Espero que escolha algo legal. Tipo eu."
+      },
+      "when": {
+        "mate_species": "eevee"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s_14",
+      "text": {
+        "en_us": "{sound}. {mate} just flops around. But I've heard stories. I'm being very nice to {mate}. Just in case.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} só fica se debatendo. Mas eu ouvi histórias. Tô sendo muito legal com {m:ele|ela|ele}. Só por precaução."
+      },
+      "when": {
+        "mate_species": "magikarp"
+      }
+    },
+    {
+      "id": "s_15",
+      "text": {
+        "en_us": "{sound}! {mate} laughed at my Splash. Just wait. Just WAIT, {mate}.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} riu do meu Splash. Espera só. Espera SÓ, {mate}."
+      },
+      "when": {
+        "species": "magikarp"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s_16",
+      "text": {
+        "en_us": "{sound}! {mate} turned into me this morning! Two of me! The world isn't ready!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} virou eu hoje de manhã! Dois de mim! O mundo não tá preparado!"
+      },
+      "when": {
+        "mate_species": "ditto"
+      }
+    },
+    {
+      "id": "s_17",
+      "text": {
+        "en_us": "{sound}... {mate} has a headache again. Let's keep it quiet before {mate}'s powers go off.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} tá com dor de cabeça de novo. Vamos fazer silêncio antes que os poderes d{m:ele|ela|ele} disparem."
+      },
+      "when": {
+        "mate_species": "psyduck"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s_18",
+      "text": {
+        "en_us": "{sound}. I told {mate} a joke this morning. {mate} still hasn't laughed. I think it's still loading.",
+        "pt_br": "{sound}. Contei uma piada pr{m:o|a|o} {mate} hoje de manhã. {m:Ele|Ela|Ele} ainda não riu. Acho que ainda tá carregando."
+      },
+      "when": {
+        "mate_species": [
+          "slowpoke",
+          "slowbro",
+          "slowking"
+        ]
+      }
+    },
+    {
+      "id": "s_19",
+      "text": {
+        "en_us": "{sound}! {mate} looks scary, but {mate} gave me a ride across the lake! I'm not scared anymore!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} parece assustador{m:|a|}, mas me levou nas costas pro outro lado do lago! Não tenho mais medo!"
+      },
+      "when": {
+        "mate_species": "gyarados",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "s_20",
+      "text": {
+        "en_us": "{sound}. {mate}'s aura and mine resonate. We don't need words.",
+        "pt_br": "{sound}. A aura d{m:o|a|o} {mate} e a minha ressoam juntas. A gente não precisa de palavras."
+      },
+      "when": {
+        "mate_species": [
+          "lucario",
+          "riolu"
+        ],
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "s_21",
+      "text": {
+        "en_us": "{sound}. I'm teaching {mate} to read auras. {mate} is impatient. So was I, once.",
+        "pt_br": "{sound}. Tô ensinando {m:o|a|o} {mate} a ler auras. {m:Ele|Ela|Ele} é impaciente. Eu também já fui."
+      },
+      "when": {
+        "species": "lucario",
+        "mate_species": "riolu"
+      }
+    },
+    {
+      "id": "s_22",
+      "text": {
+        "en_us": "{sound}! {mate} says I'll be just like {mate} one day! I'm practicing my aura! Hmmmph! ...Nothing yet.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} disse que um dia eu vou ser igualzinh{s:o|a|e} a {m:ele|ela|ele}! Tô treinando minha aura! Hmmmf! ...Nada ainda."
+      },
+      "when": {
+        "species": "riolu",
+        "mate_species": "lucario"
+      }
+    },
+    {
+      "id": "s_23",
+      "text": {
+        "en_us": "{sound}... {mate} barely talks. But yesterday {mate} watched the sunset with us. I think {mate} liked it.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} quase não fala. Mas ontem {m:ele|ela|ele} viu o pôr do sol com a gente. Acho que gostou."
+      },
+      "when": {
+        "mate_species": "mewtwo"
+      }
+    },
+    {
+      "id": "s_24",
+      "text": {
+        "en_us": "{sound}! {mate} keeps turning invisible and tickling me! I can't keep up with {mate}!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} fica invisível e me faz cócegas! Não consigo acompanhar {m:ele|ela|ele}!"
+      },
+      "when": {
+        "mate_species": "mew"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s_25",
+      "text": {
+        "en_us": "{sound}~ {mate} gives the warmest hugs on the team. Soft wings, kind heart.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} dá os abraços mais quentinhos do time. Asas macias, coração gentil."
+      },
+      "when": {
+        "mate_species": "dragonite"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s_26",
+      "text": {
+        "en_us": "{sound}... {mate} keeps hiding in my shadow. I like it. I'm never alone now.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} vive se escondendo na minha sombra. Eu gosto. Agora nunca fico sozinh{s:o|a|e}."
+      },
+      "when": {
+        "mate_species": [
+          "gengar",
+          "haunter",
+          "gastly"
+        ],
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s_27",
+      "text": {
+        "en_us": "{sound}. {mate} hugged me. I am now covered in slime. I am choosing to be gracious about it.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} me abraçou. Agora tô cobert{s:o|a|e} de gosma. Estou escolhendo encarar isso com elegância."
+      },
+      "when": {
+        "mate_species": [
+          "goodra",
+          "goomy",
+          "sliggoo"
+        ],
+        "temperament": "elegant"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s_28",
+      "text": {
+        "en_us": "{sound}... {mate} sang again. I fell asleep. {mate} got angry. Worth it. (zzz)",
+        "pt_br": "{sound}... {m:o|a|o} {mate} cantou de novo. Eu dormi. {m:Ele|Ela|Ele} ficou brav{m:o|a|o}. Valeu a pena. (zzz)"
+      },
+      "when": {
+        "mate_species": [
+          "jigglypuff",
+          "wigglytuff",
+          "igglybuff"
+        ],
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "s_29",
+      "text": {
+        "en_us": "{sound}! I caught {mate} sneaking coins out of your bag, {trainer}! ...And berries. The berries part I respect.",
+        "pt_br": "{sound}! Flagrei {m:o|a|o} {mate} tirando moedas da sua mochila, {trainer}! ...E frutas. A parte das frutas eu respeito."
+      },
+      "when": {
+        "mate_species": [
+          "meowth",
+          "persian"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s_30",
+      "text": {
+        "en_us": "{sound}... I like {mate}, I really do. I just always stand upwind.",
+        "pt_br": "{sound}... gosto d{m:o|a|o} {mate}, gosto mesmo. Só fico sempre do lado de onde vem o vento."
+      },
+      "when": {
+        "mate_species": [
+          "charmander",
+          "charmeleon",
+          "charizard"
+        ],
+        "type": [
+          "grass",
+          "bug",
+          "ice"
+        ]
+      }
+    }
+  ]
+}

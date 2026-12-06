@@ -1,0 +1,926 @@
+{
+  "lines": [
+    {
+      "id": "gb_01",
+      "text": {
+        "en_us": "{sound}. Water close by. I can hear it lapping.",
+        "pt_br": "{sound}. Água aqui perto. Dá pra ouvir ela batendo."
+      },
+      "when": {
+        "block": "water",
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_02",
+      "text": {
+        "en_us": "{sound}~ A little pool nearby. Good for a drink later.",
+        "pt_br": "{sound}~ Uma poçinha aqui perto. Boa pra beber depois."
+      },
+      "when": {
+        "block": "water",
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_03",
+      "text": {
+        "en_us": "{sound}! Lava! Don't step there, {trainer}! Keep away from the glow!",
+        "pt_br": "{sound}! Lava! {trainer}, não pisa ali! Fica longe do brilho!"
+      },
+      "when": {
+        "block": "lava",
+        "not_likes": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_04",
+      "text": {
+        "en_us": "{sound}. The lava is bubbling. It pops little sparks into the air.",
+        "pt_br": "{sound}. A lava tá borbulhando. Solta faisquinha no ar."
+      },
+      "when": {
+        "block": "lava"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_05",
+      "text": {
+        "en_us": "{sound}! Fire over there! Watch out, it can spread, {trainer}!",
+        "pt_br": "{sound}! Fogo ali! Cuidado, ele pode se espalhar, {trainer}!"
+      },
+      "when": {
+        "block": "fire",
+        "not_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_06",
+      "text": {
+        "en_us": "{sound}. Something's burning nearby. I can smell the smoke.",
+        "pt_br": "{sound}. Tem alguma coisa queimando aqui perto. Sinto o cheiro da fumaça."
+      },
+      "when": {
+        "block": "fire"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_07",
+      "text": {
+        "en_us": "{sound}~ A campfire. Warm, crackling, smelling of wood. Let's sit a bit, {trainer}.",
+        "pt_br": "{sound}~ Uma fogueira. Quentinha, estalando, com cheiro de madeira. Vamos sentar um pouco, {trainer}."
+      },
+      "when": {
+        "block": "campfire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_08",
+      "text": {
+        "en_us": "{sound}! A campfire! Are we cooking something, {trainer}? Please say we're cooking something!",
+        "pt_br": "{sound}! Uma fogueira! A gente vai cozinhar alguma coisa, {trainer}? Fala que vai!"
+      },
+      "when": {
+        "block": "campfire",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "gb_09",
+      "text": {
+        "en_us": "{sound}... blue fire. It's cold to look at. Something about it feels sad.",
+        "pt_br": "{sound}... fogo azul. Dá frio só de olhar. Tem alguma coisa triste nele."
+      },
+      "when": {
+        "not_type": "ghost",
+        "block": "soul"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_10",
+      "text": {
+        "en_us": "{sound}. Soul fire. It burns on that strange sand. Odd stuff.",
+        "pt_br": "{sound}. Fogo de alma. Queima naquela areia estranha. Coisa esquisita."
+      },
+      "when": {
+        "block": "soul"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_11",
+      "text": {
+        "en_us": "{sound}~ Rows of crops growing nicely. Someone takes good care of this field.",
+        "pt_br": "{sound}~ Fileiras de plantação crescendo bem. Alguém cuida bem desse campo."
+      },
+      "when": {
+        "block": "crops"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_12",
+      "text": {
+        "en_us": "{sound}. Wheat, carrots, potatoes... it smells like future food.",
+        "pt_br": "{sound}. Trigo, cenoura, batata... cheiro de comida no futuro."
+      },
+      "when": {
+        "block": "crops"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_13",
+      "text": {
+        "en_us": "{sound}! A berry bush! Ripe ones, too! Can I have one, {trainer}?",
+        "pt_br": "{sound}! Um pé de fruta! E tem madura! Posso pegar uma, {trainer}?"
+      },
+      "when": {
+        "block": "berries"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gb_14",
+      "text": {
+        "en_us": "{sound}~ Berry trees. They smell sweet. The bees think so too.",
+        "pt_br": "{sound}~ Pé de fruta. Cheiro doce. As abelhas também acham."
+      },
+      "when": {
+        "block": "berries"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_15",
+      "text": {
+        "en_us": "{sound}. Apricorns! Those are what Poké Balls are made of. A little strange to look at.",
+        "pt_br": "{sound}. Bolotas! É disso que fazem as Poké Bolas. Meio estranho de olhar."
+      },
+      "when": {
+        "block": "apricorns"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_16",
+      "text": {
+        "en_us": "{sound}! Look at all the colors on that tree, {trainer}! Red, blue, yellow! Pick the pink one!",
+        "pt_br": "{sound}! Olha quanta cor naquela árvore, {trainer}! Vermelha, azul, amarela! Pega a rosa!"
+      },
+      "when": {
+        "block": "apricorns"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gb_17",
+      "text": {
+        "en_us": "{sound}~ Flowers. Let me sniff them. ...Mm. Sweet.",
+        "pt_br": "{sound}~ Flores. Deixa eu cheirar. ...Hum. Doce."
+      },
+      "when": {
+        "block": "flowers"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_18",
+      "text": {
+        "en_us": "{sound}. So many colors in such a small patch. The bees must be busy here.",
+        "pt_br": "{sound}. Tanta cor num cantinho tão pequeno. As abelhas devem ficar ocupadas aqui."
+      },
+      "when": {
+        "block": "flowers"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_19",
+      "text": {
+        "en_us": "{sound}. Mushrooms. Some are good to eat, some make you sick, {trainer}. Don't guess.",
+        "pt_br": "{sound}. Cogumelo. Uns são bons de comer, outros fazem mal, {trainer}. Não chuta."
+      },
+      "when": {
+        "block": "mushroom"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_20",
+      "text": {
+        "en_us": "{sound}. Mushrooms grow where it's damp and dark. Quiet little things.",
+        "pt_br": "{sound}. Cogumelo cresce onde é úmido e escuro. Coisinhas quietas."
+      },
+      "when": {
+        "block": "mushroom"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_21",
+      "text": {
+        "en_us": "{sound}. A beehive. Let's walk around it, not near it, {trainer}.",
+        "pt_br": "{sound}. Uma colmeia. {trainer}, vamos dar a volta, não chegar perto."
+      },
+      "when": {
+        "block": "beehive"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_22",
+      "text": {
+        "en_us": "{sound}. I can hear the buzzing from here. There must be honey inside.",
+        "pt_br": "{sound}. Dá pra ouvir o zumbido daqui. Deve ter mel lá dentro."
+      },
+      "when": {
+        "block": "beehive"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_23",
+      "text": {
+        "en_us": "{sound}! Snow! Ice! Slide with me! Wheee!",
+        "pt_br": "{sound}! Neve! Gelo! Escorrega comigo! Uhuul!"
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ],
+        "not_dislikes": "cold"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gb_24",
+      "text": {
+        "en_us": "{sound}. The ice here is clear. I can see bubbles frozen inside it.",
+        "pt_br": "{sound}. O gelo aqui é transparente. Dá pra ver bolhas congeladas dentro."
+      },
+      "when": {
+        "block": [
+          "snow",
+          "ice"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_25",
+      "text": {
+        "en_us": "{sound}. Those glowing blocks burn your feet, {trainer}. Step around them.",
+        "pt_br": "{sound}. Esses blocos brilhantes queimam os pés, {trainer}. Passa por fora."
+      },
+      "when": {
+        "block": "magma"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_26",
+      "text": {
+        "en_us": "{sound}. Hot rocks with cracks full of fire. The ground is warm here.",
+        "pt_br": "{sound}. Pedra quente com rachadura cheia de fogo. O chão é quente aqui."
+      },
+      "when": {
+        "block": "magma"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_27",
+      "text": {
+        "en_us": "{sound}. Cactus. Pointy. Don't hug it, {trainer}.",
+        "pt_br": "{sound}. Cacto. Espinhento. {trainer}, não abraça."
+      },
+      "when": {
+        "block": "cactus"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_28",
+      "text": {
+        "en_us": "{sound}. Cacti keep water inside. Clever plants for a dry place.",
+        "pt_br": "{sound}. O cacto guarda água dentro. Planta esperta pra um lugar seco."
+      },
+      "when": {
+        "block": "cactus"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_29",
+      "text": {
+        "en_us": "{sound}. Shiny bits in the stone. Ore! Do we have a pickaxe, {trainer}?",
+        "pt_br": "{sound}. Pontinho brilhante na pedra. Minério! A gente tem picareta, {trainer}?"
+      },
+      "when": {
+        "block": "ore"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_30",
+      "text": {
+        "en_us": "{sound}. The rock here is full of metal. {trainer}, you can tell by the speckles.",
+        "pt_br": "{sound}. A pedra aqui é cheia de metal. {trainer}, dá pra ver pelas pintinhas."
+      },
+      "when": {
+        "block": "ore"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_31",
+      "text": {
+        "en_us": "{sound}! Something green... or blue... sparkling in the wall! A gem!",
+        "pt_br": "{sound}! Alguma coisa verde... ou azul... brilhando na parede! Uma joia!"
+      },
+      "when": {
+        "block": "gems"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gb_32",
+      "text": {
+        "en_us": "{sound}. Gems. Rare and beautiful. And very hard to get out of the rock.",
+        "pt_br": "{sound}. Joias. Raras e lindas. E bem difíceis de tirar da pedra."
+      },
+      "when": {
+        "block": "gems"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_33",
+      "text": {
+        "en_us": "{sound}! Gold! It shines even in the dark!",
+        "pt_br": "{sound}! Ouro! Brilha até no escuro!"
+      },
+      "when": {
+        "block": "gold"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gb_34",
+      "text": {
+        "en_us": "{sound}. Gold. Piglins would trade anything for it.",
+        "pt_br": "{sound}. Ouro. Os Piglins trocariam qualquer coisa por isso."
+      },
+      "when": {
+        "block": "gold"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_35",
+      "text": {
+        "en_us": "{sound}. Copper. It turns green when it gets old. Like a Grass type.",
+        "pt_br": "{sound}. Cobre. Fica verde quando envelhece. Que nem um tipo Planta."
+      },
+      "when": {
+        "block": "copper"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_36",
+      "text": {
+        "en_us": "{sound}. Orange metal with green spots. It smells like rain.",
+        "pt_br": "{sound}. Metal laranja com mancha verde. Tem cheiro de chuva."
+      },
+      "when": {
+        "block": "copper"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_37",
+      "text": {
+        "en_us": "{sound}. Iron. Cold, heavy, strong. Humans build lots with it.",
+        "pt_br": "{sound}. Ferro. Frio, pesado, forte. Os humanos constroem muita coisa com isso."
+      },
+      "when": {
+        "block": "metal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_38",
+      "text": {
+        "en_us": "{sound}. Metal bars and doors. Someone wanted to keep something in. Or out.",
+        "pt_br": "{sound}. Grade e porta de metal. Alguém queria prender alguma coisa. Ou deixar de fora."
+      },
+      "when": {
+        "block": "metal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_39",
+      "text": {
+        "en_us": "{sound}~ Purple crystals. {trainer}, they ring softly when you step near them.",
+        "pt_br": "{sound}~ Cristal roxo. {trainer}, faz um tilintar suave quando você chega perto."
+      },
+      "when": {
+        "block": "amethyst"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_40",
+      "text": {
+        "en_us": "{sound}. Amethyst growing out of the walls. It's like the cave grows flowers too.",
+        "pt_br": "{sound}. Ametista crescendo das paredes. Parece que a caverna também dá flor."
+      },
+      "when": {
+        "block": "amethyst"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_41",
+      "text": {
+        "en_us": "{sound}. Pointed stones above us. If one falls... let's not stand here, {trainer}.",
+        "pt_br": "{sound}. Pedra pontuda em cima da gente. Se uma cair... vamos não ficar aqui, {trainer}."
+      },
+      "when": {
+        "block": "dripstone"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_42",
+      "text": {
+        "en_us": "{sound}. Drip, drip. Stone made from water, one drop at a time.",
+        "pt_br": "{sound}. Pinga, pinga. Pedra feita de água, uma gota de cada vez."
+      },
+      "when": {
+        "block": "dripstone"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_43",
+      "text": {
+        "en_us": "{sound}. Black glass stone. Water and lava made it together.",
+        "pt_br": "{sound}. Pedra preta de vidro. Água e lava fizeram ela juntas."
+      },
+      "when": {
+        "block": "obsidian"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_44",
+      "text": {
+        "en_us": "{sound}. Obsidian. The hardest stone around. Even I couldn't crack it.",
+        "pt_br": "{sound}. Obsidiana. A pedra mais dura que tem. Nem eu quebrava."
+      },
+      "when": {
+        "block": "obsidian"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_45",
+      "text": {
+        "en_us": "{sound}... that purple swirl hums. {trainer}, where does it go? Somewhere hot, I bet.",
+        "pt_br": "{sound}... aquele redemoinho roxo zumbe. {trainer}, pra onde vai? Pra algum lugar quente, aposto."
+      },
+      "when": {
+        "block": "portal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_46",
+      "text": {
+        "en_us": "{sound}. A portal. The air around it feels strange. Tingly.",
+        "pt_br": "{sound}. Um portal. O ar em volta dele é estranho. Formigando."
+      },
+      "when": {
+        "block": "portal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_47",
+      "text": {
+        "en_us": "{sound}... shhh. That blue stuff listens. Don't make noise near it, {trainer}.",
+        "pt_br": "{sound}... shhh. Aquele troço azul escuta. Não faz barulho perto dele, {trainer}."
+      },
+      "when": {
+        "block": "sculk"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_48",
+      "text": {
+        "en_us": "{sound}. Sculk. It spreads like a living carpet. Creepy.",
+        "pt_br": "{sound}. Sculk. Se espalha que nem um tapete vivo. Sinistro."
+      },
+      "when": {
+        "block": "sculk"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_49",
+      "text": {
+        "en_us": "{sound}. Red dust that carries power. Like a tiny lightning trail.",
+        "pt_br": "{sound}. Pó vermelho que carrega energia. Que nem um rastrinho de raio."
+      },
+      "when": {
+        "block": "redstone"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_50",
+      "text": {
+        "en_us": "{sound}. Little red lights blinking. Some machine is thinking.",
+        "pt_br": "{sound}. Luzinha vermelha piscando. Alguma máquina tá pensando."
+      },
+      "when": {
+        "block": "redstone"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_51",
+      "text": {
+        "en_us": "{sound}. A copper rod pointing at the sky. It calls the lightning.",
+        "pt_br": "{sound}. Uma vara de cobre apontando pro céu. Ela chama o raio."
+      },
+      "when": {
+        "block": "lightning_rod"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_52",
+      "text": {
+        "en_us": "{sound}. Good. The storms will hit that rod instead of the house.",
+        "pt_br": "{sound}. Bom. A tempestade vai acertar a vara em vez da casa."
+      },
+      "when": {
+        "block": "lightning_rod"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_53",
+      "text": {
+        "en_us": "{sound}! That red block with the letters! That's TNT! Stay away from it, {trainer}!",
+        "pt_br": "{sound}! Aquele bloco vermelho com letra! É TNT! Fica longe, {trainer}!"
+      },
+      "when": {
+        "block": "tnt"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_54",
+      "text": {
+        "en_us": "{sound}... no fire near that. No sparks. No nothing.",
+        "pt_br": "{sound}... nada de fogo perto disso. Nada de faísca. Nada de nada."
+      },
+      "when": {
+        "block": "tnt"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gb_55",
+      "text": {
+        "en_us": "{sound}. A chest. What's inside, {trainer}? Food? Treasure? Shiny rocks?",
+        "pt_br": "{sound}. Um baú. O que tem dentro, {trainer}? Comida? Tesouro? Pedra brilhante?"
+      },
+      "when": {
+        "block": "chest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_56",
+      "text": {
+        "en_us": "{sound}. A chest. Someone keeps their things here. Let's be polite, {trainer}.",
+        "pt_br": "{sound}. Um baú. Alguém guarda as coisas aqui. Vamos ser educados, {trainer}."
+      },
+      "when": {
+        "block": "chest"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_57",
+      "text": {
+        "en_us": "{sound}~ Hay bales. They smell like summer.",
+        "pt_br": "{sound}~ Fardo de feno. Cheiro de verão."
+      },
+      "when": {
+        "block": "hay"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_58",
+      "text": {
+        "en_us": "{sound}! A pile of hay! Can I jump on it, {trainer}? It's soft!",
+        "pt_br": "{sound}! Um monte de feno! Posso pular nele, {trainer}? É macio!"
+      },
+      "when": {
+        "block": "hay"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gb_59",
+      "text": {
+        "en_us": "{sound}! A cake! With candles maybe! Is it someone's birthday, {trainer}? Can I have a slice?",
+        "pt_br": "{sound}! Um bolo! Talvez com vela! É aniversário de alguém, {trainer}? Posso ganhar um pedaço?"
+      },
+      "when": {
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gb_60",
+      "text": {
+        "en_us": "{sound}~ The cake smells sweet. Nobody's eating it. ...Should someone, {trainer}?",
+        "pt_br": "{sound}~ O bolo tem cheiro doce. Ninguém tá comendo. ...Alguém devia, {trainer}?"
+      },
+      "when": {
+        "block": "cake"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_61",
+      "text": {
+        "en_us": "{sound}! Coral! All the colors of a rainbow, under the water!",
+        "pt_br": "{sound}! Coral! Todas as cores do arco-íris, debaixo d'água!"
+      },
+      "when": {
+        "block": "coral"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gb_62",
+      "text": {
+        "en_us": "{sound}~ Little fish living between the coral. A whole town down there.",
+        "pt_br": "{sound}~ Peixinho morando entre os corais. Uma cidade inteira lá embaixo."
+      },
+      "when": {
+        "block": "coral"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_63",
+      "text": {
+        "en_us": "{sound}~ A Healing Machine. Just seeing it makes me feel better.",
+        "pt_br": "{sound}~ Uma Máquina de Cura. Só de ver eu já me sinto melhor."
+      },
+      "when": {
+        "block": "healer"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_64",
+      "text": {
+        "en_us": "{sound}. It hums and glows. Everyone comes out of there feeling new.",
+        "pt_br": "{sound}. Ela zumbe e brilha. Todo mundo sai dali se sentindo novo."
+      },
+      "when": {
+        "block": "healer"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_65",
+      "text": {
+        "en_us": "{sound}... a PC. That's where Pokémon go when they're stored. You won't put me there, right, {trainer}?",
+        "pt_br": "{sound}... um PC. É pra lá que os Pokémon vão quando são guardados. Você não vai me colocar lá, né, {trainer}?"
+      },
+      "when": {
+        "block": "pc"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gb_66",
+      "text": {
+        "en_us": "{sound}. The PC. My friends are in there somewhere. Say hi for me.",
+        "pt_br": "{sound}. O PC. Meus amigos tão lá dentro em algum lugar. Manda um oi por mim."
+      },
+      "when": {
+        "block": "pc"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_67",
+      "text": {
+        "en_us": "{sound}~ A pasture. Pokémon resting and playing. Looks like a nice place to live.",
+        "pt_br": "{sound}~ Um pasto. Pokémon descansando e brincando. Parece um lugar bom pra morar."
+      },
+      "when": {
+        "block": "pasture"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_68",
+      "text": {
+        "en_us": "{sound}. Who's in the pasture today? Let's go say hello, {trainer}.",
+        "pt_br": "{sound}. Quem tá no pasto hoje? Vamos lá dar oi, {trainer}."
+      },
+      "when": {
+        "block": "pasture"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gb_69",
+      "text": {
+        "en_us": "{sound}~ A bed. Soft, warm. I'll keep watch while you sleep, {trainer}.",
+        "pt_br": "{sound}~ Uma cama. Macia, quentinha. {trainer}, eu vigio enquanto você dorme."
+      },
+      "when": {
+        "home": "inside",
+        "block": "bed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gb_70",
+      "text": {
+        "en_us": "{sound}. It's late and there's a bed right there. Hint, hint.",
+        "pt_br": "{sound}. Tá tarde e tem uma cama bem ali. Só tô dizendo."
+      },
+      "when": {
+        "block": "bed",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Stingers, fangs, toxic wings. Small creatures fear me. Big ones should too.",
+        "pt_br": "{sound}. Ferrão, presa, asa tóxica. Criaturas pequenas me temem. As grandes deviam temer também."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Grass, Bug, Poison and Fairy barely touch me. Small but hard to stop.",
+        "pt_br": "{sound}. Lutador, Planta, Inseto, Veneno e Fada mal me atingem. Pequen{s:o|a|e} mas difícil de parar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Flying, Psychic and Rock. Things that burn me, eat me, outthink me or crush me. Many enemies.",
+        "pt_br": "{sound}. Fogo, Voador, Psíquico e Pedra. Coisas que me queimam, me comem, pensam melhor ou me esmagam. Muito inimigo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Bright colors mean \"don't touch.\" I have very bright colors. Take the hint, {trainer}.",
+        "pt_br": "{sound}. Cor forte quer dizer \"não toca\". Eu tenho cores muito fortes. Entende o recado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Every stinger is a warning. Every fang is a promise. I keep my promises.",
+        "pt_br": "{sound}. Cada ferrão é um aviso. Cada presa é uma promessa. Cumpro minhas promessas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I buzzed around the Villager's head for an hour. He swatted at nothing the whole time. Hehe. I was behind him.",
+        "pt_br": "{sound}. Zumbi em volta da cabeça do aldeão por uma hora. Ele deu tapa no nada o tempo todo. Hehe. Eu tava atrás dele."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Flowers have nectar. Some have toxins. I like the toxic ones better. More flavor.",
+        "pt_br": "{sound}. Flor tem néctar. Algumas têm toxina. Gosto mais das tóxicas. Mais sabor."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Birds. Always birds. They swoop down and snatch bugs. Not this bug. This bug stings.",
+        "pt_br": "{sound}. Pássaro. Sempre pássaro. Mergulham e levam inseto. Não esse inseto. Esse inseto pica."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Small, colorful and dangerous. The prettiest things in the forest are often the deadliest.",
+        "pt_br": "{sound}. Pequen{s:o|a|e}, colorid{s:o|a|e} e perigos{s:o|a|e}. As coisas mais bonitas da floresta muitas vezes são as mais mortais."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairy types think they're untouchable. Then they meet my stinger. Hehe.",
+        "pt_br": "{sound}. Tipos Fada acham que são intocáveis. Aí conhecem meu ferrão. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I keep my stinger tucked in when you're near, {trainer}. Every time. It's not comfortable. You're worth it.",
+        "pt_br": "{sound}. Recolho meu ferrão quando você tá perto, {trainer}. Toda vez. Não é confortável. Você vale."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My stinger is out and my patience is short. Don't swat at me, {trainer}. I swat back. Harder.",
+        "pt_br": "{sound}. Meu ferrão tá pra fora e minha paciência tá curta. Não me dá tapa, {trainer}. Eu devolvo. Mais forte."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wish I could land on your hand like a ladybug. But I'm not a ladybug. So I fly next to your ear and hum softly. That's my hug.",
+        "pt_br": "{sound}... queria poder pousar na sua mão igual uma joaninha. Mas não sou joaninha. Então voo do lado do seu ouvido e zumbo baixinho. Esse é meu abraço."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone screams when they see me. Every single time. I haven't even stung anyone today. Yet.",
+        "pt_br": "{sound}. Todo mundo grita quando me vê. Toda vez. Nem piquei ninguém hoje. Ainda."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hid in the Villager's flower pot. When he leaned in to smell the flowers... bzzzt! Hehe! He ran so fast!",
+        "pt_br": "{sound}. Me escondi no vaso de flor do aldeão. Quando ele se abaixou pra cheirar as flores... bzzzt! Hehe! Ele correu tão rápido!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A caterpillar was being hunted. I hovered over it with my stinger out. The hunter left. The caterpillar never knew.",
+        "pt_br": "{sound}. Uma lagarta tava sendo caçada. Fiquei pairando em cima dela com o ferrão pra fora. O caçador foi embora. A lagarta nem soube."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Buzz! Sting! Zip! Sting! I'm the fastest, nastiest bug in the forest! Hehe!",
+        "pt_br": "{sound}! Bzz! Pica! Zum! Pica! Sou o inseto mais rápido e mais malvado da floresta! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Bugs live short lives. Poison makes them shorter for others. I try to make my short life count. For you, mostly.",
+        "pt_br": "{sound}. Inseto vive pouco. Veneno faz os outros viverem menos ainda. Tento fazer minha vida curta valer. Por você, principalmente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny! Flowers open! Nectar time! And maybe some stinging! Hehe!",
+        "pt_br": "{sound}! Sol! Flor aberta! Hora do néctar! E talvez umas picadas! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Heavy drops. My wings get heavy. My venom washes off. I hate rain.",
+        "pt_br": "{sound}. Chuva. Gota pesada. Minhas asas ficam pesadas. Meu veneno lava. Odeio chuva."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I'll rest on a leaf near your tent. Anything that comes near... I'll know.",
+        "pt_br": "{sound}. Noite. Vou descansar numa folha perto da sua barraca. O que chegar perto... eu vou saber."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Humid forest! Toxic flowers! Prey everywhere! This place is perfect!",
+        "pt_br": "{sound}! Floresta úmida! Flor tóxica! Presa pra todo lado! Esse lugar é perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "biome": [
+          "jungle",
+          "swamp",
+          "forest"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Flowers. Let me check which ones are toxic. ...That one. And that one. Those are mine.",
+        "pt_br": "{sound}. Flores. Deixa eu ver quais são tóxicas. ...Essa. E essa. Essas são minhas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A beehive. Other stinging bugs. Rivals. Let's not get too close. For their sake.",
+        "pt_br": "{sound}. Uma colmeia. Outros insetos com ferrão. Rivais. Melhor não chegar perto. Pelo bem deles."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "block": "beehive"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Stinger ready. Bzzzt.",
+        "pt_br": "{sound}. Saí. Ferrão pronto. Bzzzt."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got stung. Now {foe} knows why bright colors mean danger. Hehe.",
+        "pt_br": "{sound}! {foe} levou picada. Agora {foe} sabe por que cor forte quer dizer perigo. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my wings. I'll be back. With twice the venom.",
+        "pt_br": "{sound}... {foe} queimou minhas asas. Volto. Com o dobro de veneno."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings torn, stinger dull, {trainer}. A leaf in the shade. Don't touch. Just let me rest.",
+        "pt_br": "{sound}... asas rasgadas, ferrão cego, {trainer}. Uma folha na sombra. Não encosta. Só me deixa descansar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a bug too. But {mate} doesn't sting. I'll do the stinging for both of us. Hehe.",
+        "pt_br": "{sound}. {mate} também é inseto. Mas {mate} não pica. Eu pico pelos dois. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ],
+        "mate_type": "bug"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Small and toxic, bright and dangerous. But I'll always fly on your side, {trainer}. Stinger out for your enemies.",
+        "pt_br": "{sound}. Pequen{s:o|a|e} e tóxic{s:o|a|e}, colorid{s:o|a|e} e perigos{s:o|a|e}. Mas sempre vou voar do seu lado, {trainer}. Ferrão pra fora pros seus inimigos."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Frost on my leaves, snow on my branches. I'm the tree that stays green in winter.",
+        "pt_br": "{sound}. Geada nas folhas, neve nos galhos. Sou a árvore que fica verde no inverno."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric and Ground barely bother me. My roots go deep, even in frozen soil.",
+        "pt_br": "{sound}. Água, Planta, Elétrico e Terrestre mal me incomodam. Minhas raízes vão fundo, até em solo congelado."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire types. Four times the pain. Melts my snow and burns my leaves. My worst nightmare.",
+        "pt_br": "{sound}. Tipos Fogo. Quatro vezes a dor. Derrete minha neve e queima minhas folhas. Meu pior pesadelo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. When I shake, snow falls from my branches. Like a little private blizzard.",
+        "pt_br": "{sound}. Quando eu me sacudo, cai neve dos meus galhos. Tipo uma nevasquinha particular."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Mountain pines grow slowly. Cold air, short summers. But they live for centuries. So do I, maybe.",
+        "pt_br": "{sound_long}. Pinheiros de montanha crescem devagar. Ar frio, verão curto. Mas vivem séculos. Eu também, talvez."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I dropped snow on the Villager from my branches. He looked up at the sky, confused! Hehe~",
+        "pt_br": "{sound}~ Larguei neve no aldeão dos meus galhos. Ele olhou pro céu, confuso! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... summer is hard for me. Too warm. My snow melts and I feel bare.",
+        "pt_br": "{sound}... verão é difícil pra mim. Quente demais. Minha neve derrete e meus galhos ficam vazios."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Berries freeze on my branches and stay sweet all winter. Want one, {trainer}? It's a frozen treat.",
+        "pt_br": "{sound}. As frutas congelam nos meus galhos e ficam doces o inverno todo. Quer uma, {trainer}? É uma sobremesa gelada."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Snow is a blanket for the ground. And for me. Winter is my favorite season. Obviously.",
+        "pt_br": "{sound}. Neve é um cobertor pro chão. E pra mim. Inverno é minha estação favorita. Óbvio."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Small creatures shelter under my branches during snowstorms. I hold the weight so they don't have to.",
+        "pt_br": "{sound}. Bichinhos se abrigam debaixo dos meus galhos nas nevascas. Eu seguro o peso pra eles não precisarem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Even in the coldest blizzard, I stay green. Same with how I feel about you, {trainer}.",
+        "pt_br": "{sound}~ Até na nevasca mais fria, eu fico verde. Igual o que eu sinto por você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold branches, colder mood. Leave me alone in the snow, {trainer}.",
+        "pt_br": "{sound}. Galhos frios, humor mais frio. Me deixa sozinh{s:o|a|e} na neve, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Snowstorm? Stand under my branches, {trainer}. I'll keep the snow off you. Promise!",
+        "pt_br": "{sound}~ Nevasca? Fica debaixo dos meus galhos, {trainer}. Seguro a neve longe de você. Prometo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too warm. My frost is dripping. My mood is dripping. Everything is dripping.",
+        "pt_br": "{sound}. Quente demais. Minha geada tá pingando. Meu humor tá pingando. Tudo tá pingando."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood still in the snow and a Villager thought I was a decorated tree! He put a ribbon on me! Hehe!",
+        "pt_br": "{sound}! Fiquei parad{s:o|a|e} na neve e um aldeão achou que eu era uma árvore decorada! Colocou uma fita em mim! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Birds nest in my branches in winter. I stand very still so I don't shake them out. All night.",
+        "pt_br": "{sound}. Os pássaros fazem ninho nos meus galhos no inverno. Fico bem parad{s:o|a|e} pra não derrubar eles. A noite toda."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Snow! Let's make a snow Pokémon! I'll make the leaves! You make the face, {trainer}!",
+        "pt_br": "{sound}! Neve! Vamos fazer um Pokémon de neve! Eu faço as folhas! Você faz a cara, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Other trees sleep through winter. I stay awake and green. Sometimes I wonder what I'm missing in those dreams.",
+        "pt_br": "{sound}. As outras árvores dormem no inverno. Eu fico acordad{s:o|a|e} e verde. Às vezes me pergunto o que tô perdendo nesses sonhos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! Fresh snow on my branches! I'm so pretty right now! Look at me, {trainer}!",
+        "pt_br": "{sound}! Neve! Neve fresquinha nos galhos! Tô tão bonit{s:o|a|e} agora! Olha pra mim, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... hot. My snow is melting off. I'm just a sad little tree now. Shade, please.",
+        "pt_br": "{sound}... quente. Minha neve tá derretendo. Agora sou só uma arvorezinha triste. Sombra, por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Cold, clear night. Stars between my branches. Winter nights are the most beautiful.",
+        "pt_br": "{sound}~ Noite fria e limpa. Estrelas entre meus galhos. Noite de inverno é a mais bonita."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Snowy forest! Pine trees everywhere! These are my cousins! Hello, everyone!",
+        "pt_br": "{sound}! Floresta nevada! Pinheiro pra todo lado! Esses são meus primos! Oi, pessoal!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "biome": [
+          "snowy",
+          "taiga",
+          "grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Fire. Even a small one. Keep it far from me, {trainer}. Snow and leaves both hate it.",
+        "pt_br": "{sound}. Fogo. Mesmo um pequeno. Mantém longe de mim, {trainer}. Neve e folha odeiam."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "block": [
+          "campfire",
+          "fire"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Too hot! Fire everywhere! I'm melting and burning at the same time! Out, {trainer}!",
+        "pt_br": "{sound}! Quente demais! Fogo pra todo lado! Tô derretendo e queimando ao mesmo tempo! Pra fora, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Shaking off the snow. Ready.",
+        "pt_br": "{sound}~ Saí. Sacudindo a neve. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got buried in a blizzard! Winter wins!",
+        "pt_br": "{sound}! Uma nevasca soterrou {foe}! O inverno venceu!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought fire. Of course. Snow melted, leaves burned. Worst day.",
+        "pt_br": "{sound}... {foe} trouxe fogo. Claro. Neve derretida, folhas queimadas. Pior dia."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my branches are drooping, {trainer}. Somewhere cold and quiet. Please.",
+        "pt_br": "{sound}... meus galhos tão caindo, {trainer}. Um lugar frio e quieto. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is friendly but very warm. I stand upwind. Far upwind.",
+        "pt_br": "{sound}. {mate} é simpátic{m:o|a|e} mas muito quente. Fico contra o vento. Bem longe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Evergreen, even in the snow. That's my promise, {trainer}. I don't wilt.",
+        "pt_br": "{sound}. Sempre verde, até na neve. Essa é minha promessa, {trainer}. Eu não murcho."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

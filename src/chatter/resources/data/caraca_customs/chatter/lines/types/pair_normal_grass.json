@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My coat changes with the seasons. Same body, new colors. I like being reminded that change is normal.",
+        "pt_br": "{sound}. Meu pelo muda com as estações. Mesmo corpo, cores novas. Gosto de lembrar que mudar é normal."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}~ Spring makes me bloom a little. Don't stare. Okay, you can stare. A little.",
+        "pt_br": "{sound}~ A primavera me faz florescer um pouquinho. Não encara. Tá, pode encarar. Um pouco."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass under my feet, grass on my back. I'm basically a walking meadow, {trainer}.",
+        "pt_br": "{sound}. Grama nos pés, grama nas costas. Eu sou basicamente um campo que anda, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Which season am I in today? I can never tell until I look at my coat.",
+        "pt_br": "{sound}. Em que estação eu tô hoje? Nunca sei até olhar meu pelo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Forest Pokémon notice small things. A broken twig, a bent flower. Someone passed here before us.",
+        "pt_br": "{sound}. Pokémon da floresta reparam nas coisas pequenas. Um graveto quebrado, uma flor torta. Alguém passou aqui antes da gente."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. My antlers grow leaves. Other Pokémon have horns. Mine have a garden.",
+        "pt_br": "{sound}. Meus chifres dão folha. Outros Pokémon têm chifres. Os meus têm um jardim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I nibbled the grass and it nibbled back. Okay, it didn't. But it felt like it.",
+        "pt_br": "{sound}~ Mordisquei a grama e ela mordiscou de volta. Tá, não mordiscou. Mas pareceu."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... a field was cut down near here. I can still smell the green that used to be there.",
+        "pt_br": "{sound}... um campo foi cortado aqui perto. Ainda sinto o cheiro do verde que tinha ali."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Simple food, simple sun, simple sleep. Plants and plain Pokémon understand each other.",
+        "pt_br": "{sound}. Comida simples, sol simples, sono simples. Plantas e Pokémon comuns se entendem."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Stay still and listen, {trainer}. The whole forest is breathing. Hear it?",
+        "pt_br": "{sound}. Fica parad{t:o|a|e} e escuta, {trainer}. A floresta toda tá respirando. Ouve?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Which season do you like best on me, {trainer}? I'll try to stay in it longer. Just for you.",
+        "pt_br": "{sound}~ Em qual estação você mais gosta de mim, {trainer}? Vou tentar ficar nela mais tempo. Só por você."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... I've been in autumn colors for a while now. I wonder why. Hmm.",
+        "pt_br": "{sound}... tô nas cores de outono faz um tempo. Me pergunto por quê. Hmm."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I grew a little flower on my back. It's for you. You can't take it, but you can look at it anytime.",
+        "pt_br": "{sound}~ Fiz uma florzinha crescer nas minhas costas. É pra você. Não dá pra tirar, mas pode olhar quando quiser."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop picking the flowers off my back. They're not decorations. They're me.",
+        "pt_br": "{sound}. Para de arrancar as flores das minhas costas. Não são enfeite. Sou eu."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hid in the tall grass and the Villager walked right past me. Twice. Hehe.",
+        "pt_br": "{sound}. Me escondi no mato alto e o aldeão passou do meu lado. Duas vezes. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Let's walk around the sprouts, {trainer}. They're small now. One day they'll shade someone.",
+        "pt_br": "{sound}. Vamos dar a volta nos brotinhos, {trainer}. Eles são pequenos agora. Um dia vão fazer sombra pra alguém."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Leap over the bushes with me! I'm a deer, I'm a meadow, I'm the wind! Wheee!",
+        "pt_br": "{sound}! Pula os arbustos comigo! Eu sou um cervo, sou um campo, sou o vento! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. My coat dies every autumn and comes back every spring. Maybe that's what being alive is.",
+        "pt_br": "{sound}. Meu pelo morre todo outono e volta toda primavera. Talvez seja isso, estar viv{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain on my back. My leaves are drinking. My fur is complaining. Mostly happy, though.",
+        "pt_br": "{sound}~ Chuva nas costas. Minhas folhas tão bebendo. Meu pelo tá reclamando. No geral, feliz."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sunshine! My leaves are buzzing! I could run across this whole field!",
+        "pt_br": "{sound}! Sol! Minhas folhas tão vibrando! Eu podia correr esse campo inteiro!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Snow on my back. My winter coat. I'm quieter in winter. I like it, though.",
+        "pt_br": "{sound}. Neve nas costas. Meu pelo de inverno. Fico mais quiet{s:o|a|e} no inverno. Mas gosto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ A forest with flowers! I fit right in. Can you even find me, {trainer}?",
+        "pt_br": "{sound}~ Uma floresta com flores! Eu me misturo direitinho. Você consegue me achar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "biome": [
+          "forest",
+          "flower_forest",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Night in the meadow. My leaves close up and my ears stay open. Sleep, {trainer}.",
+        "pt_br": "{sound}. Noite no campo. Minhas folhas fecham e minhas orelhas ficam abertas. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Flowers right here. They smell like spring. Let's stop for a moment, {trainer}?",
+        "pt_br": "{sound}~ Flores bem aqui. Têm cheiro de primavera. Vamos parar um pouquinho, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Fresh air, open grass. My coat is already happier.",
+        "pt_br": "{sound}~ Saí. Ar fresco, grama aberta. Meu pelo já tá mais feliz."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} didn't expect a meadow to charge back! Surprise!",
+        "pt_br": "{sound}! {foe} não esperava que um campo fosse atacar de volta! Surpresa!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} trampled me like a field. Fields grow back. So will I.",
+        "pt_br": "{sound}... {foe} me pisoteou feito um campo. Campos voltam a crescer. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my leaves are drooping, {trainer}. Some sun and some rest. That's all I need.",
+        "pt_br": "{sound}... minhas folhas tão caídas, {trainer}. Um pouco de sol e descanso. É tudo que eu preciso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. Those animals eat grass. I am grass. Partly. Let's keep walking, {trainer}.",
+        "pt_br": "{sound}. Esses bichos comem grama. Eu sou grama. Em parte. Vamos continuar andando, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ],
+        "near": [
+          "sheep",
+          "cow",
+          "goat"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Every season is a different me. You've seen how many already, {trainer}? I've lost count.",
+        "pt_br": "{sound}. Cada estação é um eu diferente. Quantos você já viu, {trainer}? Perdi a conta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

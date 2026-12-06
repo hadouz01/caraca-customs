@@ -1,0 +1,512 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I fly with the blizzard. Snow follows my wings wherever I go.",
+        "pt_br": "{sound}~ Voo com a nevasca. A neve segue minhas asas aonde eu for."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass and Bug barely touch me. Ground can't touch me at all. I fly above the frozen world.",
+        "pt_br": "{sound}. Planta e Inseto mal me atingem. Terrestre nem encosta. Voo acima do mundo congelado."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Rock types. Four times the pain. Fire, Electric and Steel too. My wings are fragile ice.",
+        "pt_br": "{sound}. Tipos Pedra. Quatro vezes a dor. Fogo, Elétrico e Aço também. Minhas asas são gelo frágil."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. When I flap my wings, the air freezes into tiny crystals. Look. They sparkle as they fall.",
+        "pt_br": "{sound}. Quando eu bato as asas, o ar congela em cristaizinhos. Olha. Eles brilham enquanto caem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Old legends say a bird of ice brings winter to the world. I'm smaller than that. But I bring a little winter too.",
+        "pt_br": "{sound_long}. Lendas antigas dizem que um pássaro de gelo traz o inverno pro mundo. Sou menor que isso. Mas trago um pouquinho de inverno também."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I flew over the village and made it snow on one house only! The Villager is so confused! Hehe!",
+        "pt_br": "{sound}~ Voei por cima da vila e fiz nevar só numa casa! O aldeão tá tão confuso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Snowflakes are all different. I've been trying to find two the same. Years of searching. Nothing yet.",
+        "pt_br": "{sound}. Floco de neve é tudo diferente. Tô tentando achar dois iguais. Anos procurando. Nada ainda."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Gliding on frozen wind! It's so smooth! Like sliding on ice in the sky!",
+        "pt_br": "{sound}! Planando no vento congelado! É tão liso! Tipo escorregar no gelo no céu!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. My feathers are frost. Beautiful, but they break if I'm careless. I fly carefully. Gracefully.",
+        "pt_br": "{sound}. Minhas penas são geada. Bonitas, mas quebram se eu me descuidar. Voo com cuidado. Com elegância."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... summer is coming. My wings drip. I'll have to fly north soon. Will you come, {trainer}?",
+        "pt_br": "{sound}... o verão tá chegando. Minhas asas pingam. Vou ter que voar pro norte logo. Você vem, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd leave the coldest peak in the world to fly next to you, {trainer}. Even somewhere warm. Even for a little while.",
+        "pt_br": "{sound}~ Eu deixaria o pico mais frio do mundo pra voar do seu lado, {trainer}. Até num lugar quente. Mesmo que só um pouquinho."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold wind, cold mood. Don't expect warmth from me today, {trainer}.",
+        "pt_br": "{sound}. Vento frio, humor frio. Não espera calor de mim hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hot day? I'll fly over you and make it snow a little. Just enough to cool you down, {trainer}!",
+        "pt_br": "{sound}~ Dia quente? Voo por cima de você e faço nevar um pouquinho. Só o bastante pra te refrescar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too warm. My wings are dripping. And everyone keeps asking me to make snow. I'm not a machine.",
+        "pt_br": "{sound}. Quente demais. Minhas asas tão pingando. E todo mundo fica pedindo pra eu fazer neve. Não sou máquina."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made it snow on the Villager's laundry! It's all frozen stiff now! Hehe!",
+        "pt_br": "{sound}! Fiz nevar nas roupas do aldeão no varal! Tão todas congeladas agora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small bird was lost in the blizzard. I flew beside it until the storm passed. Wings together.",
+        "pt_br": "{sound}. Um passarinho tava perdido na nevasca. Voei do lado dele até a tempestade passar. Asa com asa."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Faster! Higher! Snow trail behind me! I'm a comet made of winter! Wheee!",
+        "pt_br": "{sound}! Mais rápido! Mais alto! Rastro de neve atrás de mim! Sou um cometa feito de inverno! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every snowflake falls once and melts. I make thousands every day. Do they mind? I hope not.",
+        "pt_br": "{sound}. Cada floco de neve cai uma vez e derrete. Eu faço milhares por dia. Será que eles se importam? Espero que não."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! The sky is my color today! Let me fly in it, {trainer}!",
+        "pt_br": "{sound}! Neve! O céu tá da minha cor hoje! Me deixa voar nela, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... hot sun, no clouds. I can feel my feathers softening. Shade, please. Quickly.",
+        "pt_br": "{sound}... sol quente, sem nuvem. Sinto minhas penas amolecendo. Sombra, por favor. Rápido."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Cold, clear night. Stars like ice crystals. I'll fly a little circle around you, {trainer}. Watch the frost fall.",
+        "pt_br": "{sound}~ Noite fria e limpa. Estrelas feito cristal de gelo. Vou voar um circulozinho em volta de você, {trainer}. Olha a geada caindo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Ice spikes! Frozen peaks! The perfect sky to fly in! I'm home!",
+        "pt_br": "{sound}! Espinho de gelo! Pico congelado! O céu perfeito pra voar! Tô em casa!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "biome": [
+          "frozen_peaks",
+          "snowy",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. No sky. No wind. Just rock. My wings feel heavy here. Let's go up soon.",
+        "pt_br": "{sound}. Sem céu. Sem vento. Só pedra. Minhas asas ficam pesadas aqui. Vamos subir logo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Fire! My wings! Back! Back! I'm going up where it's cold!",
+        "pt_br": "{sound}! Fogo! Minhas asas! Pra trás! Pra trás! Vou subir onde é frio!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out. Wings spread. Frost falling. Ready.",
+        "pt_br": "{sound}~ Saí. Asas abertas. Geada caindo. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got caught in my blizzard! Winter wins!",
+        "pt_br": "{sound}! Minha nevasca prendeu {foe}! O inverno vence!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw a rock and shattered my wing. That hurt more than it should.",
+        "pt_br": "{sound}... {foe} jogou uma pedra e estilhaçou minha asa. Doeu mais do que devia."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings cracked, {trainer}. Take me somewhere high and cold. I'll heal there.",
+        "pt_br": "{sound}... asas rachadas, {trainer}. Me leva pra um lugar alto e frio. Lá eu me curo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is nice. But {mate} is warm. I'll fly a little higher than {mate}. Just in case.",
+        "pt_br": "{sound}. {mate} é legal. Mas {mate} é quente. Vou voar um pouco mais alto que {mate}. Por garantia."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Winter wings, frozen heart that still feels everything. I'll bring you snow on the hottest days, {trainer}.",
+        "pt_br": "{sound}~ Asas de inverno, coração congelado que ainda sente tudo. Trago neve pra você nos dias mais quentes, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

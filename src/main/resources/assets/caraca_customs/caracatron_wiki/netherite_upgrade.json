@@ -1,0 +1,112 @@
+{
+  "category": "crafting",
+  "group": "netherite",
+  "tier": "moderate",
+  "subject": [
+    "minecraft:netherite_sword",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots"
+  ],
+  "order": 40,
+  "title": {
+    "en_us": "Netherite Upgrade",
+    "pt_br": "Melhoria de Netherite"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Diamond gear becomes netherite on the **{item:minecraft:smithing_table}**: the **{item:minecraft:netherite_upgrade_smithing_template}**, the diamond item and a **{item:minecraft:netherite_ingot}**. It keeps its enchantments.",
+        "pt_br": "Equipamentos de diamante viram netherite na **{item:minecraft:smithing_table}**: o **{item:minecraft:netherite_upgrade_smithing_template}**, o item de diamante e um **{item:minecraft:netherite_ingot}**. Ele mantém os encantamentos."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "items",
+      "items": [
+        "minecraft:netherite_upgrade_smithing_template",
+        [
+          "minecraft:diamond_sword",
+          "minecraft:diamond_pickaxe",
+          "minecraft:diamond_axe",
+          "minecraft:diamond_shovel",
+          "minecraft:diamond_hoe",
+          "minecraft:diamond_helmet",
+          "minecraft:diamond_chestplate",
+          "minecraft:diamond_leggings",
+          "minecraft:diamond_boots"
+        ],
+        "minecraft:netherite_ingot",
+        [
+          "minecraft:netherite_sword",
+          "minecraft:netherite_pickaxe",
+          "minecraft:netherite_axe",
+          "minecraft:netherite_shovel",
+          "minecraft:netherite_hoe",
+          "minecraft:netherite_helmet",
+          "minecraft:netherite_chestplate",
+          "minecraft:netherite_leggings",
+          "minecraft:netherite_boots"
+        ]
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The template is found in bastion remnants, in the Nether. A crafting table turns one template, 7 diamonds and netherrack into two templates.",
+        "pt_br": "O molde é encontrado em ruínas de bastião, no Nether. A bancada transforma um molde, 7 diamantes e netherrack em dois moldes."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "minecraft:netherite_upgrade_smithing_template"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Netherite ingots come from 4 netherite scraps and 4 gold ingots. The scraps come from smelting ancient debris.",
+        "pt_br": "Os lingotes de netherite vêm de 4 fragmentos de netherite e 4 lingotes de ouro. Os fragmentos vêm de fundir detritos ancestrais."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "minecraft:netherite_ingot"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

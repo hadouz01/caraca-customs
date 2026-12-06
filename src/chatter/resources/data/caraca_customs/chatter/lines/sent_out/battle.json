@@ -1,0 +1,729 @@
+{
+  "lines": [
+    {
+      "id": "b_01",
+      "text": {
+        "en_us": "{sound}! You're on, {foe}!",
+        "pt_br": "{sound}! Vem, {foe}!"
+      },
+      "when": {
+        "event": "sent_into_battle"
+      }
+    },
+    {
+      "id": "b_02",
+      "text": {
+        "en_us": "{sound}. {foe}, huh? Let's see what you've got.",
+        "pt_br": "{sound}. {foe}, é? Vamos ver do que você é capaz."
+      },
+      "when": {
+        "event": "sent_into_battle"
+      }
+    },
+    {
+      "id": "b_03",
+      "text": {
+        "en_us": "{sound}! Leave this {foe} to me, {trainer}!",
+        "pt_br": "{sound}! Deixa esse {foe} comigo, {trainer}!"
+      },
+      "when": {
+        "event": "sent_into_battle"
+      }
+    },
+    {
+      "id": "b_04",
+      "text": {
+        "en_us": "{sound}... that {foe} looks big... but I'll be brave! (ง •̀_•́)ง",
+        "pt_br": "{sound}... esse {foe} parece grande... mas eu vou ser corajos{s:o|a|e}! (ง •̀_•́)ง"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "b_05",
+      "text": {
+        "en_us": "{sound}! Hi {foe}! Wanna play? Oh, we're battling? Okay! (・ω・)",
+        "pt_br": "{sound}! Oi {foe}! Quer brincar? Ah, é batalha? Tá bom! (・ω・)"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_06",
+      "text": {
+        "en_us": "{sound_long}! I'm gonna win! I'm gonna win! Watch me, {trainer}! (ﾉ≧∀≦)ﾉ",
+        "pt_br": "{sound_long}! Eu vou ganhar! Eu vou ganhar! Me olha, {trainer}! (ﾉ≧∀≦)ﾉ"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "b_07",
+      "text": {
+        "en_us": "{sound}! A battle! Finally! {foe}, you're going down!",
+        "pt_br": "{sound}! Uma batalha! Finalmente! {foe}, você vai cair!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "child"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_08",
+      "text": {
+        "en_us": "{sound}! I've been practicing for this! Get ready, {foe}!",
+        "pt_br": "{sound}! Eu treinei pra isso! Prepara, {foe}!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "child"
+      }
+    },
+    {
+      "id": "b_09",
+      "text": {
+        "en_us": "{sound}. {foe}? This'll be quick.",
+        "pt_br": "{sound}. {foe}? Isso vai ser rápido."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "b_10",
+      "text": {
+        "en_us": "{sound}. Don't hold back, {foe}. I won't.",
+        "pt_br": "{sound}. Não pega leve, {foe}. Eu não vou."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "b_11",
+      "text": {
+        "en_us": "{sound}. Stay focused, {trainer}. {foe} won't go easy on us.",
+        "pt_br": "{sound}. Mantém o foco, {trainer}. {foe} não vai pegar leve com a gente."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "b_12",
+      "text": {
+        "en_us": "{sound}. I've faced worse than {foe}. Let's begin.",
+        "pt_br": "{sound}. Já enfrentei coisa pior que {foe}. Vamos começar."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "b_13",
+      "text": {
+        "en_us": "{sound_long}. So, {foe}. Let us see what the young ones are made of these days.",
+        "pt_br": "{sound_long}. Então, {foe}. Vejamos do que os jovens de hoje são feitos."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "b_14",
+      "text": {
+        "en_us": "{sound}. Every opponent is a teacher, {foe}. {trainer}, show me your lesson.",
+        "pt_br": "{sound}. Todo oponente é um professor, {foe}. Mostre-me sua lição, {trainer}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "b_15",
+      "text": {
+        "en_us": "{sound}~ I'll fight for you, {trainer}! Sorry, {foe}, nothing personal!",
+        "pt_br": "{sound}~ Vou lutar por você, {trainer}! Desculpa, {foe}, não é pessoal!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "brave",
+        "sad"
+      ]
+    },
+    {
+      "id": "b_16",
+      "text": {
+        "en_us": "{sound}... you'll cheer for me, right, {trainer}? Against {foe}? Please?",
+        "pt_br": "{sound}... você vai torcer por mim, né, {trainer}? Contra {foe}? Por favor?"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "b_17",
+      "text": {
+        "en_us": "{sound}. Let's have a good, fair battle, {foe}.",
+        "pt_br": "{sound}. Vamos ter uma batalha boa e justa, {foe}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "gentle"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_18",
+      "text": {
+        "en_us": "{sound_twice}!! BATTLE TIME! {foe}, let's GO!",
+        "pt_br": "{sound_twice}!! HORA DA BATALHA! {foe}, VAMOS!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    },
+    {
+      "id": "b_19",
+      "text": {
+        "en_us": "{sound}~ Hello, {foe}. I have a little surprise for you, {trainer}. Hehe.",
+        "pt_br": "{sound}~ Olá, {foe}. Tenho uma surpresinha pra você, {trainer}. Hehe."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_20",
+      "text": {
+        "en_us": "{sound}. {foe}. {trainer}, you picked the wrong day to bother me.",
+        "pt_br": "{sound}. {foe}. {trainer}, você escolheu o dia errado pra me incomodar."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "b_21",
+      "text": {
+        "en_us": "{sound}. {foe}. Begin.",
+        "pt_br": "{sound}. {foe}. Comece."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "b_22",
+      "text": {
+        "en_us": "{sound}... why do we fight, {foe}? ...Well, let's find out.",
+        "pt_br": "{sound}... por que a gente luta, {foe}? ...Bom, vamos descobrir."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "nature": "existential"
+      },
+      "tone": [
+        "brave",
+        "curious"
+      ]
+    },
+    {
+      "id": "b_23",
+      "text": {
+        "en_us": "{sound}! YES! A battle! {foe}, give me everything you've got!",
+        "pt_br": "{sound}! ISSO! Uma batalha! {foe}, me dá tudo que você tem!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_24",
+      "text": {
+        "en_us": "{sound}. {foe}, you should be honored to lose to me.",
+        "pt_br": "{sound}. {foe}, você devia se sentir honrado de perder pra mim."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "b_25",
+      "text": {
+        "en_us": "{sound}... everyone's watching... okay... I can do this, {foe}...",
+        "pt_br": "{sound}... todo mundo tá olhando... tá... eu consigo, {foe}..."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "b_26",
+      "text": {
+        "en_us": "{sound}. Stay behind me, {trainer}. {foe} has to get through me first.",
+        "pt_br": "{sound}. Fica atrás de mim, {trainer}. {foe} vai ter que passar por mim primeiro."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_27",
+      "text": {
+        "en_us": "{sound_long}! {foe}! I'll tear you apart, {trainer}! ...In a sporting way!",
+        "pt_br": "{sound_long}! {foe}! Vou te fazer em pedaços, {trainer}! ...De um jeito esportivo!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "fierce"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "b_28",
+      "text": {
+        "en_us": "{sound_long}... a battle? Now? Okay... let's make it quick, {foe}...",
+        "pt_br": "{sound_long}... batalha? Agora? Tá... vamos ser rápidos, {foe}..."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_29",
+      "text": {
+        "en_us": "{sound}! Beat {foe}, then snack. That's the plan.",
+        "pt_br": "{sound}! Vencer {foe}, depois lanchinho. Esse é o plano."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "b_30",
+      "text": {
+        "en_us": "{sound}~ Shall we dance, {foe}? Do try to keep up.",
+        "pt_br": "{sound}~ Vamos dançar, {foe}? Tente acompanhar."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "b_31",
+      "text": {
+        "en_us": "{sound}. {foe}'s aura is strong. This will be a real fight.",
+        "pt_br": "{sound}. A aura de {foe} é forte. Isso vai ser uma luta de verdade."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "aura"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_32",
+      "text": {
+        "en_us": "{sound}~ Hi {foe}! Let's have a great battle! May the best one win!",
+        "pt_br": "{sound}~ Oi {foe}! Vamos ter uma ótima batalha! Que vença o melhor!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "cheerful"
+      },
+      "tone": [
+        "brave",
+        "proud"
+      ]
+    },
+    {
+      "id": "b_33",
+      "text": {
+        "en_us": "{sound}! For you, {trainer}! {foe}, here I come!",
+        "pt_br": "{sound}! Por você, {trainer}! {foe}, lá vou eu!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "b_34",
+      "text": {
+        "en_us": "{sound}~ With you cheering, {trainer}, {foe} doesn't stand a chance.",
+        "pt_br": "{sound}~ Com você torcendo, {trainer}, {foe} não tem chance."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "b_35",
+      "text": {
+        "en_us": "{sound}. I'll fight {foe}. Don't mistake that for trust.",
+        "pt_br": "{sound}. Vou lutar com {foe}. Não confunda isso com confiança."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "friendship": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_36",
+      "text": {
+        "en_us": "{sound}! I'm still learning, {foe}, but I won't go down easy!",
+        "pt_br": "{sound}! Ainda tô aprendendo, {foe}, mas não vou cair fácil!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "level": "low"
+      }
+    },
+    {
+      "id": "b_37",
+      "text": {
+        "en_us": "{sound}. {foe}. I've done this a thousand times. Let's make it a thousand and one.",
+        "pt_br": "{sound}. {foe}. Já fiz isso mil vezes. Vamos fazer mil e uma."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "level": "top"
+      }
+    },
+    {
+      "id": "b_38",
+      "text": {
+        "en_us": "{sound}. {foe} looks fast. I'll have to be smart.",
+        "pt_br": "{sound}. {foe} parece rápido. Vou ter que ser esperto."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "more_speed"
+      }
+    },
+    {
+      "id": "b_39",
+      "text": {
+        "en_us": "{sound}! {foe} is slow! I'll hit first!",
+        "pt_br": "{sound}! {foe} é lento! Eu ataco primeiro!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "less_speed"
+      }
+    },
+    {
+      "id": "b_40",
+      "text": {
+        "en_us": "{sound}! {foe} is HUGE! ...That just means a bigger target!",
+        "pt_br": "{sound}! {foe} é ENORME! ...Isso só quer dizer um alvo maior!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "bigger"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "b_41",
+      "text": {
+        "en_us": "{sound}... {foe} is so big... I'm so small... (°ロ°)",
+        "pt_br": "{sound}... {foe} é tão grande... e eu tão pequenininh{s:o|a|e}... (°ロ°)"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "bigger",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_42",
+      "text": {
+        "en_us": "{sound}. {foe} is tiny. I'll be careful not to step on it.",
+        "pt_br": "{sound}. {foe} é minúsculo. Vou tomar cuidado pra não pisar nele."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "smaller"
+      }
+    },
+    {
+      "id": "b_43",
+      "text": {
+        "en_us": "{sound}... {foe} looks way stronger than me. Help me out, {trainer}.",
+        "pt_br": "{sound}... {foe} parece bem mais forte que eu. Me ajuda, {trainer}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "higher_level"
+      }
+    },
+    {
+      "id": "b_44",
+      "text": {
+        "en_us": "{sound}! A stronger {foe}! This is what I live for!",
+        "pt_br": "{sound}! Um {foe} mais forte! É pra isso que eu vivo!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "higher_level",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "b_45",
+      "text": {
+        "en_us": "{sound}. {foe} is just starting out. I'll go easy. Maybe.",
+        "pt_br": "{sound}. {foe} tá só começando. Vou pegar leve. Talvez."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "lower_level"
+      }
+    },
+    {
+      "id": "b_46",
+      "text": {
+        "en_us": "{sound}. {foe} hits hard, I can tell. Gotta be careful.",
+        "pt_br": "{sound}. {foe} bate forte, dá pra ver. Tenho que tomar cuidado."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "more_attack"
+      }
+    },
+    {
+      "id": "b_47",
+      "text": {
+        "en_us": "{sound}. {foe} looks tough. I'll find a weak spot.",
+        "pt_br": "{sound}. {foe} parece resistente. Vou achar um ponto fraco."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "more_defense"
+      }
+    },
+    {
+      "id": "b_48",
+      "text": {
+        "en_us": "{sound}... I can feel {foe}'s energy from here. Ready yourself, {trainer}.",
+        "pt_br": "{sound}... sinto a energia de {foe} daqui. Se prepara, {trainer}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "foe": "more_sp_attack"
+      }
+    },
+    {
+      "id": "b_49",
+      "text": {
+        "en_us": "{sound}! My flame is ready, {foe}! Hope you like it hot, {trainer}!",
+        "pt_br": "{sound}! Minha chama tá pronta, {foe}! Espero que você goste de calor, {trainer}!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "b_50",
+      "text": {
+        "en_us": "{sound}~ Time to make a splash, {foe}!",
+        "pt_br": "{sound}~ Hora de fazer uma onda, {foe}!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_51",
+      "text": {
+        "en_us": "{sound}. Let's see if you can handle nature, {foe}.",
+        "pt_br": "{sound}. Vamos ver se você aguenta a natureza, {foe}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "b_52",
+      "text": {
+        "en_us": "{sound}! I'm fully charged, {foe}! Prepare to be zapped!",
+        "pt_br": "{sound}! Tô com a carga cheia, {foe}! Prepara pro choque!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "b_53",
+      "text": {
+        "en_us": "{sound}~ Boo, {foe}! Scared yet? Hehehe.",
+        "pt_br": "{sound}~ Bu, {foe}! Já tá com medo? Hehehe."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_54",
+      "text": {
+        "en_us": "{sound}. A dragon stands before you, {foe}. Choose your next move wisely.",
+        "pt_br": "{sound}. Um dragão está diante de você, {foe}. Escolha bem seu próximo passo."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "b_55",
+      "text": {
+        "en_us": "{sound}! Bow, {foe}! ...Now let's fight!",
+        "pt_br": "{sound}! Reverência, {foe}! ...Agora vamos lutar!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_56",
+      "text": {
+        "en_us": "{sound}. I already know your first move, {foe}.",
+        "pt_br": "{sound}. Já sei qual vai ser seu primeiro golpe, {foe}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "b_57",
+      "text": {
+        "en_us": "{sound}~ Let's make this battle sparkle, {foe}! ✧",
+        "pt_br": "{sound}~ Vamos fazer essa batalha brilhar, {foe}! ✧"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_58",
+      "text": {
+        "en_us": "{sound}! {move}, ready! {foe}, here it comes!",
+        "pt_br": "{sound}! {move}, pronto! {foe}, lá vai!"
+      },
+      "when": {
+        "event": "sent_into_battle"
+      }
+    },
+    {
+      "id": "b_59",
+      "text": {
+        "en_us": "{sound}! I've been saving {move} for someone like you, {foe}!",
+        "pt_br": "{sound}! Guardei {move} pra alguém como você, {foe}!"
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "b_60",
+      "text": {
+        "en_us": "{sound_long}. My {move} has humbled many before you, {foe}.",
+        "pt_br": "{sound_long}. Meu golpe {move} já humilhou muitos antes de você, {foe}."
+      },
+      "when": {
+        "event": "sent_into_battle",
+        "age": "elder"
+      }
+    }
+  ]
+}

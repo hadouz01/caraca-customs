@@ -1,0 +1,56 @@
+{
+  "category": "crafting",
+  "group": "sleeping",
+  "tier": "novice",
+  "subject": [
+    "comforts:sleeping_bag_white",
+    "comforts:sleeping_bag_orange",
+    "comforts:sleeping_bag_magenta",
+    "comforts:sleeping_bag_light_blue",
+    "comforts:sleeping_bag_yellow",
+    "comforts:sleeping_bag_lime",
+    "comforts:sleeping_bag_pink",
+    "comforts:sleeping_bag_gray",
+    "comforts:sleeping_bag_light_gray",
+    "comforts:sleeping_bag_cyan",
+    "comforts:sleeping_bag_purple",
+    "comforts:sleeping_bag_blue",
+    "comforts:sleeping_bag_brown",
+    "comforts:sleeping_bag_green",
+    "comforts:sleeping_bag_red",
+    "comforts:sleeping_bag_black"
+  ],
+  "order": 3,
+  "title": {
+    "en_us": "Sleeping Bags",
+    "pt_br": "Sacos de Dormir"
+  },
+  "requires": [
+    "comforts"
+  ],
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **Comforts** mod adds sleeping bags: put one down and right click it at night to skip to the morning, like a bed, but **without changing your respawn point**. Good for trips far from home.",
+        "pt_br": "O mod **Comforts** adiciona sacos de dormir: coloque um no chão e clique com o botão direito à noite para pular para a manhã, como uma cama, mas **sem mudar o seu ponto de respawn**. Bom para viagens longe de casa."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The same rules as a bed apply: no monsters nearby and only at night or in a storm. Break it to take it with you.",
+        "pt_br": "Valem as mesmas regras da cama: sem monstros por perto e só à noite ou numa tempestade. Quebre para levar com você."
+      }
+    }
+  ]
+}

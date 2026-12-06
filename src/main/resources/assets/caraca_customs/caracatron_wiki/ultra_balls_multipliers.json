@@ -1,0 +1,207 @@
+{
+  "category": "explanation",
+  "group": "ultra_balls",
+  "tier": "moderate",
+  "subject": "ultra_balls",
+  "order": 10,
+  "title": {
+    "en_us": "Ultra Poké Ball Multipliers",
+    "pt_br": "Multiplicadores das Ultra Pokébolas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Ultra Poké Balls and Ancient Ultra Poké Balls work like the Regular ones, with stronger rates: **{ultra_rate}** on any Pokémon, **{ultra_boosted}** against one of the Poké Ball's types or a status tied to them.",
+        "pt_br": "As Ultra Pokébolas e as Ultra Pokébolas Antigas funcionam como as Regulares, com taxas mais fortes: **{ultra_rate}** em qualquer Pokémon, **{ultra_boosted}** contra um dos tipos da Pokébola ou um status ligado a eles."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Each Ultra Poké Ball shows up next to its Ancient version: both get the bonus for the same types.",
+        "pt_br": "Cada Ultra Pokébola aparece ao lado da sua versão Antiga: as duas recebem o bônus para os mesmos tipos."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Bonus for",
+        "pt_br": "Bônus para"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_poke_ball",
+        "caraca_customs:ancient_ultra_poke_ball"
+      ],
+      "text": {
+        "en_us": "{type:normal} and {type:fighting}",
+        "pt_br": "{type:normal} e {type:fighting}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_premier_ball",
+        "caraca_customs:ancient_ultra_ivory_ball"
+      ],
+      "text": {
+        "en_us": "{type:normal} and {type:fighting}",
+        "pt_br": "{type:normal} e {type:fighting}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_azure_ball",
+        "caraca_customs:ancient_ultra_azure_ball"
+      ],
+      "text": {
+        "en_us": "{type:water} and {type:dragon}",
+        "pt_br": "{type:water} e {type:dragon}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_citrine_ball",
+        "caraca_customs:ancient_ultra_citrine_ball"
+      ],
+      "text": {
+        "en_us": "{type:electric}, and {status}paralyzed{/status} Pokémon",
+        "pt_br": "{type:electric}, e Pokémon {status}paralisados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_roseate_ball",
+        "caraca_customs:ancient_ultra_roseate_ball"
+      ],
+      "text": {
+        "en_us": "{type:fairy}",
+        "pt_br": "{type:fairy}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_slate_ball",
+        "caraca_customs:ancient_ultra_slate_ball"
+      ],
+      "text": {
+        "en_us": "{type:dark}",
+        "pt_br": "{type:dark}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_verdant_ball",
+        "caraca_customs:ancient_ultra_verdant_ball"
+      ],
+      "text": {
+        "en_us": "{type:grass}",
+        "pt_br": "{type:grass}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_aquamarine_ball",
+        "caraca_customs:ancient_ultra_aquamarine_ball"
+      ],
+      "text": {
+        "en_us": "{type:flying} and {type:ice}, and {status}frozen{/status} Pokémon",
+        "pt_br": "{type:flying} e {type:ice}, e Pokémon {status}congelados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_cherry_ball",
+        "caraca_customs:ancient_ultra_cherry_ball"
+      ],
+      "text": {
+        "en_us": "{type:psychic}",
+        "pt_br": "{type:psychic}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_cinnamon_ball",
+        "caraca_customs:ancient_ultra_cinnamon_ball"
+      ],
+      "text": {
+        "en_us": "{type:rock} and {type:ground}",
+        "pt_br": "{type:rock} e {type:ground}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_lavender_ball",
+        "caraca_customs:ancient_ultra_lavender_ball"
+      ],
+      "text": {
+        "en_us": "{type:poison} and {type:ghost}, and {status}poisoned{/status} Pokémon",
+        "pt_br": "{type:poison} e {type:ghost}, e Pokémon {status}envenenados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_lime_ball",
+        "caraca_customs:ancient_ultra_lime_ball"
+      ],
+      "text": {
+        "en_us": "{type:bug}",
+        "pt_br": "{type:bug}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_saffron_ball",
+        "caraca_customs:ancient_ultra_saffron_ball"
+      ],
+      "text": {
+        "en_us": "{type:fire}, and {status}burned{/status} Pokémon",
+        "pt_br": "{type:fire}, e Pokémon {status}queimados{/status}"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "caraca_customs:ultra_smoked_ball",
+        "caraca_customs:ancient_ultra_smoked_ball"
+      ],
+      "text": {
+        "en_us": "{type:steel}",
+        "pt_br": "{type:steel}"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "These are the default rates: each Poké Ball can have its own in the mod's settings, under Specific Poké Balls.",
+        "pt_br": "Essas são as taxas padrão: cada Pokébola pode ter a sua nas configurações do mod, em Pokébolas Específicas."
+      }
+    }
+  ]
+}

@@ -11,31 +11,31 @@
   ],
   "key": {
     "w": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     },
     "t": {
       "tag": "caraca_customs:tier_x_poke_ball_materials"
     },
     "i": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     },
     "l": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     },
     "c": {
       "item": "minecraft:milk_bucket"
     },
     "r": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     },
     "z": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     },
     "b": {
       "item": "cobblemon:white_apricorn"
     },
     "m": {
-      "item": "minecraft:bread"
+      "tag": "c:foods"
     }
   },
   "result": {

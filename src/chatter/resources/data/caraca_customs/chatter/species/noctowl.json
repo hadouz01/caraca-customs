@@ -1,0 +1,19 @@
+{
+  "age": "elder",
+  "temperaments": [
+    "nocturnal",
+    "loyal"
+  ],
+  "sounds": [
+    "Noc",
+    "Nocc",
+    "Towl"
+  ],
+  "bodies": [
+    "bird",
+    "wide_eyes"
+  ],
+  "groups": [
+    "common_bird"
+  ]
+}

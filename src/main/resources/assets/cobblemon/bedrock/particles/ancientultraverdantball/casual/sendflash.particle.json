@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultraverdantball/casual/sendflash",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultraverdantball/casual/sendcasual"
+                "texture": "caraca_customs:textures/particles/balls/ultraverdantball/casual/sendcasual"
             }
         },
         "components": {

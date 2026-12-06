@@ -1,0 +1,76 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Remember our first battle together, {trainer}? I was so nervous.",
+        "pt_br": "{sound}. Lembra da nossa primeira batalha junto, {trainer}? Eu tava tão nervos{s:o|a|e}."
+      },
+      "tone": [
+        "scared",
+        "brave"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}~ I still remember the day you caught me, {trainer}. Best day.",
+        "pt_br": "{sound}~ Ainda lembro do dia que você me capturou, {trainer}. Melhor dia."
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Remember that time we got lost, {trainer}? That was fun. Scary, but fun.",
+        "pt_br": "{sound}! Lembra daquela vez que a gente se perdeu, {trainer}? Foi divertido. Assustador, mas divertido."
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. I think about our adventures before I sleep. The caves, the battles, that village with the funny Villager. All of them.",
+        "pt_br": "{sound}. Penso nas nossas aventuras antes de dormir. As cavernas, as batalhas, aquela vila do Aldeão engraçado. Todas."
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ We've walked so far together, {trainer}. Look how far!",
+        "pt_br": "{sound_long}~ A gente já andou tanto junto, {trainer}. Olha quanto!"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}~ Remember when you gave me my first berry, {trainer}? It was yummy! (๑´ڡ`๑)",
+        "pt_br": "{sound}~ Lembra quando você me deu minha primeira frutinha, {trainer}? Tava uma delícia! (๑´ڡ`๑)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}. Memories are the only treasure that grows heavier and lighter at once.",
+        "pt_br": "{sound_long}. As lembranças são o único tesouro que fica mais pesado e mais leve ao mesmo tempo."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... we're making memories right now, {trainer}. This moment. And now this one.",
+        "pt_br": "{sound}... a gente tá criando lembranças agora, {trainer}. Esse momento. E agora esse."
+      },
+      "when": {
+        "nature": "existential"
+      }
+    }
+  ]
+}

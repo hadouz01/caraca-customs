@@ -1,0 +1,513 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Frozen steel. Cold metal that bites back. I don't rust. I don't melt easily.",
+        "pt_br": "{sound}. Aço congelado. Metal frio que morde de volta. Não enferrujo. Não derreto fácil."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Ice, Flying, Psychic, Bug, Dragon and Fairy barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Planta, Gelo, Voador, Psíquico, Inseto, Dragão e Fada mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire types. Four times the pain. Fighting and Ground too. Heat is my nightmare.",
+        "pt_br": "{sound}. Tipos Fogo. Quatro vezes a dor. Lutador e Terrestre também. Calor é meu pesadelo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Touch cold metal in winter and it bites your skin. I'm always that cold. Careful, {trainer}.",
+        "pt_br": "{sound}. Encosta em metal frio no inverno e ele morde a pele. Eu sou sempre fri{s:o|a|e} assim. Cuidado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Steel gets brittle in deep cold. I trained for years to stay strong anyway. Discipline.",
+        "pt_br": "{sound}. Aço fica quebradiço no frio intenso. Treinei anos pra continuar forte mesmo assim. Disciplina."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I slid across the frozen lake on my steel belly! Like a sled! Faster than any Villager! Hehe!",
+        "pt_br": "{sound}~ Escorreguei pelo lago congelado na minha barriga de aço! Tipo trenó! Mais rápido que qualquer aldeão! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Frost grows on my plates in little patterns. Like ferns. I don't know why. I like them.",
+        "pt_br": "{sound}. Geada cresce nas minhas placas em desenhinhos. Tipo samambaias. Não sei por quê. Gosto deles."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Polished steel under a layer of ice. I shine twice. Once from the metal, once from the frost.",
+        "pt_br": "{sound}. Aço polido debaixo de uma camada de gelo. Brilho duas vezes. Uma pelo metal, outra pela geada."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Armor of ice, armor of steel. Two layers. Very hard to break through.",
+        "pt_br": "{sound}. Armadura de gelo, armadura de aço. Duas camadas. Muito difícil de atravessar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fire types laugh at me. One spark and I'm in trouble. I'll get them back someday.",
+        "pt_br": "{sound}. Os tipos Fogo riem de mim. Uma faísca e eu tô encrencad{s:o|a|e}. Um dia eu me vingo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My body is cold metal. You still lean on me, {trainer}. Every time. I've stopped telling you not to.",
+        "pt_br": "{sound}. Meu corpo é metal frio. Você ainda se encosta em mim, {trainer}. Toda vez. Parei de dizer pra não fazer isso."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Cold steel, cold heart. Don't expect warmth from me today, {trainer}.",
+        "pt_br": "{sound}. Aço frio, coração frio. Não espera calor de mim hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Hot day. Lean on my plates. They stay cold all day. Better than any shade.",
+        "pt_br": "{sound}. Dia quente. Encosta nas minhas placas. Ficam frias o dia todo. Melhor que qualquer sombra."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop tapping on my plates. They ring. Loudly. And they're freezing. Your fault if your fingers stick.",
+        "pt_br": "{sound}. Para de bater nas minhas placas. Elas tocam. Alto. E tão congelando. Culpa sua se seus dedos grudarem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's iron door to the frame! He pulled so hard he fell over! Hehe!",
+        "pt_br": "{sound}! Congelei a porta de ferro do aldeão no batente! Ele puxou tanto que caiu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A feverish Pokémon slept against my cold plates all night. Its fever broke by morning. I didn't move once.",
+        "pt_br": "{sound}. Um Pokémon com febre dormiu encostado nas minhas placas frias a noite toda. A febre passou de manhã. Não me mexi nenhuma vez."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slide! Clang! Spin! Freeze! I'm a steel snowplow! Out of the way!",
+        "pt_br": "{sound}! Escorrega! Clang! Gira! Congela! Sou um limpa-neve de aço! Sai da frente!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Steel lasts. Ice lasts, if it's cold enough. In the right place, I could last forever. Would I want to?",
+        "pt_br": "{sound}. Aço dura. Gelo dura, se tiver frio o bastante. No lugar certo, eu podia durar pra sempre. Será que eu ia querer?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow on steel. Quiet, clean, cold. The best weather for a body like mine.",
+        "pt_br": "{sound}~ Neve no aço. Quieto, limpo, frio. O melhor clima pra um corpo como o meu."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. My frost is gone and my steel is warming. I feel soft. I hate feeling soft.",
+        "pt_br": "{sound}... quente demais. Minha geada sumiu e meu aço tá esquentando. Me sinto mole. Odeio me sentir mole."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold night. My plates are covered in frost. I'll stand guard, {trainer}. I don't feel the cold.",
+        "pt_br": "{sound}. Noite fria. Minhas placas tão cobertas de geada. Fico de guarda, {trainer}. Não sinto frio."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Frozen peaks. Ice and wind. Everything here is as hard as me. I respect this place.",
+        "pt_br": "{sound}. Picos congelados. Gelo e vento. Tudo aqui é tão resistente quanto eu. Respeito esse lugar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "biome": [
+          "frozen_peaks",
+          "ice_spikes",
+          "snowy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Ore. Raw metal in the cold rock. Like seeing myself as a baby.",
+        "pt_br": "{sound}. Minério. Metal bruto na rocha fria. Tipo me ver quando bebê."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "block": [
+          "ore",
+          "metal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. No. Not near me. Not ever. I'll stand far, far away, {trainer}.",
+        "pt_br": "{sound}. Fogo. Não. Perto de mim não. Nunca. Vou ficar bem, bem longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Frosted steel! Ready!",
+        "pt_br": "{sound}! Saí! Aço congelado! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit cold steel. Ouch. Frostbite included.",
+        "pt_br": "{sound}! {foe} bateu em aço frio. Ai. Queimadura de frio de brinde."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought fire. Of course. Always fire. I'll be back colder.",
+        "pt_br": "{sound}... {foe} trouxe fogo. Claro. Sempre fogo. Volto mais fri{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... plates dented, frost gone, {trainer}. Somewhere cold. And maybe some polish.",
+        "pt_br": "{sound}... placas amassadas, geada sumiu, {trainer}. Um lugar frio. E talvez um pouco de polimento."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still keep three blocks away from {mate}. At least.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda fico a três blocos de distância de {mate}. No mínimo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Cold to touch, hard to break, loyal to the end. That's frozen steel, {trainer}. That's me.",
+        "pt_br": "{sound}. Frio no toque, difícil de quebrar, leal até o fim. Isso é aço congelado, {trainer}. Isso sou eu."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

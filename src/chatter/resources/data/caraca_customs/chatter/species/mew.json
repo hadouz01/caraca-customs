@@ -1,0 +1,16 @@
+{
+  "age": "adult",
+  "temperaments": [
+    "playful",
+    "aura",
+    "lonely",
+    "cheerful",
+    "mischievous",
+    "curious"
+  ],
+  "sounds": [
+    "Mew",
+    "Meew",
+    "Mew mew"
+  ]
+}

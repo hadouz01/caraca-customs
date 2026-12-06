@@ -1,0 +1,413 @@
+{
+  "lines": [
+    {
+      "id": "tsg_star_1",
+      "text": {
+        "en_us": "{sound}. Many trainers start with a Pokémon like me. {trainer}, but you kept me. That means something.",
+        "pt_br": "{sound}. Muito treinador começa com um Pokémon que nem eu. {trainer}, mas você ficou comigo. Isso quer dizer alguma coisa."
+      },
+      "when": {
+        "species_group": "starter"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_star_fire",
+      "text": {
+        "en_us": "{sound}! Fire starter, ready! I'll light the way through every route, {trainer}!",
+        "pt_br": "{sound}! Inicial de fogo, pront{s:o|a|e}! Vou iluminar cada rota, {trainer}!"
+      },
+      "when": {
+        "species_group": "starter",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tsg_star_water",
+      "text": {
+        "en_us": "{sound}. Water starters are always the patient ones. I'll wait for the right moment. Always.",
+        "pt_br": "{sound}. Inicial de água é sempre o paciente. Vou esperar o momento certo. Sempre."
+      },
+      "when": {
+        "species_group": "starter",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_star_grass",
+      "text": {
+        "en_us": "{sound}~ Grass starters grow slow, but we grow strong. Like a tree. Like us, {trainer}.",
+        "pt_br": "{sound}~ Inicial de planta cresce devagar, mas cresce forte. Que nem árvore. Que nem a gente, {trainer}."
+      },
+      "when": {
+        "species_group": "starter",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tsg_star_baby",
+      "text": {
+        "en_us": "{sound}! Was I your first Pokémon ever, {trainer}? Or just a first one? I want to be the first!",
+        "pt_br": "{sound}! Eu fui seu primeiro Pokémon, {trainer}? Ou só um dos primeiros? Quero ser o primeiro!"
+      },
+      "when": {
+        "species_group": "starter",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsg_star_adult",
+      "text": {
+        "en_us": "{sound}. Look how far I've come from that little starter. You were there for all of it, {trainer}.",
+        "pt_br": "{sound}. Olha o quanto eu evoluí daquele inicialzinho. Você tava lá em tudo, {trainer}."
+      },
+      "when": {
+        "species_group": "starter",
+        "age": "adult"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_pseudo_1",
+      "text": {
+        "en_us": "{sound}. Pokémon like me take a long time to grow. {trainer}, but when we're grown... everyone notices.",
+        "pt_br": "{sound}. Pokémon que nem eu demoram pra crescer. {trainer}, mas quando crescem... todo mundo percebe."
+      },
+      "when": {
+        "species_group": "pseudo_legendary"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_pseudo_young",
+      "text": {
+        "en_us": "{sound}! I know I'm small now. One day I'll be strong enough to make mountains shake!",
+        "pt_br": "{sound}! Sei que sou pequen{s:o|a|e} agora. Um dia vou ser forte o bastante pra fazer montanha tremer!"
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "age": [
+          "baby",
+          "child",
+          "teen"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tsg_pseudo_adult",
+      "text": {
+        "en_us": "{sound}. I'm strong. Very strong. That's exactly why I'm careful where I step.",
+        "pt_br": "{sound}. Sou forte. Muito forte. É exatamente por isso que tomo cuidado onde piso."
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_pseudo_dragon",
+      "text": {
+        "en_us": "{sound}. Some call my line almost legendary. Almost. I don't like that word.",
+        "pt_br": "{sound}. Tem quem chame minha linhagem de quase lendária. Quase. Não gosto dessa palavra."
+      },
+      "when": {
+        "species_group": "pseudo_legendary",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_bird_1",
+      "text": {
+        "en_us": "{sound}. Birds like me are everywhere. You can find us on any route, {trainer}. But you found me.",
+        "pt_br": "{sound}. Pássaro que nem eu tem em todo lugar. Acha a gente em qualquer rota. Mas você me achou, {trainer}."
+      },
+      "when": {
+        "species_group": "common_bird"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_bird_proud",
+      "text": {
+        "en_us": "{sound}. They call birds like me common. Common birds made it all the way here. Not so common now.",
+        "pt_br": "{sound}. Chamam pássaro que nem eu de comum. Pássaro comum que chegou até aqui. Não tão comum agora."
+      },
+      "when": {
+        "species_group": "common_bird",
+        "age": "adult"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_bird_young",
+      "text": {
+        "en_us": "{sound}! Tweet tweet! I can see the next route from up here! Let's go there, {trainer}!",
+        "pt_br": "{sound}! Piu piu! Consigo ver a próxima rota daqui de cima! {trainer}, vamos lá!"
+      },
+      "when": {
+        "species_group": "common_bird",
+        "age": [
+          "baby",
+          "child",
+          "teen"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsg_bird_rain",
+      "text": {
+        "en_us": "{sound}. Wet feathers. Heavy wings. Rain is the worst thing for a bird like me.",
+        "pt_br": "{sound}. Pena molhada. Asa pesada. Chuva é a pior coisa pra um pássaro que nem eu."
+      },
+      "when": {
+        "species_group": "common_bird",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tsg_rod_1",
+      "text": {
+        "en_us": "{sound}! Everyone thinks rodents like me are just early route Pokémon. Ha! Wait till you see me bite, {trainer}!",
+        "pt_br": "{sound}! Todo mundo acha que roedor que nem eu é só Pokémon de começo de rota. Rá! Espera me ver morder, {trainer}!"
+      },
+      "when": {
+        "species_group": "common_rodent"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tsg_rod_hungry",
+      "text": {
+        "en_us": "{sound}! I smell seeds! Somewhere around here! I'll dig, I'll find them!",
+        "pt_br": "{sound}! Sinto cheiro de semente! Aqui em algum lugar! Vou cavar, vou achar!"
+      },
+      "when": {
+        "species_group": "common_rodent",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsg_rod_adult",
+      "text": {
+        "en_us": "{sound}. I started as the most common Pokémon on the road. Look at me now, {trainer}.",
+        "pt_br": "{sound}. Comecei como o Pokémon mais comum da estrada. Olha eu agora, {trainer}."
+      },
+      "when": {
+        "species_group": "common_rodent",
+        "age": "adult"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_bug_1",
+      "text": {
+        "en_us": "{sound}. We bugs from the forest edge start out small. But we change the most.",
+        "pt_br": "{sound}. A gente, inseto da beira da floresta, começa pequeno. Mas é quem mais muda."
+      },
+      "when": {
+        "species_group": "common_bug"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsg_bug_young",
+      "text": {
+        "en_us": "{sound}! One day I'll have wings! Big, colorful wings! Then I'll fly over your head, {trainer}!",
+        "pt_br": "{sound}! Um dia vou ter asas! Asas grandes e coloridas! Aí vou voar por cima da sua cabeça, {trainer}!"
+      },
+      "when": {
+        "species_group": "common_bug",
+        "age": [
+          "baby",
+          "child",
+          "teen"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tsg_bug_adult",
+      "text": {
+        "en_us": "{sound}. Remember when I was a tiny thing on a leaf, {trainer}? Look at me now. All grown.",
+        "pt_br": "{sound}. Lembra quando eu era uma coisinha numa folha, {trainer}? Olha eu agora. Crescid{s:o|a|e}."
+      },
+      "when": {
+        "species_group": "common_bug",
+        "age": "adult"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_fossil_1",
+      "text": {
+        "en_us": "{sound}. I was asleep in stone for a very long time. The world is so different now. Louder.",
+        "pt_br": "{sound}. Dormi na pedra por muito tempo. O mundo tá tão diferente agora. Mais barulhento."
+      },
+      "when": {
+        "species_group": "fossil"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_fossil_2",
+      "text": {
+        "en_us": "{sound}. These plants didn't exist in my time. Neither did these Pokémon. Everything's new to me.",
+        "pt_br": "{sound}. Essas plantas não existiam no meu tempo. Nem esses Pokémon. Tudo é novo pra mim."
+      },
+      "when": {
+        "species_group": "fossil",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsg_fossil_rock",
+      "text": {
+        "en_us": "{sound}. I'm older than this whole mountain. Show some respect, little stones.",
+        "pt_br": "{sound}. Sou mais velh{s:o|a|e} que essa montanha inteira. Respeito, pedrinhas."
+      },
+      "when": {
+        "species_group": "fossil",
+        "type": "rock"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tsg_paradox_1",
+      "text": {
+        "en_us": "{sound}. I don't quite belong to this time. But I belong with you, {trainer}. That's enough.",
+        "pt_br": "{sound}. Eu não pertenço bem a esse tempo. Mas pertenço a você, {trainer}. Isso basta."
+      },
+      "when": {
+        "species_group": "paradox"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_paradox_2",
+      "text": {
+        "en_us": "{sound}. Some Pokémon here look like me. Like a distant echo. Strange.",
+        "pt_br": "{sound}. Uns Pokémon daqui parecem comigo. Que nem um eco distante. Estranho."
+      },
+      "when": {
+        "species_group": "paradox"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsg_ub_1",
+      "text": {
+        "en_us": "{sound}. This world is strange. Strange air, strange creatures. You are the strangest, {trainer}. And the kindest.",
+        "pt_br": "{sound}. Esse mundo é estranho. Ar estranho, criaturas estranhas. Você é a mais estranha, {trainer}. E a mais gentil."
+      },
+      "when": {
+        "species_group": "ultra_beast"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tsg_baby_1",
+      "text": {
+        "en_us": "{sound}~ I'm still little. Will you keep me safe until I'm big, {trainer}? Promise? (◕‿◕)",
+        "pt_br": "{sound}~ Eu ainda sou pequenininh{s:o|a|e}. Você cuida de mim até eu crescer, {trainer}? Promete? (◕‿◕)"
+      },
+      "when": {
+        "species_group": "baby"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tsg_legend_1",
+      "text": {
+        "en_us": "{sound}. Stories are told about Pokémon like me. {trainer}, this one will be about you, too.",
+        "pt_br": "{sound}. Contam histórias sobre Pokémon que nem eu. {trainer}, essa vai ser sobre você também."
+      },
+      "when": {
+        "species_group": "legendary"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tsg_myth_1",
+      "text": {
+        "en_us": "{sound}. Most people never see a Pokémon like me. Lucky you, {trainer}. Lucky me too.",
+        "pt_br": "{sound}. A maioria nunca vê um Pokémon que nem eu. Sorte sua, {trainer}. Minha também."
+      },
+      "when": {
+        "species_group": "mythical"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

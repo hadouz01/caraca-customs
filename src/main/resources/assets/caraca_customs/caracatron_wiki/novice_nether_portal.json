@@ -1,0 +1,79 @@
+{
+  "category": "explanation",
+  "group": "dimensions",
+  "tier": "novice",
+  "subject": [
+    "minecraft:obsidian",
+    "minecraft:flint_and_steel"
+  ],
+  "order": 1,
+  "title": {
+    "en_us": "Building a Nether Portal",
+    "pt_br": "Fazendo um Portal do Nether"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A Nether portal is a standing frame of **obsidian, 4 blocks wide and 5 tall**, hollow inside (2 × 3). The corners can be left out, so 10 obsidian is enough.",
+        "pt_br": "Um portal do Nether é uma moldura em pé de **obsidiana, com 4 blocos de largura e 5 de altura**, vazia por dentro (2 × 3). Os cantos podem ficar de fora, então 10 obsidianas bastam."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:obsidian"
+      ],
+      "title": {
+        "en_us": "Getting obsidian",
+        "pt_br": "Pegando obsidiana"
+      },
+      "text": {
+        "en_us": "Water poured over still lava turns it into obsidian. It can only be mined with a diamond or netherite pickaxe.",
+        "pt_br": "Água jogada sobre lava parada vira obsidiana. Ela só pode ser minerada com picareta de diamante ou netherite."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:flint_and_steel",
+        "minecraft:fire_charge"
+      ],
+      "title": {
+        "en_us": "Lighting it",
+        "pt_br": "Acendendo"
+      },
+      "text": {
+        "en_us": "Use a flint and steel or a fire charge on the inside of the frame. Stand in the purple portal for a few seconds to travel.",
+        "pt_br": "Use um isqueiro ou uma bola de fogo no lado de dentro da moldura. Fique alguns segundos no portal roxo para viajar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": "minecraft:flint_and_steel"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Before you go",
+        "pt_br": "Antes de ir"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• Every block walked in the Nether is 8 in the Overworld, good for long trips.\n• Beds explode there, and water evaporates.\n• Wear at least one piece of gold armor so Piglins don't attack you.\n• Bring a flint and steel to relight the portal if a Ghast puts it out.",
+        "pt_br": "• Cada bloco andado no Nether vale 8 no mundo normal, ótimo para viagens longas.\n• Camas explodem lá, e água evapora.\n• Use pelo menos uma peça de armadura de ouro para os Piglins não te atacarem.\n• Leve um isqueiro para reacender o portal se um Ghast apagar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "lines": [
+    {
+      "id": "tn_fire_aff",
+      "text": {
+        "en_us": "{sound}~ You're shivering, {trainer}. Come closer, I'll keep you warm. That's what my flame is for.",
+        "pt_br": "{sound}~ Você tá tremendo, {trainer}. Chega perto, eu te esquento. Minha chama serve pra isso."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "affectionate",
+        "climate": "cold"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_fire_aff2",
+      "text": {
+        "en_us": "{sound}~ It's cold at night. Stay close to me, {trainer}. I'll glow a little brighter for you.",
+        "pt_br": "{sound}~ De noite esfria. Fica pertinho de mim, {trainer}. Vou brilhar um pouquinho mais pra você."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "affectionate",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_fire_tri",
+      "text": {
+        "en_us": "{sound}! One more word and I'll toast your boots, {trainer}! ...Kidding! Mostly kidding!",
+        "pt_br": "{sound}! Mais uma palavra e eu tosto suas botas, {trainer}! ...Brincadeira! Quase brincadeira!"
+      },
+      "when": {
+        "type": "fire",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_fire_imp",
+      "text": {
+        "en_us": "{sound}. Hmm, that bush looks very dry. Very... flammable. Hehe. Relax, I won't! Probably.",
+        "pt_br": "{sound}. Hmm, aquele arbusto tá bem seco. Bem... inflamável. Hehe. Relaxa, não vou! Provavelmente."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "impish"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_fire_gru",
+      "text": {
+        "en_us": "{sound}. Don't push me, {trainer}. My temper burns hotter than my tail.",
+        "pt_br": "{sound}. Não me provoca, {trainer}. Meu gênio queima mais que a minha cauda."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_fire_need",
+      "text": {
+        "en_us": "{sound}... my flame gets small when you ignore me, {trainer}. See? It's shrinking. Pay attention to me.",
+        "pt_br": "{sound}... minha chama diminui quando você me ignora, {trainer}. Viu? Tá encolhendo. Presta atenção em mim."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tn_fire_sto",
+      "text": {
+        "en_us": "{sound}. A steady flame lasts longer than a wild one. I keep mine steady.",
+        "pt_br": "{sound}. Uma chama firme dura mais que uma descontrolada. Eu mantenho a minha firme."
+      },
+      "when": {
+        "type": "fire",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_water_aff",
+      "text": {
+        "en_us": "{sound}~ It's so hot today. Want me to splash you a little, {trainer}? Just to cool you down.",
+        "pt_br": "{sound}~ Tá tão quente hoje. Quer que eu te molhe um pouquinho, {trainer}? Só pra refrescar."
+      },
+      "when": {
+        "type": "water",
+        "nature": "affectionate",
+        "climate": "hot"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_water_tri",
+      "text": {
+        "en_us": "{sound}! Look behind you, {trainer}! ...Splash! Hehe! You fell for it!",
+        "pt_br": "{sound}! Olha atrás de você, {trainer}! ...Splash! Hehe! Caiu direitinho!"
+      },
+      "when": {
+        "type": "water",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_water_gen",
+      "text": {
+        "en_us": "{sound}. Water finds its way around stones. I try to be like that with problems.",
+        "pt_br": "{sound}. A água acha caminho em volta das pedras. Tento ser assim com os problemas."
+      },
+      "when": {
+        "type": "water",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_water_gru",
+      "text": {
+        "en_us": "{sound}. Keep talking and I'll make it rain on you, {trainer}. Just you. Only you.",
+        "pt_br": "{sound}. Continua falando e eu faço chover em você, {trainer}. Só em você."
+      },
+      "when": {
+        "type": "water",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_grass_aff",
+      "text": {
+        "en_us": "{sound}~ I grew a little flower just for you, {trainer}. Do you like it?",
+        "pt_br": "{sound}~ Fiz crescer uma florzinha só pra você, {trainer}. Gostou?"
+      },
+      "when": {
+        "type": "grass",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_grass_ene",
+      "text": {
+        "en_us": "{sound}! Sunshine! I'm charging up like a battery! I could run all day!",
+        "pt_br": "{sound}! Sol! Tô carregando que nem bateria! Corria o dia inteiro!"
+      },
+      "when": {
+        "type": "grass",
+        "nature": "energetic",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_grass_tri",
+      "text": {
+        "en_us": "{sound}! I put a burr on your back, {trainer}. Hehe. You'll find it later. Or not.",
+        "pt_br": "{sound}! Grudei um carrapicho nas suas costas, {trainer}. Hehe. Você acha depois. Ou não."
+      },
+      "when": {
+        "type": "grass",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_grass_exi",
+      "text": {
+        "en_us": "{sound_long}. Leaves fall, leaves grow back. Am I the same plant I was last spring, {trainer}?",
+        "pt_br": "{sound_long}. Folhas caem, folhas voltam. Será que eu sou a mesma planta da primavera passada, {trainer}?"
+      },
+      "when": {
+        "type": "grass",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_elec_ene",
+      "text": {
+        "en_us": "{sound}! I'm so charged up my fur is standing! Bzzt! Let's run, let's run, {trainer}!",
+        "pt_br": "{sound}! Tô tão carregad{s:o|a|e} que meu pelo tá em pé! Bzzt! {trainer}, vamos correr, vamos!"
+      },
+      "when": {
+        "type": "electric",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_elec_tri",
+      "text": {
+        "en_us": "{sound}! Want a little zap? No? Too late! Bzzt! Hehe, your hair is sticking up, {trainer}!",
+        "pt_br": "{sound}! Quer um choquinho? Não? Tarde demais! Bzzt! Hehe, seu cabelo arrepiou, {trainer}!"
+      },
+      "when": {
+        "type": "electric",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_elec_aff",
+      "text": {
+        "en_us": "{sound}~ It's dark. I'll make a little glow for you, {trainer}, so you can see the path.",
+        "pt_br": "{sound}~ Tá escuro. Vou soltar um brilhinho pra você, {trainer}, pra ver o caminho."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "affectionate",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_elec_gru",
+      "text": {
+        "en_us": "{sound}. Poke me like that again and you'll feel exactly how I feel about it, {trainer}.",
+        "pt_br": "{sound}. {trainer}, me cutuca assim de novo e você vai sentir exatamente o que eu acho disso."
+      },
+      "when": {
+        "type": "electric",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_ice_aff",
+      "text": {
+        "en_us": "{sound}~ Too hot, {trainer}? Stand next to me. I'm the coolest spot around.",
+        "pt_br": "{sound}~ Calor demais, {trainer}? Fica do meu lado. Sou o lugar mais fresco daqui."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "affectionate",
+        "climate": "hot"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_ice_tri",
+      "text": {
+        "en_us": "{sound}! I froze the puddle in front of you, {trainer}. Careful where you step! Hehe!",
+        "pt_br": "{sound}! Congelei a poça na sua frente, {trainer}. Cuidado onde pisa! Hehe!"
+      },
+      "when": {
+        "type": "ice",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_ice_sto",
+      "text": {
+        "en_us": "{sound}. Cold keeps things clear. Cold mind, clear choices.",
+        "pt_br": "{sound}. O frio deixa tudo claro. Cabeça fria, escolhas claras."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_fight_ene",
+      "text": {
+        "en_us": "{sound}! Training time! Hah! Hyah! Count my kicks, {trainer}!",
+        "pt_br": "{sound}! Hora do treino! Rá! Hya! Conta meus chutes, {trainer}!"
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_fight_gen",
+      "text": {
+        "en_us": "{sound}. Strength isn't for hurting. It's for standing between danger and the ones you care about, {trainer}.",
+        "pt_br": "{sound}. Força não é pra machucar. É pra ficar entre o perigo e quem a gente gosta, {trainer}."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_fight_gru",
+      "text": {
+        "en_us": "{sound}. Anyone wants trouble, they know where to find me. Right here. Waiting.",
+        "pt_br": "{sound}. Quem quiser confusão sabe onde me achar. Bem aqui. Esperando."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_poison_tri",
+      "text": {
+        "en_us": "{sound}. That flower I sniffed, {trainer}? It's wilting now. Oops. Don't tell anyone.",
+        "pt_br": "{sound}. Aquela flor que eu cheirei, {trainer}? Tá murchando agora. Ops. Não conta pra ninguém."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_poison_aff",
+      "text": {
+        "en_us": "{sound}~ Don't worry, {trainer}. I'd never poison you. You're the only one I'm always careful with.",
+        "pt_br": "{sound}~ Não se preocupa, {trainer}. Eu nunca te envenenaria. Você é o único com quem eu tomo cuidado sempre."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_ground_sto",
+      "text": {
+        "en_us": "{sound}. The ground doesn't rush. It holds everything up and asks for nothing.",
+        "pt_br": "{sound}. O chão não tem pressa. Segura tudo e não pede nada."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_ground_tri",
+      "text": {
+        "en_us": "{sound}! I dug a little hole on the path. Watch your step, {trainer}! Hehe!",
+        "pt_br": "{sound}! Cavei uma valinha no caminho. Olha onde pisa, {trainer}! Hehe!"
+      },
+      "when": {
+        "type": "ground",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_fly_ene",
+      "text": {
+        "en_us": "{sound}! The wind is perfect today! Let me fly a loop! Just one! Okay, three!",
+        "pt_br": "{sound}! O vento tá perfeito hoje! Deixa eu dar uma volta no ar! Só uma! Tá, três!"
+      },
+      "when": {
+        "type": "flying",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_fly_need",
+      "text": {
+        "en_us": "{sound}... I could fly away anytime. But I don't. I stay with you, {trainer}. Remember that.",
+        "pt_br": "{sound}... eu podia voar pra longe quando quisesse. Mas não voo. {trainer}, fico com você. Lembra disso."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tn_psy_exi",
+      "text": {
+        "en_us": "{sound}. I can read minds, but not my own. Funny, isn't it, {trainer}?",
+        "pt_br": "{sound}. Consigo ler mentes, mas não a minha. Engraçado, né, {trainer}?"
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_psy_tri",
+      "text": {
+        "en_us": "{sound}. I know what you're thinking, {trainer}. ...Okay, I don't. But you looked worried! Hehe.",
+        "pt_br": "{sound}. Sei o que você tá pensando, {trainer}. ...Tá, não sei. Mas você ficou preocupad{t:o|a|e}! Hehe."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_bug_ene",
+      "text": {
+        "en_us": "{sound}! Bzz bzz! I want to climb that tree! And that one! And that one too!",
+        "pt_br": "{sound}! Bzz bzz! Quero subir naquela árvore! E naquela! E naquela também!"
+      },
+      "when": {
+        "type": "bug",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_bug_need",
+      "text": {
+        "en_us": "{sound}... some trainers don't like bugs. You like me, right, {trainer}? Even with all these legs?",
+        "pt_br": "{sound}... tem treinador que não gosta de inseto. Você gosta de mim, né, {trainer}? Mesmo com essas patas todas?"
+      },
+      "when": {
+        "type": "bug",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tn_rock_gru",
+      "text": {
+        "en_us": "{sound}. I'm a rock. Rocks don't do cheerful. Don't ask me to smile, {trainer}.",
+        "pt_br": "{sound}. Sou uma pedra. Pedra não é animada. Não me pede pra sorrir, {trainer}."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_rock_aff",
+      "text": {
+        "en_us": "{sound}~ I'm hard on the outside, but you know what I'm like inside, {trainer}. Soft. Only for you.",
+        "pt_br": "{sound}~ Sou dur{s:o|a|e} por fora, mas você sabe como sou por dentro, {trainer}. Mole. Só pra você."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_ghost_tri",
+      "text": {
+        "en_us": "{sound}... boo! Hehe! Every time! You jump every single time, {trainer}!",
+        "pt_br": "{sound}... bu! Hehe! Toda vez! Você pula toda santa vez, {trainer}!"
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_ghost_aff",
+      "text": {
+        "en_us": "{sound}~ Most people are scared of me. You never were, {trainer}. That's why I stay.",
+        "pt_br": "{sound}~ A maioria tem medo de mim. Você nunca teve, {trainer}. É por isso que eu fico."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_ghost_need",
+      "text": {
+        "en_us": "{sound}... if I go see-through, will you still look for me, {trainer}? Promise you'll look for me.",
+        "pt_br": "{sound}... se eu ficar transparente, você ainda vai me procurar, {trainer}? Promete que vai me procurar."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tn_dragon_gru",
+      "text": {
+        "en_us": "{sound}. Dragons don't take orders. I take suggestions. From you, {trainer}. Sometimes.",
+        "pt_br": "{sound}. Dragão não recebe ordem. Recebo sugestão. De você, {trainer}. Às vezes."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tn_dragon_gen",
+      "text": {
+        "en_us": "{sound}. Big power should come with a soft heart. Otherwise it just breaks things.",
+        "pt_br": "{sound}. Poder grande precisa vir com coração mole. Senão só quebra as coisas."
+      },
+      "when": {
+        "type": "dragon",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_dark_tri",
+      "text": {
+        "en_us": "{sound}. I took something from your bag, {trainer}. Guess what it is. ...No, it was a berry. I ate it. Hehe.",
+        "pt_br": "{sound}. Peguei uma coisa da sua bolsa, {trainer}. Adivinha o quê. ...Não, era uma frutinha. Comi. Hehe."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tn_dark_aff",
+      "text": {
+        "en_us": "{sound}~ The shadows are my place. But next to you is better, {trainer}. Don't tell the shadows.",
+        "pt_br": "{sound}~ As sombras são meu lugar. Mas do seu lado é melhor, {trainer}. Não conta pras sombras."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_steel_sto",
+      "text": {
+        "en_us": "{sound}. Steel doesn't bend. Neither do I, when it matters.",
+        "pt_br": "{sound}. O aço não entorta. Eu também não, quando importa."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_steel_need",
+      "text": {
+        "en_us": "{sound}... my body is cold metal. {trainer}, does that bother you? Tell me it doesn't.",
+        "pt_br": "{sound}... meu corpo é metal frio. {trainer}, isso te incomoda? Fala que não."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tn_fairy_aff",
+      "text": {
+        "en_us": "{sound}~ I sprinkled a bit of sparkle on you, {trainer}. Now you shine like me!",
+        "pt_br": "{sound}~ Joguei um pouquinho de brilho em você, {trainer}. Agora você brilha que nem eu!"
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tn_fairy_gru",
+      "text": {
+        "en_us": "{sound}. Everyone thinks Fairy types are sweet. Say it again and see how sweet I am.",
+        "pt_br": "{sound}. Todo mundo acha que tipo Fada é fofo. Fala de novo e vê o quão fofo eu sou."
+      },
+      "when": {
+        "type": "fairy",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tn_normal_ene",
+      "text": {
+        "en_us": "{sound}! No fancy element, just me at full speed! Let's go, {trainer}!",
+        "pt_br": "{sound}! Sem elemento chique, só eu na velocidade máxima! Vamos, {trainer}!"
+      },
+      "when": {
+        "type": "normal",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tn_normal_exi",
+      "text": {
+        "en_us": "{sound_long}. They call my type Normal. What does normal even mean for a Pokémon, {trainer}?",
+        "pt_br": "{sound_long}. Chamam meu tipo de Normal. O que é normal pra um Pokémon, afinal, {trainer}?"
+      },
+      "when": {
+        "type": "normal",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

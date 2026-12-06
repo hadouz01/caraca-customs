@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Half land, half river. I'm at home on the shore, where the two meet.",
+        "pt_br": "{sound}. Metade terra, metade rio. Me sinto em casa na margem, onde os dois se encontram."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. I build dams. Nobody asked. The river needed it. I'm very good at it.",
+        "pt_br": "{sound}. Eu construo represas. Ninguém pediu. O rio precisava. Sou muito bo{s:m|a|m} nisso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Wood, water, mud. Give me those three and I'll build you a house, {trainer}.",
+        "pt_br": "{sound}. Madeira, água, lama. Me dá essas três coisas e eu construo uma casa pra você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}~ I'm not the fastest swimmer. But I'm the most relaxed one. Floating counts.",
+        "pt_br": "{sound}~ Não sou quem nada mais rápido. Mas sou quem nada mais relaxad{s:o|a|e}. Boiar conta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Simple Pokémon, simple water. Nothing fancy about me. Just reliable. Like a river.",
+        "pt_br": "{sound}. Pokémon simples, água simples. Nada chique em mim. Só confiável. Como um rio."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A log! A perfect log! Do you know what I can do with a log like this, {trainer}?",
+        "pt_br": "{sound}! Um tronco! Um tronco perfeito! Sabe o que eu consigo fazer com um tronco desse, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Someone knocked down my little dam by the creek. I'll rebuild it. I always rebuild it.",
+        "pt_br": "{sound}. Alguém derrubou minha represinha no riacho. Vou reconstruir. Eu sempre reconstruo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The river sounds different here. Faster. Something upstream changed. Let's go see.",
+        "pt_br": "{sound}. O rio soa diferente aqui. Mais rápido. Alguma coisa mudou rio acima. Vamos ver."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. My teeth never stop growing. So I keep chewing wood. It's not a hobby. It's survival.",
+        "pt_br": "{sound}. Meus dentes nunca param de crescer. Então eu continuo roendo madeira. Não é passatempo. É sobrevivência."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Some Pokémon want to be legends. I want a pond, a log and a nap. Easy dreams come true.",
+        "pt_br": "{sound}. Alguns Pokémon querem ser lendas. Eu quero um lago, um tronco e uma soneca. Sonho fácil se realiza."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd build a dam across any river to keep you on my side of it, {trainer}.",
+        "pt_br": "{sound}~ Eu construiria uma represa em qualquer rio pra te manter do meu lado dele, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You only call me when there's a river to cross. I'm more than a raft, {trainer}.",
+        "pt_br": "{sound}. Você só me chama quando tem rio pra atravessar. Eu sou mais que uma jangada, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I made you a little dry spot by the water. Sticks, leaves, mud. It's cozy. Try it!",
+        "pt_br": "{sound}~ Fiz um cantinho seco pra você perto da água. Gravetos, folhas, lama. É aconchegante. Experimenta!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't touch my sticks. I sorted them by size. It took all morning.",
+        "pt_br": "{sound}. Não mexe nos meus gravetos. Separei por tamanho. Levou a manhã toda."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I chewed through the Villager's fence post. Just a little. It's leaning now. Hehe!",
+        "pt_br": "{sound}! Roí o mourão da cerca do aldeão. Só um pouquinho. Agora tá torto. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. My dam made a pond, and now little fish live in it. I didn't plan that. It's my favorite part.",
+        "pt_br": "{sound}. Minha represa fez um lago, e agora tem peixinho morando nele. Não planejei. É minha parte favorita."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Let's build something! Anything! A dam, a hut, a raft! I have so much energy!",
+        "pt_br": "{sound}! Vamos construir alguma coisa! Qualquer coisa! Uma represa, uma cabana, uma jangada! Tenho energia de sobra!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I hold the river back for a while. In the end it always wins. I build anyway. That's the point.",
+        "pt_br": "{sound}. Eu seguro o rio por um tempo. No fim ele sempre vence. Construo mesmo assim. Esse é o objetivo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Rain! The river's rising! Time to check every dam! Come on, {trainer}!",
+        "pt_br": "{sound}! Chuva! O rio tá subindo! Hora de conferir todas as represas! Vem, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... the creek's getting low. I can see the bottom. That's never good.",
+        "pt_br": "{sound}... o riacho tá baixando. Dá pra ver o fundo. Isso nunca é bom."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Water at night is so quiet. Just me, the stream and the stars in it.",
+        "pt_br": "{sound}. A água à noite é tão quieta. Só eu, o riacho e as estrelas dentro dele."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! A river with trees on both sides! This is the dream, {trainer}! I'm staying! ...Okay, a few minutes.",
+        "pt_br": "{sound}! Um rio com árvores dos dois lados! Esse é o sonho, {trainer}! Vou ficar! ...Tá, uns minutinhos."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "biome": [
+          "river",
+          "swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Water right here! Just a quick dip! I'll be fast! I'm never fast! But I'll try!",
+        "pt_br": "{sound}! Água bem aqui! Só um mergulhinho! Vou ser rápid{s:o|a|e}! Nunca sou! Mas vou tentar!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Floating on my back. The current does the work. Best kind of travel.",
+        "pt_br": "{sound}~ Boiando de costas. A correnteza faz o trabalho. Melhor tipo de viagem."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Any wood around? Any water? Both? Perfect day!",
+        "pt_br": "{sound}! Saí! Tem madeira por aqui? Tem água? Os dois? Dia perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} underestimated a simple river Pokémon. Big mistake. Rivers move mountains.",
+        "pt_br": "{sound}! {foe} subestimou um Pokémon de rio simples. Grande erro. Os rios movem montanhas."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} broke through like a flood through a dam. I'll build stronger walls.",
+        "pt_br": "{sound}... {foe} passou como enchente por uma represa. Vou construir paredes mais fortes."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I need to lie in the shallow water a while, {trainer}. Just let me float.",
+        "pt_br": "{sound}... preciso deitar na água rasa um pouco, {trainer}. Só me deixa boiar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. Villagers build with wood too. Their houses are nice. A little dry, though. No pond.",
+        "pt_br": "{sound}. Os aldeões também constroem com madeira. As casas deles são legais. Meio secas, porém. Sem lago."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Busy paws, quiet heart. That's how I like my days.",
+        "pt_br": "{sound}. Patas ocupadas, coração quieto. É assim que eu gosto dos meus dias."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

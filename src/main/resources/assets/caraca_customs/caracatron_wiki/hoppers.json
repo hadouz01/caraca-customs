@@ -1,0 +1,173 @@
+{
+  "category": "explanation",
+  "group": "storage",
+  "tier": "novice",
+  "subject": "minecraft:hopper",
+  "order": 53,
+  "title": {
+    "en_us": "Hoppers",
+    "pt_br": "Funis"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/hopper_directions.png",
+      "width": 203,
+      "height": 160
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A **{item:minecraft:hopper}** moves items on its own: it pulls them from the block above, holds up to 5 stacks and pushes them out through its spout, one item every 0.4 seconds.",
+        "pt_br": "Um **{item:minecraft:hopper}** move itens sozinho: puxa do bloco de cima, guarda até 5 pilhas e empurra pelo bico, um item a cada 0,4 segundo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "minecraft:hopper"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Pointing the spout",
+        "pt_br": "Apontando o bico"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The spout points at the face you clicked to place it. Click the **side** of a block and it points sideways into that block. Click the **top** of a block, or place it in the air, and it points **down**. The spout can never point up.",
+        "pt_br": "O bico aponta para a face em que você clicou para colocar. Clique na **lateral** de um bloco e ele aponta de lado para dentro dele. Clique no **topo** de um bloco, ou coloque no ar, e ele aponta **para baixo**. O bico nunca aponta para cima."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Crouch** while placing it on a chest, barrel or furnace, otherwise you just open that block's screen.",
+        "pt_br": "**Agache** enquanto coloca num baú, barril ou fornalha, senão você só abre a tela desse bloco."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "In and out",
+        "pt_br": "Entrada e saída"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:chest",
+        "minecraft:barrel"
+      ],
+      "text": {
+        "en_us": "**In:** from the container right above it, and from items dropped on top of it.",
+        "pt_br": "**Entrada:** do contêiner logo acima dele, e dos itens jogados em cima dele."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:hopper"
+      ],
+      "text": {
+        "en_us": "**Out:** only into the block its spout touches. With nothing there, the items stay inside.",
+        "pt_br": "**Saída:** só para o bloco que o bico toca. Sem nada ali, os itens ficam dentro."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:redstone_torch"
+      ],
+      "text": {
+        "en_us": "A hopper powered by redstone stops: it neither pulls nor pushes until the power goes away.",
+        "pt_br": "Um funil ligado por redstone para: nem puxa nem empurra até a energia acabar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Furnaces",
+        "pt_br": "Fornalhas"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/hopper_furnace.png",
+      "width": 138,
+      "height": 216
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Which face of a furnace the spout touches decides the slot:",
+        "pt_br": "A face da fornalha que o bico toca decide o espaço:"
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:raw_iron"
+      ],
+      "text": {
+        "en_us": "**Top:** what to cook.",
+        "pt_br": "**Em cima:** o que cozinhar."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:coal"
+      ],
+      "text": {
+        "en_us": "**Sides:** the fuel.",
+        "pt_br": "**Nas laterais:** o combustível."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:iron_ingot"
+      ],
+      "text": {
+        "en_us": "**Below:** a hopper under the furnace pulls out what's done and sends it on, like into a barrel.",
+        "pt_br": "**Embaixo:** um funil debaixo da fornalha puxa o que ficou pronto e manda adiante, como para um barril."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "It works the same with Blast Furnaces, Smokers and the upgraded furnaces. Brewing Stands take ingredients from the top and bottles and Blaze Powder from the sides.",
+        "pt_br": "Funciona igual com Altos-fornos, Defumadores e as fornalhas melhoradas. Suportes de Poções recebem ingredientes por cima e frascos e Pó de Blaze pelas laterais."
+      }
+    }
+  ]
+}

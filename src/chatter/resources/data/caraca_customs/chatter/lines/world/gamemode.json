@@ -1,0 +1,129 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! You're flying, {trainer}! Since when can you fly?! Can I come? Can I ride on your back?",
+        "pt_br": "{sound}! Você tá voando, {trainer}! Desde quando você voa?! Posso ir junto? Posso subir nas suas costas?"
+      },
+      "when": {
+        "gamemode": "creative"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_twice}! You made a whole house appear in a blink, {trainer}! Do it again! Make a berry tree!",
+        "pt_br": "{sound_twice}! Você fez uma casa inteira aparecer num piscar, {trainer}! Faz de novo! Faz uma árvore de fruta!"
+      },
+      "when": {
+        "gamemode": "creative",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. {trainer}, nothing can hurt you right now. So I guess I'm off guard duty. Finally.",
+        "pt_br": "{sound}. {trainer}, nada consegue te machucar agora. Então acho que tô de folga da guarda. Finalmente."
+      },
+      "when": {
+        "gamemode": "creative",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_long}. Today you shape the world instead of walking it, {trainer}. Build something worth remembering.",
+        "pt_br": "{sound_long}. Hoje você molda o mundo em vez de andar por ele, {trainer}. Constrói algo que valha lembrar."
+      },
+      "when": {
+        "gamemode": "creative",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}... you don't need me to protect you right now, {trainer}. That's good. ...Can I protect you anyway?",
+        "pt_br": "{sound}... você não precisa que eu te proteja agora, {trainer}. Isso é bom. ...Posso proteger mesmo assim?"
+      },
+      "when": {
+        "gamemode": "creative",
+        "temperament": "protective"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sv_01",
+      "text": {
+        "en_us": "{sound}. Night in the wild. Stay close, {trainer}. Out here we take care of each other.",
+        "pt_br": "{sound}. Noite na natureza. Fica pertinho, {trainer}. Aqui fora um cuida do outro."
+      },
+      "when": {
+        "gamemode": "survival",
+        "time": "night",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "sv_02",
+      "text": {
+        "en_us": "{sound}! Every day out here is an adventure! Food to find, places to see, battles to win!",
+        "pt_br": "{sound}! Todo dia aqui fora é uma aventura! Comida pra achar, lugar pra ver, batalha pra vencer!"
+      },
+      "when": {
+        "gamemode": "survival",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "a_01",
+      "text": {
+        "en_us": "{sound}. You can't break anything here, {trainer}. This must be someone else's land. Let's be polite guests.",
+        "pt_br": "{sound}. Você não consegue quebrar nada aqui, {trainer}. Deve ser terra de alguém. Vamos ser visitas educadas."
+      },
+      "when": {
+        "gamemode": "adventure"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "a_02",
+      "text": {
+        "en_us": "{sound}! {trainer}, you can't even break a flower here? Let me try! ...Nope. Neither can I.",
+        "pt_br": "{sound}! {trainer}, você não consegue quebrar nem uma flor aqui? Deixa eu tentar! ...Não. Eu também não."
+      },
+      "when": {
+        "gamemode": "adventure",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

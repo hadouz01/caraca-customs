@@ -1,0 +1,252 @@
+{
+  "lines": [
+    {
+      "id": "q_01",
+      "text": {
+        "en_us": "{sound}.",
+        "pt_br": "{sound}."
+      },
+      "when": {
+        "nature": "quiet"
+      }
+    },
+    {
+      "id": "q_02",
+      "text": {
+        "en_us": "{sound}... nice breeze.",
+        "pt_br": "{sound}... vento bom."
+      },
+      "when": {
+        "nature": "quiet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "q_03",
+      "text": {
+        "en_us": "{sound}. Stars.",
+        "pt_br": "{sound}. Estrelas."
+      },
+      "when": {
+        "nature": "quiet",
+        "time": "night"
+      }
+    },
+    {
+      "id": "q_04",
+      "text": {
+        "en_us": "{sound}. Rain. I'll stay close.",
+        "pt_br": "{sound}. Chuva. Vou ficar perto."
+      },
+      "when": {
+        "nature": "quiet",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "q_05",
+      "text": {
+        "en_us": "{sound}~ ...I'm glad I'm with you, {trainer}.",
+        "pt_br": "{sound}~ ...Que bom que eu tô com você, {trainer}."
+      },
+      "when": {
+        "nature": "quiet",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "q_06",
+      "text": {
+        "en_us": "{sound}. Berry, {trainer}?",
+        "pt_br": "{sound}. Fruta, {trainer}?"
+      },
+      "when": {
+        "nature": "quiet",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "q_07",
+      "text": {
+        "en_us": "{sound}. Villager. Hm.",
+        "pt_br": "{sound}. Aldeão. Hm."
+      },
+      "when": {
+        "nature": "quiet",
+        "near": "villager"
+      }
+    },
+    {
+      "id": "q_08",
+      "text": {
+        "en_us": "{sound}. Flowers. Smell them.",
+        "pt_br": "{sound}. Flores. Cheira."
+      },
+      "when": {
+        "nature": "quiet",
+        "block": "flowers"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "q_09",
+      "text": {
+        "en_us": "{sound}... quiet in here. I like it.",
+        "pt_br": "{sound}... silêncio aqui dentro. Gosto disso."
+      },
+      "when": {
+        "nature": "quiet",
+        "place": "underground"
+      }
+    },
+    {
+      "id": "q_10",
+      "text": {
+        "en_us": "{sound}. Leaves. Good.",
+        "pt_br": "{sound}. Folhas. Bom."
+      },
+      "when": {
+        "nature": "quiet",
+        "biome": "forest"
+      }
+    },
+    {
+      "id": "q_11",
+      "text": {
+        "en_us": "{sound}. {mate}. Good company.",
+        "pt_br": "{sound}. {mate}. Boa companhia."
+      },
+      "when": {
+        "nature": "quiet",
+        "mate_out": true
+      }
+    },
+    {
+      "id": "q_12",
+      "text": {
+        "en_us": "{sound}! Hiss. Move.",
+        "pt_br": "{sound}! Chiado. Sai."
+      },
+      "when": {
+        "nature": "quiet",
+        "near": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "q_13",
+      "text": {
+        "en_us": "{sound}. Here.",
+        "pt_br": "{sound}. Aqui."
+      },
+      "when": {
+        "nature": "quiet",
+        "event": "sent_out"
+      }
+    },
+    {
+      "id": "q_14",
+      "text": {
+        "en_us": "{sound}. Rain. Brr.",
+        "pt_br": "{sound}. Chuva. Brr."
+      },
+      "when": {
+        "nature": "quiet",
+        "event": "sent_out",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "q_15",
+      "text": {
+        "en_us": "{sound}. Morning.",
+        "pt_br": "{sound}. Manhã."
+      },
+      "when": {
+        "nature": "quiet",
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "q_16",
+      "text": {
+        "en_us": "{sound_long}. Words are heavy. I carry few.",
+        "pt_br": "{sound_long}. Palavras pesam. Carrego poucas."
+      },
+      "when": {
+        "nature": "quiet",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "q_17",
+      "text": {
+        "en_us": "{sound}... (it tugs your sleeve, then points at a butterfly)",
+        "pt_br": "{sound}... (puxa sua manga e aponta pra uma borboleta)"
+      },
+      "when": {
+        "nature": "quiet",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "q_18",
+      "text": {
+        "en_us": "{sound}. Fast. Too fast.",
+        "pt_br": "{sound}. Rápido. Rápido demais."
+      },
+      "when": {
+        "nature": "quiet",
+        "ticks": [
+          "faster",
+          "fastest",
+          "too_fast"
+        ]
+      }
+    },
+    {
+      "id": "q_19",
+      "text": {
+        "en_us": "{sound}. Quiet night. Good.",
+        "pt_br": "{sound}. Noite quieta. Bom."
+      },
+      "when": {
+        "nature": "quiet",
+        "difficulty": "peaceful",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "q_20",
+      "text": {
+        "en_us": "{sound}. {wild}. Over there.",
+        "pt_br": "{sound}. {wild}. Ali."
+      },
+      "when": {
+        "nature": "quiet",
+        "wild_moves": "walk"
+      }
+    }
+  ]
+}

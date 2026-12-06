@@ -1,0 +1,229 @@
+{
+  "lines": [
+    {
+      "id": "proud_1",
+      "text": {
+        "en_us": "Dragons are meant to rule the skies. Someday, I will. {sound}.",
+        "pt_br": "{sound}, dragões nasceram pra reinar nos céus. Um dia, eu vou."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "power_1",
+      "text": {
+        "en_us": "{sound}! I can feel ancient power in my blood. It's... intense.",
+        "pt_br": "{sound}! Sinto um poder antigo no meu sangue. É... intenso."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "cold_1",
+      "text": {
+        "en_us": "I hate the cold. It makes my scales stiff. {sound}...",
+        "pt_br": "Odeio frio. Deixa minhas escamas duras. {sound}..."
+      },
+      "when": {
+        "type": "dragon",
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "treasure_1",
+      "text": {
+        "en_us": "I'm collecting shiny things. Don't ask why, {trainer}. It's a dragon thing. {sound_long}~",
+        "pt_br": "Tô colecionando coisas brilhantes. {trainer}, não pergunta por quê. É coisa de dragão. {sound_long}~"
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Ice types make my scales shiver. Let's avoid them, {trainer}. {sound}.",
+        "pt_br": "{sound_long}... Tipo Gelo faz minhas escamas tremerem, {trainer}. Vamos evitar."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Dragons live a long time. I'll remember you forever, {trainer}. {sound_long}~",
+        "pt_br": "Dragões vivem muito tempo. Vou lembrar de você pra sempre, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. My scales shimmer in the sun. Dragons are meant to be admired.",
+        "pt_br": "{sound}. Minhas escamas brilham no sol. Dragões nasceram pra ser admirados."
+      },
+      "when": {
+        "type": "dragon",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Ice, fairy and other dragons make me wary. {sound}.",
+        "pt_br": "Tipo Gelo, Fada e outros dragões me deixam alerta. {sound}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! {move:outrage}! ...I'm calm, I'm calm. Just warming up.",
+        "pt_br": "{sound}! {move:outrage}! ...Tô calm{s:o|a|e}, tô calm{s:o|a|e}. Só aquecendo."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Fire, water, grass and electric barely scratch me. {sound}. Dragon perks.",
+        "pt_br": "Fogo, água, planta e elétrico mal me arranham. {sound}. Vantagem de dragão."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}. Ancient dragons ruled these lands once. I feel their echo.",
+        "pt_br": "{sound_long}. Dragões antigos já governaram essas terras. Sinto o eco deles."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I've been told dragons hoard gold. I hoard berries. {sound}~",
+        "pt_br": "Dizem que dragões guardam ouro. Eu guardo frutas. {sound}~"
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. My roar can be heard across the valley. Want to hear? ...Cover your ears, {trainer}.",
+        "pt_br": "{sound}. Meu rugido dá pra ouvir do outro lado do vale. Quer ouvir? ...Tapa os ouvidos, {trainer}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Dragons grow slowly. Strength worth having takes time. {sound}.",
+        "pt_br": "Dragões crescem devagar. Força que vale a pena leva tempo. {sound}."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {move:dracometeor}! The sky itself answers me!",
+        "pt_br": "{sound}! {move:dracometeor}! O próprio céu me responde!"
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "My heart beats like a war drum before a battle. {sound}.",
+        "pt_br": "Meu coração bate feito tambor de guerra antes da batalha. {sound}."
+      },
+      "when": {
+        "type": "dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ Not many trainers can handle a dragon. You can, {trainer}.",
+        "pt_br": "{sound}~ Não são muitos treinadores que dão conta de um dragão. Você dá, {trainer}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I dreamed of soaring over an endless sea. {sound}. Someday.",
+        "pt_br": "Sonhei voando sobre um mar sem fim. {sound}. Um dia."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_twice}. Respect the old dragons, {trainer}. They remember everything.",
+        "pt_br": "{sound_twice}. Respeite os dragões antigos, {trainer}. Eles lembram de tudo."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Cold mornings make me sluggish. Dragon blood likes warmth. {sound}.",
+        "pt_br": "Manhãs frias me deixam lent{s:o|a|e}. Sangue de dragão gosta de calor. {sound}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. A dragon's loyalty, once given, is never taken back. It's yours, {trainer}.",
+        "pt_br": "{sound}. A lealdade de um dragão, uma vez dada, nunca é retirada. Ela é sua, {trainer}."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    }
+  ]
+}

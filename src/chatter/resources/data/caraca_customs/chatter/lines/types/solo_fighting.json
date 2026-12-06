@@ -1,0 +1,422 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}! A hundred strikes before breakfast! Count with me, {trainer}! One! Two!",
+        "pt_br": "{sound}! Cem golpes antes do café! Conta comigo, {trainer}! Um! Dois!"
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Discipline isn't doing the hard thing once. It's doing it every day, even when nobody's watching.",
+        "pt_br": "{sound}. Disciplina não é fazer a coisa difícil uma vez. É fazer todo dia, mesmo quando ninguém tá olhando."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Rock, steel, ice, dark, normal. I strike through all of them. Name a wall, I'll break it.",
+        "pt_br": "{sound}. Pedra, aço, gelo, sombrio, normal. Eu golpeio através de todos. Me fala uma parede, eu quebro."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Psychic types read my moves before I make them. That's not fighting. That's cheating with extra steps.",
+        "pt_br": "{sound}. Os tipos Psíquico leem meus golpes antes de eu fazer. Isso não é luta. É trapaça com passos extras."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Bow before, bow after. Respect the one in front of you, {trainer}. Even when you win.",
+        "pt_br": "{sound}. Reverência antes, reverência depois. Respeita quem tá na sua frente, {trainer}. Mesmo quando você ganha."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}! Every bruise is a lesson. I've had a lot of lessons. I'm very educated.",
+        "pt_br": "{sound}! Cada hematoma é uma lição. Já tive muitas lições. Sou muito instruíd{s:o|a|e}."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. I don't fight angry. Anger makes the strike sloppy. Calm makes it land.",
+        "pt_br": "{sound}. Eu não luto com raiva. Raiva deixa o golpe desleixado. Calma faz ele acertar."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}! That boulder looks heavy! I'm going to lift it! Watch me, {trainer}! ...Hnnngh! Watch me later!",
+        "pt_br": "{sound}! Aquela pedra parece pesada! Vou levantar ela! Olha, {trainer}! ...Hnnngh! Olha depois!"
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Fairy types look harmless. They're not. Never trust anything that sparkles in a fight.",
+        "pt_br": "{sound}. Tipos Fada parecem inofensivos. Não são. Nunca confia em nada que brilha numa luta."
+      },
+      "when": {
+        "type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. I don't say it with words, {trainer}. I say it by standing in front of you in every fight.",
+        "pt_br": "{sound}. Eu não digo isso com palavras, {trainer}. Eu digo ficando na sua frente em toda luta."
+      },
+      "when": {
+        "type": "fighting",
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}! Partner! We train together, we fight together, we win together. Nobody breaks this team!",
+        "pt_br": "{sound}! Parceir{t:o|a|e}! A gente treina junto, luta junto, vence junto. Ninguém quebra esse time!"
+      },
+      "when": {
+        "type": "fighting",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. You call that training, {trainer}? I've seen Magikarp work harder.",
+        "pt_br": "{sound}. Você chama isso de treino, {trainer}? Já vi Magikarp se esforçar mais."
+      },
+      "when": {
+        "type": "fighting",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. You look tired, {trainer}. Sit. I'll guard. A fighter knows when their partner needs rest.",
+        "pt_br": "{sound}. Você parece cansad{t:o|a|e}, {trainer}. Senta. Eu vigio. Um lutador sabe quando o parceiro precisa descansar."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Anyone wants trouble, I'm right here. Waiting. Bored. Please, someone want trouble.",
+        "pt_br": "{sound}. Se alguém quiser encrenca, tô bem aqui. Esperando. Entediad{s:o|a|e}. Por favor, alguém quer encrenca."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I faked a strike at the Villager. He fell over. I didn't even touch him! Pure technique!",
+        "pt_br": "{sound}! Fingi um golpe no aldeão. Ele caiu. Eu nem encostei! Pura técnica!"
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Strength isn't for hurting. It's for standing between danger and the ones who can't.",
+        "pt_br": "{sound}. Força não é pra machucar. É pra ficar entre o perigo e quem não consegue."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Squats! Lunges! Sprints! Let's do all of it, {trainer}! Then again!",
+        "pt_br": "{sound}! Agachamento! Avanço! Corrida! Vamos fazer tudo, {trainer}! Depois de novo!"
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. I train to get stronger. Then what? Maybe the training was the point all along.",
+        "pt_br": "{sound}. Eu treino pra ficar mais forte. E depois? Talvez o treino sempre tenha sido o objetivo."
+      },
+      "when": {
+        "type": "fighting",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! Hyah! I hit the air! The air lost! I'm so strong, {trainer}! (ง •̀_•́)ง",
+        "pt_br": "{sound}! Hyah! Bati no ar! O ar perdeu! Eu sou muito forte, {trainer}! (ง •̀_•́)ง"
+      },
+      "when": {
+        "type": "fighting",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. The best fight is the one you never have to start. Took me many years to learn that.",
+        "pt_br": "{sound_long}. A melhor luta é aquela que você nunca precisa começar. Levei muitos anos pra aprender isso."
+      },
+      "when": {
+        "type": "fighting",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}! Training in the rain builds character! Slippery ground, heavy steps! Perfect!",
+        "pt_br": "{sound}! Treinar na chuva forma caráter! Chão escorregadio, passos pesados! Perfeito!"
+      },
+      "when": {
+        "type": "fighting",
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}. Dawn. The best hour to train. The world is quiet and the body is honest.",
+        "pt_br": "{sound}. Amanhecer. A melhor hora pra treinar. O mundo tá quieto e o corpo é sincero."
+      },
+      "when": {
+        "type": "fighting",
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Night watch. I'll stretch and keep my eyes open. Sleep, {trainer}.",
+        "pt_br": "{sound}. Vigia da noite. Vou alongar e ficar de olhos abertos. Dorme, {trainer}."
+      },
+      "when": {
+        "type": "fighting",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}! Mountains are the best gym! Every step up is a lesson! Let's climb, {trainer}!",
+        "pt_br": "{sound}! Montanha é a melhor academia! Cada passo pra cima é uma lição! Vamos subir, {trainer}!"
+      },
+      "when": {
+        "type": "fighting",
+        "biome": [
+          "mountain",
+          "hill"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. That iron giant looks strong. I want to spar with it. Respectfully. Then win.",
+        "pt_br": "{sound}. Aquele gigante de ferro parece forte. Quero treinar com ele. Com respeito. Depois vencer."
+      },
+      "when": {
+        "type": "fighting",
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}! Stance ready! Fists ready! Who's first, {trainer}?",
+        "pt_br": "{sound}! Postura pronta! Punhos prontos! Quem é o primeiro, {trainer}?"
+      },
+      "when": {
+        "type": "fighting",
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. {foe} fought well. Good fight. Bow. Now let's train for the next one.",
+        "pt_br": "{sound}. {foe} lutou bem. Boa luta. Reverência. Agora vamos treinar pra próxima."
+      },
+      "when": {
+        "type": "fighting",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}... {foe} beat me fair and square. Good. Now I know exactly what to train.",
+        "pt_br": "{sound}... {foe} me venceu de forma justa. Ótimo. Agora sei exatamente o que treinar."
+      },
+      "when": {
+        "type": "fighting",
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... still standing. A fighter falls when they decide to fall. I haven't decided.",
+        "pt_br": "{sound}... ainda de pé. Um lutador cai quando decide cair. Eu ainda não decidi."
+      },
+      "when": {
+        "type": "fighting",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}! {mate} and I are sparring later! Loser carries the bag! ...I'll carry it anyway.",
+        "pt_br": "{sound}! Eu e {mate} vamos treinar mais tarde! Quem perder carrega a bolsa! ...Eu carrego de qualquer jeito."
+      },
+      "when": {
+        "type": "fighting",
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

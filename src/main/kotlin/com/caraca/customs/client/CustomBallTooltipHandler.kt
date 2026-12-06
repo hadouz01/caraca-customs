@@ -3,6 +3,7 @@ package com.caraca.customs.client
 import com.caraca.CaracaCustoms
 import com.caraca.customs.balls.CustomBallRegistry
 import com.caraca.customs.config.DynamicConfig
+import com.caraca.customs.stored.StoredPokemonBalls
 import com.cobblemon.mod.common.api.types.ElementalType
 import com.cobblemon.mod.common.api.types.ElementalTypes
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback
@@ -31,12 +32,13 @@ object CustomBallTooltipHandler {
     }
 
     /**
-     * Adds the catch rates and colored elemental types to a custom Poké Ball's tooltip.
+     * Adds the catch rates and colored elemental types to a custom Poké Ball's tooltip, unless it holds a Pokémon.
      *
      * @param stack Hovered item.
      * @param lines Tooltip lines.
      */
     private fun appendBallTooltip(stack: ItemStack, lines: MutableList<Component>) {
+        if (StoredPokemonBalls.holdsPokemon(stack)) return
         val matchingBall = CustomBallRegistry.getBallByItem(stack.item) ?: return
 
         val ballId = matchingBall.props.nameId
@@ -90,11 +92,11 @@ object CustomBallTooltipHandler {
     }
 
     /**
-     * RGB color of a type's name.
+     * RGB color of a type's name, the same in the ball tooltips and the Wiki guides.
      *
      * @param type Elemental type.
      */
-    private fun resolveElementalHexColor(type: ElementalType): Int {
+    fun resolveElementalHexColor(type: ElementalType): Int {
         return when (type) {
             ElementalTypes.FIRE -> 0xff7300
             ElementalTypes.WATER -> 0x0099ff

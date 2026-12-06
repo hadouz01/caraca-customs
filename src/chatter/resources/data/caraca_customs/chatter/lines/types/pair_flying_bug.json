@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Big colorful wings! I flutter from flower to flower all day! It's the best life!",
+        "pt_br": "{sound}~ Asas grandes e coloridas! Voo de flor em flor o dia todo! É a melhor vida!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass and Fighting barely touch me. Bug barely does. Ground can't reach me at all!",
+        "pt_br": "{sound}. Planta e Lutador mal me atingem. Inseto também mal. Terrestre nem me alcança!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Rock types. Four times the pain. Fire, Electric, Ice and Flying too. I'm delicate. Please be careful.",
+        "pt_br": "{sound}. Tipos Pedra. Quatro vezes a dor. Fogo, Elétrico, Gelo e Voador também. Sou delicad{s:o|a|e}. Toma cuidado, por favor."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My wing scales scatter in the wind. They sparkle in the sun. Some of them make you sleepy. Careful.",
+        "pt_br": "{sound}. As escamas das minhas asas se espalham no vento. Brilham no sol. Algumas dão sono. Cuidado."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Butterflies travel thousands of miles. Over oceans, over mountains. Small wings, big journeys.",
+        "pt_br": "{sound}. Borboletas viajam milhares de quilômetros. Por cima de oceano, de montanha. Asa pequena, jornada grande."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I landed on the Villager's nose! He went cross-eyed trying to look at me! Hehe~",
+        "pt_br": "{sound}~ Pousei no nariz do aldeão! Ele ficou vesgo tentando me olhar! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I used to be a caterpillar. Then a cocoon. Now this. I wonder what's next. Maybe nothing. Maybe something wonderful.",
+        "pt_br": "{sound}. Eu era lagarta. Depois casulo. Agora isso. Fico pensando no que vem depois. Talvez nada. Talvez algo maravilhoso."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A field of flowers! So much nectar! I don't know where to start! All of them!",
+        "pt_br": "{sound}! Um campo de flores! Tanto néctar! Não sei por onde começar! Todas!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Delicate wings, sweet tooth, gentle heart. I'm not a fighter. But I'll try my best for you.",
+        "pt_br": "{sound}. Asa delicada, louc{s:o|a|e} por doce, coração gentil. Não sou de luta. Mas vou dar o meu melhor por você."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Birds. Big birds. They eat bugs. I'm a bug. A flying one, but still. Stay close, {trainer}.",
+        "pt_br": "{sound}. Pássaros. Pássaros grandes. Comem inseto. Eu sou inseto. Voador, mas ainda assim. Fica perto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd fly across a whole ocean for you, {trainer}! Butterflies do it all the time! I'd just do it happier!",
+        "pt_br": "{sound}~ Eu atravessaria um oceano inteiro voando por você, {trainer}! Borboleta faz isso sempre! Eu só faria mais feliz!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my wings feel heavy today. I wonder why. Maybe a kind word would help, {trainer}. Maybe.",
+        "pt_br": "{sound}... minhas asas tão pesadas hoje. Será por quê. Talvez uma palavra gentil ajudasse, {trainer}. Talvez."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll sprinkle a little sleepy dust when you can't sleep, {trainer}! Just a tiny bit! Sweet dreams! (◕‿◕)",
+        "pt_br": "{sound}~ Vou salpicar um pouquinho de pó do sono quando você não conseguir dormir, {trainer}! Só um tiquinho! Bons sonhos! (◕‿◕)"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Wind. Too much wind. I can't fly straight. I keep hitting trees. Not a good day.",
+        "pt_br": "{sound}. Vento. Vento demais. Não consigo voar reto. Fico batendo em árvore. Não é um bom dia."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I sprinkled sleepy dust on the Villager's guard dog! It's been napping all afternoon! Hehe!",
+        "pt_br": "{sound}! Salpiquei pó do sono no cachorro de guarda do aldeão! Tá cochilando a tarde toda! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A flower was wilting. I carried pollen from a healthy one. Now there are seeds. Next spring, more flowers.",
+        "pt_br": "{sound}. Uma flor tava murchando. Trouxe pólen de uma saudável. Agora tem semente. Na próxima primavera, mais flores."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Flutter! Spin! Swoop! Flutter! I'm the happiest bug in the sky!",
+        "pt_br": "{sound}! Bate asa! Gira! Mergulha! Bate asa! Sou o inseto mais feliz do céu!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I was a caterpillar who couldn't fly. Then I changed. Everything can change. Even me. Even you.",
+        "pt_br": "{sound}. Eu era uma lagarta que não voava. Aí mudei. Tudo pode mudar. Até eu. Até você."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunshine! Flowers open! Warm wings! Perfect butterfly day!",
+        "pt_br": "{sound}! Sol! Flor aberta! Asa quentinha! Dia perfeito de borboleta!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! Big drops! My wings! Hide me, {trainer}! Under a leaf! Anywhere!",
+        "pt_br": "{sound}! Chuva! Gota grande! Minhas asas! Me esconde, {trainer}! Debaixo de uma folha! Qualquer lugar!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. Flowers close. I'll rest on a leaf. Wake me at sunrise, {trainer}.",
+        "pt_br": "{sound}. Noite. As flores fecham. Vou descansar numa folha. Me acorda no nascer do sol, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Flowers everywhere! It's like heaven for butterflies! I'm going to visit every single one!",
+        "pt_br": "{sound}! Flor pra todo lado! É tipo o paraíso das borboletas! Vou visitar cada uma!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "sunflower_plains"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Flowers! Hello, flowers! Can I have a little nectar? Thank you!",
+        "pt_br": "{sound}~ Flores! Oi, flores! Posso tomar um pouquinho de néctar? Obrigad{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A light. I want to go look. I always want to go look. I know it's warm. I still want to look.",
+        "pt_br": "{sound}. Uma luz. Quero ir olhar. Sempre quero ir olhar. Sei que é quente. Ainda quero olhar."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "block": [
+          "campfire",
+          "torch",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Wings open! Hello, sky!",
+        "pt_br": "{sound}~ Saí! Asas abertas! Oi, céu!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got sleepy dust in the face! Sweet dreams! Hehe~",
+        "pt_br": "{sound}~ {foe} levou pó do sono na cara! Bons sonhos! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} threw rocks at a butterfly. That's so mean. My poor wings.",
+        "pt_br": "{sound}... {foe} jogou pedra numa borboleta. Que maldade. Minhas pobres asas."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings torn, {trainer}. A flower and some sun, please. I'll mend.",
+        "pt_br": "{sound}... asas rasgadas, {trainer}. Uma flor e um pouco de sol, por favor. Eu me recupero."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a bird. On our team. I know. I still fly a little lower every time {mate} looks at me.",
+        "pt_br": "{sound}. {mate} é pássaro. Do nosso time. Eu sei. Ainda voo um pouco mais baixo toda vez que {mate} me olha."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ From caterpillar to butterfly, and every flutter in between, I'm glad it's with you, {trainer}!",
+        "pt_br": "{sound}~ De lagarta a borboleta, e cada batida de asa no meio do caminho, fico feliz que seja com você, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

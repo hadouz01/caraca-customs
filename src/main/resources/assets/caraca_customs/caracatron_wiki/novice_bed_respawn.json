@@ -1,0 +1,54 @@
+{
+  "category": "crafting",
+  "group": "sleeping",
+  "tier": "novice",
+  "subject": "#minecraft:beds",
+  "order": 2,
+  "title": {
+    "en_us": "Beds and Respawning",
+    "pt_br": "Camas e Respawn"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A bed takes **3 wool of the same color over 3 planks**. Sheep give wool when sheared or killed, and 4 strings also make one white wool.",
+        "pt_br": "Uma cama leva **3 lãs da mesma cor em cima de 3 tábuas**. Ovelhas dão lã quando tosquiadas ou mortas, e 4 linhas também fazem uma lã branca."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": "#minecraft:beds"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Respawn point",
+        "pt_br": "Ponto de respawn"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Right clicking a bed, even during the day, makes it your **respawn point**: when you die, you come back next to it instead of where the world started.",
+        "pt_br": "Clicar com o botão direito numa cama, mesmo de dia, faz dela o seu **ponto de respawn**: quando você morre, volta do lado dela em vez de onde o mundo começou."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• If the bed is broken or blocked, you go back to the world's spawn.\n• Dying drops your items and experience where you died. Go back quickly, items disappear after 5 minutes.\n• In the Nether, the **{item:minecraft:respawn_anchor}** does the bed's job.",
+        "pt_br": "• Se a cama for quebrada ou ficar bloqueada, você volta para o spawn do mundo.\n• Morrer deixa seus itens e experiência onde você morreu. Volte rápido, os itens somem depois de 5 minutos.\n• No Nether, a **{item:minecraft:respawn_anchor}** faz o papel da cama."
+      }
+    }
+  ]
+}

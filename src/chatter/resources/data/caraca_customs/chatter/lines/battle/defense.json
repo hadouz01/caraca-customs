@@ -1,0 +1,145 @@
+{
+  "lines": [
+    {
+      "id": "tough_won_1",
+      "text": {
+        "en_us": "Hitting that {foe} was like punching a wall! My paws hurt. {sound}...",
+        "pt_br": "Bater naquele {foe} foi como socar uma parede! Minhas patinhas doem. {sound}..."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_defense"
+      }
+    },
+    {
+      "id": "tough_won_2",
+      "text": {
+        "en_us": "{foe} was a wall. Every wall has a crack. I found it. {sound_twice}!",
+        "pt_br": "{foe} era uma muralha. Toda muralha tem uma rachadura. Eu achei. {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_defense",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "tough_won_3",
+      "text": {
+        "en_us": "{foe} was tough. Its shell was hard, but my special attacks went right through. {sound}!",
+        "pt_br": "{foe} era resistente. A casca dele era dura, mas meus ataques especiais passaram direto. {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_defense",
+        "stat_high": "sp_attack"
+      }
+    },
+    {
+      "id": "tough_rem_1",
+      "text": {
+        "en_us": "That {foe} was so tough... it took forever to bring it down. {sound_twice}!",
+        "pt_br": "Aquele {foe} era tão resistente... demorou uma eternidade pra derrubar. {sound_twice}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_defense"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tough_rem_2",
+      "text": {
+        "en_us": "Remember that {foe} that was hard like a rock? I still won! {sound}!",
+        "pt_br": "Lembra daquele {foe} duro feito pedra? Eu ganhei mesmo assim! {sound}!"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_defense",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "tough_lost_1",
+      "text": {
+        "en_us": "{sound}, nothing I did hurt that {foe}. I need a stronger move.",
+        "pt_br": "{sound}, nada que eu fazia machucava aquele {foe}. Preciso de um golpe mais forte."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_defense"
+      }
+    },
+    {
+      "id": "tough_lost_2",
+      "text": {
+        "en_us": "Can't break through that {foe}? Then I'll go around it. I have a plan. Hehe. {sound_twice}!",
+        "pt_br": "Não dá pra atravessar aquele {foe}? Então eu dou a volta. Tenho um plano. Hehe. {sound_twice}!"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_defense",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tough_lost_3",
+      "text": {
+        "en_us": "Good thing {foe} is on our side now. I'd hate to punch that wall again. {sound_long}~",
+        "pt_br": "Ainda bem que {foe} tá do nosso lado agora. Não queria socar aquela parede de novo. {sound_long}~"
+      },
+      "when": {
+        "event": "lost_caught",
+        "foe": "more_defense"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "frail_won_1",
+      "text": {
+        "en_us": "One good hit and that {foe} was done. Easy! {sound}!",
+        "pt_br": "Um golpe bem dado e aquele {foe} já era. Fácil! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_defense"
+      }
+    },
+    {
+      "id": "frail_won_2",
+      "text": {
+        "en_us": "That {foe} was so fragile... I'll be gentler next time. {sound}.",
+        "pt_br": "Aquele {foe} era tão frágil... da próxima vez eu pego mais leve. {sound}."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_defense",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      }
+    },
+    {
+      "id": "frail_lost_1",
+      "text": {
+        "en_us": "{foe} beat me. It went down so easily for the others... but I couldn't touch it. {sound}...",
+        "pt_br": "{foe} me venceu. Pros outros ele caía fácil... mas eu não conseguia nem encostar. {sound}..."
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "less_defense"
+      }
+    }
+  ]
+}

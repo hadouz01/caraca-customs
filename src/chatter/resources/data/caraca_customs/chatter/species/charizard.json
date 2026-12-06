@@ -1,0 +1,12 @@
+{
+  "temperaments": [
+    "proud",
+    "battle_eager",
+    "loyal"
+  ],
+  "sounds": [
+    "Char",
+    "Charr",
+    "Zard"
+  ]
+}

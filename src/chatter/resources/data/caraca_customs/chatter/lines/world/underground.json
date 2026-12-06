@@ -1,0 +1,186 @@
+{
+  "lines": [
+    {
+      "id": "u_01",
+      "text": {
+        "en_us": "{sound}... it's dark down here. Light a torch, {trainer}. Please. Lots of torches.",
+        "pt_br": "{sound}... tá escuro aqui embaixo. Acende uma tocha, {trainer}. Por favor. Um monte de tocha."
+      },
+      "when": {
+        "place": "underground",
+        "not_likes": "underground"
+      }
+    },
+    {
+      "id": "u_02",
+      "text": {
+        "en_us": "{sound}! I can smell iron in these walls! And coal! Maybe even diamonds! Dig here!",
+        "pt_br": "{sound}! Sinto cheiro de ferro nessas paredes! E carvão! Talvez até diamante! Cava aqui!"
+      },
+      "when": {
+        "place": "underground",
+        "type": [
+          "rock",
+          "ground",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "u_03",
+      "text": {
+        "en_us": "{sound}... no sky. No wind. I don't like caves. I want to fly.",
+        "pt_br": "{sound}... sem céu. Sem vento. Não gosto de caverna. Quero voar."
+      },
+      "when": {
+        "place": "underground",
+        "type": "flying"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "u_04",
+      "text": {
+        "en_us": "It's so dark... was that a bat, {trainer}? A Zubat? A real bat? Both? {sound}! (°ロ°)",
+        "pt_br": "Tá tão escuro... aquilo foi um morcego, {trainer}? Um Zubat? Um morcego de verdade? Os dois? {sound}! (°ロ°)"
+      },
+      "when": {
+        "place": "underground",
+        "not_likes": "underground",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "u_05",
+      "text": {
+        "en_us": "{sound}! {trainer}, look, a waterfall in the cave! And lava over there! Caves have everything!",
+        "pt_br": "{sound}! {trainer}, olha, uma cachoeira na caverna! E lava ali! Caverna tem de tudo!"
+      },
+      "when": {
+        "place": "underground",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "u_06",
+      "text": {
+        "en_us": "{sound}. Dark, damp, full of Spiders. Remind me why we're down here, {trainer}? Oh right. Ore. Ugh.",
+        "pt_br": "{sound}. Escuro, úmido, cheio de Aranha. Me lembra por que a gente tá aqui embaixo, {trainer}? Ah, é. Minério. Argh."
+      },
+      "when": {
+        "place": "underground",
+        "nature": "grumpy",
+        "not_likes": "underground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "u_07",
+      "text": {
+        "en_us": "{sound}! Stay close, I'll light the way. Who needs torches when you have me, {trainer}?",
+        "pt_br": "{sound}! Fica perto, eu ilumino o caminho. Quem precisa de tocha tendo eu, {trainer}?"
+      },
+      "when": {
+        "place": "underground",
+        "type": [
+          "fire",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "u_08",
+      "text": {
+        "en_us": "{sound}~ It's nice and dark here. Perfect for sneaking. Perfect for scaring Skeletons. Hehe.",
+        "pt_br": "{sound}~ Tá bem escurinho aqui. Perfeito pra andar de fininho. Perfeito pra assustar Esqueleto. Hehe."
+      },
+      "when": {
+        "place": "underground",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "u_09",
+      "text": {
+        "en_us": "{sound}. I hear bones rattling in the dark. Stay behind me until we know what it is, {trainer}.",
+        "pt_br": "{sound}. Escuto osso chacoalhando no escuro. Fica atrás de mim até a gente saber o que é, {trainer}."
+      },
+      "when": {
+        "place": "underground",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "u_10",
+      "text": {
+        "en_us": "{sound_long}. These tunnels were carved long before your kind ever held a pickaxe, {trainer}. Tread with respect.",
+        "pt_br": "{sound_long}. Estes túneis foram escavados muito antes de sua espécie segurar uma picareta, {trainer}. Caminhe com respeito."
+      },
+      "when": {
+        "place": "underground",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "u_11",
+      "text": {
+        "en_us": "{sound}... it's been a while since we saw the sun. {trainer}, did we bring snacks? We brought snacks, right?",
+        "pt_br": "{sound}... faz tempo que a gente não vê o sol. {trainer}, a gente trouxe lanche? Trouxe, né?"
+      },
+      "when": {
+        "place": "underground",
+        "temperament": "hungry",
+        "not_likes": "underground"
+      }
+    },
+    {
+      "id": "u_12",
+      "text": {
+        "en_us": "{sound}... down here there's no day or night. Just us and the sound of dripping water.",
+        "pt_br": "{sound}... aqui embaixo não tem dia nem noite. Só a gente e o barulho da água pingando."
+      },
+      "when": {
+        "place": "underground",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "u_13",
+      "text": {
+        "en_us": "{sound}~ I hear an underground lake somewhere. Can we find it, {trainer}? I'll swim first.",
+        "pt_br": "{sound}~ Escuto um lago subterrâneo em algum lugar. A gente procura, {trainer}? Eu nado primeiro."
+      },
+      "when": {
+        "place": "underground",
+        "type": "water"
+      }
+    },
+    {
+      "id": "u_14",
+      "text": {
+        "en_us": "{sound}~ Cave Spiders, Silverfish... the bugs down here aren't friendly. I'm the friendly bug. Remember that.",
+        "pt_br": "{sound}~ Aranha de caverna, traça... os insetos daqui de baixo não são simpáticos. Eu sou o inseto simpático. Lembra disso."
+      },
+      "when": {
+        "place": "underground",
+        "type": "bug"
+      }
+    }
+  ]
+}

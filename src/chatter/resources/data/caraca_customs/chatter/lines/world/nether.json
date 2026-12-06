@@ -1,0 +1,159 @@
+{
+  "lines": [
+    {
+      "id": "n_01",
+      "text": {
+        "en_us": "{sound_long}~ Lava rivers, fire everywhere... this place feels like home!",
+        "pt_br": "{sound_long}~ Rios de lava, fogo pra todo lado... esse lugar parece minha casa!"
+      },
+      "when": {
+        "dimension": "nether",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "n_02",
+      "text": {
+        "en_us": "{sound}... this place hates me. Everything is fire. {trainer}, can we leave soon? Please?",
+        "pt_br": "{sound}... esse lugar me odeia. Tudo é fogo. {trainer}, a gente pode ir embora logo? Por favor?"
+      },
+      "when": {
+        "dimension": "nether",
+        "type": [
+          "water",
+          "ice"
+        ]
+      }
+    },
+    {
+      "id": "n_03",
+      "text": {
+        "en_us": "{sound}! Red fungus trees everywhere... and is that a Hoglin? Let's go another way, {trainer}.",
+        "pt_br": "{sound}! Árvores de fungo vermelho pra todo lado... e aquilo é um Hoglin? Vamos por outro caminho, {trainer}."
+      },
+      "when": {
+        "dimension": "nether",
+        "biome": "crimson_forest"
+      }
+    },
+    {
+      "id": "n_04",
+      "text": {
+        "en_us": "{sound}~ Blue trees and quiet air. Endermen live here, but they leave us alone if we don't stare.",
+        "pt_br": "{sound}~ Árvores azuis e um ar calmo. Os Endermen moram aqui, mas deixam a gente em paz se a gente não encarar."
+      },
+      "when": {
+        "dimension": "nether",
+        "biome": "warped_forest"
+      },
+      "tone": [
+        "sad",
+        "calm"
+      ]
+    },
+    {
+      "id": "n_05",
+      "text": {
+        "en_us": "{sound}... the sand here wails, and there are bones everywhere. A Cubone would cry here.",
+        "pt_br": "{sound}... a areia daqui lamenta, e tem osso pra todo lado. Um Cubone ia chorar aqui."
+      },
+      "when": {
+        "dimension": "nether",
+        "biome": "soul_sand_valley"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "n_06",
+      "text": {
+        "en_us": "{sound}~ Blue fire and wailing sand. What a lovely place. Can we stay, {trainer}?",
+        "pt_br": "{sound}~ Fogo azul e areia que lamenta. Que lugar adorável. A gente pode ficar, {trainer}?"
+      },
+      "when": {
+        "dimension": "nether",
+        "biome": "soul_sand_valley",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "n_07",
+      "text": {
+        "en_us": "{sound}! Ash falling, black pillars, magma cubes bouncing... careful where you step, {trainer}!",
+        "pt_br": "{sound}! Cinza caindo, pilares pretos, cubos de magma pulando... cuidado onde pisa, {trainer}!"
+      },
+      "when": {
+        "dimension": "nether",
+        "biome": "basalt_deltas"
+      }
+    },
+    {
+      "id": "n_08",
+      "text": {
+        "en_us": "Why is the sky red? Is it angry? {trainer}, did we make it angry? {sound}... (・_・;)",
+        "pt_br": "Por que o céu é vermelho? Ele tá bravo? {trainer}, a gente deixou ele bravo? {sound}... (・_・;)"
+      },
+      "when": {
+        "dimension": "nether",
+        "age": "baby",
+        "not_likes": "nether"
+      }
+    },
+    {
+      "id": "n_09",
+      "text": {
+        "en_us": "{sound_long}. Even the oldest legends say little about this place. Let us not stay long enough to become one of them, {trainer}.",
+        "pt_br": "{sound_long}. Até as lendas mais antigas pouco falam deste lugar. Não fiquemos tempo o bastante para virar uma delas, {trainer}."
+      },
+      "when": {
+        "dimension": "nether",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "n_10",
+      "text": {
+        "en_us": "{sound}... nothing here looks like food. Except the mushrooms. Are they safe, {trainer}? Don't answer.",
+        "pt_br": "{sound}... nada aqui parece comida. Menos os cogumelos. Será que são seguros, {trainer}? Não responde."
+      },
+      "when": {
+        "dimension": "nether",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "n_11",
+      "text": {
+        "en_us": "{sound}! If I give that Piglin a gold ingot, what will it give me? Let's find out, {trainer}!",
+        "pt_br": "{sound}! Se eu der um lingote de ouro pra aquele Piglin, o que ele me dá em troca? {trainer}, vamos descobrir!"
+      },
+      "when": {
+        "dimension": "nether",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "n_12",
+      "text": {
+        "en_us": "{sound}. A fortress of dark bricks. Impressive. Not as impressive as me, but impressive.",
+        "pt_br": "{sound}. Uma fortaleza de tijolos escuros. Impressionante. Não tanto quanto eu, mas impressionante."
+      },
+      "when": {
+        "dimension": "nether",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "n_13",
+      "text": {
+        "en_us": "{sound}. The heat here reminds me of the old stories. Dragons were born in places like this.",
+        "pt_br": "{sound}. O calor daqui me lembra das histórias antigas. Dragões nasciam em lugares assim."
+      },
+      "when": {
+        "dimension": "nether",
+        "type": "dragon"
+      }
+    }
+  ]
+}

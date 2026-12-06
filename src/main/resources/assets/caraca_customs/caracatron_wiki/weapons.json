@@ -1,0 +1,117 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "weapons",
+  "order": 13,
+  "title": {
+    "en_us": "Weapons",
+    "pt_br": "Armas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Swords come in wood, stone, iron, gold and diamond, and diamond ones can become netherite, like the tools. Ranged weapons shoot arrows from your inventory. Weapons added by mods show up in their recipe guides too.",
+        "pt_br": "Espadas existem em madeira, pedra, ferro, ouro e diamante, e as de diamante podem virar netherite, como as ferramentas. Armas de longo alcance atiram as flechas do seu inventário. Armas de mods também aparecem nos guias de receita."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "#minecraft:swords"
+      ],
+      "title": {
+        "en_us": "Sword",
+        "pt_br": "Espada"
+      },
+      "text": {
+        "en_us": "Fighting, with a sweep attack that hits mobs around the target. It also cuts cobwebs fast.",
+        "pt_br": "Combate, com um golpe em área que acerta os mobs em volta do alvo. Também corta teias rápido."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        [
+          "minecraft:bow",
+          "#c:tools/bow"
+        ]
+      ],
+      "title": {
+        "en_us": "Bow",
+        "pt_br": "Arco"
+      },
+      "text": {
+        "en_us": "Hold the use button to pull it back: the longer you hold, the farther and harder the arrow flies.",
+        "pt_br": "Segure o botão de usar para puxar: quanto mais tempo, mais longe e mais forte a flecha vai."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        [
+          "minecraft:crossbow",
+          "#c:tools/crossbow"
+        ]
+      ],
+      "title": {
+        "en_us": "Crossbow",
+        "pt_br": "Besta"
+      },
+      "text": {
+        "en_us": "Slower to load than a bow, but it stays loaded until you shoot, and can also shoot fireworks.",
+        "pt_br": "Demora mais para carregar que o arco, mas fica carregada até você atirar, e também atira fogos de artifício."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:mace"
+      ],
+      "title": {
+        "en_us": "Mace",
+        "pt_br": "Maça"
+      },
+      "text": {
+        "en_us": "Hits harder the farther you fall before striking, and a hit while falling cancels the fall damage.",
+        "pt_br": "Bate mais forte quanto maior a queda antes do golpe, e acertar caindo cancela o dano de queda."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:trident"
+      ],
+      "title": {
+        "en_us": "Trident",
+        "pt_br": "Tridente"
+      },
+      "text": {
+        "en_us": "Can't be crafted: drowned sometimes drop it. Thrown or used up close, and great under water.",
+        "pt_br": "Não pode ser criado: afogados às vezes deixam cair. Pode ser lançado ou usado de perto, e é ótimo debaixo d'água."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        [
+          "minecraft:arrow",
+          "minecraft:spectral_arrow",
+          "minecraft:tipped_arrow"
+        ]
+      ],
+      "title": {
+        "en_us": "Arrows",
+        "pt_br": "Flechas"
+      },
+      "text": {
+        "en_us": "Shot by bows and crossbows. Spectral arrows make the target glow, tipped arrows carry a potion effect.",
+        "pt_br": "Atiradas por arcos e bestas. Flechas espectrais fazem o alvo brilhar, flechas com poção levam um efeito."
+      }
+    }
+  ]
+}

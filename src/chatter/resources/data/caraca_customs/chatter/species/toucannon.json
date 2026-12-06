@@ -1,0 +1,13 @@
+{
+  "temperaments": [
+    "grumpy",
+    "proud",
+    "fierce"
+  ],
+  "bodies": [
+    "bird"
+  ],
+  "groups": [
+    "common_bird"
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "lines": [
+    {
+      "id": "r_01",
+      "text": {
+        "en_us": "{sound}. Remember that Creeper that blew open our wall, {trainer}? I still flinch when I hear hissing.",
+        "pt_br": "{sound}. Lembra daquele Creeper que abriu um rombo na nossa parede, {trainer}? Ainda me encolho quando escuto um chiado."
+      }
+    },
+    {
+      "id": "r_02",
+      "text": {
+        "en_us": "{sound}~ I like your bed, {trainer}. When you sleep, I curl up at the foot of it.",
+        "pt_br": "{sound}~ Gosto da sua cama, {trainer}. Quando você dorme, eu me enrolo no pezinho dela."
+      }
+    },
+    {
+      "id": "r_03",
+      "text": {
+        "en_us": "{sound}! {trainer}, next time we pass a village, can we trade emeralds for something nice? A cake? A map?",
+        "pt_br": "{sound}! {trainer}, da próxima vez que a gente passar por uma vila, dá pra trocar esmeralda por algo legal? Um bolo? Um mapa?"
+      }
+    },
+    {
+      "id": "r_04",
+      "text": {
+        "en_us": "I saw a Spider climbing a wall! Can I climb walls too, {trainer}? I'll try! ...I can't. {sound}~ (╥﹏╥)",
+        "pt_br": "Vi uma Aranha subindo na parede! Eu também consigo, {trainer}? Vou tentar! ...Não consigo. {sound}~ (╥﹏╥)"
+      },
+      "when": {
+        "age": "baby"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "r_05",
+      "text": {
+        "en_us": "{sound}! I'm going to be an Iron Golem when I grow up! ...Can Pokémon evolve into that, {trainer}?",
+        "pt_br": "{sound}! Quando eu crescer, vou ser um Golem de Ferro! ...Pokémon consegue evoluir pra isso, {trainer}?"
+      },
+      "when": {
+        "age": "child"
+      }
+    },
+    {
+      "id": "r_06",
+      "text": {
+        "en_us": "{sound}. The Zombies around here are slow. I could take five at once. Probably. Maybe three.",
+        "pt_br": "{sound}. Os Zumbis daqui são lentos. Eu encarava cinco de uma vez. Provavelmente. Talvez três."
+      },
+      "when": {
+        "age": "teen"
+      }
+    },
+    {
+      "id": "r_07",
+      "text": {
+        "en_us": "{sound}. A good home has torches outside, a door that closes and a fire within. We should check ours, {trainer}.",
+        "pt_br": "{sound}. Uma boa casa tem tocha do lado de fora, porta que fecha e fogo aceso lá dentro. A gente devia conferir a nossa, {trainer}."
+      },
+      "when": {
+        "age": "adult"
+      }
+    },
+    {
+      "id": "r_08",
+      "text": {
+        "en_us": "{sound_long}. I have seen many Villagers come and go. They plant, they trade, they hide at night. A simple, wise life.",
+        "pt_br": "{sound_long}. Já vi muitos Aldeões irem e virem. Plantam, negociam, se escondem à noite. Uma vida simples e sábia."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "r_09",
+      "text": {
+        "en_us": "{sound}~ I put a flower next to your bed, {trainer}. A poppy. Did you see it?",
+        "pt_br": "{sound}~ Deixei uma flor do lado da sua cama, {trainer}. Uma papoula. Você viu?"
+      },
+      "when": {
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "r_10",
+      "text": {
+        "en_us": "{sound}... when you go mining, can I come, {trainer}? I don't like waiting up here alone.",
+        "pt_br": "{sound}... quando você for minerar, posso ir junto, {trainer}? Não gosto de esperar aqui em cima sozinh{s:o|a|e}."
+      },
+      "when": {
+        "nature": "needy"
+      },
+      "tone": [
+        "grumpy",
+        "sad"
+      ]
+    },
+    {
+      "id": "r_11",
+      "text": {
+        "en_us": "{sound}. Even Zombies were someone once. I feel a little sorry for them. Just a little.",
+        "pt_br": "{sound}. Até os Zumbis já foram alguém um dia. Tenho um pouquinho de pena deles. Só um pouquinho."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "r_12",
+      "text": {
+        "en_us": "{sound}! Let's build a giant tower, {trainer}! All the way up to the clouds! Then jump into a lake!",
+        "pt_br": "{sound}! {trainer}, vamos construir uma torre gigante! Até as nuvens! Depois pular num lago!"
+      },
+      "when": {
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "r_13",
+      "text": {
+        "en_us": "Hehe, I nudged one of your chests a little to the left, {trainer}. Let's see how long until you notice. {sound}.",
+        "pt_br": "Hehe, empurrei um dos seus baús um pouquinho pra esquerda, {trainer}. Vamos ver quanto tempo você leva pra perceber. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "r_14",
+      "text": {
+        "en_us": "{sound}. You keep breaking blocks, {trainer}. Every day. Break, break, break. Do you ever just sit down?",
+        "pt_br": "{sound}. Você vive quebrando bloco, {trainer}. Todo dia. Quebra, quebra, quebra. Você nunca só senta?"
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "r_15",
+      "text": {
+        "en_us": "{sound}. {trainer}, you stayed up all night with a sword in hand. Next time, sleep. I will keep watch.",
+        "pt_br": "{sound}. {trainer}, você passou a noite toda de espada na mão. Da próxima vez, dorme. Eu vigio."
+      },
+      "when": {
+        "trainer_hand": "sword",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "r_16",
+      "text": {
+        "en_us": "{sound}... where does the world end? Does it just keep going? Have you ever walked until the very edge, {trainer}?",
+        "pt_br": "{sound}... onde o mundo termina? Ele simplesmente continua? Você já andou até a beiradinha, {trainer}?"
+      },
+      "when": {
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "r_17",
+      "text": {
+        "en_us": "{sound}... you put a bed down, {trainer}... that means sleep, right? I'm already there... (zzz)",
+        "pt_br": "{sound}... você colocou uma cama, {trainer}... isso quer dizer dormir, né? Já tô quase lá... (zzz)"
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "r_18",
+      "text": {
+        "en_us": "{sound}! Cake! {trainer}, do you know how to make cake? Wheat, sugar, milk and an egg! I memorized it!",
+        "pt_br": "{sound}! Bolo! {trainer}, você sabe fazer bolo? Trigo, açúcar, leite e ovo! Eu decorei!"
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "r_19",
+      "text": {
+        "en_us": "{sound}? How does a furnace turn sand into glass, {trainer}? Is it magic? Can I watch next time?",
+        "pt_br": "{sound}? Como uma fornalha transforma areia em vidro, {trainer}? É mágica? Posso assistir da próxima vez?"
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "r_20",
+      "text": {
+        "en_us": "{sound}. Your armor is scratched, {trainer}. Fix it before night, please. I worry.",
+        "pt_br": "{sound}. Sua armadura tá arranhada, {trainer}. Conserta antes de anoitecer, por favor. Eu me preocupo."
+      },
+      "when": {
+        "trainer_armor_state": "damaged",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "r_21",
+      "text": {
+        "en_us": "{sound}. Someday you should build a statue of me, {trainer}. Out of gold. Life-sized. At least.",
+        "pt_br": "{sound}. {trainer}, um dia você devia construir uma estátua minha. De ouro. Em tamanho real. No mínimo."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "r_22",
+      "text": {
+        "en_us": "{sound_twice}! I knocked over a flower pot in the village! The Villager made such a sad noise! Hehe. Sorry, Villager.",
+        "pt_br": "{sound_twice}! Derrubei um vaso de flor na vila! O Aldeão fez um barulhinho tão triste! Hehe. Desculpa, Aldeão."
+      },
+      "when": {
+        "temperament": "mischievous"
+      },
+      "tone": [
+        "sad",
+        "playful"
+      ]
+    },
+    {
+      "id": "r_23",
+      "text": {
+        "en_us": "{sound}. I lit your furnace while you weren't looking, {trainer}. You're welcome.",
+        "pt_br": "{sound}. Acendi sua fornalha enquanto você não tava olhando, {trainer}. De nada."
+      },
+      "when": {
+        "type": "fire"
+      }
+    },
+    {
+      "id": "r_24",
+      "text": {
+        "en_us": "{sound}~ Plant more trees, {trainer}. For every tree you cut, plant two. That's the rule.",
+        "pt_br": "{sound}~ Planta mais árvore, {trainer}. Pra cada árvore que você corta, planta duas. Essa é a regra."
+      },
+      "when": {
+        "type": "grass"
+      }
+    },
+    {
+      "id": "r_25",
+      "text": {
+        "en_us": "{sound}~ Your crops looked thirsty, so I helped, {trainer}. A little Water Gun never hurt anyone.",
+        "pt_br": "{sound}~ Sua plantação parecia com sede, então eu ajudei, {trainer}. Um Jato d'Água de leve nunca fez mal a ninguém."
+      },
+      "when": {
+        "type": "water"
+      }
+    },
+    {
+      "id": "r_26",
+      "text": {
+        "en_us": "{sound}! I brushed against a redstone wire and it lit up! Are we the same kind of thing, {trainer}?",
+        "pt_br": "{sound}! Encostei num fio de redstone e ele acendeu! Será que a gente é da mesma espécie de coisa, {trainer}?"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "r_27",
+      "text": {
+        "en_us": "{sound}. I could freeze that pond so you can walk across, {trainer}. Or slide. Sliding is better.",
+        "pt_br": "{sound}. {trainer}, eu podia congelar aquela lagoa pra você atravessar a pé. Ou escorregando. Escorregando é melhor."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "r_28",
+      "text": {
+        "en_us": "{sound}~ The bees in that hive told me where the best flowers are. Well, they buzzed. I understood.",
+        "pt_br": "{sound}~ As abelhas daquela colmeia me contaram onde ficam as melhores flores. Bom, elas zumbiram. Eu entendi."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "r_29",
+      "text": {
+        "en_us": "{sound_twice}... I drifted through a Villager's wall last night. It didn't even notice. Disappointing.",
+        "pt_br": "{sound_twice}... atravessei a parede de um Aldeão ontem à noite. Ele nem percebeu. Decepcionante."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "r_30",
+      "text": {
+        "en_us": "{sound}. I could watch you work an anvil all day, {trainer}. The sound reminds me of home.",
+        "pt_br": "{sound}. {trainer}, eu ficava o dia inteiro vendo você trabalhar na bigorna. O barulho me lembra de casa."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "r_31",
+      "text": {
+        "en_us": "{sound}! You found diamonds, {trainer}? Where? Show me! I want to see how they shine!",
+        "pt_br": "{sound}! Você achou diamante, {trainer}? Onde? Me mostra! Quero ver como eles brilham!"
+      },
+      "when": {
+        "type": [
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "r_32",
+      "text": {
+        "en_us": "{sound}~ From up high, your house looks so small, {trainer}. And so cozy.",
+        "pt_br": "{sound}~ Lá de cima, sua casa parece tão pequenininha, {trainer}. E tão aconchegante."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "r_33",
+      "text": {
+        "en_us": "{sound}. They say a great dragon rules a far, dark land. I would like to meet it. As an equal.",
+        "pt_br": "{sound}. Dizem que um grande dragão reina numa terra escura e distante. Eu gostaria de conhecê-lo. De igual pra igual."
+      },
+      "when": {
+        "type": "dragon"
+      }
+    },
+    {
+      "id": "r_34",
+      "text": {
+        "en_us": "{sound}~ The Allays dance when a note block plays. I dance too. We're basically the same, {trainer}.",
+        "pt_br": "{sound}~ Os Allays dançam quando um bloco musical toca. Eu também danço. A gente é praticamente igual, {trainer}."
+      },
+      "when": {
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "r_35",
+      "text": {
+        "en_us": "{sound}. I dreamed of a city at the edge of the world, made of purple stone. A strange dream. Or a vision.",
+        "pt_br": "{sound}. Sonhei com uma cidade na beira do mundo, feita de pedra roxa. Um sonho estranho. Ou uma visão."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "r_36",
+      "text": {
+        "en_us": "{sound}. Witches brew potions in their huts. I could teach them a thing or two.",
+        "pt_br": "{sound}. As Bruxas preparam poções nas cabanas delas. Eu podia ensinar umas coisinhas."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "r_37",
+      "text": {
+        "en_us": "{sound}~ The night belongs to the monsters, they say. Wrong. It belongs to me.",
+        "pt_br": "{sound}~ Dizem que a noite é dos monstros. Errado. A noite é minha."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "r_38",
+      "text": {
+        "en_us": "{sound}! I trained on a hay bale this morning. It lost. Hay bales always lose.",
+        "pt_br": "{sound}! Treinei num fardo de feno hoje de manhã. Ele perdeu. Fardo de feno sempre perde."
+      },
+      "when": {
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "r_39",
+      "text": {
+        "en_us": "{sound}~ Bread, a warm bed and a full team. {trainer}, what else could we need?",
+        "pt_br": "{sound}~ Pão, cama quentinha e o time completo. {trainer}, do que mais a gente precisa?"
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "r_40",
+      "text": {
+        "en_us": "{sound}~ I've loved every house you've built, {trainer}. Even the dirt one. Especially the dirt one.",
+        "pt_br": "{sound}~ Amei toda casa que você construiu, {trainer}. Até aquela de terra. Principalmente aquela de terra."
+      },
+      "when": {
+        "friendship": "high"
+      }
+    }
+  ]
+}

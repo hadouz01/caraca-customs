@@ -1,0 +1,304 @@
+{
+  "lines": [
+    {
+      "id": "tw_fire_rain",
+      "text": {
+        "en_us": "{sound}. Rain. Again. Every drop on my flame goes tsss. Annoying.",
+        "pt_br": "{sound}. Chuva. De novo. Cada gota na minha chama faz tsss. Irritante."
+      },
+      "when": {
+        "type": "fire",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tw_fire_sun",
+      "text": {
+        "en_us": "{sound}! The sun is out! I feel twice as strong! Let's battle something, {trainer}!",
+        "pt_br": "{sound}! O sol saiu! Me sinto duas vezes mais forte! {trainer}, vamos batalhar com alguma coisa!"
+      },
+      "when": {
+        "type": "fire",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tw_fire_snow",
+      "text": {
+        "en_us": "{sound}. Snow melts before it touches me. I'm a walking campfire. You're welcome, {trainer}.",
+        "pt_br": "{sound}. A neve derrete antes de encostar em mim. Sou uma fogueira ambulante. De nada, {trainer}."
+      },
+      "when": {
+        "type": "fire",
+        "weather": "snow"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tw_water_rain",
+      "text": {
+        "en_us": "{sound}! Rain! Water from the sky! The best kind of day!",
+        "pt_br": "{sound}! Chuva! Água do céu! O melhor tipo de dia!"
+      },
+      "when": {
+        "type": "water",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tw_water_hot",
+      "text": {
+        "en_us": "{sound}... this heat is drying my skin. {trainer}, can we find a pond? A puddle? Anything?",
+        "pt_br": "{sound}... esse calor tá secando minha pele. {trainer}, dá pra achar um lago? Uma poça? Qualquer coisa?"
+      },
+      "when": {
+        "type": "water",
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tw_grass_rain",
+      "text": {
+        "en_us": "{sound}~ Rain on my leaves. It's like a drink for my whole body. Ahh~",
+        "pt_br": "{sound}~ Chuva nas minhas folhas. É como um gole pro corpo inteiro. Ahh~"
+      },
+      "when": {
+        "type": "grass",
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tw_grass_snow",
+      "text": {
+        "en_us": "{sound}... my leaves are freezing. Can I hide in your coat, {trainer}? Just for a while?",
+        "pt_br": "{sound}... minhas folhas tão congelando. Posso me esconder no seu casaco, {trainer}? Só um pouquinho?"
+      },
+      "when": {
+        "type": "grass",
+        "weather": "snow"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tw_elec_thunder",
+      "text": {
+        "en_us": "{sound}! Lightning! {trainer}, did you see that one? I want to catch the next one!",
+        "pt_br": "{sound}! Raio! {trainer}, viu esse? Quero pegar o próximo!"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tw_elec_rain",
+      "text": {
+        "en_us": "{sound}! Careful, {trainer}! I'm wet and full of sparks. Stand back a little!",
+        "pt_br": "{sound}! Cuidado, {trainer}! Tô molhad{s:o|a|e} e carregad{s:o|a|e} de faísca. Fica um pouco pra trás!"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tw_ice_snow",
+      "text": {
+        "en_us": "{sound}! Snow! Real snow! Let me roll in it! Wheee!",
+        "pt_br": "{sound}! Neve! Neve de verdade! Deixa eu rolar nela! Iupiii!"
+      },
+      "when": {
+        "type": "ice",
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tw_ice_hot",
+      "text": {
+        "en_us": "{sound}... I'm dripping. {trainer}, am I melting? Tell me I'm not melting.",
+        "pt_br": "{sound}... tô pingando. {trainer}, tô derretendo? Fala que não tô derretendo."
+      },
+      "when": {
+        "type": "ice",
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tw_ground_rain",
+      "text": {
+        "en_us": "{sound}. Mud. Everywhere. My body is turning into mud. I hate this.",
+        "pt_br": "{sound}. Lama. Pra todo lado. Meu corpo tá virando lama. Odeio isso."
+      },
+      "when": {
+        "type": [
+          "ground",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tw_fly_thunder",
+      "text": {
+        "en_us": "{sound}... no flying in a storm. Even I know that. Let's stay low, {trainer}.",
+        "pt_br": "{sound}... nada de voar na tempestade. Até eu sei disso. Vamos ficar baixo, {trainer}."
+      },
+      "when": {
+        "type": "flying",
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tw_fly_clear",
+      "text": {
+        "en_us": "{sound}! Clear sky, warm air! The thermals are perfect for soaring today!",
+        "pt_br": "{sound}! Céu limpo, ar quente! As correntes de ar tão perfeitas pra planar hoje!"
+      },
+      "when": {
+        "type": "flying",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tw_bug_rain",
+      "text": {
+        "en_us": "{sound}... raindrops are huge when you're small, {trainer}. Let's hide under a leaf.",
+        "pt_br": "{sound}... gota de chuva é enorme quando você é pequeno, {trainer}. Vamos se esconder debaixo de uma folha."
+      },
+      "when": {
+        "type": "bug",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tw_ghost_thunder",
+      "text": {
+        "en_us": "{sound}. Thunder at night. Flash, boom, and there I am. Perfect moment to scare someone!",
+        "pt_br": "{sound}. Trovão de noite. Clarão, estrondo, e lá estou eu. Momento perfeito pra assustar alguém!"
+      },
+      "when": {
+        "type": "ghost",
+        "weather": "thunder",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tw_dragon_snow",
+      "text": {
+        "en_us": "{sound}. Dragons and cold don't mix. My scales are stiff. Let's find a fire, {trainer}.",
+        "pt_br": "{sound}. Dragão e frio não combinam. Minhas escamas tão duras. {trainer}, vamos achar uma fogueira."
+      },
+      "when": {
+        "type": "dragon",
+        "weather": "snow"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tw_steel_rain",
+      "text": {
+        "en_us": "{sound}. Rain on metal. Plink, plink, plink. I'll have rust spots by evening.",
+        "pt_br": "{sound}. Chuva no metal. Plim, plim, plim. Vou ter mancha de ferrugem até de noite."
+      },
+      "when": {
+        "type": "steel",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tw_fairy_rain",
+      "text": {
+        "en_us": "{sound}~ After the rain there might be a rainbow! Let's look for it together, {trainer}!",
+        "pt_br": "{sound}~ Depois da chuva pode ter arco-íris! Vamos procurar juntos, {trainer}!"
+      },
+      "when": {
+        "type": "fairy",
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tw_psy_thunder",
+      "text": {
+        "en_us": "{sound}. Storms make the air buzz in my head. It's like a hundred voices at once.",
+        "pt_br": "{sound}. Tempestade faz o ar zumbir na minha cabeça. É como cem vozes de uma vez."
+      },
+      "when": {
+        "type": "psychic",
+        "weather": "thunder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tw_normal_snow",
+      "text": {
+        "en_us": "{sound}! My fur is full of snowflakes! I look like a snowball! Hehe!",
+        "pt_br": "{sound}! Meu pelo tá cheio de floco de neve! Pareço uma bola de neve! Hehe!"
+      },
+      "when": {
+        "type": "normal",
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

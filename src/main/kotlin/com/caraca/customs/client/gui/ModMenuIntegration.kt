@@ -1,34 +1,41 @@
 package com.caraca.customs.client.gui
 
+import com.caraca.customs.addon.CaracaAddons
 import com.caraca.customs.balls.BallMaterials
-import com.caraca.customs.balls.CustomBallRegistry
 import com.caraca.customs.berry.BerryGrowthModifier
 import com.caraca.customs.client.gui.caracatron.CaracatronColors
 import com.caraca.customs.config.BerryConfigEntry
+import com.caraca.customs.config.ChatterCategory
 import com.caraca.customs.config.ConfigData
+import com.caraca.customs.config.DEFAULT_TIER_LEVEL_CAPS
 import com.caraca.customs.config.DynamicConfig
 import com.caraca.customs.config.FeatureToggles
 import com.caraca.customs.config.PokeBallConfigEntry
 import com.caraca.customs.config.SpawnGroupConfigEntry
+import com.caraca.customs.constants.CaracatronMemory
 import com.caraca.customs.constants.ExpDivisionMethod
 import com.caraca.customs.constants.ExpShareMethod
+import com.caraca.customs.constants.TramplingProtection
 import com.caraca.customs.progression.LevelCapHandler
 import com.caraca.customs.progression.SpawnGroup
 import com.terraformersmc.modmenu.api.ConfigScreenFactory
 import com.terraformersmc.modmenu.api.ModMenuApi
+import me.shedaniel.clothconfig2.api.AbstractConfigListEntry
 import me.shedaniel.clothconfig2.api.ConfigBuilder
 import me.shedaniel.clothconfig2.api.ConfigCategory
 import me.shedaniel.clothconfig2.api.ConfigEntryBuilder
 import me.shedaniel.clothconfig2.impl.builders.SubCategoryBuilder
+import net.minecraft.ChatFormatting
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.screens.Screen
+import net.minecraft.locale.Language
 import net.minecraft.network.chat.Component
-import net.minecraft.resources.ResourceLocation
+import java.util.Locale
 
 /**
  * Mod Menu config screens, built with Cloth Config.
  *
- * Global options reset to a fresh [ConfigData]'s values. Overrides reset to `0`, which means "use the global value".
+ * Global options reset to a fresh [ConfigData]'s values.
  *
  * @author hadouz01
  * @since 1.0.0
@@ -41,33 +48,67 @@ class ModMenuIntegration : ModMenuApi {
 
     companion object {
 
-        private const val OVERRIDE_FALLBACK_INT = 0
-        private const val OVERRIDE_FALLBACK_FLOAT = 0.0f
+        /**
+         * Key suffix of the global berry fields, the only berry fields that can't be left at `0`.
+         */
+        private const val GLOBAL_BERRY_KEY = "berry_default"
 
         private val DEFAULTS = ConfigData()
 
         /**
-         * Builds the config screen.
+         * Builds an option's tooltip as a narrow list, so it doesn't cover the screen: its short line
+         * (`tooltip.caraca_customs.<key>`), then one gray bullet per explanation line found in the lang file
+         * (`tooltip.caraca_customs.<key>.1`, `.2`... up to the first missing one), then the extra bullets, like the
+         * choices of a select. Explanation lines starting with spaces go on with the bullet above them, without one of
+         * their own.
          *
-         * @param parent Screen to go back to when it closes.
+         * @param key Option key.
+         * @param extra Extra bullets, in order.
+         */
+        private fun tooltipOf(key: String, extra: List<Component> = emptyList()): Array<Component> {
+            val language = Language.getInstance()
+            val details = generateSequence(1) { it + 1 }
+                .map { "tooltip.caraca_customs.$key.$it" }
+                .takeWhile(language::has)
+                .map { detailKey ->
+                    val continues = language.getOrDefault(detailKey).startsWith(" ")
+                    val line = if (continues) Component.translatable(detailKey) else Component.literal("• ").append(Component.translatable(detailKey))
+                    line.withStyle(ChatFormatting.GRAY)
+                }
+                .toList()
+            val extraBullets = extra.map { Component.literal("• ").append(it).withStyle(ChatFormatting.GRAY) }
+            return arrayOf<Component>(Component.translatable("tooltip.caraca_customs.$key")) + details + extraBullets
+        }
+
+        /**
+         * Builds the config screen. While connected to a server, saving only keeps the personal choices, since every
+         * other value shown is the server's.
+         *
+         * @param parent Screen to go back to when it closes, `null` to go back to the game.
          * @return The config screen.
          */
-        fun createConfigScreen(parent: Screen): Screen {
+        fun createConfigScreen(parent: Screen?): Screen {
             val togglesBefore = FeatureToggles.snapshot()
             val builder = ConfigBuilder.create()
                 .setParentScreen(parent)
                 .setTitle(Component.translatable("title.caraca_customs.config"))
 
             val entryBuilder = builder.entryBuilder()
+            fun tab(key: String) = builder.getOrCreateCategory(Component.translatable("category.caraca_customs.$key"))
 
-            appendGeneralSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.general")), entryBuilder)
-            appendProgressionSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.progression")), entryBuilder)
-            appendSpawnGroupSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.spawn_groups")), entryBuilder)
-            appendBerryOverrideSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.berries")), entryBuilder)
-            appendBallOverrideSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.overrides")), entryBuilder)
-            appendDebugSettings(builder.getOrCreateCategory(Component.translatable("category.caraca_customs.debugs")), entryBuilder)
+            appendMechanicToggles(tab("general"), entryBuilder)
+            appendPokeBallSettings(tab("poke_balls"), entryBuilder)
+            appendBerrySettings(tab("berry_settings"), entryBuilder)
+            appendProgressionSettings(tab("progression"), entryBuilder)
+            appendSpawnSettings(tab("spawn_groups"), entryBuilder)
+            appendCaracatronSettings(tab("caracatron"), entryBuilder)
+            if (CaracaAddons.hasChatter) appendChatterSettings(tab("chatter"), entryBuilder)
 
             builder.setSavingRunnable {
+                if (DynamicConfig.isFromServer && Minecraft.getInstance().singleplayerServer == null) {
+                    DynamicConfig.savePersonalChoices()
+                    return@setSavingRunnable
+                }
                 DynamicConfig.save()
                 BerryGrowthModifier.applyGrowthConfigurations()
                 Minecraft.getInstance().singleplayerServer?.let { server ->
@@ -81,26 +122,63 @@ class ModMenuIntegration : ModMenuApi {
             return builder.build()
         }
 
-        /**
-         * Appends the mechanic toggles, the Poké Ball materials, the Caracatron screen color and scan speed, the Hoe Fortune
-         * chance, the global default berry drawer and the default Poké Ball category drawers to the General tab.
-         */
-        private fun appendGeneralSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
-            val data = DynamicConfig.data
+        private fun toggle(entryBuilder: ConfigEntryBuilder, key: String, value: Boolean, reset: Boolean, save: (Boolean) -> Unit) =
+            entryBuilder.startBooleanToggle(Component.translatable("option.caraca_customs.$key"), value)
+                .setDefaultValue(reset)
+                .setTooltip(*tooltipOf("$key"))
+                .setSaveConsumer { save(it) }
+                .build()
 
-            fun toggle(key: String, value: Boolean, reset: Boolean, save: (Boolean) -> Unit) =
-                entryBuilder.startBooleanToggle(Component.translatable("option.caraca_customs.$key"), value)
-                    .setDefaultValue(reset)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.$key"))
-                    .setSaveConsumer { save(it) }
-                    .build()
+        /**
+         * Appends the switch of every mechanic to the Mechanics tab, so they can all be turned on or off from one place.
+         */
+        private fun appendMechanicToggles(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+            val data = DynamicConfig.data
+            fun toggle(key: String, value: Boolean, reset: Boolean, save: (Boolean) -> Unit) = toggle(entryBuilder, key, value, reset, save)
 
             category.addEntry(toggle("custom_balls_enabled", data.customBallsEnabled, DEFAULTS.customBallsEnabled) { data.customBallsEnabled = it })
+            category.addEntry(toggle("berry_mechanics_enabled", data.berryMechanicsEnabled, DEFAULTS.berryMechanicsEnabled) { data.berryMechanicsEnabled = it })
+            category.addEntry(toggle("level_cap_enabled", data.levelCapEnabled, DEFAULTS.levelCapEnabled) { data.levelCapEnabled = it })
+            category.addEntry(toggle("spawn_cap_enabled", data.spawnCapEnabled, DEFAULTS.spawnCapEnabled) { data.spawnCapEnabled = it })
+            category.addEntry(toggle("spawn_levels_enabled", data.tierSpawnLevelsEnabled, DEFAULTS.tierSpawnLevelsEnabled) { data.tierSpawnLevelsEnabled = it })
+            category.addEntry(toggle("follow_speed_enabled", data.dynamicFollowSpeedEnabled, DEFAULTS.dynamicFollowSpeedEnabled) { data.dynamicFollowSpeedEnabled = it })
+            category.addEntry(toggle("exp_share_all_enabled", data.expShareAllEnabled, DEFAULTS.expShareAllEnabled) { data.expShareAllEnabled = it })
+            category.addEntry(toggle("player_shared_tiering_enabled", data.playerSharedTieringEnabled, DEFAULTS.playerSharedTieringEnabled) { data.playerSharedTieringEnabled = it })
+            category.addEntry(toggle("pokemon_endurance_enabled", data.pokemonEnduranceEnabled, DEFAULTS.pokemonEnduranceEnabled) { data.pokemonEnduranceEnabled = it })
+            category.addEntry(toggle("pokemon_retreat_enabled", data.pokemonRetreatEnabled, DEFAULTS.pokemonRetreatEnabled) { data.pokemonRetreatEnabled = it })
+            category.addEntry(toggle("pokemon_to_inventory_enabled", data.pokemonToInventoryEnabled, DEFAULTS.pokemonToInventoryEnabled) { data.pokemonToInventoryEnabled = it })
+            category.addEntry(toggle("easy_healing_machine_recipe", data.easyHealingMachineRecipe, DEFAULTS.easyHealingMachineRecipe) { data.easyHealingMachineRecipe = it })
+            category.addEntry(toggle("easy_pc_recipe", data.easyPcRecipe, DEFAULTS.easyPcRecipe) { data.easyPcRecipe = it })
+            category.addEntry(toggle("apricorn_drop_boost_enabled", data.apricornDropBoostEnabled, DEFAULTS.apricornDropBoostEnabled) { data.apricornDropBoostEnabled = it })
+            category.addEntry(toggle("creeper_griefing", data.creeperGriefing, DEFAULTS.creeperGriefing) { data.creeperGriefing = it })
+            category.addEntry(toggle("enderman_griefing", data.endermanGriefing, DEFAULTS.endermanGriefing) { data.endermanGriefing = it })
+            category.addEntry(toggle("ghast_griefing", data.ghastGriefing, DEFAULTS.ghastGriefing) { data.ghastGriefing = it })
+            category.addEntry(toggle("xaero_pokemon_level",data.xaeroPokemonLevel, DEFAULTS.xaeroPokemonLevel) { data.xaeroPokemonLevel = it })
+            category.addEntry(
+                entryBuilder.startIntSlider(
+                    Component.translatable("option.caraca_customs.xaero_pokemon_level_distance"),
+                    data.xaeroPokemonLevelDistance,
+                    DynamicConfig.MIN_XAERO_LEVEL_DISTANCE,
+                    DynamicConfig.MAX_XAERO_LEVEL_DISTANCE
+                )
+                    .setDefaultValue(DEFAULTS.xaeroPokemonLevelDistance)
+                    .setTooltip(*tooltipOf("xaero_pokemon_level_distance"))
+                    .setSaveConsumer { data.xaeroPokemonLevelDistance = it }
+                    .build()
+            )
+        }
+
+        /**
+         * Appends the Poké Ball materials and the default catch rates of each ball category to the Poké Balls tab.
+         */
+        private fun appendPokeBallSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+            val data = DynamicConfig.data
+
             fun material(key: String, options: List<String>, value: String, reset: String, save: (String) -> Unit) =
                 entryBuilder.startSelector(Component.translatable("option.caraca_customs.$key"), options.toTypedArray(), value)
                     .setDefaultValue(reset)
                     .setNameProvider(BallMaterials::displayName)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.$key"))
+                    .setTooltip(*tooltipOf(key, options.map(BallMaterials::displayName)))
                     .setSaveConsumer { save(it) }
                     .build()
 
@@ -113,14 +191,144 @@ class ModMenuIntegration : ModMenuApi {
             category.addEntry(material("ultra_ball_corner_fill", BallMaterials.CORNER_OPTIONS, data.ultraBallCornerFill, DEFAULTS.ultraBallCornerFill) {
                 data.ultraBallCornerFill = it
             })
-            category.addEntry(toggle("berry_mechanics_enabled", data.berryMechanicsEnabled, DEFAULTS.berryMechanicsEnabled) { data.berryMechanicsEnabled = it })
-            category.addEntry(toggle("level_cap_enabled", data.levelCapEnabled, DEFAULTS.levelCapEnabled) { data.levelCapEnabled = it })
-            category.addEntry(toggle("spawn_cap_enabled", data.spawnCapEnabled, DEFAULTS.spawnCapEnabled) { data.spawnCapEnabled = it })
-            category.addEntry(toggle("spawn_levels_enabled", data.tierSpawnLevelsEnabled, DEFAULTS.tierSpawnLevelsEnabled) { data.tierSpawnLevelsEnabled = it })
-            category.addEntry(toggle("follow_speed_enabled", data.dynamicFollowSpeedEnabled, DEFAULTS.dynamicFollowSpeedEnabled) { data.dynamicFollowSpeedEnabled = it })
-            category.addEntry(toggle("exp_share_all_enabled", data.expShareAllEnabled, DEFAULTS.expShareAllEnabled) { data.expShareAllEnabled = it })
-            category.addEntry(toggle("player_shared_tiering_enabled", data.playerSharedTieringEnabled, DEFAULTS.playerSharedTieringEnabled) { data.playerSharedTieringEnabled = it })
 
+            appendPokeBallCategoryDrawer(category, entryBuilder, "regular_ball_title", "regular_default", data.defaultRegularPokeBallConfig, DEFAULTS.defaultRegularPokeBallConfig)
+            appendPokeBallCategoryDrawer(category, entryBuilder, "ultra_ball_title", "ultra_default", data.defaultUltraPokeBallConfig, DEFAULTS.defaultUltraPokeBallConfig)
+            appendPokeBallCategoryDrawer(category, entryBuilder, "caraca_ball_title", "caraca_default", data.defaultCaracaBallConfig, DEFAULTS.defaultCaracaBallConfig)
+        }
+
+        /**
+         * Appends the Hoe Fortune chance, the global berry settings, the Apricorn drop bounds, the trampling protection and the growth debugger to the
+         * Berries tab.
+         */
+        private fun appendBerrySettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+            val data = DynamicConfig.data
+
+            category.addEntry(
+                entryBuilder.startFloatField(
+                    Component.translatable("option.caraca_customs.global_hoe_fortune_chance"),
+                    data.globalHoeFortuneChance
+                )
+                    .setDefaultValue(DEFAULTS.globalHoeFortuneChance)
+                    .setMin(0.0f)
+                    .setMax(1.0f)
+                    .setTooltip(*tooltipOf("global_hoe_fortune_chance"))
+                    .setSaveConsumer { data.globalHoeFortuneChance = it }
+                    .build()
+            )
+            appendBerryFields(category::addEntry, entryBuilder, data.defaultBerryConfig, DEFAULTS.defaultBerryConfig, GLOBAL_BERRY_KEY)
+
+            fun apricornDrop(key: String, value: Int, default: Int, save: (Int) -> Unit) = entryBuilder
+                .startIntSlider(Component.translatable("option.caraca_customs.$key"), value, DynamicConfig.MIN_APRICORN_DROP, DynamicConfig.MAX_APRICORN_DROP)
+                .setDefaultValue(default)
+                .setTooltip(*tooltipOf(key))
+                .setSaveConsumer(save)
+                .build()
+            category.addEntry(apricornDrop("apricorn_min_drop", data.apricornMinDrop, DEFAULTS.apricornMinDrop) { data.apricornMinDrop = it })
+            category.addEntry(apricornDrop("apricorn_max_drop", data.apricornMaxDrop, DEFAULTS.apricornMaxDrop) { data.apricornMaxDrop = it })
+            category.addEntry(
+                entryBuilder.startFloatField(Component.translatable("option.caraca_customs.apricorn_seed_chance"), data.apricornSeedChance)
+                    .setDefaultValue(DEFAULTS.apricornSeedChance)
+                    .setMin(DynamicConfig.MIN_APRICORN_SEED_CHANCE)
+                    .setMax(DynamicConfig.MAX_APRICORN_SEED_CHANCE)
+                    .setTooltip(*tooltipOf("apricorn_seed_chance"))
+                    .setSaveConsumer { data.apricornSeedChance = it }
+                    .build()
+            )
+
+            fun protectionName(value: TramplingProtection): Component =
+                Component.translatable("option.caraca_customs.trampling_protection.${value.name.lowercase()}")
+            category.addEntry(
+                entryBuilder.startEnumSelector(
+                    Component.translatable("option.caraca_customs.trampling_protection"),
+                    TramplingProtection::class.java,
+                    data.tramplingProtection
+                )
+                    .setDefaultValue(DEFAULTS.tramplingProtection)
+                    .setEnumNameProvider { protectionName(it as TramplingProtection) }
+                    .setTooltip(*tooltipOf("trampling_protection"))
+                    .setSaveConsumer { data.tramplingProtection = it }
+                    .build()
+            )
+
+            category.addEntry(toggle(entryBuilder, "berry.debug_growth_tick", data.debugGrowthTick, DEFAULTS.debugGrowthTick) { data.debugGrowthTick = it })
+        }
+
+        /**
+         * Appends the two silences (everyday lines, fights and battles), a drawer per kind of everyday line with its
+         * shortest and longest wait, how long the speech bubbles stay and how long Pokémon hold back from reacting to the
+         * same kind of moment to the Pokémon Chatter tab, shown only with the chatter jar.
+         */
+        private fun appendChatterSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+            val data = DynamicConfig.data
+            fun silence(key: String, value: Int, default: Int, save: (Int) -> Unit) = entryBuilder
+                .startIntSlider(
+                    Component.translatable("option.caraca_customs.$key"),
+                    value,
+                    DynamicConfig.MIN_CHATTER_SILENCE_SECONDS,
+                    DynamicConfig.MAX_CHATTER_SILENCE_SECONDS
+                )
+                .setDefaultValue(default)
+                .setTextGetter { Component.literal("${it}s") }
+                .setTooltip(*tooltipOf(key))
+                .setSaveConsumer(save)
+                .build()
+            category.addEntry(silence("chatter_hard_cooldown", data.chatterHardCooldownSeconds, DEFAULTS.chatterHardCooldownSeconds) {
+                data.chatterHardCooldownSeconds = it
+            })
+            category.addEntry(silence("chatter_fight_cooldown", data.chatterFightCooldownSeconds, DEFAULTS.chatterFightCooldownSeconds) {
+                data.chatterFightCooldownSeconds = it
+            })
+            ChatterCategory.entries.filter { it != ChatterCategory.FIGHTS }.forEach { kind ->
+                val entry = data.chatterCooldowns.getOrPut(kind.id) { kind.defaultEntry() }
+                fun seconds(bound: String, value: Int, default: Int, save: (Int) -> Unit) = entryBuilder
+                    .startIntField(Component.translatable("option.caraca_customs.chatter_cooldown.$bound"), value)
+                    .setDefaultValue(default)
+                    .setMin(DynamicConfig.MIN_CHATTER_SECONDS)
+                    .setMax(DynamicConfig.MAX_CHATTER_SECONDS)
+                    .setTooltip(*tooltipOf("chatter_cooldown.$bound"))
+                    .setSaveConsumer(save)
+                    .build()
+                val drawer = entryBuilder.startSubCategory(Component.translatable("option.caraca_customs.chatter_cooldown.${kind.id}"))
+                    .setTooltip(*tooltipOf("chatter_cooldown.${kind.id}"))
+                drawer.add(seconds("min", entry.minSeconds, kind.defaultMinSeconds) { entry.minSeconds = it })
+                drawer.add(seconds("max", entry.maxSeconds, kind.defaultMaxSeconds) { entry.maxSeconds = it })
+                category.addEntry(drawer.build())
+            }
+            category.addEntry(
+                entryBuilder.startIntSlider(
+                    Component.translatable("option.caraca_customs.chatter_bubble_seconds"),
+                    data.chatterBubbleSeconds,
+                    DynamicConfig.MIN_CHATTER_BUBBLE_SECONDS,
+                    DynamicConfig.MAX_CHATTER_BUBBLE_SECONDS
+                )
+                    .setDefaultValue(DEFAULTS.chatterBubbleSeconds)
+                    .setTextGetter { Component.literal("${it}s") }
+                    .setTooltip(*tooltipOf("chatter_bubble_seconds"))
+                    .setSaveConsumer { data.chatterBubbleSeconds = it }
+                    .build()
+            )
+            category.addEntry(
+                entryBuilder.startIntSlider(
+                    Component.translatable("option.caraca_customs.chatter_trigger_seconds"),
+                    data.chatterTriggerSeconds,
+                    DynamicConfig.MIN_CHATTER_TRIGGER_SECONDS,
+                    DynamicConfig.MAX_CHATTER_TRIGGER_SECONDS
+                )
+                    .setDefaultValue(DEFAULTS.chatterTriggerSeconds)
+                    .setTextGetter { Component.literal("${it}s") }
+                    .setTooltip(*tooltipOf("chatter_trigger_seconds"))
+                    .setSaveConsumer { data.chatterTriggerSeconds = it }
+                    .build()
+            )
+        }
+
+        /**
+         * Appends the Caracatron screen color, its scan speed, what it remembers when closed and drawers with its page and
+         * Wiki tier switches to the Caracatron tab.
+         */
+        private fun appendCaracatronSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+            val data = DynamicConfig.data
             val caracatronColors = CaracatronColors.available().ifEmpty { listOf(DynamicConfig.DEFAULT_CARACATRON_COLOR) }
             category.addEntry(
                 entryBuilder.startSelector(
@@ -130,7 +338,7 @@ class ModMenuIntegration : ModMenuApi {
                 )
                     .setDefaultValue(DEFAULTS.caracatronScreenColor)
                     .setNameProvider(CaracatronColors::displayName)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.caracatron_color"))
+                    .setTooltip(*tooltipOf("caracatron_color", caracatronColors.map(CaracatronColors::displayName)))
                     .setSaveConsumer { data.caracatronScreenColor = it }
                     .build()
             )
@@ -144,36 +352,56 @@ class ModMenuIntegration : ModMenuApi {
                 )
                     .setDefaultValue(DEFAULTS.caracatronScanSpeed)
                     .setTextGetter { Component.literal("${it}x") }
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.caracatron_scan_speed"))
+                    .setTooltip(*tooltipOf("caracatron_scan_speed"))
                     .setSaveConsumer { data.caracatronScanSpeed = it }
                     .build()
             )
 
+            fun memoryName(value: CaracatronMemory): Component =
+                Component.translatable("option.caraca_customs.caracatron_memory.${value.name.lowercase()}")
             category.addEntry(
-                entryBuilder.startFloatField(
-                    Component.translatable("option.caraca_customs.global_hoe_fortune_chance"),
-                    data.globalHoeFortuneChance
+                entryBuilder.startEnumSelector(
+                    Component.translatable("option.caraca_customs.caracatron_memory"),
+                    CaracatronMemory::class.java,
+                    data.caracatronMemory
                 )
-                    .setDefaultValue(DEFAULTS.globalHoeFortuneChance)
-                    .setMin(0.0f)
-                    .setMax(1.0f)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.global_hoe_fortune_chance"))
-                    .setSaveConsumer { data.globalHoeFortuneChance = it }
+                    .setDefaultValue(DEFAULTS.caracatronMemory)
+                    .setEnumNameProvider { memoryName(it as CaracatronMemory) }
+                    .setTooltip(*tooltipOf("caracatron_memory"))
+                    .setSaveConsumer { data.caracatronMemory = it }
                     .build()
             )
 
-            val defaultBerryDrawer = entryBuilder.startSubCategory(Component.translatable("option.caraca_customs.default_berry_title"))
-            appendBerryFields(defaultBerryDrawer, entryBuilder, data.defaultBerryConfig, DEFAULTS.defaultBerryConfig, "berry_default")
-            category.addEntry(defaultBerryDrawer.build())
+            val pagesDrawer = entryBuilder.startSubCategory(Component.translatable("option.caraca_customs.caracatron_pages_title"))
+            DynamicConfig.TOGGLEABLE_CARACATRON_PAGES.forEach { page ->
+                pagesDrawer.add(toggle(entryBuilder, "caracatron_page.$page", page !in data.caracatronDisabledPages, true) { shown ->
+                    data.caracatronDisabledPages.remove(page)
+                    if (!shown) data.caracatronDisabledPages.add(page)
+                })
+            }
+            category.addEntry(pagesDrawer.build())
 
-            appendPokeBallCategoryDrawer(category, entryBuilder, "regular_ball_title", "regular_default", data.defaultRegularPokeBallConfig, DEFAULTS.defaultRegularPokeBallConfig)
-            appendPokeBallCategoryDrawer(category, entryBuilder, "ultra_ball_title", "ultra_default", data.defaultUltraPokeBallConfig, DEFAULTS.defaultUltraPokeBallConfig)
-            appendPokeBallCategoryDrawer(category, entryBuilder, "caraca_ball_title", "caraca_default", data.defaultCaracaBallConfig, DEFAULTS.defaultCaracaBallConfig)
+            val tiersDrawer = entryBuilder.startSubCategory(Component.translatable("option.caraca_customs.caracatron_wiki_tiers_title"))
+            DynamicConfig.WIKI_TIERS.forEach { tier ->
+                tiersDrawer.add(toggle(entryBuilder, "caracatron_wiki_tier.$tier", tier !in data.caracatronDisabledWikiTiers, true) { shown ->
+                    data.caracatronDisabledWikiTiers.remove(tier)
+                    if (!shown) data.caracatronDisabledWikiTiers.add(tier)
+                })
+            }
+            category.addEntry(tiersDrawer.build())
+
+            category.addEntry(
+                entryBuilder.startStrField(Component.translatable("option.caraca_customs.wiki_ffmpeg_path"), data.wikiFfmpegPath)
+                    .setDefaultValue(DEFAULTS.wikiFfmpegPath)
+                    .setTooltip(*tooltipOf("wiki_ffmpeg_path"))
+                    .setSaveConsumer { data.wikiFfmpegPath = it.trim() }
+                    .build()
+            )
         }
 
         /**
-         * Appends the tier count, the max capture count, the tier-share blocklist, the spawn level options and the
-         * Exp. Share All drawer to the Progression tab.
+         * Appends the tier count, the max capture count, the tier-share blocklist and the Exp. Share All drawer to the
+         * Progression tab.
          */
         private fun appendProgressionSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
             val data = DynamicConfig.data
@@ -186,10 +414,28 @@ class ModMenuIntegration : ModMenuApi {
                     DynamicConfig.MAX_TIER_COUNT
                 )
                     .setDefaultValue(DEFAULTS.tierCount)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.tier_count"))
+                    .setTooltip(*tooltipOf("tier_count"))
                     .setSaveConsumer { data.tierCount = it }
                     .build()
             )
+
+            for (index in 0 until DynamicConfig.MAX_TIER_COUNT) {
+                category.addEntry(
+                    entryBuilder.startIntField(
+                        Component.translatable("option.caraca_customs.tier_level_cap", index + 1),
+                        data.tierLevelCaps.getOrElse(index) { DEFAULT_TIER_LEVEL_CAPS[index] }
+                    )
+                        .setDefaultValue(DEFAULT_TIER_LEVEL_CAPS[index])
+                        .setMin(DynamicConfig.MIN_TIER_LEVEL_CAP)
+                        .setMax(DynamicConfig.MAX_TIER_LEVEL_CAP)
+                        .setTooltip(*tooltipOf("tier_level_cap"))
+                        .setSaveConsumer { cap ->
+                            while (data.tierLevelCaps.size <= index) data.tierLevelCaps.add(DEFAULT_TIER_LEVEL_CAPS[data.tierLevelCaps.size])
+                            data.tierLevelCaps[index] = cap
+                        }
+                        .build()
+                )
+            }
 
             category.addEntry(
                 entryBuilder.startIntField(
@@ -199,7 +445,7 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(DEFAULTS.maxTierCaptureCount)
                     .setMin(DynamicConfig.MIN_TIER_CAPTURE_COUNT)
                     .setMax(DynamicConfig.MAX_TIER_CAPTURE_COUNT)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.max_tier_capture_count"))
+                    .setTooltip(*tooltipOf("max_tier_capture_count"))
                     .setSaveConsumer { data.maxTierCaptureCount = it }
                     .build()
             )
@@ -210,23 +456,10 @@ class ModMenuIntegration : ModMenuApi {
                     data.tierShareBlocklist
                 )
                     .setDefaultValue(DEFAULTS.tierShareBlocklist)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.tier_share_blocklist"))
+                    .setTooltip(*tooltipOf("tier_share_blocklist"))
                     .setSaveConsumer { data.tierShareBlocklist = it.toMutableList() }
                     .build()
             )
-
-            fun fraction(key: String, value: Float, reset: Float, save: (Float) -> Unit) =
-                entryBuilder.startFloatField(Component.translatable("option.caraca_customs.$key"), value)
-                    .setDefaultValue(reset)
-                    .setMin(0.0f)
-                    .setMax(1.0f)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.$key"))
-                    .setSaveConsumer { save(it) }
-                    .build()
-
-            category.addEntry(fraction("average_spawn_level_start", data.averageSpawnLevelStart, DEFAULTS.averageSpawnLevelStart) { data.averageSpawnLevelStart = it })
-            category.addEntry(fraction("average_spawn_level_end", data.averageSpawnLevelEnd, DEFAULTS.averageSpawnLevelEnd) { data.averageSpawnLevelEnd = it })
-            category.addEntry(fraction("average_spawn_level_chance", data.averageSpawnLevelChance, DEFAULTS.averageSpawnLevelChance) { data.averageSpawnLevelChance = it })
 
             val expShare = data.defaultExpShareConfig
             val expShareDefaults = DEFAULTS.defaultExpShareConfig
@@ -240,7 +473,7 @@ class ModMenuIntegration : ModMenuApi {
                 )
                     .setDefaultValue(expShareDefaults.expDivisionMethod)
                     .setEnumNameProvider { Component.translatable("option.caraca_customs.exp_division.${it.name.lowercase()}") }
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.exp_division"))
+                    .setTooltip(*tooltipOf("exp_division"))
                     .setSaveConsumer { expShare.expDivisionMethod = it }
                     .build()
             )
@@ -253,13 +486,13 @@ class ModMenuIntegration : ModMenuApi {
                 )
                     .setDefaultValue(expShareDefaults.expShareMethod)
                     .setEnumNameProvider { Component.translatable("option.caraca_customs.exp_share_method.${it.name.lowercase()}") }
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.exp_share_method"))
+                    .setTooltip(*tooltipOf("exp_share_method"))
                     .setSaveConsumer { expShare.expShareMethod = it }
                     .build()
             )
 
             expShareDrawer.add(
-                fraction("exp_share_multiplier", expShare.expShareMultiplier, expShareDefaults.expShareMultiplier) {
+                fraction(entryBuilder, "exp_share_multiplier", expShare.expShareMultiplier, expShareDefaults.expShareMultiplier) {
                     expShare.expShareMultiplier = it
                 }
             )
@@ -269,19 +502,65 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(expShareDefaults.expShareItemBonus)
                     .setMin(0.0f)
                     .setMax(DynamicConfig.MAX_EXP_SHARE_ITEM_BONUS)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.exp_share_item_bonus"))
+                    .setTooltip(*tooltipOf("exp_share_item_bonus"))
                     .setSaveConsumer { expShare.expShareItemBonus = it }
+                    .build()
+            )
+
+            expShareDrawer.add(
+                entryBuilder.startFloatField(Component.translatable("option.caraca_customs.trainer_exp_rate"), expShare.trainerExpRate)
+                    .setDefaultValue(expShareDefaults.trainerExpRate)
+                    .setMin(DynamicConfig.MIN_TRAINER_EXP_RATE)
+                    .setMax(DynamicConfig.MAX_TRAINER_EXP_RATE)
+                    .setTooltip(*tooltipOf("trainer_exp_rate"))
+                    .setSaveConsumer { expShare.trainerExpRate = it }
+                    .build()
+            )
+
+            expShareDrawer.add(
+                entryBuilder.startFloatField(Component.translatable("option.caraca_customs.capture_exp_rate"), expShare.captureExpRate)
+                    .setDefaultValue(expShareDefaults.captureExpRate)
+                    .setMin(0.0f)
+                    .setMax(1.0f)
+                    .setTooltip(*tooltipOf("capture_exp_rate"))
+                    .setSaveConsumer { expShare.captureExpRate = it }
                     .build()
             )
 
             category.addEntry(expShareDrawer.build())
         }
 
+        private fun fraction(entryBuilder: ConfigEntryBuilder, key: String, value: Float, reset: Float, save: (Float) -> Unit) =
+            entryBuilder.startFloatField(Component.translatable("option.caraca_customs.$key"), value)
+                .setDefaultValue(reset)
+                .setMin(0.0f)
+                .setMax(1.0f)
+                .setTooltip(*tooltipOf("$key"))
+                .setSaveConsumer { save(it) }
+                .build()
+
         /**
-         * Appends the species surplus and a drawer with the spawn rules of every [SpawnGroup] to the Spawn Groups tab.
+         * Appends the spawn level range, the species surplus and a drawer with the spawn rules of every [SpawnGroup] to
+         * the Spawns tab.
          */
-        private fun appendSpawnGroupSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
+        private fun appendSpawnSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
             val data = DynamicConfig.data
+
+            category.addEntry(
+                entryBuilder.startIntSlider(
+                    Component.translatable("option.caraca_customs.average_spawn_level_range"),
+                    data.averageSpawnLevelRange,
+                    DynamicConfig.MIN_AVERAGE_SPAWN_LEVEL_RANGE,
+                    DynamicConfig.MAX_AVERAGE_SPAWN_LEVEL_RANGE
+                )
+                    .setDefaultValue(DEFAULTS.averageSpawnLevelRange)
+                    .setTooltip(*tooltipOf("average_spawn_level_range"))
+                    .setSaveConsumer { data.averageSpawnLevelRange = it }
+                    .build()
+            )
+            category.addEntry(fraction(entryBuilder, "average_spawn_level_chance", data.averageSpawnLevelChance, DEFAULTS.averageSpawnLevelChance) {
+                data.averageSpawnLevelChance = it
+            })
 
             category.addEntry(
                 entryBuilder.startFloatField(
@@ -291,7 +570,7 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(DEFAULTS.tierSpeciesSurplus)
                     .setMin(0.0f)
                     .setMax(DynamicConfig.MAX_TIER_SPECIES_SURPLUS)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.tier_species_surplus"))
+                    .setTooltip(*tooltipOf("tier_species_surplus"))
                     .setSaveConsumer { data.tierSpeciesSurplus = it }
                     .build()
             )
@@ -319,14 +598,14 @@ class ModMenuIntegration : ModMenuApi {
             resetEntry: SpawnGroupConfigEntry
         ) {
             fun label(key: String) = Component.translatable("option.caraca_customs.spawn_group.$key")
-            fun tooltip(key: String) = Component.translatable("tooltip.caraca_customs.spawn_group.$key")
+            fun tooltip(key: String) = tooltipOf("spawn_group.$key")
 
             drawer.add(
                 entryBuilder.startIntField(label("start_tier"), targetEntry.startTier)
                     .setDefaultValue(resetEntry.startTier)
                     .setMin(1)
                     .setMax(DynamicConfig.MAX_TIER_COUNT)
-                    .setTooltip(tooltip("start_tier"))
+                    .setTooltip(*tooltip("start_tier"))
                     .setSaveConsumer { targetEntry.startTier = it }
                     .build()
             )
@@ -335,14 +614,14 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(resetEntry.maxSpawnRateMultiplier)
                     .setMin(DynamicConfig.MIN_SPAWN_RATE_MULTIPLIER)
                     .setMax(DynamicConfig.MAX_SPAWN_RATE_MULTIPLIER)
-                    .setTooltip(tooltip("max_spawn_rate_multiplier"))
+                    .setTooltip(*tooltip("max_spawn_rate_multiplier"))
                     .setSaveConsumer { targetEntry.maxSpawnRateMultiplier = it }
                     .build()
             )
             drawer.add(
                 entryBuilder.startIntSlider(label("reduced_rate_interval"), targetEntry.reducedRateInterval, 0, DynamicConfig.MAX_REDUCED_RATE_INTERVAL)
                     .setDefaultValue(resetEntry.reducedRateInterval)
-                    .setTooltip(tooltip("reduced_rate_interval"))
+                    .setTooltip(*tooltip("reduced_rate_interval"))
                     .setSaveConsumer { targetEntry.reducedRateInterval = it }
                     .build()
             )
@@ -351,7 +630,7 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(resetEntry.earlyTierSpawnRate)
                     .setMin(DynamicConfig.MIN_SPAWN_RATE_MULTIPLIER)
                     .setMax(DynamicConfig.MAX_EARLY_TIER_SPAWN_RATE)
-                    .setTooltip(tooltip("early_tier_spawn_rate"))
+                    .setTooltip(*tooltip("early_tier_spawn_rate"))
                     .setSaveConsumer { targetEntry.earlyTierSpawnRate = it }
                     .build()
             )
@@ -360,7 +639,7 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(resetEntry.reduceSpawnRateTier)
                     .setMin(0)
                     .setMax(DynamicConfig.MAX_TIER_COUNT)
-                    .setTooltip(tooltip("reduce_spawn_rate_tier"))
+                    .setTooltip(*tooltip("reduce_spawn_rate_tier"))
                     .setSaveConsumer { targetEntry.reduceSpawnRateTier = it }
                     .build()
             )
@@ -369,71 +648,23 @@ class ModMenuIntegration : ModMenuApi {
                     .setDefaultValue(resetEntry.maxReducedSpawnRate)
                     .setMin(0.0f)
                     .setMax(DynamicConfig.MAX_REDUCED_SPAWN_RATE)
-                    .setTooltip(tooltip("max_reduced_spawn_rate"))
+                    .setTooltip(*tooltip("max_reduced_spawn_rate"))
                     .setSaveConsumer { targetEntry.maxReducedSpawnRate = it }
                     .build()
             )
         }
 
         /**
-         * Appends individual berry overrides, sorted alphabetically by their localized names.
-         */
-        private fun appendBerryOverrideSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
-            val fallback = BerryConfigEntry(OVERRIDE_FALLBACK_INT, OVERRIDE_FALLBACK_INT, OVERRIDE_FALLBACK_INT, OVERRIDE_FALLBACK_INT)
-
-            DynamicConfig.data.berryOverrides.entries
-                .map { (berryId, entry) -> resolveItemTranslation(berryId) to entry }
-                .sortedBy { (component, _) -> component.string }
-                .forEach { (component, entry) ->
-                    val itemDrawer = entryBuilder.startSubCategory(component)
-                    appendBerryFields(itemDrawer, entryBuilder, entry, fallback, "berry")
-                    category.addEntry(itemDrawer.build())
-                }
-        }
-
-        /**
-         * Appends an override drawer for every registered custom Poké Ball.
-         */
-        private fun appendBallOverrideSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
-            CustomBallRegistry.getRegisteredBalls().forEach { modularBall ->
-                val ballId = modularBall.props.nameId
-                val configEntry = DynamicConfig.data.pokeBallOverrides.getOrPut(ballId) {
-                    PokeBallConfigEntry(OVERRIDE_FALLBACK_FLOAT, OVERRIDE_FALLBACK_FLOAT)
-                }
-
-                val itemDrawer = entryBuilder.startSubCategory(resolveItemTranslation(ballId))
-                appendRateFields(itemDrawer, entryBuilder, configEntry, PokeBallConfigEntry(OVERRIDE_FALLBACK_FLOAT, OVERRIDE_FALLBACK_FLOAT), "ball")
-                category.addEntry(itemDrawer.build())
-            }
-        }
-
-        /**
-         * Appends the berry growth tick debugger toggle.
-         */
-        private fun appendDebugSettings(category: ConfigCategory, entryBuilder: ConfigEntryBuilder) {
-            category.addEntry(
-                entryBuilder.startBooleanToggle(
-                    Component.translatable("option.caraca_customs.berry.debug_growth_tick"),
-                    DynamicConfig.data.debugGrowthTick
-                )
-                    .setDefaultValue(DEFAULTS.debugGrowthTick)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.berry.debug_growth_tick"))
-                    .setSaveConsumer { DynamicConfig.data.debugGrowthTick = it }
-                    .build()
-            )
-        }
-
-        /**
-         * Populates berry yield and growth time fields for either the global default or an individual override.
+         * Populates the berry yield, growth time and Fortune bonus fields of either the global settings or a single berry.
          *
-         * @param drawer Sub-category being built.
+         * @param add Adds a field to the tab or drawer being built.
          * @param entryBuilder Cloth Config's entry builder.
          * @param targetEntry Entry the fields are bound to.
          * @param resetEntry Entry providing the reset values.
          * @param keySuffix Translation key segment (`berry_default` or `berry`).
          */
         private fun appendBerryFields(
-            drawer: SubCategoryBuilder,
+            add: (AbstractConfigListEntry<*>) -> Unit,
             entryBuilder: ConfigEntryBuilder,
             targetEntry: BerryConfigEntry,
             resetEntry: BerryConfigEntry,
@@ -442,18 +673,54 @@ class ModMenuIntegration : ModMenuApi {
             fun intField(key: String, value: Int, reset: Int, save: (Int) -> Unit) =
                 entryBuilder.startIntField(Component.translatable("option.caraca_customs.$keySuffix.$key"), value)
                     .setDefaultValue(reset)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.$keySuffix.$key"))
+                    .setTooltip(*tooltipOf("$keySuffix.$key"))
                     .setSaveConsumer { save(it) }
                     .build()
 
-            drawer.add(intField("min_yield", targetEntry.minYield, resetEntry.minYield) { targetEntry.minYield = it })
-            drawer.add(intField("max_yield", targetEntry.maxYield, resetEntry.maxYield) { targetEntry.maxYield = it })
-            drawer.add(intField("min_growth_time", targetEntry.minGrowthTime, resetEntry.minGrowthTime) { targetEntry.minGrowthTime = it })
-            drawer.add(intField("max_growth_time", targetEntry.maxGrowthTime, resetEntry.maxGrowthTime) { targetEntry.maxGrowthTime = it })
+            fun growthField(key: String, value: Float, reset: Float, lowest: Float, save: (Float) -> Unit) =
+                entryBuilder.startFloatField(Component.translatable("option.caraca_customs.$keySuffix.$key"), value)
+                    .setDefaultValue(reset)
+                    .setMin(lowest)
+                    .setMax(DynamicConfig.MAX_GROWTH_TIME)
+                    .setTooltip(*tooltipOf("$keySuffix.$key", growthTimeBullets(lowest)))
+                    .setSaveConsumer { save(it) }
+                    .build()
+
+            add(intField("min_yield", targetEntry.minYield, resetEntry.minYield) { targetEntry.minYield = it })
+            add(intField("max_yield", targetEntry.maxYield, resetEntry.maxYield) { targetEntry.maxYield = it })
+            add(growthField("min_growth_time", targetEntry.minGrowthTime, resetEntry.minGrowthTime, DynamicConfig.MIN_GROWTH_TIME) {
+                targetEntry.minGrowthTime = it
+            })
+            add(growthField("max_growth_time", targetEntry.maxGrowthTime, resetEntry.maxGrowthTime, DynamicConfig.MIN_MAX_GROWTH_TIME) {
+                targetEntry.maxGrowthTime = it
+            })
+            add(
+                entryBuilder.startIntField(Component.translatable("option.caraca_customs.$keySuffix.fortune_bonus"), targetEntry.fortuneBonus)
+                    .setDefaultValue(resetEntry.fortuneBonus)
+                    .setMin(DynamicConfig.MIN_FORTUNE_BONUS)
+                    .setMax(DynamicConfig.MAX_FORTUNE_BONUS)
+                    .setTooltip(*tooltipOf("$keySuffix.fortune_bonus", listOf(
+                        Component.translatable("tooltip.caraca_customs.fortune_bonus.range", DynamicConfig.MIN_FORTUNE_BONUS, DynamicConfig.MAX_FORTUNE_BONUS),
+                        Component.translatable("tooltip.caraca_customs.fortune_bonus.example")
+                    )))
+                    .setSaveConsumer { targetEntry.fortuneBonus = it }
+                    .build()
+            )
         }
 
         /**
-         * Appends a default Poké Ball category drawer to the General tab.
+         * Lines of a growth time tooltip: the range it accepts, what the numbers mean and that decimals work.
+         *
+         * @param lowest Lowest value the field accepts.
+         */
+        private fun growthTimeBullets(lowest: Float): List<Component> = listOf(
+            Component.translatable("tooltip.caraca_customs.growth_time.range", "%.2f".format(Locale.ROOT, lowest), "%.2f".format(Locale.ROOT, DynamicConfig.MAX_GROWTH_TIME)),
+            Component.translatable("tooltip.caraca_customs.growth_time.example"),
+            Component.translatable("tooltip.caraca_customs.growth_time.decimals")
+        )
+
+        /**
+         * Appends a default Poké Ball category drawer to the Poké Balls tab.
          */
         private fun appendPokeBallCategoryDrawer(
             category: ConfigCategory,
@@ -487,25 +754,12 @@ class ModMenuIntegration : ModMenuApi {
             fun floatField(key: String, value: Float, reset: Float, save: (Float) -> Unit) =
                 entryBuilder.startFloatField(Component.translatable("option.caraca_customs.$keyPrefix.$key"), value)
                     .setDefaultValue(reset)
-                    .setTooltip(Component.translatable("tooltip.caraca_customs.$keyPrefix.$key"))
+                    .setTooltip(*tooltipOf("$keyPrefix.$key"))
                     .setSaveConsumer { save(it) }
                     .build()
 
             drawer.add(floatField("default_rate", targetEntry.defaultCaptureRate, resetEntry.defaultCaptureRate) { targetEntry.defaultCaptureRate = it })
             drawer.add(floatField("boosted_rate", targetEntry.boostedCaptureRate, resetEntry.boostedCaptureRate) { targetEntry.boostedCaptureRate = it })
-        }
-
-        /**
-         * Resolves a translatable item name for a namespaced id (like `cobblemon:oran_berry`)
-         * or a bare `caraca_customs` path (like `caraca_ball`).
-         */
-        private fun resolveItemTranslation(identifier: String): Component {
-            val location = if (identifier.contains(":")) {
-                ResourceLocation.parse(identifier)
-            } else {
-                ResourceLocation.fromNamespaceAndPath("caraca_customs", identifier)
-            }
-            return Component.translatable("item.${location.namespace}.${location.path}")
         }
     }
 }

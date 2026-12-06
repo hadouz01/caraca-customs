@@ -1,0 +1,425 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. Cold is quiet. I like quiet. Things make sense when they're still.",
+        "pt_br": "{sound}. O frio é quieto. Eu gosto do quieto. As coisas fazem sentido quando estão paradas."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Dragons, birds, plants. They all slow down near me. I don't even have to move.",
+        "pt_br": "{sound}. Dragões, pássaros, plantas. Todos ficam lentos perto de mim. Nem preciso me mexer."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. My breath makes frost even in summer. I'm a walking winter, {trainer}.",
+        "pt_br": "{sound}. Minha respiração faz geada até no verão. Eu sou um inverno que anda, {trainer}."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Fire types. Steel types. Rock types. So many things that don't care about my cold. Annoying.",
+        "pt_br": "{sound}. Tipos Fogo. Tipos Aço. Tipos Pedra. Tanta coisa que não liga pro meu frio. Irritante."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Every snowflake I make has a different shape. I've never made the same one twice. I'm trying.",
+        "pt_br": "{sound}. Cada floco de neve que eu faço tem uma forma diferente. Nunca fiz dois iguais. Tô tentando."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. People think cold means cruel. Cold keeps things. Food, memories, quiet. I keep things too.",
+        "pt_br": "{sound}. As pessoas acham que frio quer dizer cruel. O frio conserva. Comida, lembranças, silêncio. Eu também conservo."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}... ice is beautiful, but it cracks. I try to be beautiful and not crack. It's hard.",
+        "pt_br": "{sound}... o gelo é bonito, mas racha. Eu tento ser bonit{s:o|a|e} e não rachar. É difícil."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}~ I froze the puddle in front of you. Careful, {trainer}. Or don't. Watching you slide is fun.",
+        "pt_br": "{sound}~ Congelei a poça na sua frente. Cuidado, {trainer}. Ou não. Ver você escorregando é divertido."
+      },
+      "when": {
+        "type": "ice"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. I don't show much on my face. Frozen expression. It doesn't mean I'm not paying attention.",
+        "pt_br": "{sound}. Eu não mostro muita coisa no rosto. Expressão congelada. Não quer dizer que eu não tô prestando atenção."
+      },
+      "when": {
+        "type": "ice"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. My frost bites everyone, {trainer}. Except you. I don't even think about it anymore.",
+        "pt_br": "{sound}. Minha geada morde todo mundo, {trainer}. Menos você. Nem penso mais nisso."
+      },
+      "when": {
+        "type": "ice",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}... I can't keep you warm. So I'll keep you safe instead. That's what ice can give.",
+        "pt_br": "{sound}... eu não consigo te manter quentinh{t:o|a|e}. Então vou te manter segur{t:o|a|e}. É isso que o gelo pode dar."
+      },
+      "when": {
+        "type": "ice",
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. You think I'm cold? Wait until I actually try, {trainer}.",
+        "pt_br": "{sound}. Você acha que eu sou fri{s:o|a|e}? Espera até eu tentar de verdade, {trainer}."
+      },
+      "when": {
+        "type": "ice",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. Too hot, {trainer}? Stand next to me. It's the only place in this sun where you can breathe.",
+        "pt_br": "{sound}. Calor demais, {trainer}? Fica do meu lado. É o único lugar nesse sol onde dá pra respirar."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Nobody touch me. Nobody breathe on me. It's warm enough already.",
+        "pt_br": "{sound}. Ninguém encosta em mim. Ninguém respira em mim. Já tá quente o bastante."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I froze the Villager's bucket of water. Into a block. He's still staring at it. Hehe.",
+        "pt_br": "{sound}. Congelei o balde de água do aldeão. Virou um bloco. Ele ainda tá olhando pra ele. Hehe."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I breathe away from the flowers. My breath would kill them. They didn't ask for winter.",
+        "pt_br": "{sound}. Eu respiro pro lado das flores. Minha respiração mataria elas. Elas não pediram inverno."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! A frozen lake! Slide with me, {trainer}! Last one across is a melted snowball!",
+        "pt_br": "{sound}! Um lago congelado! Desliza comigo, {trainer}! O último a atravessar é uma bola de neve derretida!"
+      },
+      "when": {
+        "type": "ice",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. Water freezes into me and melts out of me. I'm only ever borrowing myself.",
+        "pt_br": "{sound}. A água congela em mim e derrete de mim. Eu sou só um empréstimo, o tempo todo."
+      },
+      "when": {
+        "type": "ice",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I made a snowflake! Just one! It's perfect! Look before it melts, {trainer}! (◕‿◕)",
+        "pt_br": "{sound}! Eu fiz um floco de neve! Só um! Ele é perfeito! Olha antes que derreta, {trainer}! (◕‿◕)"
+      },
+      "when": {
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Glaciers move a little every year. Nobody sees it. In a thousand years, the mountain is somewhere else.",
+        "pt_br": "{sound_long}. As geleiras andam um pouquinho todo ano. Ninguém vê. Em mil anos, a montanha tá em outro lugar."
+      },
+      "when": {
+        "type": "ice",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}! Snow! Real snow! The whole world is turning my color!",
+        "pt_br": "{sound}! Neve! Neve de verdade! O mundo inteiro tá ficando da minha cor!"
+      },
+      "when": {
+        "type": "ice",
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}... I'm dripping. {trainer}, tell me I'm not melting. Lie if you have to.",
+        "pt_br": "{sound}... tô pingando. {trainer}, diz que eu não tô derretendo. Mente se precisar."
+      },
+      "when": {
+        "type": "ice",
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Cold night, clear sky, every star sharp as ice. This is the hour I like most.",
+        "pt_br": "{sound}. Noite fria, céu limpo, cada estrela afiada como gelo. Essa é a hora que eu mais gosto."
+      },
+      "when": {
+        "type": "ice",
+        "time": "night",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. White in every direction. Finally, a place that feels like the inside of my head.",
+        "pt_br": "{sound}. Branco pra todo lado. Finalmente um lugar que parece o lado de dentro da minha cabeça."
+      },
+      "when": {
+        "type": "ice",
+        "biome": [
+          "freezing",
+          "snowy_plains",
+          "ice_spikes",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. No. Absolutely not. Take me out of this oven, {trainer}. Now.",
+        "pt_br": "{sound}. Não. De jeito nenhum. Me tira desse forno, {trainer}. Agora."
+      },
+      "when": {
+        "type": "ice",
+        "dimension": "nether"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}... lava. I can feel myself shrinking from here. Please, let's go.",
+        "pt_br": "{sound}... lava. Consigo me sentir diminuindo daqui. Por favor, vamos embora."
+      },
+      "when": {
+        "type": "ice",
+        "block": [
+          "lava",
+          "magma"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. The air is too warm. I'll fix that.",
+        "pt_br": "{sound}. Saí. O ar tá quente demais. Eu resolvo isso."
+      },
+      "when": {
+        "type": "ice",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} froze in place. Cold doesn't ask for permission.",
+        "pt_br": "{sound}. {foe} congelou no lugar. O frio não pede licença."
+      },
+      "when": {
+        "type": "ice",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} melted right through my defenses. I need to be colder. Harder. Next time.",
+        "pt_br": "{sound}... {foe} derreteu minhas defesas. Preciso ser mais fri{s:o|a|e}. Mais firme. Da próxima vez."
+      },
+      "when": {
+        "type": "ice",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I'm cracking, {trainer}. Little lines everywhere. Let me rest somewhere cold.",
+        "pt_br": "{sound}... tô rachando, {trainer}. Risquinhos pra todo lado. Me deixa descansar num lugar frio."
+      },
+      "when": {
+        "type": "ice",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

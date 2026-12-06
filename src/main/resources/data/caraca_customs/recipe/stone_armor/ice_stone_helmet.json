@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_helmet"
+  },
+  "addition": {
+    "item": "cobblemon:ice_stone"
+  },
+  "result": {
+    "id": "caraca_customs:ice_stone_helmet",
+    "count": 1
+  }
+}

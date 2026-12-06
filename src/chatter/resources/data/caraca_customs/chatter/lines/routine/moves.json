@@ -1,0 +1,64 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I've been practicing {move}. Want to see it next battle, {trainer}?",
+        "pt_br": "{sound}! Tô treinando {move}. Quer ver na próxima batalha, {trainer}?"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}~ My favorite move, {trainer}? {move}. Definitely. Or maybe the other one.",
+        "pt_br": "{sound}~ Meu golpe favorito, {trainer}? {move}. Com certeza. Ou talvez outro."
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ I know {move}! I'm so strong! (๑•̀ㅂ•́)و✧",
+        "pt_br": "{sound}~ Eu sei {move}! Eu sou muito fort{s:e|e|e}! (๑•̀ㅂ•́)و✧"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound_long}. I have used {move} more times than I can count. It never fails me.",
+        "pt_br": "{sound_long}. Já usei {move} mais vezes do que posso contar. Nunca me falhou."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! My {move} is ready! Point me at someone!",
+        "pt_br": "{sound}! Meu golpe {move} tá pronto! Me aponta alguém!"
+      },
+      "when": {
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. {move}. Practiced a thousand times. Ready for the thousand and first.",
+        "pt_br": "{sound}. {move}. Treinado mil vezes. Pronto pra milésima primeira."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    }
+  ]
+}

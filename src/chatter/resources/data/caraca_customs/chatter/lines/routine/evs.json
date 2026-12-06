@@ -1,0 +1,261 @@
+{
+  "lines": [
+    {
+      "id": "evm_01",
+      "text": {
+        "en_us": "{sound}. All that training paid off. My {ev_stat} can't get any better now.",
+        "pt_br": "{sound}. Todo aquele treino valeu a pena. Minha {ev_stat} não tem como melhorar mais."
+      },
+      "when": {
+        "ev_any": "max"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "evm_02",
+      "text": {
+        "en_us": "{sound}. Battle after battle, my {ev_stat} grew until it couldn't grow anymore.",
+        "pt_br": "{sound}. Batalha atrás de batalha, minha {ev_stat} cresceu até não dar mais."
+      },
+      "when": {
+        "ev_any": "max"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "evm_03",
+      "text": {
+        "en_us": "{sound}~ We trained my {ev_stat} together until it was the best it could be. Thank you, {trainer}.",
+        "pt_br": "{sound}~ A gente treinou minha {ev_stat} junto até ficar a melhor possível. Obrigad{s:o|a|o}, {trainer}."
+      },
+      "when": {
+        "ev_any": "max",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "evm_04",
+      "text": {
+        "en_us": "{sound}. I BECAME the strongest in {ev_stat}. Nobody handed it to me.",
+        "pt_br": "{sound}. Eu ME TORNEI o melhor em {ev_stat}. Ninguém me deu de presente."
+      },
+      "when": {
+        "ev_any": "max",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "evh_01",
+      "text": {
+        "en_us": "{sound}. My {ev_stat} got so much better from all our battles. I can feel it.",
+        "pt_br": "{sound}. Minha {ev_stat} melhorou muito com todas as nossas batalhas. Dá pra sentir."
+      },
+      "when": {
+        "ev_any": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "evh_02",
+      "text": {
+        "en_us": "{sound}! All that training! My {ev_stat} is way stronger than before!",
+        "pt_br": "{sound}! Tanto treino! Minha {ev_stat} tá muito mais forte que antes!"
+      },
+      "when": {
+        "ev_any": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "evh_03",
+      "text": {
+        "en_us": "{sound}. Every fight left me a little more {ev_stat}. It adds up.",
+        "pt_br": "{sound}. Cada luta me deixou com um pouco mais de {ev_stat}. Vai somando."
+      },
+      "when": {
+        "ev_any": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "evg_01",
+      "text": {
+        "en_us": "{sound}. I'm starting to feel my {ev_stat} improving. Battles are good teachers.",
+        "pt_br": "{sound}. Tô começando a sentir minha {ev_stat} melhorando. Batalha ensina bem."
+      },
+      "when": {
+        "ev_any": "good"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "evg_02",
+      "text": {
+        "en_us": "{sound}! My {ev_stat} is getting better! Let's keep training, {trainer}!",
+        "pt_br": "{sound}! Minha {ev_stat} tá ficando melhor! {trainer}, vamos continuar treinando!"
+      },
+      "when": {
+        "ev_any": "good"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "evg_03",
+      "text": {
+        "en_us": "{sound}. A bit more {ev_stat} every time. I like this.",
+        "pt_br": "{sound}. Um pouco mais de {ev_stat} a cada vez. Gosto disso."
+      },
+      "when": {
+        "ev_any": "good"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "evs_01",
+      "text": {
+        "en_us": "{sound}. I've picked up a little {ev_stat} from our fights. Just a little.",
+        "pt_br": "{sound}. Peguei um pouquinho de {ev_stat} das nossas lutas. Só um pouquinho."
+      },
+      "when": {
+        "ev_any": "some"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "evs_02",
+      "text": {
+        "en_us": "{sound}. {trainer}, is my {ev_stat} better? I think it's a tiny bit better.",
+        "pt_br": "{sound}. {trainer}, minha {ev_stat} tá melhor? Acho que tá um tiquinho melhor."
+      },
+      "when": {
+        "ev_any": "some"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "evs_03",
+      "text": {
+        "en_us": "{sound}. A start. My {ev_stat} will grow.",
+        "pt_br": "{sound}. Um começo. Minha {ev_stat} vai crescer."
+      },
+      "when": {
+        "ev_any": "some"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "evt_01",
+      "text": {
+        "en_us": "{sound}. I've trained as much as a Pokémon can. Every battle shaped me.",
+        "pt_br": "{sound}. Treinei o máximo que um Pokémon consegue. Cada batalha me moldou."
+      },
+      "when": {
+        "ev_total": "max"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "evt_02",
+      "text": {
+        "en_us": "{sound}~ I'm as trained as I can be. Thank you for every battle, {trainer}.",
+        "pt_br": "{sound}~ Tô o mais treinad{s:o|a|o} que dá. Obrigad{s:o|a|o} por cada batalha, {trainer}."
+      },
+      "when": {
+        "ev_total": "max",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "evt_03",
+      "text": {
+        "en_us": "{sound}. Fully trained. I earned every bit of it.",
+        "pt_br": "{sound}. Totalmente treinad{s:o|a|o}. Mereci cada pedacinho."
+      },
+      "when": {
+        "ev_total": "max",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "evz_01",
+      "text": {
+        "en_us": "{sound}... I haven't learned anything from battles yet. Not even a little. =[",
+        "pt_br": "{sound}... ainda não aprendi nada com batalha. Nem um pouquinho. =["
+      },
+      "when": {
+        "ev_total": "none"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "evz_02",
+      "text": {
+        "en_us": "{sound}. No training yet. That just means everything is still ahead of me!",
+        "pt_br": "{sound}. Nenhum treino ainda. Isso só quer dizer que tá tudo pela frente!"
+      },
+      "when": {
+        "ev_total": "none"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "evz_03",
+      "text": {
+        "en_us": "{sound}. When do we start training, {trainer}? I'm ready to get stronger.",
+        "pt_br": "{sound}. Quando a gente começa a treinar, {trainer}? Tô pront{s:o|a|o} pra ficar mais forte."
+      },
+      "when": {
+        "ev_total": "none"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

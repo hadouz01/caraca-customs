@@ -1,0 +1,78 @@
+{
+  "category": "explanation",
+  "group": "survival",
+  "tier": "novice",
+  "subject": [
+    "minecraft:golden_apple",
+    "minecraft:cooked_beef"
+  ],
+  "order": 5,
+  "title": {
+    "en_us": "Getting Your Health Back",
+    "pt_br": "Como Recuperar Vida"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Your 10 hearts don't come back on their own while you're hungry. The main way to heal is simply **staying fed**.",
+        "pt_br": "Seus 10 corações não voltam sozinhos enquanto você está com fome. O principal jeito de se curar é simplesmente **ficar alimentado**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:cooked_beef"
+      ],
+      "title": {
+        "en_us": "Stay full",
+        "pt_br": "Fique cheio"
+      },
+      "text": {
+        "en_us": "With 9 drumsticks or more, health comes back little by little. With the bar completely full and some saturation left, it comes back fast.",
+        "pt_br": "Com 9 coxinhas ou mais, a vida volta aos poucos. Com a barra totalmente cheia e saturação sobrando, ela volta rápido."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:golden_apple"
+      ],
+      "title": {
+        "en_us": "Golden apples",
+        "pt_br": "Maçãs douradas"
+      },
+      "text": {
+        "en_us": "An apple surrounded by 8 gold ingots. Heals quickly for a few seconds and adds 2 extra hearts. Can be eaten even when full.",
+        "pt_br": "Uma maçã cercada por 8 lingotes de ouro. Cura rápido por alguns segundos e dá 2 corações extras. Dá para comer mesmo cheio."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:potion"
+      ],
+      "title": {
+        "en_us": "Potions",
+        "pt_br": "Poções"
+      },
+      "text": {
+        "en_us": "Healing potions heal at once, Regeneration potions over time. Both are brewed at the brewing stand.",
+        "pt_br": "Poções de Cura curam na hora, as de Regeneração com o tempo. As duas são feitas no suporte de poções."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Sleeping doesn't heal you. If a server turned off natural regeneration, only food effects and potions heal.",
+        "pt_br": "Dormir não cura. Se um servidor desligou a regeneração natural, só efeitos de comida e poções curam."
+      }
+    }
+  ]
+}

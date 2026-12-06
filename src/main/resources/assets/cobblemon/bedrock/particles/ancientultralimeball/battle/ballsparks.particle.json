@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultralimeball/battle/ballsparks",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultralimeball/ballsparks"
+                "texture": "caraca_customs:textures/particles/balls/ultralimeball/ballsparks"
             }
         },
         "components": {

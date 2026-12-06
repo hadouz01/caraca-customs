@@ -1,0 +1,1035 @@
+{
+  "lines": [
+    {
+      "id": "mm_fire_1",
+      "text": {
+        "en_us": "{sound}... I miss the furnace at home. That warm, crackling corner was mine.",
+        "pt_br": "{sound}... sinto falta da fornalha lá de casa. Aquele cantinho quente e estalando era meu."
+      },
+      "when": {
+        "home": "away",
+        "type": "fire",
+        "home_memory": [
+          "furnace",
+          "campfire"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mm_fire_2",
+      "text": {
+        "en_us": "{sound}~ I keep thinking of our warm bed at home. Can we go back tonight, {trainer}?",
+        "pt_br": "{sound}~ Não paro de pensar na nossa cama quentinha de casa. A gente volta hoje, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "type": "fire",
+        "home_memory": "bed"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_fire_3",
+      "text": {
+        "en_us": "{sound}. Home has so many little flames. Torches, lanterns, coal. I feel at peace there.",
+        "pt_br": "{sound}. Casa tem tanta chaminha. Tocha, lanterna, carvão. Lá eu fico em paz."
+      },
+      "when": {
+        "home": "away",
+        "type": "fire",
+        "home_memory": [
+          "torch",
+          "lantern",
+          "coal"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_fire_4",
+      "text": {
+        "en_us": "{sound}! I want something cooked at home. Warm food by the fire. {trainer}, soon?",
+        "pt_br": "{sound}! Quero alguma coisa cozida lá em casa. Comida quente perto do fogo. {trainer}, logo?"
+      },
+      "when": {
+        "home": "away",
+        "type": "fire",
+        "home_memory": [
+          "cauldron",
+          "campfire"
+        ],
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "mm_water_1",
+      "text": {
+        "en_us": "{sound}... I miss the glass pond at home. I liked watching the water sway.",
+        "pt_br": "{sound}... sinto falta da lagoa de vidro lá de casa. Eu gostava de ver a água balançando."
+      },
+      "when": {
+        "home": "away",
+        "type": "water",
+        "home_memory": "aquarium"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mm_water_2",
+      "text": {
+        "en_us": "{sound}~ Home has water close by. I could use a dip back there.",
+        "pt_br": "{sound}~ Em casa tem água pertinho. Um mergulho lá ia bem agora."
+      },
+      "when": {
+        "home": "away",
+        "type": "water",
+        "home_memory": [
+          "water",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_water_3",
+      "text": {
+        "en_us": "{sound}~ When we get home, can I splash a little, {trainer}? Just a little?",
+        "pt_br": "{sound}~ Quando a gente chegar em casa, posso fazer uma bagunça na água, {trainer}? Só um pouquinho?"
+      },
+      "when": {
+        "home": "away",
+        "type": "water",
+        "home_memory": [
+          "water",
+          "aquarium"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_grass_1",
+      "text": {
+        "en_us": "{sound}~ I miss the plants at home. They grow so happily there.",
+        "pt_br": "{sound}~ Sinto falta das plantas lá de casa. Elas crescem tão felizes lá."
+      },
+      "when": {
+        "home": "away",
+        "type": "grass",
+        "home_memory": [
+          "potted_plant",
+          "flowers"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_grass_2",
+      "text": {
+        "en_us": "{sound}. I wonder how our field is doing. I hope someone waters it.",
+        "pt_br": "{sound}. Fico pensando como tá nossa plantação. Espero que alguém esteja regando."
+      },
+      "when": {
+        "home": "away",
+        "type": "grass",
+        "home_memory": [
+          "farmland",
+          "crops"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_grass_3",
+      "text": {
+        "en_us": "{sound}~ Rich soil at home. My roots remember it.",
+        "pt_br": "{sound}~ Terra boa em casa. Minhas raízes lembram dela."
+      },
+      "when": {
+        "home": "away",
+        "type": "grass",
+        "home_memory": [
+          "composter",
+          "berries"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_electric_1",
+      "text": {
+        "en_us": "{sound}! I miss the buzzing things at home! The red dust, the copper rod!",
+        "pt_br": "{sound}! Sinto falta das coisas que zumbem lá em casa! O pó vermelho, a vara de cobre!"
+      },
+      "when": {
+        "home": "away",
+        "type": "electric",
+        "home_memory": [
+          "redstone",
+          "lightning_rod",
+          "copper"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mm_electric_2",
+      "text": {
+        "en_us": "{sound}. Home has lights and music. My kind of place.",
+        "pt_br": "{sound}. Em casa tem luz e música. Meu tipo de lugar."
+      },
+      "when": {
+        "home": "away",
+        "type": "electric",
+        "home_memory": [
+          "lantern",
+          "music"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_electric_3",
+      "text": {
+        "en_us": "{sound}~ The soft carpet at home gives the best static. I miss it.",
+        "pt_br": "{sound}~ O tapete macio de casa dá a melhor estática. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "electric",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_ice_1",
+      "text": {
+        "en_us": "{sound}... home had snow and ice nearby. It's so warm out here.",
+        "pt_br": "{sound}... perto de casa tinha neve e gelo. Aqui fora tá tão quente."
+      },
+      "when": {
+        "home": "away",
+        "type": "ice",
+        "home_memory": [
+          "snow",
+          "ice"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mm_ice_2",
+      "text": {
+        "en_us": "{sound}. I miss the cool window at home. Frost forms on it in the morning.",
+        "pt_br": "{sound}. Sinto falta da janela fresquinha de casa. De manhã cria geada nela."
+      },
+      "when": {
+        "home": "away",
+        "type": "ice",
+        "home_memory": [
+          "water",
+          "window"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_ice_3",
+      "text": {
+        "en_us": "{sound}. Home was cool and quiet. Let's go back when the sun gets too strong, {trainer}.",
+        "pt_br": "{sound}. Casa era fresquinha e quieta. {trainer}, vamos voltar quando o sol ficar forte demais."
+      },
+      "when": {
+        "home": "away",
+        "type": "ice",
+        "home_memory": [
+          "bed",
+          "chest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_rock_1",
+      "text": {
+        "en_us": "{sound}. I miss the solid walls at home. Stone you can lean on, {trainer}.",
+        "pt_br": "{sound}. Sinto falta das paredes firmes de casa. Pedra que dá pra encostar, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "home_memory": [
+          "stairs",
+          "glass",
+          "door"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_rock_2",
+      "text": {
+        "en_us": "{sound}. The soil at home was good. Dark, rich. I liked lying on it.",
+        "pt_br": "{sound}. A terra de casa era boa. Escura, fértil. Eu gostava de deitar nela."
+      },
+      "when": {
+        "home": "away",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "home_memory": [
+          "farmland",
+          "crops"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_rock_3",
+      "text": {
+        "en_us": "{sound}~ Home has a corner just my size. I miss it.",
+        "pt_br": "{sound}~ Em casa tem um cantinho do meu tamanho. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_steel_1",
+      "text": {
+        "en_us": "{sound}. Home has iron and armor. Things built to last. Like me.",
+        "pt_br": "{sound}. Casa tem ferro e armadura. Coisas feitas pra durar. Que nem eu."
+      },
+      "when": {
+        "home": "away",
+        "type": "steel",
+        "home_memory": [
+          "metal",
+          "armor_stand"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mm_steel_2",
+      "text": {
+        "en_us": "{sound}. I miss the clanking machines at home. They hum like old friends.",
+        "pt_br": "{sound}. Sinto falta das máquinas fazendo barulho lá em casa. Elas zumbem que nem velhas amigas."
+      },
+      "when": {
+        "home": "away",
+        "type": "steel",
+        "home_memory": [
+          "metal",
+          "redstone"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_steel_3",
+      "text": {
+        "en_us": "{sound}. Home is a fortress. Iron doors, strong chests. I sleep well there.",
+        "pt_br": "{sound}. Casa é uma fortaleza. Porta de ferro, baú forte. Lá eu durmo bem."
+      },
+      "when": {
+        "home": "away",
+        "type": "steel",
+        "home_memory": [
+          "chest",
+          "door"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_bug_1",
+      "text": {
+        "en_us": "{sound}~ The flowers at home are the sweetest. I miss buzzing around them.",
+        "pt_br": "{sound}~ As flores de casa são as mais doces. Sinto falta de zanzar em volta delas."
+      },
+      "when": {
+        "home": "away",
+        "type": "bug",
+        "home_memory": [
+          "flowers",
+          "potted_plant"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_bug_2",
+      "text": {
+        "en_us": "{sound}! The beehive at home! The berries! I want to go back!",
+        "pt_br": "{sound}! A colmeia de casa! As frutas! Quero voltar!"
+      },
+      "when": {
+        "home": "away",
+        "type": "bug",
+        "home_memory": [
+          "beehive",
+          "berries"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mm_bug_3",
+      "text": {
+        "en_us": "{sound}. The lights at home... I could circle them all night.",
+        "pt_br": "{sound}. As luzes de casa... eu ficava rodeando elas a noite toda."
+      },
+      "when": {
+        "home": "away",
+        "type": "bug",
+        "home_memory": [
+          "lantern",
+          "torch"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_normal_1",
+      "text": {
+        "en_us": "{sound}~ Our cozy bed, the soft carpet... home is the best.",
+        "pt_br": "{sound}~ Nossa cama aconchegante, o tapete macio... casa é a melhor coisa."
+      },
+      "when": {
+        "home": "away",
+        "type": "normal",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_normal_2",
+      "text": {
+        "en_us": "{sound}! I know where the snacks are kept at home. Just saying. Can we go back, {trainer}?",
+        "pt_br": "{sound}! Eu sei onde guardam os petiscos lá em casa. Só tô dizendo. A gente volta, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "type": "normal",
+        "home_memory": [
+          "chest",
+          "cake"
+        ],
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "mm_normal_3",
+      "text": {
+        "en_us": "{sound}. I miss the window at home. I like watching the world from there.",
+        "pt_br": "{sound}. Sinto falta da janela de casa. Gosto de ver o mundo de lá."
+      },
+      "when": {
+        "home": "away",
+        "type": "normal",
+        "home_memory": [
+          "window",
+          "door"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_psychic_1",
+      "text": {
+        "en_us": "{sound}. I miss the books at home. They hum with old thoughts.",
+        "pt_br": "{sound}. Sinto falta dos livros de casa. Eles zumbem com pensamentos antigos."
+      },
+      "when": {
+        "home": "away",
+        "type": "psychic",
+        "home_memory": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_psychic_2",
+      "text": {
+        "en_us": "{sound}~ Home is quiet in the right way. My mind rests there.",
+        "pt_br": "{sound}~ Casa é quieta do jeito certo. Minha mente descansa lá."
+      },
+      "when": {
+        "home": "away",
+        "type": "psychic",
+        "home_memory": [
+          "music",
+          "candle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_psychic_3",
+      "text": {
+        "en_us": "{sound}~ I can feel home from here. It's waiting for us.",
+        "pt_br": "{sound}~ Dá pra sentir a casa daqui. Ela tá esperando a gente."
+      },
+      "when": {
+        "home": "away",
+        "type": "psychic",
+        "home_memory": [
+          "bed",
+          "window"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_fairy_1",
+      "text": {
+        "en_us": "{sound}~ The flowers at home must miss us. I miss them.",
+        "pt_br": "{sound}~ As flores de casa devem tá com saudade da gente. Eu tô delas."
+      },
+      "when": {
+        "home": "away",
+        "type": "fairy",
+        "home_memory": [
+          "flowers",
+          "potted_plant"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_fairy_2",
+      "text": {
+        "en_us": "{sound}! Candles and cake at home! Can we have a little party when we get back, {trainer}?",
+        "pt_br": "{sound}! Vela e bolo em casa! A gente faz uma festinha quando voltar, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "type": "fairy",
+        "home_memory": [
+          "cake",
+          "candle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mm_fairy_3",
+      "text": {
+        "en_us": "{sound}~ Home is soft and pink in my memory. Let's go back soon, {trainer}.",
+        "pt_br": "{sound}~ Casa é macia e cor-de-rosa na minha lembrança. {trainer}, vamos voltar logo."
+      },
+      "when": {
+        "home": "away",
+        "type": "fairy",
+        "home_memory": [
+          "carpet",
+          "bed"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_ghost_1",
+      "text": {
+        "en_us": "{sound}~ The candles at home make the best shadows. I miss them.",
+        "pt_br": "{sound}~ As velas de casa fazem as melhores sombras. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "ghost",
+        "home_memory": [
+          "candle",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_ghost_2",
+      "text": {
+        "en_us": "{sound}. I used to hide behind the pictures at home. Good times.",
+        "pt_br": "{sound}. Eu me escondia atrás dos quadros lá de casa. Bons tempos."
+      },
+      "when": {
+        "home": "away",
+        "type": "ghost",
+        "home_memory": [
+          "painting",
+          "item_frame"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mm_ghost_3",
+      "text": {
+        "en_us": "{sound}! I miss creaking the doors at home at night. Nobody else creaks them like me.",
+        "pt_br": "{sound}! Sinto falta de ranger as portas de casa de noite. Ninguém range igual eu."
+      },
+      "when": {
+        "home": "away",
+        "type": "ghost",
+        "home_memory": [
+          "chest",
+          "door"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mm_dark_1",
+      "text": {
+        "en_us": "{sound}. Home has dark corners just for me. I miss them.",
+        "pt_br": "{sound}. Casa tem cantinho escuro só pra mim. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "dark",
+        "home_memory": [
+          "chest",
+          "door"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_dark_2",
+      "text": {
+        "en_us": "{sound}. I miss sleeping under your bed at home, {trainer}. Shadows are comfy there.",
+        "pt_br": "{sound}. Sinto falta de dormir debaixo da sua cama em casa, {trainer}. A sombra lá é confortável."
+      },
+      "when": {
+        "home": "away",
+        "type": "dark",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_dark_3",
+      "text": {
+        "en_us": "{sound}. At home I watch the night from the window. Out here, the night watches me.",
+        "pt_br": "{sound}. Em casa eu vejo a noite pela janela. Aqui fora, é a noite que me vê."
+      },
+      "when": {
+        "home": "away",
+        "type": "dark",
+        "home_memory": [
+          "window",
+          "glass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_poison_1",
+      "text": {
+        "en_us": "{sound}. I miss the bubbling bottles at home. They understand me.",
+        "pt_br": "{sound}. Sinto falta das garrafinhas borbulhando em casa. Elas me entendem."
+      },
+      "when": {
+        "home": "away",
+        "type": "poison",
+        "home_memory": [
+          "brewing_stand",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mm_poison_2",
+      "text": {
+        "en_us": "{sound}. The compost at home smells just right. Earthy. Strong.",
+        "pt_br": "{sound}. O compostor de casa tem o cheiro certinho. Terroso. Forte."
+      },
+      "when": {
+        "home": "away",
+        "type": "poison",
+        "home_memory": [
+          "composter",
+          "farmland"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_poison_3",
+      "text": {
+        "en_us": "{sound}. Home is the one place nobody keeps away from me. I miss it.",
+        "pt_br": "{sound}. Casa é o único lugar onde ninguém foge de mim. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "poison",
+        "home_memory": [
+          "bed",
+          "chest"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_fighting_1",
+      "text": {
+        "en_us": "{sound}! The armor stand at home makes the best training partner. Doesn't hit back, though.",
+        "pt_br": "{sound}! O suporte de armadura de casa é o melhor parceiro de treino. Só não revida."
+      },
+      "when": {
+        "home": "away",
+        "type": "fighting",
+        "home_memory": [
+          "armor_stand",
+          "metal"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mm_fighting_2",
+      "text": {
+        "en_us": "{sound}. After training, nothing beats resting at home.",
+        "pt_br": "{sound}. Depois do treino, nada ganha de descansar em casa."
+      },
+      "when": {
+        "home": "away",
+        "type": "fighting",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_fighting_3",
+      "text": {
+        "en_us": "{sound}! I used to run up and down the stairs at home to train. Miss that.",
+        "pt_br": "{sound}! Eu subia e descia a escada de casa pra treinar. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "fighting",
+        "home_memory": [
+          "stairs",
+          "door"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mm_dragon_1",
+      "text": {
+        "en_us": "{sound}. My hoard is at home, in that chest. I hope it's safe.",
+        "pt_br": "{sound}. Meu tesouro tá em casa, naquele baú. Espero que esteja seguro."
+      },
+      "when": {
+        "home": "away",
+        "type": "dragon",
+        "home_memory": [
+          "chest",
+          "metal"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mm_dragon_2",
+      "text": {
+        "en_us": "{sound}. A dragon needs a den. Ours is a good one. I miss it.",
+        "pt_br": "{sound}. Dragão precisa de toca. A nossa é boa. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "dragon",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_dragon_3",
+      "text": {
+        "en_us": "{sound}. {trainer}, from our window you can see the whole sky. I miss that view.",
+        "pt_br": "{sound}. {trainer}, da nossa janela dá pra ver o céu inteiro. Sinto falta dessa vista."
+      },
+      "when": {
+        "home": "away",
+        "type": "dragon",
+        "home_memory": [
+          "window",
+          "glass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_flying_1",
+      "text": {
+        "en_us": "{sound}~ The window at home is my favorite perch. I miss it.",
+        "pt_br": "{sound}~ A janela de casa é meu poleiro favorito. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "type": "flying",
+        "home_memory": [
+          "window",
+          "glass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_flying_2",
+      "text": {
+        "en_us": "{sound}! I used to sit on the fence at home and watch everything. Best seat!",
+        "pt_br": "{sound}! Eu sentava na cerca de casa e ficava olhando tudo. Melhor lugar!"
+      },
+      "when": {
+        "home": "away",
+        "type": "flying",
+        "home_memory": [
+          "fence",
+          "stairs"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "mm_flying_3",
+      "text": {
+        "en_us": "{sound}~ Home is warm and the roof keeps the rain off my wings. Let's go back soon, {trainer}.",
+        "pt_br": "{sound}~ Casa é quentinha e o telhado protege minhas asas da chuva. {trainer}, vamos voltar logo."
+      },
+      "when": {
+        "home": "away",
+        "type": "flying",
+        "home_memory": [
+          "bed",
+          "carpet"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_any_1",
+      "text": {
+        "en_us": "{sound}~ I miss the cat at home. It always sleeps in the sun.",
+        "pt_br": "{sound}~ Sinto falta do gato lá de casa. Ele sempre dorme no sol."
+      },
+      "when": {
+        "home": "away",
+        "home_memory": "cat"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_any_2",
+      "text": {
+        "en_us": "{sound}~ I miss our wolf friend at home. It always wags when we come back, {trainer}.",
+        "pt_br": "{sound}~ Sinto falta do nosso amigo lobo lá de casa. Ele sempre abana a cauda quando a gente volta, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "home_memory": "wolf"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mm_any_3",
+      "text": {
+        "en_us": "{sound}. I wonder how the animals at home are doing. I hope someone feeds them.",
+        "pt_br": "{sound}. Fico pensando como tão os bichos lá de casa. Espero que alguém dê comida pra eles."
+      },
+      "when": {
+        "home": "away",
+        "home_memory": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mm_any_4",
+      "text": {
+        "en_us": "{sound}... I miss our bed, {trainer}. Is it far to get home?",
+        "pt_br": "{sound}... sinto falta da nossa cama, {trainer}. Falta muito pra chegar em casa?"
+      },
+      "when": {
+        "home": "away",
+        "home_memory": "bed"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "mm_any_5",
+      "text": {
+        "en_us": "{sound}! The snacks at home are calling me. Can you hear them, {trainer}? I can.",
+        "pt_br": "{sound}! Os petiscos de casa tão me chamando. Você escuta, {trainer}? Eu escuto."
+      },
+      "when": {
+        "home": "away",
+        "home_memory": [
+          "chest",
+          "cake"
+        ],
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "mm_any_6",
+      "text": {
+        "en_us": "{sound}. Home has the healing machine. I always feel safe near it.",
+        "pt_br": "{sound}. Em casa tem a máquina de cura. Sempre me sinto segur{s:o|a|o} perto dela."
+      },
+      "when": {
+        "home": "away",
+        "home_memory": [
+          "pc",
+          "healer"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

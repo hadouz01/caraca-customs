@@ -2,17 +2,17 @@ package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.CaracaCustoms
 import com.caraca.customs.config.DynamicConfig
+import com.caraca.customs.util.Names
 import net.minecraft.client.Minecraft
 import net.minecraft.network.chat.Component
 import net.minecraft.resources.ResourceLocation
-import java.util.Locale
 
 /**
  * Screen colors of the Caracatron. Every folder in `textures/gui/caracatron/colors/` with a `caracatron_screen.png` is a
  * color, so resource packs can add their own. Icons and slots live in `icons/` and are the same for every color.
  *
  * @author hadouz01
- * @since 1.16.0
+ * @since 1.7.2
  */
 object CaracatronColors {
 
@@ -80,9 +80,6 @@ object CaracatronColors {
      * @return The name from the resource packs, or the folder name with capitalized words.
      */
     fun displayName(folder: String): Component {
-        val fallback = folder.split('_', '-')
-            .filter { it.isNotEmpty() }
-            .joinToString(" ") { word -> word.replaceFirstChar { it.titlecase(Locale.ROOT) } }
-        return Component.translatableWithFallback("$NAME_KEY.$folder", fallback)
+        return Component.translatableWithFallback("$NAME_KEY.$folder", Names.titleCase(folder))
     }
 }

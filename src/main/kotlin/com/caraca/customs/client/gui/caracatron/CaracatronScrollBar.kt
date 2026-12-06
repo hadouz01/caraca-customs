@@ -19,7 +19,7 @@ import kotlin.math.roundToInt
  * @property minSlideHeight Shortest the slide can get with long contents.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 class CaracatronScrollBar(
     private val x: Int,

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I fly on rainbows! Well, near rainbows! Close enough! Sparkles trail behind me wherever I go! ✧",
+        "pt_br": "{sound}~ Voo em arco-íris! Bom, perto de arco-íris! Quase! Brilho atrás de mim por onde eu passo! ✧"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting and Bug barely touch me. Grass and Dark barely do. Ground and Dragon can't touch me at all!",
+        "pt_br": "{sound}. Lutador e Inseto mal me atingem. Planta e Sombrio também mal. Terrestre e Dragão nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric, Ice, Poison, Rock and Steel. Lots of meanies who want to knock me out of the sky. Hmph.",
+        "pt_br": "{sound}. Elétrico, Gelo, Veneno, Pedra e Aço. Muito malvado querendo me derrubar do céu. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I sing to the clouds. Sometimes they sing back. That's how I know it's going to be a good day.",
+        "pt_br": "{sound}. Canto pras nuvens. Às vezes elas cantam de volta. É assim que eu sei que vai ser um bom dia."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I sprinkled sparkles over the Villager's field from up high! He thinks it rained glitter! Hehe~",
+        "pt_br": "{sound}~ Salpiquei brilho no campo do aldeão lá de cima! Ele acha que choveu purpurina! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! The sky is so big and so blue! Every cloud is a new friend! Hello, cloud! Hello!",
+        "pt_br": "{sound}! O céu é tão grande e tão azul! Cada nuvem é um amigo novo! Oi, nuvem! Oi!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Fairies used to ride the wind in old stories. They still do. You just have to look up at the right moment.",
+        "pt_br": "{sound}. Nas histórias antigas as fadas andavam no vento. Ainda andam. Só precisa olhar pra cima na hora certa."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I made you a cloud shaped like a heart, {trainer}! Look up! ...It's a little lopsided. But it's for you!",
+        "pt_br": "{sound}~ Fiz uma nuvem em formato de coração pra você, {trainer}! Olha pra cima! ...Tá meio torta. Mas é pra você!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Light wings, light heart, light as a song. I float through life. Mostly upward.",
+        "pt_br": "{sound}. Asa leve, coração leve, leve como uma canção. Flutuo pela vida. Quase sempre pra cima."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons can't touch me. They try to fly at me and I just sparkle at them. They hate it. Hehe.",
+        "pt_br": "{sound}. Dragão não me alcança. Tentam voar pra cima de mim e eu só brilho pra eles. Odeiam isso. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ The sky is wonderful. But it's better when you're looking up at me, {trainer}! I always wave! ✧",
+        "pt_br": "{sound}~ O céu é maravilhoso. Mas fica melhor quando você tá olhando pra mim, {trainer}! Eu sempre aceno! ✧"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... I flew really high today. Higher than usual. Nobody waved. It felt very lonely up there.",
+        "pt_br": "{sound}... voei bem alto hoje. Mais alto que o normal. Ninguém acenou. Foi muito solitário lá em cima."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll fly over you all day and make a little shade with my wings! A flying umbrella! Just for you, {trainer}! (◕‿◕✿)",
+        "pt_br": "{sound}~ Vou voar em cima de você o dia todo e fazer uma sombrinha com minhas asas! Um guarda-sol voador! Só pra você, {trainer}! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Gray sky. No sun. No rainbows. My sparkle is flat. Don't talk to me.",
+        "pt_br": "{sound}. Céu cinza. Sem sol. Sem arco-íris. Meu brilho tá murcho. Não fala comigo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made a rainbow appear right over the Villager's house! He went looking for treasure at the end! Hehe~",
+        "pt_br": "{sound}! Fiz um arco-íris aparecer bem em cima da casa do aldeão! Ele foi procurar tesouro no final! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A baby bird was scared to fly. I flew next to it, slow and close. Now it soars.",
+        "pt_br": "{sound}. Um filhote de pássaro tinha medo de voar. Voei do lado dele, devagar e perto. Agora ele plana alto."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Loop! Spin! Twirl! Dive! Sparkle trail! Wheee! I'm a fairy comet! ✧",
+        "pt_br": "{sound}! Looping! Gira! Rodopia! Mergulha! Rastro de brilho! Uhuul! Sou um cometa de fada! ✧"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Clouds change shape all the time. They don't seem to mind. Maybe change isn't scary. Maybe it's just the sky being itself.",
+        "pt_br": "{sound}. Nuvem muda de forma o tempo todo. Não parece se importar. Talvez mudança não seja assustadora. Talvez seja só o céu sendo ele mesmo."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny sky! Let's fly, {trainer}! I'll sparkle the whole way!",
+        "pt_br": "{sound}! Céu de sol! Vamos voar, {trainer}! Vou brilhar o caminho todo!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Rain! Which means... a rainbow later! I'm going to find it first!",
+        "pt_br": "{sound}~ Chuva! Ou seja... arco-íris depois! Vou achar primeiro!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. I'll fly up and say hello to it. Do you think it'll wave back, {trainer}?",
+        "pt_br": "{sound}~ Lua cheia. Vou voar lá em cima e dar oi pra ela. Você acha que ela acena de volta, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Pink trees! Flower fields! From up here it's like a painting! Come up and see!",
+        "pt_br": "{sound}! Árvore rosa! Campo de flor! Daqui de cima parece uma pintura! Sobe pra ver!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Underground. No sky. No clouds. No rainbows. My sparkle is fading. Let's go up, please.",
+        "pt_br": "{sound}. Debaixo da terra. Sem céu. Sem nuvem. Sem arco-íris. Meu brilho tá apagando. Vamos subir, por favor."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Flowers! I'll land for just a moment and say hello! Then back to the sky!",
+        "pt_br": "{sound}~ Flores! Vou pousar só um instante pra dar oi! Depois volto pro céu!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Wings open! Sparkles everywhere! ✧",
+        "pt_br": "{sound}~ Saí! Asas abertas! Brilho pra todo lado! ✧"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got sparkled from above! Pretty and powerful! Hehe~",
+        "pt_br": "{sound}~ {foe} levou brilho lá de cima! Bonito e poderoso! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} knocked me out of the sky. That was so mean. I'll fly again. Higher. Prettier.",
+        "pt_br": "{sound}... {foe} me derrubou do céu. Foi tão malvado. Vou voar de novo. Mais alto. Mais bonit{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, sparkle dim, {trainer}. Sunshine and something sweet, please.",
+        "pt_br": "{sound}... asas cansadas, brilho fraco, {trainer}. Sol e alguma coisa doce, por favor."
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} tries to fly as high as me. {mate} gets so grumpy when I sparkle past! Hehe~ Sorry, {mate}!",
+        "pt_br": "{sound}~ {mate} tenta voar tão alto quanto eu. Fica tão rabugent{m:o|a|e} quando eu passo brilhando! Hehe~ Desculpa, {mate}!"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Every time you look up, {trainer}, I'll be there. Waving. Sparkling. Just for you! ✧",
+        "pt_br": "{sound}~ Toda vez que você olhar pra cima, {trainer}, eu vou tá lá. Acenando. Brilhando. Só pra você! ✧"
+      },
+      "when": {
+        "types_all": [
+          "flying",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

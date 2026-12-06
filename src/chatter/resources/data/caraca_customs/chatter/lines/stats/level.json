@@ -1,0 +1,273 @@
+{
+  "lines": [
+    {
+      "id": "low_1",
+      "text": {
+        "en_us": "I'm still learning. Every battle teaches me something new! {sound}!",
+        "pt_br": "Eu ainda tô aprendendo. Cada batalha me ensina algo novo! {sound}!"
+      },
+      "when": {
+        "level": "low"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "low_2",
+      "text": {
+        "en_us": "{sound_long}... I'm not very strong yet... but you'll keep me around, right, {trainer}?",
+        "pt_br": "{sound_long}... Eu ainda não sou muito fort{s:e|e|e}... mas você vai ficar comigo, né, {trainer}?"
+      },
+      "when": {
+        "level": "low",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "low_3",
+      "text": {
+        "en_us": "Let me fight more! I want to level up! Now! {sound_twice}!",
+        "pt_br": "Me deixa lutar mais! Quero subir de nível! Agora! {sound_twice}!"
+      },
+      "when": {
+        "level": "low",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "low_4",
+      "text": {
+        "en_us": "{sound}! I may be grown, but I haven't fought much. Let's change that, {trainer}.",
+        "pt_br": "{sound}! Posso ser adult{s:o|a|e}, mas não lutei muito. {trainer}, vamos mudar isso."
+      },
+      "when": {
+        "level": "low",
+        "age": [
+          "adult",
+          "elder"
+        ]
+      }
+    },
+    {
+      "id": "mid_1",
+      "text": {
+        "en_us": "I'm getting stronger, {trainer}. I can feel the difference. {sound}.",
+        "pt_br": "Tô ficando mais fort{s:e|e|e}, {trainer}. Dá pra sentir a diferença. {sound}."
+      },
+      "when": {
+        "level": "mid"
+      }
+    },
+    {
+      "id": "mid_2",
+      "text": {
+        "en_us": "Level {level}... is a number all it takes to become someone, {trainer}? {sound_twice}!",
+        "pt_br": "Nível {level}... um número basta pra virar alguém, {trainer}? {sound_twice}!"
+      },
+      "when": {
+        "level": "mid",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "high_1",
+      "text": {
+        "en_us": "Not many wild Pokémon can keep up with us anymore. {sound}.",
+        "pt_br": "{sound}, poucos Pokémon selvagens conseguem acompanhar a gente agora."
+      },
+      "when": {
+        "level": "high"
+      }
+    },
+    {
+      "id": "high_2",
+      "text": {
+        "en_us": "I'm strong now, so I'll use it to keep everyone safe. {sound}.",
+        "pt_br": "Agora eu sou fort{s:e|e|e}, então vou usar isso pra proteger todo mundo. {sound}."
+      },
+      "when": {
+        "level": "high",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "high_3",
+      "text": {
+        "en_us": "Level {level}. Bow if you must, {trainer}. {sound}.",
+        "pt_br": "Nível {level}. Pode se curvar, se quiser, {trainer}. {sound_twice}!"
+      },
+      "when": {
+        "level": "high",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "top_1",
+      "text": {
+        "en_us": "{sound}, I've reached heights few Pokémon ever see. And I did it with you, {trainer}.",
+        "pt_br": "{sound}, cheguei a alturas que poucos Pokémon veem. E fiz isso com você, {trainer}."
+      },
+      "when": {
+        "level": "top"
+      }
+    },
+    {
+      "id": "top_2",
+      "text": {
+        "en_us": "There is always further to go. Even here. {sound}.",
+        "pt_br": "Sempre há um caminho a seguir. Até aqui. {sound}."
+      },
+      "when": {
+        "level": "top",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "top_3",
+      "text": {
+        "en_us": "I'm super strong now but I still want hugs! {sound}~",
+        "pt_br": "Agora eu sou superfort{s:e|e|e} mas ainda quero abraço! {sound}~"
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "level": "top",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I'm still little and weak but I'll grow! {trainer}, watch me! (ง •̀ω•́)ง",
+        "pt_br": "{sound}~ Ainda sou pequenininh{s:o|a|e} e frac{s:o|a|e}, mas vou crescer! {trainer}, me olha! (ง •̀ω•́)ง"
+      },
+      "when": {
+        "level": "low",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}. The first steps are the hardest. I'm taking them.",
+        "pt_br": "{sound}. Os primeiros passos são os mais difíceis. Tô dando eles."
+      },
+      "when": {
+        "level": "low",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! I'm getting stronger every battle! Keep them coming, {trainer}!",
+        "pt_br": "{sound}! Tô ficando mais forte a cada batalha! Pode mandar mais, {trainer}!"
+      },
+      "when": {
+        "level": "mid",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}~ Every level I gain, I gain it for you, {trainer}.",
+        "pt_br": "{sound}~ Cada nível que eu ganho, ganho por você, {trainer}."
+      },
+      "when": {
+        "level": "mid",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! I'm super strong now but I still want to play!",
+        "pt_br": "{sound}! Agora eu sou superfort{s:e|e|e} mas ainda quero brincar!"
+      },
+      "when": {
+        "level": "high",
+        "age": "child"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. Strong enough to be left alone. That's the goal.",
+        "pt_br": "{sound}. Forte o bastante pra me deixarem em paz. Esse é o objetivo."
+      },
+      "when": {
+        "level": "high",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}. I have reached the summit. Now I understand: the view was never the point.",
+        "pt_br": "{sound_long}. Cheguei ao cume. Agora entendo: a vista nunca foi o objetivo."
+      },
+      "when": {
+        "level": "top",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound_twice}! I'm maxed out! What's next, {trainer}? Is there a level 101?!",
+        "pt_br": "{sound_twice}! Tô no máximo! E agora, {trainer}? Existe nível 101?!"
+      },
+      "when": {
+        "level": "top",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. The peak is lonely. Good thing I brought you, {trainer}.",
+        "pt_br": "{sound}. O topo é solitário. Ainda bem que eu te trouxe, {trainer}."
+      },
+      "when": {
+        "level": "top",
+        "temperament": "proud"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}! I'm weak now. That makes me angry. Angry makes me train!",
+        "pt_br": "{sound}! Sou frac{s:o|a|e} agora. Isso me dá raiva. Raiva me faz treinar!"
+      },
+      "when": {
+        "level": "low",
+        "temperament": "fierce"
+      }
+    }
+  ]
+}

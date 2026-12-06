@@ -1,0 +1,234 @@
+{
+  "lines": [
+    {
+      "id": "small_1",
+      "text": {
+        "en_us": "Being small means I can hide anywhere. Useful, right, {trainer}? {sound}.",
+        "pt_br": "{sound_long}... Ser pequen{s:o|a|e} significa que eu me escondo em qualquer lugar, {trainer}. Útil, né?"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "leaf_1",
+      "text": {
+        "en_us": "This leaf looks delicious. Can I, {trainer}? Just one bite? {sound}~",
+        "pt_br": "Essa folha parece deliciosa. Posso, {trainer}? Só uma mordida? {sound}~"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "bird_1",
+      "text": {
+        "en_us": "I don't like bird Pokémon. They look at me like I'm a snack. {sound_long}~",
+        "pt_br": "Eu não gosto de Pokémon pássaro. Eles me olham como se eu fosse um petisco. {sound_long}~"
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "light_1",
+      "text": {
+        "en_us": "Ooh, a light! I need to go look at it. I NEED to. {sound}!",
+        "pt_br": "Ooh, uma luz! Eu preciso ir olhar. Eu PRECISO. {sound}!"
+      },
+      "when": {
+        "type": "bug",
+        "time": "night"
+      }
+    },
+    {
+      "id": "grow_1",
+      "text": {
+        "en_us": "{sound_twice}... One day I'll have wings. Big beautiful wings. You'll see, {trainer}.",
+        "pt_br": "{sound_twice}... Um dia eu vou ter asas. Asas grandes e lindas. Você vai ver, {trainer}."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I can climb any tree! Want me to get you an apple, {trainer}? {sound}!",
+        "pt_br": "Eu subo em qualquer árvore! Quer que eu pegue uma maçã pra você, {trainer}? {sound}!"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Shh. I'm listening to the other bugs. They're gossiping. {sound_long}~",
+        "pt_br": "Shh. Tô ouvindo os outros insetos. Eles tão fofocando. {sound_long}~"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I can carry fifty times my weight! {trainer}, want to see?",
+        "pt_br": "{sound}! Eu carrego cinquenta vezes meu peso! {trainer}, quer ver?"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Fire, flying and rock types are scary. {sound}... I hide under leaves.",
+        "pt_br": "Tipo Fogo, Voador e Pedra dão medo. {sound}... Me escondo debaixo das folhas."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ The flowers here have so much nectar! Paradise!",
+        "pt_br": "{sound}~ As flores daqui têm tanto néctar! Paraíso!"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Grass, psychic and dark types fear my bite. {sound}. Hehe.",
+        "pt_br": "Tipo Planta, Psíquico e Sombrio temem minha mordida. {sound}. Hehe."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. I'm building a tiny web in your bag, {trainer}. Is that okay?",
+        "pt_br": "{sound}. Tô fazendo uma teiazinha na sua mochila, {trainer}. Tudo bem?"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I counted the legs of every bug here. I'm winning. {sound}!",
+        "pt_br": "Contei as pernas de todos os insetos daqui. Eu tô ganhando. {sound}!"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! {move:bugbuzz}! Bzzzzz! {trainer}, was it scary?",
+        "pt_br": "{sound_twice}! {move:bugbuzz}! Bzzzzz! Deu medo, {trainer}?"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Small doesn't mean weak. Ask the anthill. {sound}.",
+        "pt_br": "Pequeno não quer dizer fraco. Pergunta pro formigueiro. {sound}."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ Dew drops in the morning are my favorite drink.",
+        "pt_br": "{sound}~ Gota de orvalho de manhã é minha bebida favorita."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I can hear the trees creaking. They're old and tired. {sound}.",
+        "pt_br": "Ouço as árvores rangendo. Elas tão velhas e cansadas. {sound}."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. Someday my cocoon days will be stories I tell.",
+        "pt_br": "{sound}. Um dia meus dias de casulo vão ser histórias que eu conto."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Bird Pokémon flew over us. I held very, very still. {sound}...",
+        "pt_br": "Um Pokémon pássaro passou voando. Fiquei muito, muito parad{s:o|a|e}. {sound}..."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}! {move:uturn}! I hit and I run! Best strategy!",
+        "pt_br": "{sound}! {move:uturn}! Eu bato e corro! Melhor estratégia!"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Every flower in this meadow knows me by now. {sound}~",
+        "pt_br": "Toda flor desse campo já me conhece. {sound}~"
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. You never squished me even when I startled you. Thanks, {trainer}.",
+        "pt_br": "{sound}. Você nunca me esmagou, mesmo quando te assustei. Valeu, {trainer}."
+      },
+      "when": {
+        "type": "bug"
+      }
+    }
+  ]
+}

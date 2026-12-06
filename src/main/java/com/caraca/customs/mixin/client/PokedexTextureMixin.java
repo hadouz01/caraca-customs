@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
  * {@code GuiGraphics.blit} bind their textures here, so a single hook covers every Pokédex texture.
  *
  * @author hadouz01
- * @since 1.29.0
+ * @since 1.7.5
  */
 @Mixin(RenderSystem.class)
 public abstract class PokedexTextureMixin {

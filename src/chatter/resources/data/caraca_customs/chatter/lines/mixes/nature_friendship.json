@@ -1,0 +1,382 @@
+{
+  "lines": [
+    {
+      "id": "gentle_high_1",
+      "text": {
+        "en_us": "You're always so kind to me, {trainer}. I'll always be kind to you too. {sound}~",
+        "pt_br": "Você é sempre tão gentil comigo, {trainer}. Eu também vou ser sempre gentil com você. {sound}~"
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "gentle_high_2",
+      "text": {
+        "en_us": "I made a little flower crown for you, {trainer}. It's a bit crooked. Sorry. {sound}.",
+        "pt_br": "Fiz uma coroinha de flores pra você, {trainer}. Ficou meio torta. Desculpa. {sound}."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gentle_low_1",
+      "text": {
+        "en_us": "{sound}, I'm still getting used to you, {trainer}. But I can tell you mean well.",
+        "pt_br": "{sound}, ainda tô me acostumando com você, {trainer}. Mas dá pra ver que você tem boas intenções."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "grumpy_high_1",
+      "text": {
+        "en_us": "If anyone else asked me to walk this far, I'd say no. You're lucky, {trainer}. {sound_long}~",
+        "pt_br": "Se outra pessoa me pedisse pra andar tudo isso, eu dizia não. Você tem sorte, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "grumpy_high_2",
+      "text": {
+        "en_us": "Stop smiling at me. ...Fine. Keep smiling. Whatever. {sound}.",
+        "pt_br": "Para de sorrir pra mim. ...Tá. Continua sorrindo. Tanto faz. {sound}~"
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grumpy_low_1",
+      "text": {
+        "en_us": "{sound_twice}... Don't get any ideas. We're not friends, {trainer}.",
+        "pt_br": "{sound_twice}... Não vai se iludir. {trainer}, a gente não é amigo."
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "needy_high_1",
+      "text": {
+        "en_us": "You never leave me behind. That's why I love you so much, {trainer}. {sound_long}~",
+        "pt_br": "Você nunca me deixa pra trás. É por isso que eu te amo tanto, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "not_type": "dark",
+        "nature": "needy",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "needy_low_1",
+      "text": {
+        "en_us": "Do you even like me, {trainer}? You can tell me the truth... {sound}...",
+        "pt_br": "Você pelo menos gosta de mim, {trainer}? Pode falar a verdade... {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "energetic_high_1",
+      "text": {
+        "en_us": "Best partner, best day, best everything! {trainer}, you're AMAZING! {sound_twice}!",
+        "pt_br": "Melhor parceiro, melhor dia, melhor tudo! {trainer}, você é INCRÍVEL! {sound_twice}!"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "energetic_low_1",
+      "text": {
+        "en_us": "{sound}, I have energy for everything except listening to orders. Hehe.",
+        "pt_br": "{sound}, eu tenho energia pra tudo, menos pra obedecer ordem. Hehe."
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_high_1",
+      "text": {
+        "en_us": "{sound}! I'd never prank you for real, {trainer}. ...Okay, maybe once. As a gift.",
+        "pt_br": "{sound}! Eu nunca ia te pregar uma peça de verdade, {trainer}. ...Tá, talvez uma vez. De presente."
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "high"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "trickster_low_1",
+      "text": {
+        "en_us": "{sound}, trust has to be earned. And I'm not making it easy. Hehehe.",
+        "pt_br": "{sound}, confiança se conquista. E eu não vou facilitar. Hehehe."
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "stoic_high_1",
+      "text": {
+        "en_us": "...I'm glad you're my trainer. That's all I'll say. {sound}.",
+        "pt_br": "...Fico feliz que você seja {t:meu|minha|} treinador{t:|a|}. É tudo que vou dizer. {sound}."
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "existential_high_1",
+      "text": {
+        "en_us": "{sound}, if everything means nothing, then you mean everything, {trainer}.",
+        "pt_br": "{sound}, se tudo não significa nada, então você significa tudo, {trainer}."
+      },
+      "when": {
+        "nature": "existential",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "affectionate_low_1",
+      "text": {
+        "en_us": "I want to like you, {trainer}. Can you help me a little? Maybe with a berry? {sound}.",
+        "pt_br": "{sound}! {trainer}, eu quero gostar de você. Me ajuda um pouquinho? Talvez com uma fruta?"
+      },
+      "when": {
+        "nature": "affectionate",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I'll always be gentle with you, because you're always gentle with me, {trainer}! (◕ᴗ◕✿)",
+        "pt_br": "{sound}~ Vou ser sempre gentil com você, porque você é sempre gentil comigo, {trainer}! (◕ᴗ◕✿)"
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high",
+        "age": "baby"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. Your kindness, {trainer}, has warmed these old bones more than any fire.",
+        "pt_br": "{sound_long}. Sua gentileza, {trainer}, aqueceu estes velhos ossos mais que qualquer fogueira."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Hmph! I don't love you, {trainer}! ...I do. A little. A lot. (｀へ´)",
+        "pt_br": "{sound}! Hunf! {trainer}, eu não te amo! ...Amo. Um pouquinho. Muito. (｀へ´)"
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high",
+        "age": "baby"
+      },
+      "tone": [
+        "grumpy",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. I have grumbled at the world for decades. I make an exception for you, {trainer}.",
+        "pt_br": "{sound}. Resmungo com o mundo há décadas. Abro uma exceção pra você, {trainer}."
+      },
+      "when": {
+        "nature": "grumpy",
+        "friendship": "high",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}~ Never ever let go of me, okay, {trainer}? Pinky promise! (っ˘ω˘ς)",
+        "pt_br": "{sound_long}~ Nunca nunquinha me solta, tá, {trainer}? Jura de dedinho! (っ˘ω˘ς)"
+      },
+      "when": {
+        "nature": "needy",
+        "friendship": "high",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}... the others get more attention than me. {trainer}, is it because I'm bad?",
+        "pt_br": "{sound}... os outros ganham mais atenção que eu. {trainer}, é porque eu sou ruim?"
+      },
+      "when": {
+        "nature": "needy",
+        "friendship": "low",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! Years together and every day still feels like an adventure!",
+        "pt_br": "{sound}! Anos junto e todo dia ainda parece uma aventura!"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "high",
+        "age": "adult"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I buried your arrow under a bush, {trainer}! Find it and I'll give you a big hug! Hehe! (≧▽≦) {sound}~",
+        "pt_br": "Enterrei sua flecha debaixo de uma moita, {trainer}! Acha ela e eu te dou um abração! Hehe! (≧▽≦) {sound}~"
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "high",
+        "age": "baby"
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. ... (leans against your leg very seriously)",
+        "pt_br": "{sound}. ... (se encosta na sua perna com muita seriedade)"
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "high",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. I'll obey. Respect, however, must be earned.",
+        "pt_br": "{sound}. Vou obedecer. Respeito, porém, se conquista."
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}... why did you catch me, {trainer}? I'm still trying to figure that out.",
+        "pt_br": "{sound}... por que você me capturou, {trainer}? Ainda tô tentando entender."
+      },
+      "when": {
+        "nature": "existential",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound_long}~ Come, sit by me. {trainer}, let an old friend tell you how much you mean.",
+        "pt_br": "{sound_long}~ Venha, sente-se aqui. Deixe um velho amigo dizer o quanto você significa, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "friendship": "high",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}... you seem nice, {trainer}. Can we be friends slowly? (・ω・)",
+        "pt_br": "{sound}... você parece legal, {trainer}. A gente pode ser amigo devagarinho? (・ω・)"
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "low",
+        "age": "baby"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}! I'll run with you, but only because running is fun, {trainer}! Not because of you!",
+        "pt_br": "{sound}! Corro com você, mas só porque correr é divertido, {trainer}! Não por sua causa!"
+      },
+      "when": {
+        "nature": "energetic",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. I've fooled better trainers than you, {trainer}. Earn my respect, and I'll stop. Maybe.",
+        "pt_br": "{sound}. {trainer}, já enganei treinadores melhores que você. Conquiste meu respeito, e eu paro. Talvez."
+      },
+      "when": {
+        "nature": "trickster",
+        "friendship": "low",
+        "age": "elder"
+      }
+    }
+  ]
+}

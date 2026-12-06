@@ -1,0 +1,423 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. My body is harder than any blade. Let them try. Many have.",
+        "pt_br": "{sound}. Meu corpo é mais resistente que qualquer lâmina. Deixa tentarem. Muitos tentaram."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Steel is forged in fire and cooled in water. So was my patience.",
+        "pt_br": "{sound}. O aço é forjado no fogo e esfriado na água. Minha paciência também."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}! Poison does nothing to me. Ten types barely scratch me. I counted.",
+        "pt_br": "{sound}! Veneno não faz nada comigo. Dez tipos mal me arranham. Eu contei."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Fire, Fighting and Ground. The only three things that make me think twice.",
+        "pt_br": "{sound}. Fogo, Lutador e Terrestre. As únicas três coisas que me fazem pensar duas vezes."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. I can hear ore deep underground. Iron hums. Gold sings. Copper complains.",
+        "pt_br": "{sound}. Consigo ouvir minério bem fundo no chão. Ferro zumbe. Ouro canta. Cobre reclama."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Heavy body, careful steps. I walk slowly on wooden bridges. Bridges remember everything.",
+        "pt_br": "{sound}. Corpo pesado, passos cuidadosos. Ando devagar em ponte de madeira. Ponte lembra de tudo."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Rust is my secret fear. Slow, quiet, patient. The only enemy steel can't block.",
+        "pt_br": "{sound}. Ferrugem é meu medo secreto. Lenta, quieta, paciente. O único inimigo que o aço não consegue bloquear."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. Magnets follow me sometimes. And nails. And once, a minecart. Awkward.",
+        "pt_br": "{sound}. Às vezes os ímãs me seguem. E os pregos. E uma vez um carrinho de mina. Constrangedor."
+      },
+      "when": {
+        "type": "steel"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. A little oil, a little polish, and I'm new again. Want to help, {trainer}? Carefully.",
+        "pt_br": "{sound}. Um pouco de óleo, um pouco de polimento, e fico nov{s:o|a|e} de novo. Quer ajudar, {trainer}? Com cuidado."
+      },
+      "when": {
+        "type": "steel"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. My armor was made to keep everything out. Somehow you got in, {trainer}. I'm not letting you out.",
+        "pt_br": "{sound}. Minha armadura foi feita pra manter tudo do lado de fora. Mesmo assim você entrou, {trainer}. Não vou te deixar sair."
+      },
+      "when": {
+        "type": "steel",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. Stand behind me. Not because you're weak. Because I want every hit to find me first.",
+        "pt_br": "{sound}. Fica atrás de mim. Não porque você é frac{t:o|a|e}. Porque eu quero que todo golpe me encontre primeiro."
+      },
+      "when": {
+        "type": "steel",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. I'm not your shield, {trainer}. Not yet. A shield chooses who it protects.",
+        "pt_br": "{sound}. Eu não sou seu escudo, {trainer}. Ainda não. Um escudo escolhe quem protege."
+      },
+      "when": {
+        "type": "steel",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. I warmed my plates by the fire before coming over. So I'm not cold to sit next to. You noticed? Good.",
+        "pt_br": "{sound}. Esquentei minhas placas na fogueira antes de vir. Pra não ser fri{s:o|a|e} de sentar do lado. Percebeu? Ótimo."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Stop knocking on my armor to see if I'm hollow. I'm not. You'll find out.",
+        "pt_br": "{sound}. Para de bater na minha armadura pra ver se eu sou oc{s:o|a|e}. Não sou. Você vai descobrir."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I stood very still by the wall and a Villager thought I was a suit of armor. He talked to me for ten minutes. Hehe.",
+        "pt_br": "{sound}. Fiquei bem paradinh{s:o|a|e} do lado da parede e um aldeão achou que eu era uma armadura. Ele conversou comigo dez minutos. Hehe."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I'm heavy and sharp. So I move slowly around the little ones. Strong things should be careful things.",
+        "pt_br": "{sound}. Eu sou pesad{s:o|a|e} e afiad{s:o|a|e}. Então ando devagar perto dos pequenos. Coisas fortes têm que ser cuidadosas."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Clang, clang, clang! I'm running! It's loud! I love it!",
+        "pt_br": "{sound}! Clang, clang, clang! Tô correndo! Faz barulho! Eu adoro!"
+      },
+      "when": {
+        "type": "steel",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. If they replaced my plates one by one, would I still be me? I think about that a lot.",
+        "pt_br": "{sound}. Se trocassem minhas placas uma por uma, eu ainda seria eu? Penso muito nisso."
+      },
+      "when": {
+        "type": "steel",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I'm made of metal! Knock on me, {trainer}! Clonk! See? Super tough!",
+        "pt_br": "{sound}! Eu sou feit{s:o|a|e} de metal! Bate em mim, {trainer}! Clonk! Viu? Super resistente!"
+      },
+      "when": {
+        "type": "steel",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Scratches, dents, a little rust. Every mark is a battle I walked away from.",
+        "pt_br": "{sound_long}. Arranhões, amassados, um pouco de ferrugem. Cada marca é uma batalha da qual eu saí andando."
+      },
+      "when": {
+        "type": "steel",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Rain on metal. Plink, plink, plink. I'll have rust spots by evening. Cloth, {trainer}?",
+        "pt_br": "{sound}. Chuva no metal. Plink, plink, plink. Vou ter manchas de ferrugem até a noite. Um pano, {trainer}?"
+      },
+      "when": {
+        "type": "steel",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}. Cold metal. Stiff joints. I'll move slower today. Don't mistake it for weakness.",
+        "pt_br": "{sound}. Metal frio. Juntas rígidas. Vou me mexer mais devagar hoje. Não confunde com fraqueza."
+      },
+      "when": {
+        "type": "steel",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Iron in the walls. Gold somewhere deeper. Listen, {trainer}. They're singing.",
+        "pt_br": "{sound}. Ferro nas paredes. Ouro em algum lugar mais fundo. Escuta, {trainer}. Eles tão cantando."
+      },
+      "when": {
+        "type": "steel",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Metal nearby. I can feel it humming. Like hearing a relative far away.",
+        "pt_br": "{sound}. Metal aqui perto. Sinto ele zumbindo. Como ouvir um parente distante."
+      },
+      "when": {
+        "type": "steel",
+        "block": [
+          "ore",
+          "metal",
+          "copper"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. A forge, almost. That's where steel is born. I feel strangely calm here.",
+        "pt_br": "{sound}. Quase uma forja. É ali que o aço nasce. Me sinto estranhamente calm{s:o|a|e} aqui."
+      },
+      "when": {
+        "type": "steel",
+        "block": [
+          "furnace",
+          "lava"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Another one made of iron. We understand each other. No words needed.",
+        "pt_br": "{sound}. Outro feito de ferro. A gente se entende. Sem precisar de palavras."
+      },
+      "when": {
+        "type": "steel",
+        "near": "iron_golem"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. Armor checked. Joints checked. Ready.",
+        "pt_br": "{sound}. Saí. Armadura conferida. Juntas conferidas. Pront{s:o|a|e}."
+      },
+      "when": {
+        "type": "steel",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} hit me with everything. Not a dent. Steel only gets better.",
+        "pt_br": "{sound}. {foe} me acertou com tudo. Nem um amassado. Aço só melhora."
+      },
+      "when": {
+        "type": "steel",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} found the gap in my armor. Every armor has one. I'll close mine.",
+        "pt_br": "{sound}... {foe} achou a brecha na minha armadura. Toda armadura tem uma. Vou fechar a minha."
+      },
+      "when": {
+        "type": "steel",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... dented everywhere, {trainer}. Still holding together. Barely. I need repairs.",
+        "pt_br": "{sound}... amassad{s:o|a|e} em todo lugar, {trainer}. Ainda inteir{s:o|a|e}. Por pouco. Preciso de conserto."
+      },
+      "when": {
+        "type": "steel",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

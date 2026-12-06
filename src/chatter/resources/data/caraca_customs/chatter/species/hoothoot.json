@@ -1,0 +1,18 @@
+{
+  "temperaments": [
+    "nocturnal",
+    "sleepy"
+  ],
+  "sounds": [
+    "Hoot",
+    "Hooot",
+    "Hoot hoot"
+  ],
+  "bodies": [
+    "bird",
+    "wide_eyes"
+  ],
+  "groups": [
+    "common_bird"
+  ]
+}

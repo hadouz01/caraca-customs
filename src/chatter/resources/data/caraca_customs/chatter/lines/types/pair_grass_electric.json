@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Sunlight in, electricity out! I'm a solar panel with leaves!",
+        "pt_br": "{sound}! Luz do sol entra, eletricidade sai! Sou um painel solar com folhas!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric, Water, Grass, Steel and Ground barely touch me. I'm grounded and green.",
+        "pt_br": "{sound}. Elétrico, Água, Planta, Aço e Terrestre mal me atingem. Sou aterrad{s:o|a|e} e verde."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ice, Poison and Bug types. All of them want to burn, freeze, poison or eat my leaves.",
+        "pt_br": "{sound}. Tipos Fogo, Gelo, Veneno e Inseto. Todos querem queimar, congelar, envenenar ou comer minhas folhas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My leaves hum when the sun hits them. Listen closely. Bzzz. That's photosynthesis. The loud kind.",
+        "pt_br": "{sound}. Minhas folhas zumbem quando o sol bate. Escuta. Bzzz. Isso é fotossíntese. Do tipo barulhento."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Lightning strikes trees and they grow back stronger. I think I'm what happens when a tree learns to like it.",
+        "pt_br": "{sound}. Raios caem nas árvores e elas crescem mais fortes. Acho que eu sou o que acontece quando uma árvore aprende a gostar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I zapped a flower bud and it bloomed instantly! Don't tell the gardeners. They'll want me forever.",
+        "pt_br": "{sound}~ Dei um choquinho num botão de flor e ele desabrochou na hora! Não conta pros jardineiros. Vão me querer pra sempre."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Charge in the day, glow at night. I'm like a little lamp that grows.",
+        "pt_br": "{sound}. Carrego de dia, brilho à noite. Sou tipo uma lampadazinha que cresce."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! The sun is out! My leaves are charging! I'm going to be SO powerful by noon!",
+        "pt_br": "{sound}! O sol saiu! Minhas folhas tão carregando! Vou tá MUITO poderos{s:o|a|e} até o meio-dia!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Water makes me grow. Electricity makes me buzz. Water makes the electricity worse. I'm complicated.",
+        "pt_br": "{sound}. Água me faz crescer. Eletricidade me faz zumbir. Água piora a eletricidade. Sou complicad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Thunder Waves and Leaf Blades. I can paralyze you and cut you. Which one first?",
+        "pt_br": "{sound}. Onda de choque e lâmina de folha. Posso te paralisar e te cortar. Qual primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ When you're happy, my leaves spark a little. Look! Right now! See? That's you doing that, {trainer}.",
+        "pt_br": "{sound}~ Quando você fica feliz, minhas folhas soltam faisquinhas. Olha! Agora! Viu? É você fazendo isso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. My leaves are charged and my mood is low. Don't touch me today, {trainer}.",
+        "pt_br": "{sound}. Minhas folhas tão carregadas e meu humor tá baixo. Não encosta em mim hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll glow softly all night so you won't sleep in the dark. Powered by sunshine, just for you!",
+        "pt_br": "{sound}~ Vou brilhar fraquinho a noite toda pra você não dormir no escuro. Movido a sol, só pra você!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Clouds again. No sun. No charge. No patience. Don't talk to me.",
+        "pt_br": "{sound}. Nuvem de novo. Sem sol. Sem carga. Sem paciência. Não fala comigo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I zapped the Villager's carrots and they grew huge overnight! He's telling everyone! Hehe!",
+        "pt_br": "{sound}! Dei choque nas cenouras do aldeão e elas cresceram gigantes numa noite! Ele tá contando pra todo mundo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Sick plants feel better with a tiny spark. Just a tiny one. I go around the garden giving little jolts. They perk up.",
+        "pt_br": "{sound}. Planta doente melhora com uma faisquinha. Só uma pequenininha. Vou pelo jardim dando choquinhos. Elas se animam."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Full sun! Full charge! Full speed! Let's go, {trainer}! I'm buzzing all over!",
+        "pt_br": "{sound}! Sol cheio! Carga cheia! Velocidade máxima! Vamos, {trainer}! Tô zumbindo inteir{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Plants turn light into life. I turn light into lightning. Which one is the better use? Both, maybe.",
+        "pt_br": "{sound}. Plantas transformam luz em vida. Eu transformo luz em raio. Qual é o melhor uso? Os dois, talvez."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Clear sky! Strong sun! I'm photosynthesizing at maximum power! Bzzt!",
+        "pt_br": "{sound}! Céu limpo! Sol forte! Tô fazendo fotossíntese na potência máxima! Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Lightning! Free power from the sky! And rain for my roots! Best storm ever!",
+        "pt_br": "{sound}! Raio! Energia grátis do céu! E chuva pras minhas raízes! Melhor tempestade de todas!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night. No sun, but I saved some. I'll glow a little for the road. Stay close, {trainer}.",
+        "pt_br": "{sound}~ Noite. Sem sol, mas eu guardei um pouco. Vou brilhar um pouquinho pra estrada. Fica perto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Green everywhere and sun through the leaves! This place is a charging station!",
+        "pt_br": "{sound}! Verde pra todo lado e sol entre as folhas! Esse lugar é um posto de recarga!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "biome": [
+          "jungle",
+          "forest",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Crops! Want me to give them a little zap, {trainer}? They'd grow so fast!",
+        "pt_br": "{sound}. Plantação! Quer que eu dê um choquinho nelas, {trainer}? Iam crescer tão rápido!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Redstone hums like my leaves. Maybe it's a plant too. A very weird red plant.",
+        "pt_br": "{sound}. Redstone zumbe igual minhas folhas. Talvez seja planta também. Uma planta vermelha muito estranha."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "block": "redstone"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Sun? Sun! Charging! Bzzt!",
+        "pt_br": "{sound}! Saí! Sol? Sol! Carregando! Bzzt!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got paralyzed AND tangled in vines! Hehe! Nature's power!",
+        "pt_br": "{sound}! {foe} travou E se enroscou nos cipós! Hehe! Poder da natureza!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my leaves. No leaves, no charge. Rude.",
+        "pt_br": "{sound}... {foe} queimou minhas folhas. Sem folha, sem carga. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... low on sun, low on power, {trainer}. Put me somewhere bright. Please.",
+        "pt_br": "{sound}... pouco sol, pouca energia, {trainer}. Me põe num lugar iluminado. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} waters my roots. I try very hard not to zap {mate} while it happens. It's a delicate friendship.",
+        "pt_br": "{sound}. {mate} rega minhas raízes. Me esforço muito pra não dar choque em {mate} enquanto isso. É uma amizade delicada."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A little sun, a little spark, a lot of green. That's all I need, {trainer}.",
+        "pt_br": "{sound}. Um pouco de sol, um pouco de faísca, muito verde. É tudo que eu preciso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

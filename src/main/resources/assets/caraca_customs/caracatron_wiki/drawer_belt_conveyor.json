@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Caraca Belt v2000",
+    "pt_br": "Caraca-Esteira v2000"
+  },
+  "subject": "caraca_customs:belt_conveyor",
+  "order": 30
+}

@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Aerial combat! I dive, I strike, I'm gone! The sky is my ring!",
+        "pt_br": "{sound}! Combate aéreo! Mergulho, ataco, sumo! O céu é meu ringue!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting, Grass and Bug barely touch me. Ground types can't reach me. I fight from above.",
+        "pt_br": "{sound}. Lutador, Planta e Inseto mal me atingem. Terrestres não me alcançam. Luto lá de cima."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Psychic, Ice, Electric, Flying and Fairy. Things that knock me out of the sky. I train against them all.",
+        "pt_br": "{sound}. Psíquico, Gelo, Elétrico, Voador e Fada. Coisas que me derrubam do céu. Treino contra todas."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Masked fighters of the old stories dove from cliffs onto their foes. I'm a bit like them. With real wings.",
+        "pt_br": "{sound}. Lutadores mascarados das histórias antigas mergulhavam de penhascos em cima dos inimigos. Sou um pouco como eles. Com asas de verdade."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Speed comes from the sky. Power comes from training. Put them together and you have a diving kick.",
+        "pt_br": "{sound}. Velocidade vem do céu. Força vem do treino. Junta os dois e você tem um chute mergulhado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A flying cross chop from the top of the tree! Did you see, {trainer}? Ten points!",
+        "pt_br": "{sound}! Golpe cruzado voando do topo da árvore! Viu, {trainer}? Nota dez!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I struck a pose on the Villager's roof! The crowd loved it! ...Well, two chickens watched. Hehe.",
+        "pt_br": "{sound}~ Fiz uma pose no telhado do aldeão! A plateia amou! ...Bom, duas galinhas assistiram. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I train in high winds. If I can stay balanced up there, nobody can knock me down here.",
+        "pt_br": "{sound}. Treino em ventania. Se consigo me equilibrar lá em cima, ninguém me derruba aqui embaixo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Wings for speed, fists for power, heart for the fight. That's my style.",
+        "pt_br": "{sound}. Asas pra velocidade, punhos pra força, coração pra luta. Esse é meu estilo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ground fighters plant their feet. I don't need feet. I come from above. They never look up.",
+        "pt_br": "{sound}. Lutadores terrestres firmam os pés. Eu não preciso de pés. Venho de cima. Eles nunca olham pra cima."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'd dive into any fight for you, {trainer}. From any height. Every time.",
+        "pt_br": "{sound}. Eu mergulharia em qualquer luta por você, {trainer}. De qualquer altura. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep it up and I'll fly off and find a trainer who respects real fighters. Your call, {trainer}.",
+        "pt_br": "{sound}. Continua assim e eu voo embora e acho alguém que respeita lutador de verdade. Você decide, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You look tired. I'll fly ahead and scout the path. You rest. I've got this.",
+        "pt_br": "{sound}. Você parece cansad{t:o|a|e}. Vou voar na frente e explorar o caminho. Você descansa. Deixa comigo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Low ceiling. No room to dive. No room to fight. I'm cranky. Let's go outside.",
+        "pt_br": "{sound}. Teto baixo. Sem espaço pra mergulhar. Sem espaço pra lutar. Tô irritad{s:o|a|e}. Vamos lá fora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dove at the Villager and stopped one inch from his face! He fainted! ...He's fine! Hehe!",
+        "pt_br": "{sound}! Mergulhei no aldeão e parei a um centímetro do rosto dele! Ele desmaiou! ...Ele tá bem! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young bird couldn't fly yet. I taught it to glide first. Then to dive. Step by step. Like training.",
+        "pt_br": "{sound}. Um passarinho novo ainda não sabia voar. Ensinei a planar primeiro. Depois a mergulhar. Passo a passo. Igual treino."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Up! Dive! Kick! Up! Dive! Punch! Again! Again! Again!",
+        "pt_br": "{sound}! Sobe! Mergulha! Chuta! Sobe! Mergulha! Soca! De novo! De novo! De novo!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A fighter needs ground to stand on. A bird needs sky. I live between them. Maybe that's where balance is.",
+        "pt_br": "{sound}. Lutador precisa de chão. Pássaro precisa de céu. Eu vivo entre os dois. Talvez seja lá que mora o equilíbrio."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Clear sky! Perfect diving weather! Watch me, {trainer}!",
+        "pt_br": "{sound}! Céu limpo! Clima perfeito pra mergulho! Me olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Lightning! That's not an opponent I can punch! Down! Down! Let's take cover!",
+        "pt_br": "{sound}! Raio! Esse não é um oponente que eu consigo socar! Pra baixo! Pra baixo! Vamos nos proteger!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Rain. Heavy feathers, slow dives. I'll train on the ground today. Ugh. Feet.",
+        "pt_br": "{sound}. Chuva. Pena pesada, mergulho lento. Vou treinar no chão hoje. Argh. Pés."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! High cliffs! Strong winds! The perfect training ground for a sky fighter!",
+        "pt_br": "{sound}! Penhascos altos! Vento forte! O campo de treino perfeito pra um lutador do céu!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "biome": [
+          "mountain",
+          "windswept_hills",
+          "peak"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. No sky. No room. I can't dive here. I'm just a fighter with useless wings down here.",
+        "pt_br": "{sound}. Sem céu. Sem espaço. Não dá pra mergulhar aqui. Aqui embaixo sou só um lutador com asas inúteis."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron giant. Tall. Good target for a diving kick. Can I, {trainer}? Just once?",
+        "pt_br": "{sound}. Um gigante de ferro. Alto. Bom alvo pra um chute mergulhado. Posso, {trainer}? Só uma vez?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings open! Fists up! Let's go!",
+        "pt_br": "{sound}! Saí! Asas abertas! Punhos pra cima! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} never saw the dive coming! Flying kick for the win!",
+        "pt_br": "{sound}! {foe} nunca viu o mergulho chegando! Chute voador pra vencer!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} shot me out of the sky. Respect. Next time I dive faster.",
+        "pt_br": "{sound}... {foe} me derrubou do céu. Respeito. Da próxima vez mergulho mais rápido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, fists sore, {trainer}. Let me perch somewhere high. I'll be back.",
+        "pt_br": "{sound}... asas cansadas, punhos doloridos, {trainer}. Me deixa pousar num lugar alto. Eu volto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Sparring! You on the ground, me in the air! Fair warning!",
+        "pt_br": "{sound}! {mate}! Treino! Você no chão, eu no ar! Aviso justo!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}! From the sky to the ring, I fight for you, {trainer}! Always!",
+        "pt_br": "{sound}! Do céu pro ringue, luto por você, {trainer}! Sempre!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

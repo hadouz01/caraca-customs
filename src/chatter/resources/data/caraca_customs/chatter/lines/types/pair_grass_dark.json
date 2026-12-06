@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Thorns, shadows and roots that grip. The forest has a dark side. I live there.",
+        "pt_br": "{sound}. Espinhos, sombras e raízes que agarram. A floresta tem um lado sombrio. Eu moro lá."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Ground, Ghost and Dark barely touch me. Psychics can't read a thorn bush.",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Terrestre, Fantasma e Sombrio mal me atingem. Os Psíquicos não conseguem ler um espinheiro."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug types. Four times the pain. They chew through my thorns like they're nothing. I hate them.",
+        "pt_br": "{sound}. Tipos Inseto. Quatro vezes a dor. Mastigam meus espinhos como se não fossem nada. Odeio eles."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Pretty flowers attract. Thorny vines trap. I'm the second kind. Don't come too close.",
+        "pt_br": "{sound}. Flores bonitas atraem. Cipós com espinho prendem. Eu sou do segundo tipo. Não chega muito perto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. The forest isn't kind. It's hungry. Every root fights for water, every leaf fights for light. I just admit it.",
+        "pt_br": "{sound}. A floresta não é gentil. É faminta. Cada raiz briga por água, cada folha briga por luz. Eu só admito."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I hid in a bush by the road. A trainer reached in for berries and found thorns instead. Hehe.",
+        "pt_br": "{sound}. Me escondi num arbusto na beira da estrada. Um treinador enfiou a mão atrás de frutas e achou espinhos. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Sunflowers everywhere, smiling at the sky. Pathetic. The sky doesn't smile back.",
+        "pt_br": "{sound}. Girassol pra todo lado, sorrindo pro céu. Patético. O céu não sorri de volta."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I grow in the shade where nothing else will. Darkness is soil too, if you know how to use it.",
+        "pt_br": "{sound}. Eu cresço na sombra onde nada mais cresce. Escuridão também é solo, se você souber usar."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Vines wrap around old ruins. Slowly, patiently, they pull them down. I'm patient like that.",
+        "pt_br": "{sound}. Cipós se enrolam em ruínas antigas. Devagar, com paciência, derrubam tudo. Eu tenho essa paciência."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychic types try to read me and see only thorns. Good. That's all there is. Mostly.",
+        "pt_br": "{sound}. Os tipos Psíquico tentam me ler e veem só espinhos. Ótimo. É só isso que tem. Quase."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I pull my thorns in when you walk past, {trainer}. Nobody else gets that. Nobody.",
+        "pt_br": "{sound}. Recolho meus espinhos quando você passa, {trainer}. Ninguém mais ganha isso. Ninguém."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Prune me again without asking and you'll learn how deep my roots go. And how sharp.",
+        "pt_br": "{sound}. Me poda de novo sem pedir e você vai aprender o quão fundo vão minhas raízes. E o quão afiadas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I grew a wall of thorns around your camp last night. Nothing got in. You're welcome. Don't make a fuss.",
+        "pt_br": "{sound}. Fiz crescer um muro de espinhos em volta do seu acampamento ontem. Nada entrou. De nada. Não faz alvoroço."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't pet me. Thorns. Don't hug me. Thorns. Don't talk to me. ...No thorns there, I just don't want to.",
+        "pt_br": "{sound}. Não me faz carinho. Espinho. Não me abraça. Espinho. Não fala comigo. ...Aí não tem espinho, só não quero."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I tangled the Villager's fence with vines overnight. He spent the morning cutting. I'll grow them back tonight. Hehe.",
+        "pt_br": "{sound}. Enrosquei a cerca do aldeão de cipó durante a noite. Ele passou a manhã cortando. Faço crescer de novo hoje. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon was being chased. I let it hide in my thorns. Whatever was chasing it didn't follow.",
+        "pt_br": "{sound}. Um Pokémon pequeno tava sendo perseguido. Deixei ele se esconder nos meus espinhos. O que perseguia não seguiu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Vines out, thorns sharp! Let's go hunting in the dark woods, {trainer}!",
+        "pt_br": "{sound}! Cipós pra fora, espinhos afiados! Vamos caçar na mata escura, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything that grows will rot. Then something new grows from the rot. I'm not dark. I'm just honest about the cycle.",
+        "pt_br": "{sound}. Tudo que cresce vai apodrecer. Depois algo novo cresce do apodrecido. Eu não sou sombri{s:o|a|e}. Só sou sincer{s:o|a|e} sobre o ciclo."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. My leaves don't need the sun. My thorns don't need to be seen. I'm at my best now.",
+        "pt_br": "{sound}~ Noite. Minhas folhas não precisam de sol. Meus espinhos não precisam ser vistos. Tô no meu melhor agora."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Too bright. Everything can see my thorns coming. Let's walk under the trees, {trainer}.",
+        "pt_br": "{sound}. Claro demais. Tudo vê meus espinhos chegando. Vamos andar debaixo das árvores, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. The forest is black. Perfect. Things that hunt in the dark... we're out now.",
+        "pt_br": "{sound}. Sem lua. A floresta tá preta. Perfeito. As coisas que caçam no escuro... a gente saiu agora."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Thick canopy, no sun, roots everywhere. This is my kind of forest. Watch your step, {trainer}.",
+        "pt_br": "{sound}. Copa grossa, sem sol, raiz pra todo lado. Esse é meu tipo de floresta. Cuidado onde pisa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "spooky",
+          "swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Pretty little flowers. So innocent. So easy to choke out. ...I won't. Today.",
+        "pt_br": "{sound}. Florzinhas bonitas. Tão inocentes. Tão fáceis de sufocar. ...Não vou. Hoje."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That Villager is looking at my thorns very nervously. Smart Villager.",
+        "pt_br": "{sound}. Aquele aldeão tá olhando meus espinhos bem nervoso. Aldeão esperto."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Thorns ready. Shadows ready. Let's go.",
+        "pt_br": "{sound}. Saí. Espinhos prontos. Sombras prontas. Vamos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} walked into my thorns. They always do.",
+        "pt_br": "{sound}. {foe} entrou nos meus espinhos. Sempre entram."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} chewed through my vines. I'll grow back. Thicker. Sharper.",
+        "pt_br": "{sound}... {foe} mastigou meus cipós. Os cipós crescem de novo. Mais densos. Mais afiados."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... torn. Don't fuss, {trainer}. Thorns grow back. Just let me sit in the shade.",
+        "pt_br": "{sound}... rasgad{s:o|a|e}. Não faz alvoroço, {trainer}. Espinho cresce de novo. Só me deixa sentar na sombra."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to put flowers in my thorns. I keep letting {mate}. Don't read into it.",
+        "pt_br": "{sound}. {mate} vive tentando pôr flores nos meus espinhos. Eu vivo deixando. Não tira conclusões."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. If the forest ever swallows the world, I'll be the thorns around you, {trainer}. Nothing will reach you.",
+        "pt_br": "{sound}. Se um dia a floresta engolir o mundo, eu vou ser os espinhos em volta de você, {trainer}. Nada vai chegar em você."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

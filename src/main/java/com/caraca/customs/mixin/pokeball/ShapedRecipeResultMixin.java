@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * {@link NativeBallRecipeResults}, both in the crafting result and in the recipe book.
  *
  * @author hadouz01
- * @since 1.9.0
+ * @since 1.4.0
  */
 @Mixin(ShapedRecipe.class)
 public abstract class ShapedRecipeResultMixin {

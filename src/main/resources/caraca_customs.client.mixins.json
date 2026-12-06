@@ -3,14 +3,29 @@
 	"package": "com.caraca.customs.mixin.client",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
+		"BallAssetPathMixin",
+		"BedrockParticleSparkleMixin",
 		"CaracatronItemInHandRendererMixin",
 		"CaracatronItemRendererMixin",
+		"FurnaceSpeedLabelMixin",
+		"GlowRenderDistanceMixin",
+		"HealingMachinePaintRenderMixin",
+		"LavaFogMixin",
+		"MultilineTextFieldAccessor",
+		"PartySlotBallMixin",
+		"PastureSlotDefendMixin",
+		"PastureSlotDropsMixin",
 		"PlayerExtensionsMixin",
+		"PokemonRendererSendOutMixin",
+		"PokemonSendOutBallMixin",
 		"PokedexGUIMixin",
+		"PokedexRegionDrawerMixin",
 		"PokedexScrollTextMixin",
 		"PokedexTextMixin",
 		"PokedexTextureMixin",
-		"PokedexUsageContextMixin"
+		"PokedexUsageContextMixin",
+		"PosableModelPaintMixin",
+		"StorageSlotDropsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

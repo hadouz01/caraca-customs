@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon of iron and time. Legends say my kind can bend the hours. I'm working on it.",
+        "pt_br": "{sound}. Um dragão de ferro e tempo. Lendas dizem que minha espécie consegue dobrar as horas. Tô trabalhando nisso."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Water, Grass, Electric, Flying, Psychic, Bug, Rock, Steel and Dragon barely touch me. Poison does nothing.",
+        "pt_br": "{sound}. Normal, Água, Planta, Elétrico, Voador, Psíquico, Inseto, Pedra, Aço e Dragão mal me atingem. Veneno não faz nada."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting and Ground. My only weaknesses. Two, out of eighteen. I'll take those odds.",
+        "pt_br": "{sound}. Lutador e Terrestre. Minhas únicas fraquezas. Duas, de dezoito. Gosto dessa conta."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Steel scales, dragon heart. Most dragons fear ice and fairies. I don't. Steel takes care of that.",
+        "pt_br": "{sound}. Escama de aço, coração de dragão. A maioria dos dragões teme gelo e fada. Eu não. O aço resolve isso."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Old legends say a dragon of steel set the first clock ticking. I don't remember. But I like clocks. A lot.",
+        "pt_br": "{sound_long}. Lendas antigas dizem que um dragão de aço fez o primeiro relógio andar. Não lembro. Mas gosto de relógio. Muito."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I roared next to the Villager's clock! It stopped! Then started again! He's been confused about the time all day! Hehe!",
+        "pt_br": "{sound}~ Rugi do lado do relógio do aldeão! Ele parou! Depois voltou! Ele tá confuso com a hora o dia todo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Every scratch on my armor is a moment I lived through. I have a lot of scratches. And a lot of moments.",
+        "pt_br": "{sound}. Cada arranhão na minha armadura é um momento que eu vivi. Tenho muito arranhão. E muito momento."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Other dragons get chilled by ice. Sparkled away by fairies. Not me. Steel doesn't care.",
+        "pt_br": "{sound}. Outros dragões congelam no gelo. Somem no brilho das fadas. Eu não. Aço não liga."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Steel armor, dragon roar, eyes like an old clock. Patient. Precise. Inevitable.",
+        "pt_br": "{sound}. Armadura de aço, rugido de dragão, olhos de relógio antigo. Paciente. Precis{s:o|a|e}. Inevitável."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fighting types punch my armor like it's a bell. It rings. I hate the ringing more than the pain.",
+        "pt_br": "{sound}. Lutador soca minha armadura feito sino. Ela toca. Odeio o barulho mais que a dor."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. If I could bend time, {trainer}, I'd make the good days with you last longer. I'm trying. Every day.",
+        "pt_br": "{sound}. Se eu pudesse dobrar o tempo, {trainer}, faria os dias bons com você durarem mais. Tô tentando. Todo dia."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I have all the time in the world, {trainer}. Patience is my strength. Don't test how much I have left.",
+        "pt_br": "{sound}. Tenho todo o tempo do mundo, {trainer}. Paciência é minha força. Não testa quanto ainda resta."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. A storm is coming. Stand behind my armor. Steel and dragon. Nothing gets through. You're safe.",
+        "pt_br": "{sound}. Tempestade vindo. Fica atrás da minha armadura. Aço e dragão. Nada atravessa. Você tá segur{t:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone is always late. Everyone rushes. Nobody respects time. It respects nobody back.",
+        "pt_br": "{sound}. Todo mundo tá sempre atrasado. Todo mundo corre. Ninguém respeita o tempo. Ele não respeita ninguém de volta."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I set every clock in the village one hour ahead! Everyone woke up early! Very grumpy! Hehe!",
+        "pt_br": "{sound}! Adiantei todo relógio da vila uma hora! Todo mundo acordou cedo! Muito mal-humorado! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. An old Pokémon was afraid of running out of time. I sat with it and listened to its stories. Time well spent.",
+        "pt_br": "{sound}. Um Pokémon velhinho tinha medo de o tempo acabar. Sentei com ele e ouvi as histórias dele. Tempo bem gasto."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Roar! Clang! Charge! Clang! Full speed! Full armor! Unstoppable!",
+        "pt_br": "{sound}! Ruge! Clang! Avança! Clang! Velocidade máxima! Armadura total! Imparável!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Time moves forward. Never back. Every moment happens once. That's why I pay attention to all of them. Especially this one.",
+        "pt_br": "{sound_long}. O tempo anda pra frente. Nunca pra trás. Cada momento acontece uma vez só. Por isso presto atenção em todos. Principalmente nesse."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sun on steel scales! I'm shining like a polished blade!",
+        "pt_br": "{sound}! Sol na escama de aço! Tô brilhando feito lâmina polida!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust on my scales. Even dragons rust. Shelter, {trainer}.",
+        "pt_br": "{sound}. Chuva. Ferrugem na escama. Até dragão enferruja. Abrigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. The hours feel longer in the dark. I'll keep watch. Every one of them.",
+        "pt_br": "{sound}. Noite. As horas parecem mais longas no escuro. Fico de vigia. Cada uma delas."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Mountains. Old, patient, unmoved. Like me. We understand each other.",
+        "pt_br": "{sound}. Montanhas. Antigas, pacientes, imóveis. Igual eu. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "biome": [
+          "mountain",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! A bell! Ding, dong! It tells the hours! Let me ring it, {trainer}! I love these!",
+        "pt_br": "{sound}! Um sino! Dlém, dlém! Ele marca as horas! Me deixa tocar, {trainer}! Amo isso!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "block": "bell"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. Flesh and fire. Let's see how it does against steel.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Carne e fogo. Vamos ver como ele se sai contra aço."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Steel scales! Dragon heart! Right on time!",
+        "pt_br": "{sound}! Saí! Escama de aço! Coração de dragão! Na hora certa!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} had a weakness. I had armor. Time decided.",
+        "pt_br": "{sound}. {foe} tinha uma fraqueza. Eu tinha armadura. O tempo decidiu."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} hit one of my two weaknesses. Two, out of eighteen. {foe} found one. Impressive. Annoying.",
+        "pt_br": "{sound}... {foe} acertou uma das minhas duas fraquezas. Duas, de dezoito. {foe} achou uma. Impressionante. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... armor cracked, {trainer}. Time heals. Give me some. And some oil.",
+        "pt_br": "{sound}... armadura rachada, {trainer}. O tempo cura. Me dá um pouco. E um pouco de óleo."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon too. But {mate} fears ice. I don't. I'll stand in front when it's cold, {mate}.",
+        "pt_br": "{sound}. {mate} também é dragão. Mas {mate} teme gelo. Eu não. Fico na frente quando tiver frio, {mate}."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Of all the moments I've lived through, the ones with you are the ones I'd keep, {trainer}. Every single one.",
+        "pt_br": "{sound}. De todos os momentos que eu vivi, os com você são os que eu guardaria, {trainer}. Cada um deles."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "lines": [
+    {
+      "id": "fast_1",
+      "text": {
+        "en_us": "Need something done quick? I'm your Pokémon, {trainer}! {sound}!",
+        "pt_br": "Precisa de algo rápido? Eu sou o seu Pokémon, {trainer}! {sound}!"
+      },
+      "when": {
+        "speed": "high"
+      }
+    },
+    {
+      "id": "fast_2",
+      "text": {
+        "en_us": "{sound_twice}... I could run circles around everyone here. Literally. Want to see, {trainer}?",
+        "pt_br": "{sound_twice}... Eu daria voltas em todo mundo aqui. Literalmente. Quer ver, {trainer}?"
+      },
+      "when": {
+        "speed": "high"
+      }
+    },
+    {
+      "id": "fast_3",
+      "text": {
+        "en_us": "Too slow, too slow! Keep up, {trainer}! {sound_twice}~",
+        "pt_br": "Muito devagar, muito devagar! Acompanha, {trainer}! {sound_twice}~"
+      },
+      "when": {
+        "speed": "high"
+      }
+    },
+    {
+      "id": "fast_4",
+      "text": {
+        "en_us": "Wheee! I'm the fastest! Nobody can catch me! {sound}!",
+        "pt_br": "Uhuuu! Eu sou {s:o|a|e} mais rápid{s:o|a|e}! Ninguém me pega! {sound}!"
+      },
+      "when": {
+        "speed": "high",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fast_5",
+      "text": {
+        "en_us": "Speed is nothing without control. But I have both. {sound}.",
+        "pt_br": "Velocidade não é nada sem controle. Mas eu tenho os dois. {sound}."
+      },
+      "when": {
+        "speed": "high",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "medium_1",
+      "text": {
+        "en_us": "I'm pretty fast, but I know I can get faster. Let's train, {trainer}! {sound}.",
+        "pt_br": "{sound}! {trainer}, eu sou bem rápid{s:o|a|e}, mas sei que dá pra melhorar. Bora treinar!"
+      },
+      "when": {
+        "speed": "medium"
+      }
+    },
+    {
+      "id": "medium_2",
+      "text": {
+        "en_us": "I met a Pokémon faster than me once. I'm still thinking about it. {sound_long}~",
+        "pt_br": "Uma vez encontrei um Pokémon mais rápido que eu. Ainda penso nisso. {sound_long}~"
+      },
+      "when": {
+        "speed": "medium"
+      }
+    },
+    {
+      "id": "medium_3",
+      "text": {
+        "en_us": "{sound_twice}... Not the fastest, not the slowest. Just right. For now.",
+        "pt_br": "{sound_twice}... Nem {s:o|a|e} mais rápid{s:o|a|e}, nem {s:o|a|e} mais lent{s:o|a|e}. No ponto. Por enquanto."
+      },
+      "when": {
+        "speed": "medium"
+      }
+    },
+    {
+      "id": "slow_1",
+      "text": {
+        "en_us": "Slow and steady, {trainer}. We'll get there. {sound}.",
+        "pt_br": "{sound_long}... Devagar e sempre, {trainer}. A gente chega lá."
+      },
+      "when": {
+        "speed": "low"
+      }
+    },
+    {
+      "id": "slow_2",
+      "text": {
+        "en_us": "{sound}! Wait for me, {trainer}! ...Thanks. I'm slow, but I'm reliable.",
+        "pt_br": "{sound}! Me espera, {trainer}! ...Valeu. Sou lent{s:o|a|e}, mas sou confiável."
+      },
+      "when": {
+        "speed": "low"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! Zoom zoom! I'm the fastest baby ever! (ﾉ≧ڡ≦)",
+        "pt_br": "{sound}! Zum zum! Eu sou o bebê mais rápido do mundo! (ﾉ≧ڡ≦)"
+      },
+      "when": {
+        "speed": "high",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_long}. I am old, but my legs remember their youth.",
+        "pt_br": "{sound_long}. Sou velh{s:o|a|e}, mas minhas pernas lembram da juventude."
+      },
+      "when": {
+        "speed": "high",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "If you ever need help fast, I'll be there before a Creeper finishes hissing, {trainer}. {sound}.",
+        "pt_br": "Se precisar de ajuda rápido, eu chego antes de um Creeper terminar de chiar, {trainer}. {sound}."
+      },
+      "when": {
+        "speed": "high",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}~ I can steal a berry and be back before anyone notices. Not that I would.",
+        "pt_br": "{sound}~ Eu pego uma fruta e volto antes de alguém perceber. Não que eu faria isso."
+      },
+      "when": {
+        "speed": "high",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Nobody outruns me. Nobody. Not even a Rapidash.",
+        "pt_br": "{sound}. Ninguém corre mais que eu. Ninguém. Nem um Rapidash."
+      },
+      "when": {
+        "speed": "high",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}! I'm fast-ish! I'll be super fast soon!",
+        "pt_br": "{sound}! Eu sou meio rápid{s:o|a|e}! Logo vou ser super rápid{s:o|a|e}!"
+      },
+      "when": {
+        "speed": "medium",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Speed is a tool. I sharpen it daily.",
+        "pt_br": "{sound}. Velocidade é uma ferramenta. Afio todo dia."
+      },
+      "when": {
+        "speed": "medium",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... wait for meee, {trainer}... my legs are slow... (>_<)",
+        "pt_br": "{sound}... me esperaaa, {trainer}... minhas perninhas são lentas... (>_<)"
+      },
+      "when": {
+        "speed": "low",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}. Slowness is no burden. The path waits for those who walk it.",
+        "pt_br": "{sound_long}. A lentidão não é fardo. O caminho espera por quem o percorre."
+      },
+      "when": {
+        "speed": "low",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}... I'm not slow, I'm just taking it easy. Forever.",
+        "pt_br": "{sound}... eu não sou lent{s:o|a|e}, só tô de boa. Pra sempre."
+      },
+      "when": {
+        "speed": "low",
+        "temperament": "sleepy"
+      }
+    }
+  ]
+}

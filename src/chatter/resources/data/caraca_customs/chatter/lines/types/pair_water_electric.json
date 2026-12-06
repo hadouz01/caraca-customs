@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! I swim AND I spark! Fish stay away from me! Smart fish!",
+        "pt_br": "{sound}! Eu nado E solto faísca! Os peixes ficam longe de mim! Peixe esperto!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel and Flying barely touch me. Most things just fizzle.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço e Voador mal me atingem. A maioria das coisas só chia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass and Ground types. One drinks my water, the other eats my sparks. Hate them both.",
+        "pt_br": "{sound}. Tipos Planta e Terrestre. Um bebe minha água, o outro come minhas faíscas. Odeio os dois."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Water carries my sparks everywhere. One zap and the whole lake buzzes. Use me wisely, {trainer}.",
+        "pt_br": "{sound}. A água leva minhas faíscas pra todo lado. Um choque e o lago inteiro zumbe. Me usa com cuidado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Deep in the ocean, there are fish that glow and shock. I'm their cousin who moved to the surface.",
+        "pt_br": "{sound}. Lá no fundo do oceano tem peixe que brilha e dá choque. Eu sou o primo que se mudou pra superfície."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ Want to see the river glow? Watch! Bzzt! ...Oops. The fish are a little dizzy now.",
+        "pt_br": "{sound}~ Quer ver o rio brilhar? Olha! Bzzt! ...Ops. Os peixes tão meio tontos agora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. My light attracts little fish at night. Then they see the sparks and swim away. Every time.",
+        "pt_br": "{sound}. Minha luz atrai peixinhos à noite. Aí eles veem as faíscas e fogem. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... I can't swim with other Pokémon. They get zapped. Even when I try to hold it in.",
+        "pt_br": "{sound}... não consigo nadar com outros Pokémon. Eles levam choque. Mesmo quando eu tento segurar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Glowing in the deep, buzzing in the shallows. Water and lightning. Two things you shouldn't mix. I'm both.",
+        "pt_br": "{sound}. Brilhando no fundo, zumbindo no raso. Água e raio. Duas coisas que não se misturam. Eu sou as duas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Anything that swims at me gets a shock! Anything that sparks at me gets a splash! I'm covered!",
+        "pt_br": "{sound}! Tudo que nada pra cima de mim leva choque! Tudo que solta faísca pra cima de mim leva água! Tô protegid{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd light up the deepest ocean just to show you the way, {trainer}. Every time.",
+        "pt_br": "{sound}~ Eu iluminaria o oceano mais fundo só pra te mostrar o caminho, {trainer}. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Stay out of the water near me today, {trainer}. I'm in a mood. A sparky mood.",
+        "pt_br": "{sound}. Fica fora da água perto de mim hoje, {trainer}. Tô num humor. Num humor faiscante."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ It's dark? I'll glow for you! Soft light, no sparks, I promise! Well, almost no sparks!",
+        "pt_br": "{sound}~ Tá escuro? Eu brilho pra você! Luz suave, sem faísca, prometo! Bom, quase sem faísca!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Keep splashing me and the whole pond goes zap. Your call.",
+        "pt_br": "{sound}. Continua jogando água em mim e o lago inteiro leva choque. Você decide."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I zapped the Villager's fishing line. His hair stood up for an hour! Hehe!",
+        "pt_br": "{sound}! Dei choque na linha de pesca do aldeão. O cabelo dele ficou em pé por uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I swim far from the little fish when I'm charged. They don't need my sparks. Only my light.",
+        "pt_br": "{sound}. Nado longe dos peixinhos quando tô carregad{s:o|a|e}. Eles não precisam das minhas faíscas. Só da minha luz."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Zip through the river! Zap! Zip! Zap! I'm a lightning bolt with fins!",
+        "pt_br": "{sound}! Zunindo pelo rio! Zap! Zum! Zap! Sou um raio com nadadeiras!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning hits the sea and spreads out into nothing. I'm the part that stayed together. Why me?",
+        "pt_br": "{sound}. O raio cai no mar e se espalha até sumir. Eu sou a parte que ficou junta. Por que eu?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Storm over the sea! Lightning AND waves! This is my favorite weather!",
+        "pt_br": "{sound}! Tempestade no mar! Raio E ondas! Esse é meu clima favorito!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain doesn't bother me. Water is home. But stay clear of the puddles around me, {trainer}.",
+        "pt_br": "{sound}. Chuva não me incomoda. Água é casa. Mas fica longe das poças em volta de mim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ At night I glow under the water. Like a little lantern in the deep. Pretty, right?",
+        "pt_br": "{sound}~ À noite eu brilho debaixo d'água. Tipo uma lanterninha no fundo. Bonito, né?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Open sea! Deep, dark, perfect for glowing! Let me swim, {trainer}!",
+        "pt_br": "{sound}! Mar aberto! Fundo, escuro, perfeito pra brilhar! Me deixa nadar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "warm_ocean"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ In the water, my sparks spread like ripples. Don't worry, {trainer}. I'm keeping them small.",
+        "pt_br": "{sound}~ Na água, minhas faíscas se espalham feito ondinhas. Não se preocupa, {trainer}. Tô deixando elas pequenas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That block hums like me. But it's dry. Poor thing.",
+        "pt_br": "{sound}. Aquele bloco zumbe igual eu. Mas é seco. Coitado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "block": [
+          "redstone",
+          "lightning_rod"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Splash! Zap! Ready!",
+        "pt_br": "{sound}! Saí! Tchibum! Zap! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got splashed AND shocked! The perfect combo!",
+        "pt_br": "{sound}! {foe} levou água E choque! O combo perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded me AND drank my water. Rude. Very rude.",
+        "pt_br": "{sound}... {foe} me aterrou E bebeu minha água. Grosseria. Muita grosseria."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my glow is dim and my sparks are weak, {trainer}. Water and rest, please.",
+        "pt_br": "{sound}... meu brilho tá fraco e minhas faíscas também, {trainer}. Água e descanso, por favor."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} wants to swim with me. Brave. Very brave. Hehe. I'll try to hold my sparks.",
+        "pt_br": "{sound}. {mate} quer nadar comigo. Corajos{m:o|a|e}. Muito corajos{m:o|a|e}. Hehe. Vou tentar segurar as faíscas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Light in the deep. Spark in the sea. That's my little place in the world.",
+        "pt_br": "{sound}. Luz no fundo. Faísca no mar. Esse é meu cantinho no mundo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

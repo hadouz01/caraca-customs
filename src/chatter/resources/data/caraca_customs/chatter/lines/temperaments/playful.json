@@ -1,0 +1,158 @@
+{
+  "lines": [
+    {
+      "id": "play_1",
+      "text": {
+        "en_us": "Tag! You're it, {trainer}! {sound_twice}~",
+        "pt_br": "Pega! Tá com você, {trainer}! {sound_twice}~"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "play_2",
+      "text": {
+        "en_us": "Let's roll down that hill, {trainer}! It'll be fun, I promise! {sound}!",
+        "pt_br": "Vamos rolar morro abaixo, {trainer}! Vai ser divertido, prometo! {sound}!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "play_3",
+      "text": {
+        "en_us": "I'm bored... Let's chase a Chicken, {trainer}! Not to hurt it! Just to watch it flap! {sound}!",
+        "pt_br": "Tô entediad{s:o|a|e}... {trainer}, vamos correr atrás de uma Galinha! Não pra machucar! Só pra ver ela bater as asas! {sound}!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "play_4",
+      "text": {
+        "en_us": "Playing with you is my favorite thing, {trainer}! {sound}~ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+        "pt_br": "Brincar com você é minha coisa favorita, {trainer}! {sound}~ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
+      },
+      "when": {
+        "temperament": "playful",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! Hide and seek! {trainer}, you hide! I'll count! One, two, ten! Ready or not!",
+        "pt_br": "{sound}! Esconde-esconde! {trainer}, você se esconde! Eu conto! Um, dois, dez! Lá vou eu!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Let's play pretend! I'm a Champion and you're my rival, {trainer}! {sound_twice}!",
+        "pt_br": "Vamos brincar de faz de conta! Eu sou o Campeão e você é meu rival, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ Catch! (throws a pebble) You missed, {trainer}! Again!",
+        "pt_br": "{sound}~ Pega, {trainer}! (joga uma pedrinha) Errou! De novo!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Life is a game and I'm winning. Score: me twelve, Pidgey zero. {sound_twice}!",
+        "pt_br": "A vida é um jogo e eu tô ganhando. Placar: eu doze, Pidgey zero. {sound_twice}!"
+      },
+      "when": {
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! I found a stick! It's a sword now! En garde!",
+        "pt_br": "{sound}! Achei um graveto! Agora é uma espada! En garde!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Being serious is boring. Let's be silly, {trainer}! {sound}~ (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "Ser sério é chato. Vamos ser bobos, {trainer}! {sound}~ (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! Bet I can roll farther than you, {trainer}! Ready, roll!",
+        "pt_br": "{sound_twice}! Aposto que eu rolo mais longe que você, {trainer}! Preparar, rolar!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I invented a dance. It's called the {self} shuffle. {sound}! Try it!",
+        "pt_br": "Inventei uma dança. Chama o passinho d{s:o|a|e} {self}. {sound}! Tenta!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ The leaves are falling! Catch them before they land!",
+        "pt_br": "{sound}~ As folhas tão caindo! Pega antes de cair no chão!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Laughing makes everything better. Even losing. {sound}! Hehehe!",
+        "pt_br": "Rir deixa tudo melhor. Até perder. {sound}! Hehehe!"
+      },
+      "when": {
+        "temperament": "playful"
+      }
+    }
+  ]
+}

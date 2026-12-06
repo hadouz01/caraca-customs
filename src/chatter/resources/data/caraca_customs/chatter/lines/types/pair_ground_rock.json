@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Living stone and solid earth. I'm a boulder with a heartbeat. Heavy and stubborn.",
+        "pt_br": "{sound}. Pedra viva e terra firme. Sou um pedregulho com batimento. Pesad{s:o|a|e} e teimos{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric does nothing to me. Normal, Fire, Poison, Flying and Rock barely touch me.",
+        "pt_br": "{sound}. Elétrico não faz nada comigo. Normal, Fogo, Veneno, Voador e Pedra mal me atingem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water and Grass types. Four times the pain each. Ice, Fighting, Ground and Steel too. Many weaknesses. I endure.",
+        "pt_br": "{sound}. Tipos Água e Planta. Quatro vezes a dor cada. Gelo, Lutador, Terrestre e Aço também. Muita fraqueza. Eu aguento."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I roll down mountains. Faster and faster. Whatever is in the way flattens. Or moves. Usually moves.",
+        "pt_br": "{sound}. Rolo montanha abaixo. Cada vez mais rápido. O que tiver no caminho achata. Ou sai. Geralmente sai."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I eat rocks. Iron, coal, granite. Each one tastes different. Granite is my favorite. Crunchy.",
+        "pt_br": "{sound}. Como pedra. Ferro, carvão, granito. Cada uma tem um gosto. Granito é meu favorito. Crocante."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I rolled down the hill and bounced off the Villager's fence! It's a little crooked now. Oops! Hehe!",
+        "pt_br": "{sound}~ Rolei morro abaixo e quiquei na cerca do aldeão! Ficou meio torta agora. Ops! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Rock layers tell stories. Each one a different age. I can read them like rings in a tree.",
+        "pt_br": "{sound}. Camadas de rocha contam histórias. Cada uma uma era diferente. Leio elas feito anel de árvore."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I dug through a mountain! Straight through! Look, {trainer}, a new tunnel!",
+        "pt_br": "{sound}! Cavei através de uma montanha! Direto! Olha, {trainer}, um túnel novo!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Hard skin, heavy body, slow thoughts. Slow, but never wrong. Usually.",
+        "pt_br": "{sound}. Pele resistente, corpo pesado, pensamento lento. Lento, mas nunca errado. Geralmente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water types laugh when they see me. One splash and I crumble. I'll get them back someday.",
+        "pt_br": "{sound}. Tipos Água riem quando me veem. Um respingo e eu esfarelo. Um dia eu me vingo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Stone doesn't change its mind. Neither do I. I chose you, {trainer}. That's permanent.",
+        "pt_br": "{sound}. Pedra não muda de ideia. Nem eu. Escolhi você, {trainer}. Isso é permanente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a boulder in a bad mood, {trainer}. Don't stand downhill from me today.",
+        "pt_br": "{sound}. Sou um pedregulho de mau humor, {trainer}. Não fica morro abaixo de mim hoje."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Rocks falling ahead. Walk behind me. They'll bounce off. You'll be fine.",
+        "pt_br": "{sound}. Pedra caindo na frente. Anda atrás de mim. Elas vão quicar em mim. Você vai ficar bem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Soft grass. Soft dirt. Soft everything. Where's the solid ground? I need solid ground.",
+        "pt_br": "{sound}. Grama fofa. Terra fofa. Tudo fofo. Cadê o chão firme? Preciso de chão firme."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I curled up in the Villager's yard and pretended to be a boulder! He tried to move me for an hour! Hehe!",
+        "pt_br": "{sound}! Me enrolei no quintal do aldeão e fingi ser pedregulho! Ele tentou me mover por uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A rockslide blocked a cave. Little Pokémon were inside. I moved the rocks one by one. Slowly. Everyone got out.",
+        "pt_br": "{sound}. Um deslizamento bloqueou uma caverna. Tinha Pokémon pequeno dentro. Tirei as pedras uma por uma. Devagar. Todo mundo saiu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Roll! Crash! Roll! Smash! I'm an avalanche! Out of the way!",
+        "pt_br": "{sound}! Rola! Bate! Rola! Esmaga! Sou uma avalanche! Sai da frente!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Mountains wear down into hills. Hills wear down into plains. One day I'll be sand. I'm in no hurry.",
+        "pt_br": "{sound_long}. Montanha vira morro. Morro vira planície. Um dia eu vou ser areia. Não tenho pressa."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Dry and sunny. Warm stone. Perfect day for a long nap on a hillside.",
+        "pt_br": "{sound}~ Seco e ensolarado. Pedra quentinha. Dia perfeito pra uma soneca comprida num morro."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! Water! It's eroding me! Shelter! Now, {trainer}!",
+        "pt_br": "{sound}! Chuva! Água! Tá me desgastando! Abrigo! Agora, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Underground. Solid rock everywhere. Delicious rock everywhere. I'm home.",
+        "pt_br": "{sound}~ Debaixo da terra. Rocha firme pra todo lado. Rocha deliciosa pra todo lado. Tô em casa."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Mountains. Cliffs. Boulders. My family. All of them. Hello, family.",
+        "pt_br": "{sound}. Montanhas. Penhascos. Pedregulhos. Minha família. Todos eles. Oi, família."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "biome": [
+          "mountain",
+          "stony_peaks",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Ore! Snack time! Can I have a bite, {trainer}? Just one?",
+        "pt_br": "{sound}! Minério! Hora do lanche! Posso dar uma mordida, {trainer}? Só uma?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "block": "ore"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Water. Lots of water. I'm staying right here. On dry land. Far from it.",
+        "pt_br": "{sound}. Água. Muita água. Vou ficar bem aqui. Em terra seca. Longe dela."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Heavy! Solid! Ready!",
+        "pt_br": "{sound}! Saí! Pesad{s:o|a|e}! Firme! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got rolled over! Avalanche wins!",
+        "pt_br": "{sound}! Atropelei {foe} rolando! A avalanche vence!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used water. Of course. I'm crumbling. I'll set solid again. Give me time.",
+        "pt_br": "{sound}... {foe} usou água. Claro. Tô esfarelando. Vou me solidificar de novo. Me dá tempo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked all over, {trainer}. Some rock to eat and somewhere dry. Please.",
+        "pt_br": "{sound}... rachad{s:o|a|e} inteir{s:o|a|e}, {trainer}. Uma pedra pra comer e um lugar seco. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still sit far away when {mate} shakes off after a swim.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda sento longe quando {mate} se sacode depois de nadar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Solid as stone, steady as earth. I won't move from your side, {trainer}. Not for a thousand years.",
+        "pt_br": "{sound}. Firme como pedra, estável como a terra. Não saio do seu lado, {trainer}. Nem em mil anos."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

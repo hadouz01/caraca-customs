@@ -1,0 +1,728 @@
+{
+  "lines": [
+    {
+      "id": "xb_furnace_1",
+      "text": {
+        "en_us": "{sound}. The furnace crackles. Stone in, smooth stone out. Clever.",
+        "pt_br": "{sound}. A fornalha estala. Entra pedra, sai pedra lisinha. Esperto."
+      },
+      "when": {
+        "block": "furnace"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_furnace_2",
+      "text": {
+        "en_us": "{sound}~ Warm air from the furnace. This corner is cozy.",
+        "pt_br": "{sound}~ Ar quente da fornalha. Esse cantinho é aconchegante."
+      },
+      "when": {
+        "block": "furnace"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_lantern_1",
+      "text": {
+        "en_us": "{sound}. The lantern sways a little. The light dances on the walls.",
+        "pt_br": "{sound}. A lanterna balança um pouco. A luz dança nas paredes."
+      },
+      "when": {
+        "block": "lantern"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_lantern_2",
+      "text": {
+        "en_us": "{sound}~ A lantern in the dark. Like a little star that came down to keep us company.",
+        "pt_br": "{sound}~ Uma lanterna no escuro. Que nem uma estrelinha que desceu pra fazer companhia."
+      },
+      "when": {
+        "block": "lantern",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_barrel_1",
+      "text": {
+        "en_us": "{sound}. That barrel smells like fish. Or apples. Hard to tell.",
+        "pt_br": "{sound}. Aquele barril tem cheiro de peixe. Ou de maçã. Difícil dizer."
+      },
+      "when": {
+        "block": [
+          "barrel",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_barrel_2",
+      "text": {
+        "en_us": "{sound}! I bet I could fit in that cauldron. Should I try, {trainer}?",
+        "pt_br": "{sound}! Aposto que eu caibo naquele caldeirão. Tento, {trainer}?"
+      },
+      "when": {
+        "block": [
+          "barrel",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_composter_1",
+      "text": {
+        "en_us": "{sound}. The composter smells earthy. Good for the garden.",
+        "pt_br": "{sound}. O compostor tem cheiro de terra. Bom pra horta."
+      },
+      "when": {
+        "block": "composter"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_composter_2",
+      "text": {
+        "en_us": "{sound}! Every time you drop something in, it goes plop and the level rises, {trainer}!",
+        "pt_br": "{sound}! Toda vez que você joga alguma coisa, faz ploft e o nível sobe, {trainer}!"
+      },
+      "when": {
+        "home": "inside",
+        "block": "composter"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_bookshelf_1",
+      "text": {
+        "en_us": "{sound}~ Bookshelves make a room feel quiet. Like it's thinking.",
+        "pt_br": "{sound}~ Estante deixa o cômodo quieto. Parece que ele tá pensando."
+      },
+      "when": {
+        "block": "bookshelf"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_bookshelf_2",
+      "text": {
+        "en_us": "{sound}. {trainer}, what do humans keep in all those books? Stories? Maps? Recipes?",
+        "pt_br": "{sound}. {trainer}, o que os humanos guardam em tanto livro? História? Mapa? Receita?"
+      },
+      "when": {
+        "block": "bookshelf"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_armor_1",
+      "text": {
+        "en_us": "{sound}. Shiny armor, standing guard. It doesn't move, but it looks brave.",
+        "pt_br": "{sound}. Armadura brilhante, montando guarda. Não se mexe, mas parece corajosa."
+      },
+      "when": {
+        "block": "armor_stand"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_armor_2",
+      "text": {
+        "en_us": "{sound}! I'll stand next to it and look just as tough. ...Do I, {trainer}?",
+        "pt_br": "{sound}! Vou ficar do lado dela e parecer tão forte quanto. ...Pareço, {trainer}?"
+      },
+      "when": {
+        "block": "armor_stand"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_campfire_1",
+      "text": {
+        "en_us": "{sound}. Smoke rising straight up. No wind tonight.",
+        "pt_br": "{sound}. Fumaça subindo reta. Sem vento hoje."
+      },
+      "when": {
+        "block": "campfire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_campfire_2",
+      "text": {
+        "en_us": "{sound}~ Let's rest by the fire a little. Just you and me, {trainer}.",
+        "pt_br": "{sound}~ Vamos descansar perto da fogueira um pouco. Só você e eu, {trainer}."
+      },
+      "when": {
+        "block": "campfire"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xb_pot_1",
+      "text": {
+        "en_us": "{sound}. A flower in a pot. It can't run around like the wild ones, but it looks happy.",
+        "pt_br": "{sound}. Uma flor no vaso. Não corre por aí que nem as selvagens, mas parece feliz."
+      },
+      "when": {
+        "block": "potted_plant"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_pot_2",
+      "text": {
+        "en_us": "{sound}~ You put plants inside the house, {trainer}. That's very kind of you.",
+        "pt_br": "{sound}~ Você coloca planta dentro de casa, {trainer}. Que gentil da sua parte."
+      },
+      "when": {
+        "home": "inside",
+        "block": "potted_plant"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xb_bed_1",
+      "text": {
+        "en_us": "{sound}~ Your bed, {trainer}. Mine is the floor right next to it. That's my spot.",
+        "pt_br": "{sound}~ Sua cama, {trainer}. A minha é o chão bem do lado. Esse é meu cantinho."
+      },
+      "when": {
+        "home": "inside",
+        "block": "bed"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xb_bed_2",
+      "text": {
+        "en_us": "{sound}. Humans need a whole bed to sleep. I just need a warm corner.",
+        "pt_br": "{sound}. Os humanos precisam de uma cama inteira pra dormir. Eu só preciso de um canto quentinho."
+      },
+      "when": {
+        "block": "bed"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_door_1",
+      "text": {
+        "en_us": "{sound}. Doors creak. Every single one. {trainer}, it's how you know someone's coming.",
+        "pt_br": "{sound}. Porta range. Todas. {trainer}, é assim que você sabe que alguém tá chegando."
+      },
+      "when": {
+        "block": "door"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_carpet_1",
+      "text": {
+        "en_us": "{sound}~ Wool is warm. Someone made this place soft on purpose.",
+        "pt_br": "{sound}~ Lã é quentinha. Alguém deixou esse lugar macio de propósito."
+      },
+      "when": {
+        "block": [
+          "carpet",
+          "wool"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xb_glass_1",
+      "text": {
+        "en_us": "{sound}. Light comes through the glass but the wind doesn't. Nice trick.",
+        "pt_br": "{sound}. A luz passa pelo vidro mas o vento não. Truque bom."
+      },
+      "when": {
+        "block": "glass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_stairs_1",
+      "text": {
+        "en_us": "{sound}! Step, step, step! I'm going up faster than you, {trainer}!",
+        "pt_br": "{sound}! Degrau, degrau, degrau! {trainer}, tô subindo mais rápido que você!"
+      },
+      "when": {
+        "block": "stairs"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_brewing_1",
+      "text": {
+        "en_us": "{sound}. Bubbling, hissing, glowing bottles. Don't drink anything you don't know, {trainer}.",
+        "pt_br": "{sound}. Garrafinha borbulhando, chiando, brilhando. Não bebe nada que você não conhece, {trainer}."
+      },
+      "when": {
+        "block": "brewing_stand"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "xb_copper_1",
+      "text": {
+        "en_us": "{sound}! Shiny orange! I can see myself in it!",
+        "pt_br": "{sound}! Laranja brilhante! Dá pra me ver nele!"
+      },
+      "when": {
+        "block": "copper"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_obsidian_1",
+      "text": {
+        "en_us": "{sound}. Purple sparks float out of that crying obsidian. {trainer}, is it sad?",
+        "pt_br": "{sound}. Faísca roxa saindo daquela obsidiana chorona. {trainer}, ela tá triste?"
+      },
+      "when": {
+        "block": "obsidian"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_redstone_1",
+      "text": {
+        "en_us": "{sound}! If I step here, something clicks over there! Again! Again!",
+        "pt_br": "{sound}! Se eu piso aqui, alguma coisa estala ali! De novo! De novo!"
+      },
+      "when": {
+        "block": "redstone"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_rod_1",
+      "text": {
+        "en_us": "{sound}. Don't stand next to the lightning rod during a storm, {trainer}. Trust me.",
+        "pt_br": "{sound}. Não fica do lado do para-raios na tempestade, {trainer}. Confia em mim."
+      },
+      "when": {
+        "block": "lightning_rod"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "xb_farm_1",
+      "text": {
+        "en_us": "{sound}. Seeds in the ground. In a few days, food. Humans are patient.",
+        "pt_br": "{sound}. Semente na terra. Em uns dias, comida. Os humanos são pacientes..."
+      },
+      "when": {
+        "block": "farmland"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_hay_1",
+      "text": {
+        "en_us": "{sound}. Hay for the horses and cows. And a soft spot for me.",
+        "pt_br": "{sound}. Feno pros cavalos e vacas. E um cantinho macio pra mim."
+      },
+      "when": {
+        "block": "hay"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_fence_1",
+      "text": {
+        "en_us": "{sound}! I'll walk along the top of the fence! ...Okay, next to the fence.",
+        "pt_br": "{sound}! Vou andar em cima da cerca! ...Tá, do lado da cerca."
+      },
+      "when": {
+        "block": "fence"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_fire_1",
+      "text": {
+        "en_us": "{sound}. Fire is warm and pretty from far away. From far away.",
+        "pt_br": "{sound}. Fogo é quentinho e bonito de longe. De longe."
+      },
+      "when": {
+        "block": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_gold_1",
+      "text": {
+        "en_us": "{sound}. Gold. Soft and shiny. Not very useful for fighting, though.",
+        "pt_br": "{sound}. Ouro. Mole e brilhante. Não muito útil pra lutar, mas."
+      },
+      "when": {
+        "block": "gold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_metal_1",
+      "text": {
+        "en_us": "{sound}! If I knock on that iron it goes clang! Clang!",
+        "pt_br": "{sound}! Se eu bato naquele ferro faz blém! Blém!"
+      },
+      "when": {
+        "block": "metal"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_dripstone_1",
+      "text": {
+        "en_us": "{sound}~ Listen to the drops falling in the cave. Like a slow song.",
+        "pt_br": "{sound}~ Escuta as gotas caindo na caverna. Que nem uma música lenta."
+      },
+      "when": {
+        "block": "dripstone"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_mushroom_1",
+      "text": {
+        "en_us": "{sound}! A tiny mushroom! It looks like a little hat! For a tiny Pokémon!",
+        "pt_br": "{sound}! Um cogumelinho! Parece um chapeuzinho! Pra um Pokémon pequenininho!"
+      },
+      "when": {
+        "block": "mushroom"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_ore_1",
+      "text": {
+        "en_us": "{sound}! More ore! This cave is full of treasure!",
+        "pt_br": "{sound}! Mais minério! Essa caverna tá cheia de tesouro!"
+      },
+      "when": {
+        "block": "ore"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "xb_chest_1",
+      "text": {
+        "en_us": "{sound}! Open it! Open it! I want to see what's inside!",
+        "pt_br": "{sound}! Abre! Abre! Quero ver o que tem dentro!"
+      },
+      "when": {
+        "block": "chest"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_gems_1",
+      "text": {
+        "en_us": "{sound}. Deep underground, the stone keeps its best things hidden.",
+        "pt_br": "{sound}. Lá no fundo, a pedra esconde as melhores coisas."
+      },
+      "when": {
+        "block": "gems"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_snow_1",
+      "text": {
+        "en_us": "{sound}~ Snow muffles every sound. Everything feels softer here.",
+        "pt_br": "{sound}~ A neve abafa todo som. Tudo parece mais macio aqui."
+      },
+      "when": {
+        "block": [
+          "ice",
+          "snow"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_flowers_1",
+      "text": {
+        "en_us": "{sound}! A butterfly! No, a petal! No, a butterfly!",
+        "pt_br": "{sound}! Uma borboleta! Não, uma pétala! Não, uma borboleta!"
+      },
+      "when": {
+        "block": "flowers"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_soul_1",
+      "text": {
+        "en_us": "{sound}. Soul sand slows your steps, {trainer}. Like the ground doesn't want you to leave.",
+        "pt_br": "{sound}. A areia das almas deixa o passo lento. Parece que o chão não quer que você vá embora, {trainer}."
+      },
+      "when": {
+        "block": "soul"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_cake_1",
+      "text": {
+        "en_us": "{sound}~ Cake means something good happened. Or will happen. Either way, cake.",
+        "pt_br": "{sound}~ Bolo quer dizer que alguma coisa boa aconteceu. Ou vai acontecer. De qualquer jeito, bolo."
+      },
+      "when": {
+        "block": "cake"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "xb_art_1",
+      "text": {
+        "en_us": "{sound}. There's something in that frame. {trainer}, is it important to you?",
+        "pt_br": "{sound}. Tem alguma coisa naquela moldura. {trainer}, é importante pra você?"
+      },
+      "when": {
+        "home": "inside",
+        "block": [
+          "item_frame",
+          "painting"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_water_1",
+      "text": {
+        "en_us": "{sound}! Water! I'm going to make ripples! Plop!",
+        "pt_br": "{sound}! Água! Vou fazer ondinha! Ploft!"
+      },
+      "when": {
+        "block": "water",
+        "not_dislikes": "wet"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_bee_1",
+      "text": {
+        "en_us": "{sound}~ The bees come and go, come and go. Their home smells of honey.",
+        "pt_br": "{sound}~ As abelhas vão e vêm, vão e vêm. A casa delas tem cheiro de mel."
+      },
+      "when": {
+        "block": "beehive"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_ench_1",
+      "text": {
+        "en_us": "{sound}. That book reads itself. {trainer}, or it's waiting for you to read it.",
+        "pt_br": "{sound}. Aquele livro lê sozinho. {trainer}, ou tá esperando você ler."
+      },
+      "when": {
+        "block": "enchanting_table"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xb_crops_1",
+      "text": {
+        "en_us": "{sound}! The wheat is taller than me! I'm in a wheat forest!",
+        "pt_br": "{sound}! O trigo é mais alto que eu! Tô numa floresta de trigo!"
+      },
+      "when": {
+        "block": "crops"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_cactus_1",
+      "text": {
+        "en_us": "{sound}! The cactus has a little flower on top! Pretty but pointy!",
+        "pt_br": "{sound}! O cacto tem uma florzinha em cima! Bonita, mas espinhenta!"
+      },
+      "when": {
+        "block": "cactus"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_amethyst_1",
+      "text": {
+        "en_us": "{sound}! Tap the crystal! It rings! Ding!",
+        "pt_br": "{sound}! Bate no cristal! Ele toca! Plim!"
+      },
+      "when": {
+        "block": "amethyst"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xb_tnt_1",
+      "text": {
+        "en_us": "{sound}. Who leaves TNT lying around, {trainer}? Honestly.",
+        "pt_br": "{sound}. Quem deixa TNT jogada por aí, {trainer}? Sinceramente."
+      },
+      "when": {
+        "block": "tnt"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "xb_lava_1",
+      "text": {
+        "en_us": "{sound}. Lava nearby. Keep the path between us and it, {trainer}.",
+        "pt_br": "{sound}. Lava por perto. Deixa o caminho entre a gente e ela, {trainer}."
+      },
+      "when": {
+        "block": "lava",
+        "not_likes": "lava"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_apricorn_1",
+      "text": {
+        "en_us": "{sound}~ Apricorn trees. The fruit grows round and heavy.",
+        "pt_br": "{sound}~ Pé de Bolota. A fruta cresce redonda e pesada."
+      },
+      "when": {
+        "block": "apricorns"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_pc_1",
+      "text": {
+        "en_us": "{sound}. The PC hums quietly. Lots of Pokémon resting inside.",
+        "pt_br": "{sound}. O PC zumbe baixinho. Um monte de Pokémon descansando lá dentro."
+      },
+      "when": {
+        "block": "pc"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xb_berries_1",
+      "text": {
+        "en_us": "{sound}! I'm going to sniff every berry bush! For science!",
+        "pt_br": "{sound}! Vou cheirar cada pé de fruta! Pela ciência!"
+      },
+      "when": {
+        "block": "berries"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

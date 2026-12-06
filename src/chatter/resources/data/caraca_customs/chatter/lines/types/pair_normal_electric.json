@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! I sunbathe to charge up! Lie still, soak up light, zap! Best plan ever!",
+        "pt_br": "{sound}! Eu tomo sol pra carregar! Fica parad{s:o|a|e}, absorve luz, zap! Melhor plano do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. My frills open in the sun. Then I store it. Then I'm a little battery with legs.",
+        "pt_br": "{sound}. Minhas golas abrem no sol. Aí eu guardo a energia. Aí eu viro uma bateriazinha com pernas."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}! Static in my fur! Touch me if you want a free hairstyle, {trainer}!",
+        "pt_br": "{sound}! Estática no pelo! Encosta se quiser um penteado de graça, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Simple body, hidden spark. People think I'm just a plain little critter. Then I sneeze.",
+        "pt_br": "{sound}. Corpo simples, faísca escondida. Acham que eu sou só um bichinho comum. Aí eu espirro."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Ground types and Fighting types. My two least favorite people. One eats my sparks, the other hits hard.",
+        "pt_br": "{sound}. Tipos Terrestre e Lutador. Minhas duas pessoas menos favoritas. Um come minhas faíscas, o outro bate forte."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I'm fast! Faster than I look! Everyone says I don't look fast! I am!",
+        "pt_br": "{sound}! Eu sou rápid{s:o|a|e}! Mais rápid{s:o|a|e} do que pareço! Todo mundo diz que eu não pareço! Mas sou!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Redstone smells like a thunderstorm in a box. I want to understand how it works.",
+        "pt_br": "{sound}. Redstone tem cheiro de tempestade numa caixa. Quero entender como funciona."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. A plain Pokémon with a little lightning inside. Isn't that everyone, a little?",
+        "pt_br": "{sound}. Um Pokémon comum com um pouquinho de raio dentro. Não é todo mundo assim, um pouco?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I'm charged and ready, {trainer}. Need light? Need a jolt? Need a running buddy?",
+        "pt_br": "{sound}. Tô carregad{s:o|a|e} e pront{s:o|a|e}, {trainer}. Precisa de luz? De um choque? De parceria de corrida?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}~ I shocked a Wooloo by accident. Now it's twice as fluffy. You're welcome, Wooloo.",
+        "pt_br": "{sound}~ Dei um choque num Wooloo sem querer. Agora ele tá duas vezes mais fofo. De nada, Wooloo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}! When you call my name, my frills pop open by themselves! See? There they go!",
+        "pt_br": "{sound}! Quando você chama meu nome, minhas golas abrem sozinhas! Viu? Lá vão elas!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Careful, {trainer}. I'm charged and not happy. Bad combination.",
+        "pt_br": "{sound}. Cuidado, {trainer}. Tô carregad{s:o|a|e} e nada feliz. Combinação ruim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I soaked up sun all day so I could glow for you tonight. Not bright. Just enough to see your face.",
+        "pt_br": "{sound}~ Tomei sol o dia todo pra poder brilhar pra você hoje à noite. Não muito. Só o bastante pra ver seu rosto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Don't block my sun. I'm charging. Move. Bzzt.",
+        "pt_br": "{sound}. Não tampa meu sol. Tô carregando. Sai. Bzzt."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I charged the doorknob of the Villager's house. Next knock will be memorable! Hehe!",
+        "pt_br": "{sound}! Carreguei a maçaneta da casa do aldeão. A próxima batida na porta vai ser inesquecível! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Store energy, spend it wisely. That's all there is to being strong.",
+        "pt_br": "{sound}. Guardar energia, gastar com sabedoria. Ser forte é só isso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Full sun, full battery, full speed! Race me, {trainer}! Three, two, one, zap!",
+        "pt_br": "{sound}! Sol cheio, bateria cheia, velocidade máxima! Aposta corrida comigo, {trainer}! Três, dois, um, zap!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I turn sunlight into lightning. Where does the sun go once I've used it?",
+        "pt_br": "{sound}. Eu transformo luz do sol em raio. Pra onde vai o sol depois que eu uso?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunbathing time! Wake me up when I'm full, {trainer}!",
+        "pt_br": "{sound}! Hora do banho de sol! Me acorda quando a bateria encher, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Free charging from the sky! I'm going to be SO full after this!",
+        "pt_br": "{sound}! Carga grátis do céu! Minha bateria vai transbordar depois disso!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Rain and sparks don't mix! Stand back, {trainer}! I'm leaking zaps!",
+        "pt_br": "{sound}! Chuva e faísca não combinam! Fica pra trás, {trainer}! Tô vazando choque!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Endless sun! This is a charging station for Pokémon like me!",
+        "pt_br": "{sound}! Sol sem fim! Isso é um posto de carga pra Pokémon como eu!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "biome": [
+          "desert",
+          "savanna",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Night. No sun to charge. I'll glow a little with what I saved. Stay near, {trainer}.",
+        "pt_br": "{sound}. Noite. Sem sol pra carregar. Vou brilhar um pouco com o que guardei. Fica perto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! That block hums like me! Can I sit on it? Just to see what happens?",
+        "pt_br": "{sound}! Aquele bloco zumbe igual eu! Posso sentar nele? Só pra ver o que acontece?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "block": [
+          "redstone",
+          "lightning_rod"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Bzzt! Out and charged! Where's the sun? I want more!",
+        "pt_br": "{sound}! Bzzt! Fora e carregad{s:o|a|e}! Cadê o sol? Quero mais!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} thought I was just a plain little critter! Zap! Surprise!",
+        "pt_br": "{sound}! {foe} achou que eu era só um bichinho comum! Zap! Surpresa!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} drained me before I could fire. I need more sun. And better timing.",
+        "pt_br": "{sound}... {foe} me descarregou antes de eu disparar. Preciso de mais sol. E de timing melhor."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... battery almost empty, {trainer}. Put me in the sun. Or give me a Potion. Both.",
+        "pt_br": "{sound}... bateria quase vazia, {trainer}. Me põe no sol. Ou me dá uma Poção. Os dois."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} always stays one step away from me. Smart. Very smart. Hehe.",
+        "pt_br": "{sound}. {mate} sempre fica a um passo de distância de mim. Esperto. Muito esperto. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Sun in the morning, sparks at night. That's my whole life. I'm happy with it.",
+        "pt_br": "{sound}. Sol de manhã, faísca à noite. Essa é minha vida inteira. Tô feliz com ela."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "electric"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

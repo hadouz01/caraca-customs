@@ -1,0 +1,145 @@
+{
+  "category": "explanation",
+  "group": "workstations",
+  "tier": "novice",
+  "subject": [
+    "minecraft:stonecutter",
+    "minecraft:anvil",
+    "minecraft:grindstone",
+    "minecraft:smithing_table",
+    "minecraft:loom",
+    "minecraft:cartography_table",
+    "minecraft:fletching_table",
+    "minecraft:composter",
+    "minecraft:lectern",
+    "minecraft:brewing_stand",
+    "minecraft:enchanting_table"
+  ],
+  "order": 70,
+  "title": {
+    "en_us": "Other Workstations",
+    "pt_br": "Outras Estações de Trabalho"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Blocks that do one job each. Most of them are also the workstation of a villager profession: a villager without a job next to one takes that job.",
+        "pt_br": "Blocos que fazem um trabalho cada. A maioria também é a estação de trabalho de uma profissão de aldeão: um aldeão sem profissão perto de uma passa a ter aquela profissão."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:stonecutter"
+      ],
+      "text": {
+        "en_us": "Cuts stone blocks into stairs, slabs, walls and other shapes, one block at a time, often giving more than the crafting table. Villager profession: **Mason**.",
+        "pt_br": "Corta blocos de pedra em escadas, lajes, muros e outros formatos, um bloco por vez, muitas vezes rendendo mais que a bancada. Profissão de aldeão: **Pedreiro**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:anvil"
+      ],
+      "text": {
+        "en_us": "Renames items, joins enchantments and repairs gear, for experience. It wears out with use. No villager profession.",
+        "pt_br": "Renomeia itens, junta encantamentos e conserta equipamentos, gastando experiência. Ela se desgasta com o uso. Não dá profissão a aldeões."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:grindstone"
+      ],
+      "text": {
+        "en_us": "Takes enchantments off (curses stay), giving some experience back, and joins two worn items of the same kind. Villager profession: **Weaponsmith**.",
+        "pt_br": "Tira encantamentos (as maldições ficam), devolvendo um pouco de experiência, e junta dois itens gastos do mesmo tipo. Profissão de aldeão: **Armeiro**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:smithing_table"
+      ],
+      "text": {
+        "en_us": "Upgrades diamond gear to netherite and adds armor trims. Villager profession: **Toolsmith**.",
+        "pt_br": "Melhora equipamentos de diamante para netherite e aplica acabamentos de armadura. Profissão de aldeão: **Ferramenteiro**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:loom"
+      ],
+      "text": {
+        "en_us": "Adds patterns to banners. Villager profession: **Shepherd**.",
+        "pt_br": "Aplica padrões em estandartes. Profissão de aldeão: **Pastor**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:cartography_table"
+      ],
+      "text": {
+        "en_us": "Copies, zooms out and locks maps. Villager profession: **Cartographer**.",
+        "pt_br": "Copia, amplia e trava mapas. Profissão de aldeão: **Cartógrafo**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:fletching_table"
+      ],
+      "text": {
+        "en_us": "It has no use of its own, it's only a workstation. Villager profession: **Fletcher**.",
+        "pt_br": "Não tem uso próprio, é só uma estação de trabalho. Profissão de aldeão: **Flecheiro**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:composter"
+      ],
+      "text": {
+        "en_us": "Turns seeds, leaves and other plants into bone meal. Villager profession: **Farmer**.",
+        "pt_br": "Transforma sementes, folhas e outras plantas em farinha de osso. Profissão de aldeão: **Agricultor**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:lectern"
+      ],
+      "text": {
+        "en_us": "Holds a book open for everyone to read, and gives a redstone signal when the page turns. Villager profession: **Librarian**.",
+        "pt_br": "Segura um livro aberto para todos lerem, e dá um sinal de redstone quando a página vira. Profissão de aldeão: **Bibliotecário**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:brewing_stand"
+      ],
+      "text": {
+        "en_us": "Brews potions, with blaze powder as fuel. Villager profession: **Cleric**.",
+        "pt_br": "Prepara poções, com pó de blaze como combustível. Profissão de aldeão: **Clérigo**."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:enchanting_table"
+      ],
+      "text": {
+        "en_us": "Enchants items for experience and lapis lazuli. Bookshelves around it give stronger enchantments. No villager profession.",
+        "pt_br": "Encanta itens gastando experiência e lápis-lazúli. Estantes de livros em volta dão encantamentos mais fortes. Não dá profissão a aldeões."
+      }
+    }
+  ]
+}

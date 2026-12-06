@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! I dive from the sky into the sea! Splash! Then I fly out with a fish! Best skill ever!",
+        "pt_br": "{sound}! Eu mergulho do céu no mar! Tchibum! Depois saio voando com um peixe! Melhor habilidade do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Steel, Bug and Fighting barely touch me. And the ground can't reach me at all.",
+        "pt_br": "{sound}. Fogo, Água, Aço, Inseto e Lutador mal me atingem. E o chão nem me alcança."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Electric types. Four times the pain. A single spark and I fall out of the sky into the sea. Twice humiliated.",
+        "pt_br": "{sound}. Tipos Elétrico. Quatro vezes a dor. Uma faísca e eu caio do céu no mar. Duas vezes humilhad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Salt wind in my feathers, waves under my wings. The coast is the best place in the world.",
+        "pt_br": "{sound}. Vento salgado nas penas, ondas debaixo das asas. O litoral é o melhor lugar do mundo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I ride the wind above the waves for hours. No flapping. Just gliding and listening.",
+        "pt_br": "{sound}. Ando no vento acima das ondas por horas. Sem bater asa. Só planando e escutando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I stole a fish from a fisherman's bucket. Mid-air! He didn't even see me. Hehe.",
+        "pt_br": "{sound}~ Roubei um peixe do balde de um pescador. No ar! Ele nem me viu. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. From up here, I can see the fish shadows under the water. There's a big one. Very big. Hmm.",
+        "pt_br": "{sound}. Daqui de cima, consigo ver a sombra dos peixes debaixo d'água. Tem um grande. Muito grande. Hmm."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A storm is coming over the sea! I want to fly into it! ...No? Okay. I'll watch from here.",
+        "pt_br": "{sound}! Uma tempestade vindo pelo mar! Quero voar dentro dela! ...Não? Tá. Vou olhar daqui."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sea and sky. Two blues that never end. I live between them.",
+        "pt_br": "{sound}. Mar e céu. Dois azuis que nunca acabam. Eu vivo entre eles."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I miss the sound of the waves when we travel inland. It's too quiet here.",
+        "pt_br": "{sound}... sinto falta do som das ondas quando a gente vai pro interior. É quieto demais aqui."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I could fly across any ocean. But I always fly back to you, {trainer}. You're my shore.",
+        "pt_br": "{sound}~ Eu podia voar por qualquer oceano. Mas sempre volto voando pra você, {trainer}. Você é minha praia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Seabirds go where they want. I'm here because I chose to be. For now, {trainer}.",
+        "pt_br": "{sound}. Ave marinha vai aonde quer. Tô aqui porque escolhi. Por enquanto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I caught the biggest fish I could find. It's for you, {trainer}! Still flopping! Fresh!",
+        "pt_br": "{sound}~ Pesquei o maior peixe que achei. É pra você, {trainer}! Ainda se debatendo! Fresquinho!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too far from the sea. My feathers itch. My mood is sour. Coast, {trainer}. Now.",
+        "pt_br": "{sound}. Longe demais do mar. Minhas penas coçam. Meu humor azedou. Litoral, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dropped a fish on the Villager's head from way up! He looked up and I was gone! Hehe!",
+        "pt_br": "{sound}! Larguei um peixe na cabeça do aldeão lá de cima! Ele olhou pra cima e eu já tinha sumido! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A baby seabird was stuck on a rock with the tide coming in. I carried it to the cliff. It's fine now.",
+        "pt_br": "{sound}. Um filhote de ave marinha tava preso numa pedra com a maré subindo. Levei pro penhasco. Tá bem agora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Dive! Splash! Fly! Dive! Splash! Fly! I'm a skipping stone with wings!",
+        "pt_br": "{sound}! Mergulha! Tchibum! Voa! Mergulha! Tchibum! Voa! Sou uma pedrinha quicando com asas!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The horizon is where the sea meets the sky. I've flown toward it all my life. It never gets closer.",
+        "pt_br": "{sound}. O horizonte é onde o mar encontra o céu. Voei na direção dele a vida toda. Ele nunca chega mais perto."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on the sea. My feathers are oily, the water rolls right off. I'm fine. Are you, {trainer}?",
+        "pt_br": "{sound}. Chuva no mar. Minhas penas são oleosas, a água escorre direto. Tô bem. E você, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Lightning over the water! That's my worst nightmare! Stay low, {trainer}! I'm staying low!",
+        "pt_br": "{sound}! Raio sobre a água! Esse é meu pior pesadelo! Fica abaixad{t:o|a|e}, {trainer}! Eu vou ficar abaixad{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Clear sky, calm sea! Perfect fishing weather! Be right back, {trainer}!",
+        "pt_br": "{sound}! Céu limpo, mar calmo! Tempo perfeito pra pescar! Já volto, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! The coast! Sea breeze! Waves! I'm home! Let me fly a lap, {trainer}!",
+        "pt_br": "{sound}! O litoral! Brisa do mar! Ondas! Tô em casa! Me deixa dar uma volta voando, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "biome": [
+          "beach",
+          "ocean",
+          "stony_shore"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ The sun is sinking into the sea. Let me fly toward it one more time today.",
+        "pt_br": "{sound}~ O sol tá afundando no mar. Me deixa voar na direção dele mais uma vez hoje."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. No sky, no sea. Just rock. Let's get out of here soon, {trainer}. Please.",
+        "pt_br": "{sound}. Sem céu, sem mar. Só pedra. Vamos sair daqui logo, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Salt in the air? No? I'll pretend! Let's go!",
+        "pt_br": "{sound}! Saí! Sal no ar? Não? Vou fingir que sim! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} never saw me dive! From the sky into the fight!",
+        "pt_br": "{sound}! {foe} nunca me viu mergulhar! Do céu direto pra luta!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} zapped me out of the sky. Of course. Always lightning.",
+        "pt_br": "{sound}... {foe} me derrubou do céu com um choque. Claro. Sempre raio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings heavy, feathers soaked. Let me float a bit, {trainer}. Then rest.",
+        "pt_br": "{sound}... asas pesadas, penas encharcadas. Me deixa boiar um pouco, {trainer}. Depois descansar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} swims, I fly. Race you to the island, {mate}! I'll be there first! Hehe!",
+        "pt_br": "{sound}~ {mate} nada, eu voo. Corrida até a ilha, {mate}! Vou chegar primeiro! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Wings for the sky, feathers for the sea. Everything I need, I carry.",
+        "pt_br": "{sound}. Asas pro céu, penas pro mar. Tudo que eu preciso, eu carrego."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

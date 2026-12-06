@@ -1,0 +1,60 @@
+{
+  "category": "explanation",
+  "group": "apricorns",
+  "tier": "basic",
+  "subject": ["cobblemon:red_apricorn", "cobblemon:yellow_apricorn", "cobblemon:green_apricorn", "cobblemon:blue_apricorn", "cobblemon:pink_apricorn", "cobblemon:black_apricorn", "cobblemon:white_apricorn"],
+  "order": 1,
+  "title": {
+    "en_us": "Apricorns",
+    "pt_br": "Bolotas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Apricorns** are one of the materials you need to make Poké Balls, and they're used to craft them in every tier.\n\nThey're picked from apricorn trees, which grow here and there around the world, not very often:",
+        "pt_br": "As **bolotas** são um dos materiais necessários para criar Pokébolas, e são utilizadas na criação das bolas em todos os tiers.\n\nElas podem ser colhidas das árvores de bolota, que podem ser encontradas com certa raridade ao redor do mundo:"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/apricorn_tree_red.png",
+      "textures": [
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_red.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_yellow.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_green.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_blue.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_pink.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_black.png",
+        "caraca_customs:textures/caracatron_wiki/apricorn_tree_white.png"
+      ],
+      "width": 240,
+      "height": 240,
+      "scale": 0.6,
+      "interval": 1000
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Apricorn Tree",
+        "pt_br": "Árvore de Bolota"
+      },
+      "centered": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "items",
+      "items": [
+        "cobblemon:red_apricorn",
+        "cobblemon:yellow_apricorn",
+        "cobblemon:green_apricorn",
+        "cobblemon:blue_apricorn",
+        "cobblemon:pink_apricorn",
+        "cobblemon:black_apricorn",
+        "cobblemon:white_apricorn"
+      ]
+    }
+  ]
+}

@@ -17,7 +17,7 @@ import org.spongepowered.asm.mixin.injection.At;
  * multiplier with the configured split.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 @Mixin(PokemonBattle.class)
 public abstract class ExpShareAllMixin {

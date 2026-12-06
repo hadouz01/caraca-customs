@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Stone fists! Granite muscles! I hit like a landslide!",
+        "pt_br": "{sound}! Punhos de pedra! Músculos de granito! Bato feito deslizamento!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fire, Poison, Rock and Bug barely touch me. Hit me and break your fists.",
+        "pt_br": "{sound}. Normal, Fogo, Veneno, Pedra e Inseto mal me atingem. Me bate e quebra os punhos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Fighting, Ground, Psychic, Steel and Fairy. Lots of weaknesses. I train harder because of them.",
+        "pt_br": "{sound}. Água, Planta, Lutador, Terrestre, Psíquico, Aço e Fada. Muita fraqueza. Treino mais por causa delas."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I train by punching cliffs. Every morning a little more stone breaks off. Some day it'll be gone.",
+        "pt_br": "{sound}. Treino socando penhasco. Toda manhã um pouco mais de pedra cai. Um dia ele vai sumir."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Stone is patient. Fists are fast. A good fighter knows when to wait and when to strike.",
+        "pt_br": "{sound}. Pedra é paciente. Punho é rápido. Bom lutador sabe quando esperar e quando atacar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I punched a boulder in half! Now there are two boulders! I'll punch them both! Hehe!",
+        "pt_br": "{sound}~ Soquei um pedregulho no meio! Agora são dois pedregulhos! Vou socar os dois! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. My skin is stone. My bones are stone. My will is stone. Nothing breaks me. Nothing.",
+        "pt_br": "{sound}. Minha pele é pedra. Meus ossos são pedra. Minha vontade é pedra. Nada me quebra. Nada."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I carved a training dummy out of a rock! Now I'm going to punch it! Training AND art!",
+        "pt_br": "{sound}! Esculpi um boneco de treino numa pedra! Agora vou socar ele! Treino E arte!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Slow to start, hard to stop. Like a boulder rolling downhill. Get out of the way.",
+        "pt_br": "{sound}. Lent{s:o|a|e} pra começar, difícil de parar. Feito pedregulho rolando morro abaixo. Sai da frente."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water types splash me and grin. One punch and they stop grinning. Usually.",
+        "pt_br": "{sound}. Tipos Água me espirram água e sorriem. Um soco e param de sorrir. Geralmente."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My loyalty is carved in stone, {trainer}. It won't wear away. Not in a thousand years.",
+        "pt_br": "{sound}. Minha lealdade tá gravada em pedra, {trainer}. Não vai se desgastar. Nem em mil anos."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'm a rock with fists, {trainer}. Annoy me and you'll find out what that means.",
+        "pt_br": "{sound}. Sou uma pedra com punhos, {trainer}. Me irrita e você descobre o que isso quer dizer."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Rockslide ahead. Stand behind me. Rocks bounce off me. You won't get a scratch.",
+        "pt_br": "{sound}. Deslizamento de pedra na frente. Fica atrás de mim. Pedra quica em mim. Você não vai levar nem um arranhão."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Soft ground, soft people, soft fighters. Where's something hard to punch?",
+        "pt_br": "{sound}. Chão mole, gente mole, lutador mole. Cadê alguma coisa resistente pra socar?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood still in the Villager's garden all night! He thought I was a statue! Then I waved! Hehe!",
+        "pt_br": "{sound}! Fiquei parad{s:o|a|e} no jardim do aldeão a noite toda! Ele achou que eu era estátua! Aí eu acenei! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Rocks fell on a path. I cleared them one by one so the little ones could pass. Good training too.",
+        "pt_br": "{sound}. Pedras caíram num caminho. Tirei uma por uma pros pequenos passarem. Bom treino também."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Smash! Crash! Boom! I'm a walking rockslide! Who wants to spar?",
+        "pt_br": "{sound}! Esmaga! Quebra! Bum! Sou um deslizamento ambulante! Quem quer treinar?"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. Water wears down stone over time. Every fight wears me down a little. But I still stand. That's the point.",
+        "pt_br": "{sound_long}. A água desgasta a pedra com o tempo. Cada luta me desgasta um pouco. Mas continuo de pé. Essa é a ideia."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sun on stone! Warm muscles! Let's find a cliff to punch!",
+        "pt_br": "{sound}! Sol na pedra! Músculo quente! Vamos achar um penhasco pra socar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. It wears my stone a little. Slippery footing too. I'll train under a ledge.",
+        "pt_br": "{sound}. Chuva. Desgasta minha pedra um pouco. Chão escorregadio também. Vou treinar debaixo de uma saliência."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Underground. Stone walls everywhere. Endless training partners. I like it here.",
+        "pt_br": "{sound}. Debaixo da terra. Parede de pedra pra todo lado. Parceiros de treino infinitos. Gosto daqui."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Mountains! Cliffs! Boulders! The best gym in the world!",
+        "pt_br": "{sound}! Montanhas! Penhascos! Pedregulhos! A melhor academia do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "biome": [
+          "mountain",
+          "stony_peaks",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Solid stone! Training material! Stand back, {trainer}!",
+        "pt_br": "{sound}! Pedra firme! Material de treino! Pra trás, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. An iron giant. Hard as me. Maybe harder. Finally, a worthy sparring partner.",
+        "pt_br": "{sound}. Um gigante de ferro. Resistente igual eu. Talvez mais. Finalmente, um parceiro de treino à altura."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Stone fists ready!",
+        "pt_br": "{sound}! Saí! Punhos de pedra prontos!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit a wall. A wall that hits back.",
+        "pt_br": "{sound}! {foe} bateu numa parede. Uma parede que bate de volta."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} cracked my stone. Respect. I'll come back harder. Literally.",
+        "pt_br": "{sound}... {foe} rachou minha pedra. Respeito. Volto mais resistente. Literalmente."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked, chipped, still standing, {trainer}. Stone doesn't fall easily.",
+        "pt_br": "{sound}... rachad{s:o|a|e}, lascad{s:o|a|e}, ainda de pé, {trainer}. Pedra não cai fácil."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is the only one I can't break in sparring. Infuriating. I respect {mate} deeply.",
+        "pt_br": "{sound}. {mate} é quem eu não consigo quebrar no treino. Irritante. Respeito muito {mate}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ],
+        "mate_type": "steel"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A heart of stone and fists to match. Nothing breaks my loyalty, {trainer}. Nothing.",
+        "pt_br": "{sound}. Um coração de pedra e punhos à altura. Nada quebra minha lealdade, {trainer}. Nada."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "rock"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

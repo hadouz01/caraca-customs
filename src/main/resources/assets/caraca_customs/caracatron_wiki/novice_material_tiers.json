@@ -1,0 +1,124 @@
+{
+  "category": "explanation",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "minecraft:wooden_pickaxe",
+    "minecraft:stone_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe"
+  ],
+  "order": 7,
+  "title": {
+    "en_us": "Material Tiers",
+    "pt_br": "Tiers de Materiais"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Tools and armor get better with the material they're made of. A stronger pickaxe also **mines ores a weaker one can't**: mining them with the wrong pickaxe breaks the block and drops nothing.",
+        "pt_br": "Ferramentas e armaduras melhoram com o material de que são feitas. Uma picareta mais forte também **minera minérios que uma mais fraca não consegue**: minerar com a picareta errada quebra o bloco e não dá nada."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:wooden_pickaxe"
+      ],
+      "title": {
+        "en_us": "1. Wood",
+        "pt_br": "1. Madeira"
+      },
+      "text": {
+        "en_us": "The first one, made from planks. Mines stone and coal. Breaks fast, so make a stone one as soon as you can.",
+        "pt_br": "A primeira, feita de tábuas. Minera pedra e carvão. Quebra rápido, então faça uma de pedra assim que puder."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:stone_pickaxe"
+      ],
+      "title": {
+        "en_us": "2. Stone",
+        "pt_br": "2. Pedra"
+      },
+      "text": {
+        "en_us": "Made from cobblestone. Mines iron, copper and lapis lazuli.",
+        "pt_br": "Feita de pedregulho. Minera ferro, cobre e lápis-lazúli."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:iron_pickaxe"
+      ],
+      "title": {
+        "en_us": "3. Iron",
+        "pt_br": "3. Ferro"
+      },
+      "text": {
+        "en_us": "Smelt raw iron in a furnace to get ingots. Mines gold, diamond, emerald and redstone. Iron armor is the first really safe one.",
+        "pt_br": "Funda ferro bruto na fornalha para ter lingotes. Minera ouro, diamante, esmeralda e redstone. A armadura de ferro é a primeira realmente segura."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:golden_pickaxe"
+      ],
+      "title": {
+        "en_us": "4. Gold",
+        "pt_br": "4. Ouro"
+      },
+      "text": {
+        "en_us": "The fastest to mine with and the best to enchant, but it breaks quicker than wood and only mines what wood mines. Gold armor keeps Piglins in the Nether calm.",
+        "pt_br": "A mais rápida para minerar e a melhor para encantar, mas quebra antes da de madeira e só minera o que a de madeira minera. Armadura de ouro deixa os Piglins do Nether calmos."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:diamond_pickaxe"
+      ],
+      "title": {
+        "en_us": "5. Diamond",
+        "pt_br": "5. Diamante"
+      },
+      "text": {
+        "en_us": "Found deep underground, near the bottom of the world. Lasts a long time and mines obsidian and ancient debris.",
+        "pt_br": "Encontrado bem fundo, perto do fundo do mundo. Dura bastante e minera obsidiana e detritos ancestrais."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:netherite_pickaxe"
+      ],
+      "title": {
+        "en_us": "6. Netherite",
+        "pt_br": "6. Netherite"
+      },
+      "text": {
+        "en_us": "A diamond item upgraded at the **{item:minecraft:smithing_table}**. The strongest and longest lasting, and it doesn't burn in lava.",
+        "pt_br": "Um item de diamante melhorado na **{item:minecraft:smithing_table}**. O mais forte e que mais dura, e não queima na lava."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Armor follows almost the same order, with leather before gold and chainmail between gold and iron.",
+        "pt_br": "Armaduras seguem quase a mesma ordem, com couro antes do ouro e cota de malha entre ouro e ferro."
+      }
+    }
+  ]
+}

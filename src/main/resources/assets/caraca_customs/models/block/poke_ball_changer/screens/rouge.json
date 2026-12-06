@@ -1,0 +1,6 @@
+{
+  "parent": "caraca_customs:block/poke_ball_changer/screen",
+  "textures": {
+    "screen": "caraca_customs:item/caracatrons/models/caracatron_screen_red"
+  }
+}

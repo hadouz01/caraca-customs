@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Flowers bloom wherever I dance! Look behind us, {trainer}! A whole trail of them! ✧",
+        "pt_br": "{sound}~ Flores desabrocham onde eu danço! Olha atrás da gente, {trainer}! Uma trilha inteira! ✧"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Ground, Fighting and Dark barely touch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Terrestre, Lutador e Sombrio mal me atingem. Dragões nem encostam em mim!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Poison and Steel types. Four times the pain from poison. They wilt my flowers and dim my sparkle. Mean.",
+        "pt_br": "{sound}. Tipos Venenoso e Aço. Quatro vezes a dor com veneno. Murcham minhas flores e apagam meu brilho. Malvados."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I sprinkle pollen that sparkles. Plants grow faster. People sneeze less. Fairy pollen is the best pollen.",
+        "pt_br": "{sound}. Eu espalho pólen que brilha. As plantas crescem mais rápido. As pessoas espirram menos. Pólen de fada é o melhor pólen."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I wove a flower crown for that Wooloo! It looks so fancy now! It's prancing!",
+        "pt_br": "{sound}~ Fiz uma coroa de flores pro Wooloo! Ele tá tão chique agora! Tá desfilando!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Flower fields hold old magic. Every petal remembers a little spell. I can hear them humming.",
+        "pt_br": "{sound}. Campos de flores guardam magia antiga. Cada pétala lembra um feitiçozinho. Consigo ouvir elas cantarolando."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I made a little garden in your bag, {trainer}! Just a tiny one! Okay, three flowers!",
+        "pt_br": "{sound}~ Fiz um jardinzinho na sua bolsa, {trainer}! Só um pequenininho! Tá, três flores!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Each flower has a different song. Roses hum low. Daisies giggle. Tulips are very dramatic.",
+        "pt_br": "{sound}. Cada flor tem uma música diferente. Rosas cantarolam grave. Margaridas dão risadinha. Tulipas são muito dramáticas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A fairy of the garden. I tend the flowers and the flowers tend my heart. Fair trade.",
+        "pt_br": "{sound}. Uma fada do jardim. Eu cuido das flores e as flores cuidam do meu coração. Troca justa."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Petals can cut. Pollen can blind. Cute doesn't mean defenseless. Ask any dragon.",
+        "pt_br": "{sound}. Pétala corta. Pólen cega. Fofo não quer dizer indefeso. Pergunta pra qualquer dragão."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I planted a flower for every day we've been together, {trainer}. It's a big garden now! ✧",
+        "pt_br": "{sound}~ Plantei uma flor pra cada dia que a gente tá junto, {trainer}. É um jardim grande agora! ✧"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my flowers are drooping. They droop when I'm sad. They've been drooping a lot lately.",
+        "pt_br": "{sound}... minhas flores tão caídas. Elas caem quando eu fico triste. Têm caído muito ultimamente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Flower crown for you, {trainer}! I made it myself! You look like royalty! (◕‿◕✿)",
+        "pt_br": "{sound}~ Coroa de flores pra você, {trainer}! Eu mesm{s:o|a|e} que fiz! Você parece da realeza! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Step on my flowers one more time. Just once. I'll make your boots sprout.",
+        "pt_br": "{sound}. Pisa nas minhas flores mais uma vez. Só uma. Vou fazer suas botas brotarem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I made flowers bloom all over the Villager's roof overnight! He thinks it's a miracle! Hehe~",
+        "pt_br": "{sound}~ Fiz flores desabrocharem no telhado inteiro do aldeão numa noite! Ele acha que é milagre! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A field was trampled by a herd. I'm going back to it tonight to help the flowers stand up again.",
+        "pt_br": "{sound}. Um campo foi pisoteado por um rebanho. Vou voltar lá hoje à noite pra ajudar as flores a se levantarem."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Spin! Twirl! Flowers everywhere! Petals in the wind! I'm a walking spring!",
+        "pt_br": "{sound}! Gira! Rodopia! Flor pra todo lado! Pétala no vento! Sou uma primavera que anda!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Flowers bloom for a little while and then they're gone. They don't seem sad about it. I'm trying to learn that.",
+        "pt_br": "{sound}. Flores desabrocham por um tempinho e depois somem. Elas não parecem tristes com isso. Tô tentando aprender."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain! The flowers are drinking! And after the rain there'll be a rainbow! I just know it!",
+        "pt_br": "{sound}~ Chuva! As flores tão bebendo! E depois da chuva vai ter arco-íris! Eu sei!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sunshine and flowers! Everything is blooming! Including me! Look, {trainer}!",
+        "pt_br": "{sound}! Sol e flores! Tudo tá desabrochando! Inclusive eu! Olha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. The night flowers are opening. Only fairies get to see them. And you, {trainer}.",
+        "pt_br": "{sound}~ Lua cheia. As flores da noite tão abrindo. Só as fadas conseguem ver. E você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Flowers everywhere! It's like the world dressed up just for me! I'm going to cry! Happy tears!",
+        "pt_br": "{sound}! Flor pra todo lado! É como se o mundo tivesse se arrumado só pra mim! Vou chorar! Lágrima feliz!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove",
+          "sunflower_plains"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Giant mushrooms! This place is straight out of a fairy story! Like me!",
+        "pt_br": "{sound}! Cogumelos gigantes! Esse lugar saiu direto de um conto de fadas! Igual eu!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "biome": "mushroom_fields"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Flowers! Hello, flowers! You look lovely today! ...They say thank you, {trainer}.",
+        "pt_br": "{sound}~ Flores! Oi, flores! Vocês tão lindas hoje! ...Elas agradecem, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello, world! Petals for everyone! ✧",
+        "pt_br": "{sound}~ Oi, mundo! Pétalas pra todo mundo! ✧"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got buried in petals! Pretty AND powerful! Hehe~",
+        "pt_br": "{sound}~ As pétalas soterraram {foe}! Bonito E poderoso! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} wilted all my flowers. That was so mean. I'll grow new ones. Prettier ones.",
+        "pt_br": "{sound}... {foe} murchou todas as minhas flores. Isso foi tão malvado. Vou fazer crescer novas. Mais bonitas."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my petals are falling, {trainer}. Sunshine and something sweet, please.",
+        "pt_br": "{sound}... minhas pétalas tão caindo, {trainer}. Sol e alguma coisa doce, por favor."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} never smiles. I keep leaving flowers next to {mate}. One day {mate} will smile. I'm sure of it!",
+        "pt_br": "{sound}~ {mate} nunca sorri. Vivo deixando flores do lado de {mate}. Um dia {mate} vai sorrir. Tenho certeza!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Wherever I go, flowers grow. Wherever you go, {trainer}, I want to go. So you'll always have flowers!",
+        "pt_br": "{sound}~ Por onde eu passo, flores crescem. Por onde você passa, {trainer}, eu quero ir. Assim você sempre vai ter flores!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

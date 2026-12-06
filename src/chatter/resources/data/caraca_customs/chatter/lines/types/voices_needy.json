@@ -1,0 +1,331 @@
+{
+  "lines": [
+    {
+      "id": "dark_1",
+      "text": {
+        "en_us": "{sound}. You were gone a while, {trainer}. I wasn't worried. I just watched the door the whole time.",
+        "pt_br": "{sound}. Você sumiu um tempão, {trainer}. Eu não fiquei preocupad{s:o|a|e}. Só fiquei olhando pra porta o tempo todo."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_2",
+      "text": {
+        "en_us": "{sound}. Don't leave me in the ball too long, {trainer}. The dark in there is the wrong kind of dark.",
+        "pt_br": "{sound}. Não me deixa na pokébola por muito tempo, {trainer}. O escuro lá dentro é o tipo errado de escuro."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_3",
+      "text": {
+        "en_us": "{sound}. That new Pokémon follows you everywhere. ...I followed you first. Remember that, {trainer}.",
+        "pt_br": "{sound}. Aquele Pokémon novo te segue pra todo lado. ...Eu te segui primeiro. Lembra disso, {trainer}."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "dark_4",
+      "text": {
+        "en_us": "{sound}... everyone leaves in the end. You haven't. Yet. I'm keeping count, {trainer}.",
+        "pt_br": "{sound}... todo mundo vai embora no fim. Você não foi. Ainda. Eu tô contando, {trainer}."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "dark_5",
+      "text": {
+        "en_us": "{sound}. Walk where I can see you, {trainer}. The night is mine, but you're not used to it.",
+        "pt_br": "{sound}. Anda onde eu possa te ver, {trainer}. A noite é minha, mas você não tá acostumad{t:o|a|e} com ela."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark",
+        "time": "night"
+      }
+    },
+    {
+      "id": "dark_6",
+      "text": {
+        "en_us": "{sound}. You didn't look back once today. I was right behind you the whole way. ...I'm just saying.",
+        "pt_br": "{sound}. Você não olhou pra trás nenhuma vez hoje. Eu tava logo atrás de você o caminho todo. ...Só tô dizendo."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ghost_1",
+      "text": {
+        "en_us": "{sound_long}... if you ever forget about me, I'll fade a little more. Ghosts only last as long as someone remembers them.",
+        "pt_br": "{sound_long}... se você um dia esquecer de mim, eu vou sumir mais um pouco. Fantasmas só duram enquanto alguém lembra deles."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "ghost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ghost_2",
+      "text": {
+        "en_us": "{sound}~ I'll follow you everywhere, {trainer}. Through walls. Through doors. Through dreams. You can't lose me. Hehe.",
+        "pt_br": "{sound}~ Eu vou te seguir pra todo lado, {trainer}. Por paredes. Por portas. Por sonhos. Você não consegue me perder. Hehe."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "poison_1",
+      "text": {
+        "en_us": "{sound}... everyone keeps a step away from me. Please don't, {trainer}. Not you. One step is enough.",
+        "pt_br": "{sound}... todo mundo fica a um passo de distância de mim. Por favor, não, {trainer}. Você não. Um passo já basta."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "poison_2",
+      "text": {
+        "en_us": "{sound}. Can I sleep near your bedroll tonight, {trainer}? Not touching it. Near it. I'll be careful.",
+        "pt_br": "{sound}. Posso dormir perto do seu saco de dormir hoje, {trainer}? Sem encostar nele. Perto. Vou tomar cuidado."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "poison"
+      }
+    },
+    {
+      "id": "steel_1",
+      "text": {
+        "en_us": "{sound}. Metal gets so cold at night, {trainer}. Sit closer? ...I'm not asking for me. For the metal.",
+        "pt_br": "{sound}. O metal fica tão frio à noite, {trainer}. Senta mais perto? ...Não tô pedindo por mim. É pelo metal."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "steel"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ice_1",
+      "text": {
+        "en_us": "{sound}... I know I'm cold to be around, {trainer}. Stay anyway? Just a little longer?",
+        "pt_br": "{sound}... eu sei que sou fri{s:o|a|e} pra se ter por perto, {trainer}. Fica mesmo assim? Só mais um pouquinho?"
+      },
+      "when": {
+        "nature": "needy",
+        "type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "dragon_1",
+      "text": {
+        "en_us": "{sound}. A dragon needs no one. ...You'll still be here when I wake up, right, {trainer}? Just checking.",
+        "pt_br": "{sound}. Um dragão não precisa de ninguém. ...Você ainda vai estar aqui quando eu acordar, né, {trainer}? Só conferindo."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. You walk so fast, {trainer}. Rocks don't hurry. Wait for me. Please.",
+        "pt_br": "{sound}. Você anda tão rápido, {trainer}. Pedras não têm pressa. Me espera. Por favor."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "psychic_1",
+      "text": {
+        "en_us": "{sound}. When you're far, your thoughts get faint, {trainer}. I don't like it when I can't hear you.",
+        "pt_br": "{sound}. Quando você tá longe, seus pensamentos ficam fraquinhos, {trainer}. Não gosto quando não consigo te ouvir."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "psychic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fighting_1",
+      "text": {
+        "en_us": "{sound}! Did you see that last hit, {trainer}? I did it for you. Say you saw it. Say it.",
+        "pt_br": "{sound}! Viu aquele último golpe, {trainer}? Fiz por você. Fala que viu. Fala."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "fighting"
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}... my flame gets small when you're away, {trainer}. It's back now. Don't go again so soon.",
+        "pt_br": "{sound}... minha chama fica pequena quando você tá longe, {trainer}. Ela voltou agora. Não vai embora de novo tão cedo."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}~ Rivers always go back to the sea. I always go back to you, {trainer}. Will you wait for me there?",
+        "pt_br": "{sound}~ Os rios sempre voltam pro mar. Eu sempre volto pra você, {trainer}. Você me espera lá?"
+      },
+      "when": {
+        "nature": "needy",
+        "type": "water"
+      }
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}... plants wilt when nobody looks after them, {trainer}. Just so you know. Just a fact.",
+        "pt_br": "{sound}... as plantas murcham quando ninguém cuida delas, {trainer}. Só pra você saber. É só um fato."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "electric_1",
+      "text": {
+        "en_us": "{sound}! Look at me! Look! I made a spark this big! Are you looking, {trainer}? Look!",
+        "pt_br": "{sound}! Olha pra mim! Olha! Fiz uma faísca desse tamanho! Tá olhando, {trainer}? Olha!"
+      },
+      "when": {
+        "nature": "needy",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ground_1",
+      "text": {
+        "en_us": "{sound}. I feel your steps through the ground, {trainer}. When they get far, I feel them less. Walk this way.",
+        "pt_br": "{sound}. Eu sinto seus passos pelo chão, {trainer}. Quando eles ficam longe, sinto menos. Vem pra cá."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "ground"
+      }
+    },
+    {
+      "id": "flying_1",
+      "text": {
+        "en_us": "{sound}... I fly up high, I can't find you for a second, {trainer}, and my heart drops faster than I can dive.",
+        "pt_br": "{sound}... eu subo bem alto, te perco de vista por um segundo, {trainer}, e meu coração despenca mais rápido do que eu mergulho."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "flying"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}... birds and big Pokémon look at me like a snack. Stay where I can see you, {trainer}. Please.",
+        "pt_br": "{sound}... pássaros e Pokémon grandes me olham como se eu fosse um lanche. Fica onde eu possa te ver, {trainer}. Por favor."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "bug"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "normal_1",
+      "text": {
+        "en_us": "{sound}! Pet me! No, again! Okay, one more! ...Is that your last one? It's never your last one, {trainer}.",
+        "pt_br": "{sound}! Faz carinho! Não, de novo! Tá, mais um! ...Esse é o último? Nunca é o último, {trainer}."
+      },
+      "when": {
+        "nature": "needy",
+        "type": "normal"
+      }
+    },
+    {
+      "id": "fairy_1",
+      "text": {
+        "en_us": "{sound}~ My glow gets dim when you don't smile at me, {trainer}. Smile? There! Brighter already! ✧",
+        "pt_br": "{sound}~ Meu brilho fica fraquinho quando você não sorri pra mim, {trainer}. Sorri? Pronto! Já tá mais forte! ✧"
+      },
+      "when": {
+        "nature": "needy",
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

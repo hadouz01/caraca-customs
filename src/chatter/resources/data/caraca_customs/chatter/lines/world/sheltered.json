@@ -1,0 +1,1027 @@
+{
+  "lines": [
+    {
+      "id": "rain_fire_1",
+      "text": {
+        "en_us": "{sound}~ Hear that rain out there? Not one drop on me. Best roof ever, {trainer}.",
+        "pt_br": "{sound}~ Tá ouvindo a chuva lá fora? Nenhuma gota em mim. Melhor teto de todos, {trainer}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire"
+      }
+    },
+    {
+      "id": "rain_fire_2",
+      "text": {
+        "en_us": "{sound}! It's raining out there and I'm warm and dry! The rain can't get my flame! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound}! Tá chovendo lá fora e eu tô quentinh{s:o|a|o}! A chuva não pega minha chama! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rain_fire_3",
+      "text": {
+        "en_us": "{sound}. Rain out there, roof up here. For once the weather and I agree to stay apart.",
+        "pt_br": "{sound}. Chuva lá fora, teto aqui em cima. Pela primeira vez o clima e eu concordamos em ficar longe um do outro."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "rain_fire_4",
+      "text": {
+        "en_us": "{sound_long}. I'll watch the rain from in here. A flame knows when to stay by a wall.",
+        "pt_br": "{sound_long}. Vou olhar a chuva daqui de dentro. Uma chama sabe a hora de ficar perto de uma parede."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "rain_fire_5",
+      "text": {
+        "en_us": "{sound}. The rain may soak the world. My flame stays bright under this roof. As it should.",
+        "pt_br": "{sound}. A chuva pode encharcar o mundo. Minha chama continua forte debaixo deste teto. Como deve ser."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rain_fire_6",
+      "text": {
+        "en_us": "{sound}~ Let's stay in here until it stops, {trainer}. It's cozy and nothing puts my flame out.",
+        "pt_br": "{sound}~ Vamos ficar aqui dentro até parar, {trainer}. É aconchegante e nada apaga minha chama."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "rain_fire_7",
+      "text": {
+        "en_us": "{sound}! Out there: puddles. In here: me, perfectly toasty. I'm winning against the weather today.",
+        "pt_br": "{sound}! Lá fora: poças. Aqui dentro: eu, quentinh{s:o|a|o} demais. Hoje eu tô ganhando do clima."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "fire",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "rain_rock_1",
+      "text": {
+        "en_us": "{sound}. Rain out there means mud. A roof in here means no mud. I like this place.",
+        "pt_br": "{sound}. Chuva lá fora é lama. Teto aqui dentro é sem lama. Gostei deste lugar."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "rain_rock_2",
+      "text": {
+        "en_us": "{sound}! The mud can't get me in here! I'm staying clean! ...Until I roll on the floor!",
+        "pt_br": "{sound}! A lama não me pega aqui dentro! Vou ficar limp{s:o|a|o}! ...Até eu rolar no chão!"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "rain_rock_3",
+      "text": {
+        "en_us": "{sound_long}. Mountains outlast the rain. I still prefer to outlast it indoors.",
+        "pt_br": "{sound_long}. Montanhas aguentam mais que a chuva. Mesmo assim prefiro aguentar aqui dentro."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "rain_rock_4",
+      "text": {
+        "en_us": "{sound}. Let the rain hit someone else's back. I'm staying under this roof.",
+        "pt_br": "{sound}. Que a chuva bata nas costas de outro. Eu fico debaixo deste teto."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "rain_rock_5",
+      "text": {
+        "en_us": "{sound}... rain on the roof and a dry floor... best nap weather there is. Don't wake me.",
+        "pt_br": "{sound}... chuva no teto e chão seco... o melhor tempo pra cochilar que existe. Não me acorda."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "rain_water_1",
+      "text": {
+        "en_us": "{sound}... it's raining out there and I'm in here. Can we go out and splash a little, {trainer}?",
+        "pt_br": "{sound}... tá chovendo lá fora e eu aqui dentro. A gente pode sair e espirrar água um pouquinho, {trainer}?"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "water",
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "rain_water_2",
+      "text": {
+        "en_us": "{sound}... I can hear the rain but I can't feel it... I want to play in it... (っ˘̩╭╮˘̩)っ",
+        "pt_br": "{sound}... eu escuto a chuva mas não sinto ela... eu quero brincar nela... (っ˘̩╭╮˘̩)っ"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "water",
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "rain_water_3",
+      "text": {
+        "en_us": "{sound}~ Don't mind me, {trainer}. I'm just listening to the rain on the roof. It sounds like home.",
+        "pt_br": "{sound}~ Não liga pra mim, {trainer}. Só tô ouvindo a chuva no teto. Parece minha casa."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "water",
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ],
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "rain_grass_1",
+      "text": {
+        "en_us": "{sound}~ Rain out there! Every leaf of mine is begging to go outside and drink.",
+        "pt_br": "{sound}~ Chuva lá fora! Cada folha minha tá pedindo pra sair e beber."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "grass",
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "rain_grass_2",
+      "text": {
+        "en_us": "{sound}... a roof here, rain out there. I can't decide between a nap and a sulk.",
+        "pt_br": "{sound}... teto aqui, chuva lá fora. Não sei se tiro uma soneca ou se fico emburrad{s:o|a|o}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": "grass",
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ],
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "rain_water_4",
+      "text": {
+        "en_us": "{sound}! The moment we step out of here the rain is going to find us and I can't wait! Race me, {trainer}!",
+        "pt_br": "{sound}! No segundo em que a gente sair daqui a chuva vai nos achar e eu mal posso esperar! Corre comigo, {trainer}!"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "type": [
+          "water",
+          "grass"
+        ],
+        "not_type": [
+          "fire",
+          "rock",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "rain_any_1",
+      "text": {
+        "en_us": "{sound}~ Listen, {trainer}. Rain on the roof. It's the nicest sound there is when you're under one.",
+        "pt_br": "{sound}~ Escuta, {trainer}. Chuva no teto. É o som mais bonito que existe quando se tá debaixo de um."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rain_any_2",
+      "text": {
+        "en_us": "{sound_long}. I've been under a lot of roofs. The ones with rain on top are always the best.",
+        "pt_br": "{sound_long}. Já passei por muitos tetos. Os que têm chuva em cima são sempre os melhores."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rain_any_3",
+      "text": {
+        "en_us": "{sound}! I'm counting the drops that hit the roof! ...Lost count. Starting over!",
+        "pt_br": "{sound}! Tô contando as gotas que batem no teto! ...Perdi a conta. Começando de novo!"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rain_any_4",
+      "text": {
+        "en_us": "{sound}? Where does all that water come from, {trainer}? It never runs out. I'm glad I'm watching from in here.",
+        "pt_br": "{sound}? De onde vem tanta água, {trainer}? Nunca acaba. Ainda bem que tô olhando daqui de dentro."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "rain_any_5",
+      "text": {
+        "en_us": "{sound}~ It's raining but we're under a roof! We're a team, {trainer}! (◍•ᴗ•◍)",
+        "pt_br": "{sound}~ Tá chovendo mas a gente tá debaixo do teto! A gente é um time, {trainer}! (◍•ᴗ•◍)"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "rain_any_6",
+      "text": {
+        "en_us": "{sound}. If the rain wants to come in, it can knock first.",
+        "pt_br": "{sound}. Se a chuva quiser entrar, que bata na porta primeiro."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "not_type": [
+          "water",
+          "grass"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "rain_any_7",
+      "text": {
+        "en_us": "{sound}... rain on a roof is a lullaby, {trainer}... zzz",
+        "pt_br": "{sound}... chuva no teto é cantiga de ninar, {trainer}... zzz"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "rain_any_8",
+      "text": {
+        "en_us": "{sound}... it's so loud outside... but you're here and the roof is here... I'm okay...",
+        "pt_br": "{sound}... lá fora tá tão barulhento... mas você tá aqui e o teto tá aqui... eu tô bem..."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "rain_any_9",
+      "text": {
+        "en_us": "{sound}... the rain falls on everything but this roof. Someone decided that a long time ago. I'm grateful to them.",
+        "pt_br": "{sound}... a chuva cai em tudo menos neste teto. Alguém decidiu isso faz muito tempo. Sou grat{s:o|a|o} a essa pessoa."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": [
+          "rain",
+          "thunder"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "thunder_1",
+      "text": {
+        "en_us": "{sound}! Did you hear that thunder, {trainer}? Glad there's a roof between me and it.",
+        "pt_br": "{sound}! Você ouviu esse trovão, {trainer}? Ainda bem que tem um teto entre mim e ele."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder"
+      }
+    },
+    {
+      "id": "thunder_2",
+      "text": {
+        "en_us": "{sound}! The storm is out there and I'm in here! Every thunder makes me tingle all over! Can we go out later?",
+        "pt_br": "{sound}! A tempestade tá lá fora e eu aqui! Cada trovão me faz formigar inteir{s:o|a|o}! A gente pode sair depois?"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "thunder_3",
+      "text": {
+        "en_us": "{sound}... that was so loud... stay near me, {trainer}... the roof will keep it out... (>_<)",
+        "pt_br": "{sound}... foi tão alto... fica perto de mim, {trainer}... o teto vai segurar ele lá fora... (>_<)"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": [
+          "electric",
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "thunder_4",
+      "text": {
+        "en_us": "{sound}! Let the thunder shout all it wants. It can't get through a roof.",
+        "pt_br": "{sound}! Deixa o trovão gritar à vontade. Ele não atravessa um teto."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "thunder_5",
+      "text": {
+        "en_us": "{sound}... I'm not flying in that. The sky is angry, so I'll stay under this roof, thanks.",
+        "pt_br": "{sound}... não vou voar com isso. O céu tá bravo, então fico debaixo deste teto, obrigad{s:o|a|o}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "thunder_6",
+      "text": {
+        "en_us": "{sound}~ Thunder outside, a roof over my head. This is the perfect atmosphere. Bu.",
+        "pt_br": "{sound}~ Trovão lá fora, teto sobre a cabeça. Esse é o clima perfeito. Bu."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "thunder",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "snow_cold_1",
+      "text": {
+        "en_us": "{sound}~ It's snowing out there and I'm warm in here. A roof is the best coat.",
+        "pt_br": "{sound}~ Tá nevando lá fora e eu aqui quentinh{s:o|a|o}. Um teto é o melhor casaco."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": [
+          "fire",
+          "grass",
+          "ground",
+          "flying",
+          "dragon",
+          "bug"
+        ],
+        "not_type": "ice"
+      }
+    },
+    {
+      "id": "snow_cold_2",
+      "text": {
+        "en_us": "{sound}! Snow out there and none on me! I'll watch it fall from in here! (◕‿◕)",
+        "pt_br": "{sound}! Neve lá fora e nenhuma em mim! Vou ver ela cair daqui de dentro! (◕‿◕)"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": [
+          "fire",
+          "grass",
+          "ground",
+          "flying",
+          "dragon",
+          "bug"
+        ],
+        "not_type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "snow_cold_3",
+      "text": {
+        "en_us": "{sound}. Snow melts on me. I'd rather not spend the whole walk melting it. Staying here.",
+        "pt_br": "{sound}. A neve derrete em mim. Prefiro não gastar a caminhada toda derretendo ela. Fico aqui."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": "fire",
+        "not_type": "ice"
+      }
+    },
+    {
+      "id": "snow_cold_4",
+      "text": {
+        "en_us": "{sound}... the cold out there makes me sleepy... in here I can stay awake.",
+        "pt_br": "{sound}... o frio lá fora me dá soninho... aqui dentro consigo ficar acordad{s:o|a|o}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": [
+          "grass",
+          "bug"
+        ],
+        "not_type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "snow_ice_1",
+      "text": {
+        "en_us": "{sound}... snow out there and I'm stuck under a roof. Can we go out for a bit, {trainer}? Just a little?",
+        "pt_br": "{sound}... neve lá fora e eu preso debaixo de um teto. A gente pode sair um pouco, {trainer}? Só um pouquinho?"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "snow_ice_2",
+      "text": {
+        "en_us": "{sound}! It's snowing! I want to roll in it! Open the door, {trainer}! (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
+        "pt_br": "{sound}! Tá nevando! Quero rolar nela! Abre a porta, {trainer}! (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "snow_ice_3",
+      "text": {
+        "en_us": "{sound_long}. Fresh snow is something I never tire of. I'll enjoy it from in here for now.",
+        "pt_br": "{sound_long}. Neve nova é uma coisa que nunca enjoa. Por enquanto aprecio daqui de dentro."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow",
+        "type": "ice",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "snow_any_1",
+      "text": {
+        "en_us": "{sound}~ Snow outside, roof above. The quiet kind of cozy, {trainer}.",
+        "pt_br": "{sound}~ Neve lá fora, teto aqui em cima. O tipo quietinho de aconchego, {trainer}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "snow_any_2",
+      "text": {
+        "en_us": "{sound}? Every flake is different, right? I'd like to catch one, but I'm not leaving the roof.",
+        "pt_br": "{sound}? Cada floco é diferente, né? Queria pegar um, mas não saio de baixo do teto."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "snow"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sun_dark_1",
+      "text": {
+        "en_us": "{sound}. Sun out there, shade in here. I'll be staying in the shade, {trainer}, thank you.",
+        "pt_br": "{sound}. Sol lá fora, sombra aqui dentro. Eu fico na sombra, {trainer}, obrigad{s:o|a|o}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "sun_dark_2",
+      "text": {
+        "en_us": "{sound}. It's far too bright outside. This roof is the only good thing about today.",
+        "pt_br": "{sound}. Tá claro demais lá fora. Este teto é a única coisa boa de hoje."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sun_dark_3",
+      "text": {
+        "en_us": "{sound}~ The sun can shine all it likes. It won't find me under here. Bu.",
+        "pt_br": "{sound}~ O sol pode brilhar à vontade. Ele não me acha aqui embaixo. Bu."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sun_dark_4",
+      "text": {
+        "en_us": "{sound}. Bright sky, cool shade. I know where I'll be.",
+        "pt_br": "{sound}. Céu claro, sombra fresca. Sei onde vou ficar."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": "dark",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "sun_warm_1",
+      "text": {
+        "en_us": "{sound}... the sun is out there and I'm under a roof. Could we go and bask a little, {trainer}?",
+        "pt_br": "{sound}... o sol tá lá fora e eu debaixo de um teto. A gente podia ir tomar um solzinho, {trainer}?"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": [
+          "fire",
+          "grass"
+        ],
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "sun_warm_2",
+      "text": {
+        "en_us": "{sound}... my leaves want sun... the roof is blocking it... (╥﹏╥)",
+        "pt_br": "{sound}... minhas folhas querem sol... o teto tá tapando... (╥﹏╥)"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": "grass",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sun_warm_3",
+      "text": {
+        "en_us": "{sound}! The sun is up and my flame is itching to go out there! Let's go, {trainer}!",
+        "pt_br": "{sound}! O sol tá alto e minha chama tá doida pra sair! Bora, {trainer}!"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": "fire",
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "sun_any_1",
+      "text": {
+        "en_us": "{sound}~ Nice and shady in here. The sun can keep itself out there for now.",
+        "pt_br": "{sound}~ Sombra boa aqui dentro. O sol que fique lá fora por enquanto."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sun_any_2",
+      "text": {
+        "en_us": "{sound}. Sun out there is bad news for me. The roof is good news.",
+        "pt_br": "{sound}. Sol lá fora é má notícia pra mim. O teto é boa notícia."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "type": [
+          "ice",
+          "water"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "sun_any_3",
+      "text": {
+        "en_us": "{sound}! The sun is out there and I'm in the shade! Shade is my favorite game now!",
+        "pt_br": "{sound}! O sol tá lá fora e eu na sombra! Sombra é minha brincadeira favorita agora!"
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sun_any_4",
+      "text": {
+        "en_us": "{sound}... bright out there, dim in here... the best place to doze, {trainer}.",
+        "pt_br": "{sound}... claro lá fora, penumbra aqui... o melhor lugar pra cochilar, {trainer}."
+      },
+      "when": {
+        "sky": "covered",
+        "place": "surface",
+        "outside": "clear",
+        "time": "day",
+        "temperament": "sleepy"
+      }
+    }
+  ]
+}

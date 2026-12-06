@@ -1,0 +1,312 @@
+{
+  "lines": [
+    {
+      "id": "young_1",
+      "text": {
+        "en_us": "{sound_long}... it's so dark here even in the day... something is watching... hold me, {trainer}! (°ロ°)",
+        "pt_br": "{sound_long}... tá escuro aqui até de dia... tem alguma coisa olhando... me segura, {trainer}! (°ロ°)"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "young_2",
+      "text": {
+        "en_us": "{sound}... the trees have faces! They do! That one has a face! Don't look at it, {trainer}! (>_<)",
+        "pt_br": "{sound}... as árvores têm cara! Têm sim! Aquela tem cara! Não olha pra ela, {trainer}! (>_<)"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "young_3",
+      "text": {
+        "en_us": "{sound_long}... don't walk so fast, {trainer}... I'm scared... I'm scared of all of it... (╥﹏╥)",
+        "pt_br": "{sound_long}... não anda tão rápido, {trainer}... tô com medo... medo de tudo isso... (╥﹏╥)"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "baby",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared",
+        "sad"
+      ]
+    },
+    {
+      "id": "young_4",
+      "text": {
+        "en_us": "{sound}! I'm not scared! I'm just... walking really close to you, {trainer}. Because I want to. Not because of the noises.",
+        "pt_br": "{sound}! Não tô com medo! Só tô... andando bem pertinho de você, {trainer}. Porque eu quero. Não por causa dos barulhos."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "child"
+      }
+    },
+    {
+      "id": "young_5",
+      "text": {
+        "en_us": "{sound}... I want to see what's making that noise... but I also really, really don't. Can you look first, {trainer}?",
+        "pt_br": "{sound}... quero ver o que tá fazendo esse barulho... mas também não quero de jeito nenhum. Você olha primeiro, {trainer}?"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "child",
+        "temperament": "curious"
+      },
+      "tone": [
+        "scared",
+        "curious"
+      ]
+    },
+    {
+      "id": "young_6",
+      "text": {
+        "en_us": "{sound}! Let's run through this place really fast, {trainer}! If we're fast, the scary things can't catch us! Go go go!",
+        "pt_br": "{sound}! {trainer}, vamos passar correndo por aqui! Se a gente for rápido, as coisas assustadoras não pegam a gente! Vai vai vai!"
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "child",
+        "nature": "energetic"
+      },
+      "tone": [
+        "scared",
+        "excited"
+      ]
+    },
+    {
+      "id": "young_7",
+      "text": {
+        "en_us": "{sound}... I was going to scare you here, but I scared myself first, {trainer}. Let's just leave.",
+        "pt_br": "{sound}... eu ia te dar um susto aqui, mas eu me assustei primeiro, {trainer}. Vamos embora."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "child",
+        "nature": "trickster"
+      },
+      "tone": [
+        "scared",
+        "playful"
+      ]
+    },
+    {
+      "id": "young_8",
+      "text": {
+        "en_us": "{sound}! I'll protect you, {trainer}! ...From over here. Behind you. That's where protecting works best.",
+        "pt_br": "{sound}! Eu te protejo, {trainer}! ...Daqui. Atrás de você. É de onde proteger funciona melhor."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": "child",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "young_9",
+      "text": {
+        "en_us": "{sound}... I can feel something here. Old and sad and angry. I don't want to feel it anymore.",
+        "pt_br": "{sound}... sinto uma coisa aqui. Antiga, triste e brava. Não quero mais sentir isso."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "type": "psychic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fairy_1",
+      "text": {
+        "en_us": "{sound}. This place has no light in it, not even the kind I carry. Let's not stay long, {trainer}.",
+        "pt_br": "{sound}. Esse lugar não tem luz nenhuma, nem a que eu carrego. Não vamos demorar, {trainer}."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "type": "fairy",
+        "not_age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fairy_2",
+      "text": {
+        "en_us": "{sound}~ I'll glow a little brighter, so you can see the path, {trainer}. Stay close.",
+        "pt_br": "{sound}~ Vou brilhar um pouquinho mais, pra você enxergar o caminho, {trainer}. Fica perto."
+      },
+      "when": {
+        "dislikes": "spooky",
+        "type": "fairy",
+        "not_age": [
+          "baby",
+          "child"
+        ],
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "ghost_1",
+      "text": {
+        "en_us": "{sound_twice}~ Ahh, home sweet gloom. This place feels like a warm blanket made of shadows.",
+        "pt_br": "{sound_twice}~ Ahh, lar doce penumbra. Esse lugar parece um cobertor quentinho feito de sombras."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "ghost_2",
+      "text": {
+        "en_us": "{sound}! It's so spooky here! I love it! Boo! Did I scare you, {trainer}? Did I? Say yes!",
+        "pt_br": "{sound}! É tão assustador aqui! Eu amo! Bu! Te assustei, {trainer}? Assustei? Fala que sim!"
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "ghost",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "ghost_3",
+      "text": {
+        "en_us": "{sound}. This place is perfect for pranks. Wait here, {trainer}. I'll be right back. Or right behind you.",
+        "pt_br": "{sound}. Esse lugar é perfeito pra pegadinha. Espera aqui, {trainer}. Já volto. Ou já apareço atrás de você."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "ghost",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ghost_4",
+      "text": {
+        "en_us": "{sound_long}. Many spirits rest in places like this. They're not angry, only lonely. I'll keep them company a moment.",
+        "pt_br": "{sound_long}. Muitos espíritos descansam em lugares assim. Não tão bravos, só sozinhos. Vou fazer companhia pra eles um pouco."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "ghost",
+        "age": "elder"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ghost_5",
+      "text": {
+        "en_us": "{sound}~ Don't be afraid, {trainer}. Nothing here will hurt you while I'm around. I know everyone here.",
+        "pt_br": "{sound}~ Não tenha medo, {trainer}. Nada aqui vai te machucar enquanto eu tiver por perto. Conheço todo mundo aqui."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "ghost",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "dark_1",
+      "text": {
+        "en_us": "{sound}. Thick leaves, no sun, plenty of shadows to hide in. This is a good forest.",
+        "pt_br": "{sound}. Folha grossa, sem sol, um monte de sombra pra se esconder. Essa é uma floresta boa."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "dark_2",
+      "text": {
+        "en_us": "{sound}. Finally, a place where nobody's cheerful. I can breathe here.",
+        "pt_br": "{sound}. Finalmente, um lugar onde ninguém é animado. Aqui eu respiro."
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "dark",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_3",
+      "text": {
+        "en_us": "{sound}! The scary forest isn't scary for me! I'm the scary one here! Grr! ...Was that scary, {trainer}?",
+        "pt_br": "{sound}! A floresta assustadora não me assusta! Aqui quem assusta sou eu! Grr! ...Assustei, {trainer}?"
+      },
+      "when": {
+        "likes": "spooky",
+        "type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "any_1",
+      "text": {
+        "en_us": "{sound}... the leaves here block out all the light. Let's keep moving, and keep a torch handy, {trainer}.",
+        "pt_br": "{sound}... as folhas aqui tapam toda a luz. Vamos continuar andando, e com uma tocha à mão, {trainer}."
+      },
+      "when": {
+        "biome": "spooky",
+        "not_likes": "spooky",
+        "not_dislikes": "spooky"
+      }
+    },
+    {
+      "id": "any_2",
+      "text": {
+        "en_us": "{sound_long}. Places like this keep their stories in the dark. Some are better left untold.",
+        "pt_br": "{sound_long}. Lugares assim guardam suas histórias no escuro. Algumas é melhor não contar."
+      },
+      "when": {
+        "biome": "spooky",
+        "not_likes": "spooky",
+        "not_dislikes": "spooky",
+        "age": "elder"
+      }
+    }
+  ]
+}

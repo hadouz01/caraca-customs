@@ -1,0 +1,128 @@
+{
+  "category": "explanation",
+  "group": "pasture",
+  "tier": "basic",
+  "subject": "caraca_customs:portable_pasture",
+  "order": 20,
+  "title": {
+    "en_us": "Portable Pasture",
+    "pt_br": "Pasto Portátil"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/portable_pasture.png",
+      "width": 129,
+      "height": 193
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The **{item:caraca_customs:portable_pasture}** is a pasture whose Pokémon stay inside the block instead of walking around. Nothing walks and nothing is drawn, so it saves the game's processing power, and a farm with dozens of Pokémon doesn't slow the game down.",
+        "pt_br": "O **{item:caraca_customs:portable_pasture}** é um pasto em que os Pokémon ficam dentro do bloco em vez de andar por aí. Ninguém anda e nada é desenhado, então ele poupa o processamento do jogo, e uma fazenda com dezenas de Pokémon não deixa o jogo lento."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "caraca_customs:portable_pasture"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "It opens the same screen as Cobblemon's pasture, with the same limits, and its Pokémon get hungry and rest the same way.",
+        "pt_br": "Ele abre a mesma tela do pasto do Cobblemon, com os mesmos limites, e os Pokémon nele sentem fome e descansam do mesmo jeito."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "The compartment",
+        "pt_br": "O compartimento"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "What the Pokémon make goes to a compartment as big as two chests. **Crouch and use** the pasture to open it.",
+        "pt_br": "O que os Pokémon produzem vai para um compartimento do tamanho de dois baús. **Agache e use** o pasto para abrir."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:chest",
+        "minecraft:barrel",
+        "minecraft:shulker_box"
+      ],
+      "text": {
+        "en_us": "A chest, double chest, barrel or shulker box placed **right under** the pasture gets the items on its own, with no hopper.",
+        "pt_br": "Um baú, baú duplo, barril ou caixa de shulker colocado **logo embaixo** do pasto recebe os itens sozinho, sem funil."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:hopper"
+      ],
+      "text": {
+        "en_us": "Hoppers and pipes can take items **out** of the compartment, but never put anything in.",
+        "pt_br": "Funis e canos podem **tirar** itens do compartimento, mas nunca colocar nada."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Loot and eggs",
+        "pt_br": "Loot e ovos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "With **Cobblemon Pasture Loot** installed, its Pokémon drop their items with Pasture Loot's own chance and blocklist.",
+        "pt_br": "Com o **Cobblemon Pasture Loot** instalado, os Pokémon dropam itens com a mesma chance e lista de bloqueio do Pasture Loot."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "With **Cobbreeding** installed, turning breeding on in its screen makes eggs. An egg only starts hatching once it's in a player's inventory.",
+        "pt_br": "Com o **Cobbreeding** instalado, ligar o cruzamento na tela gera ovos. O ovo só começa a chocar quando vai para o inventário de um jogador."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Breaking the pasture drops what's in the compartment and gives the Pokémon back, like a normal pasture.",
+        "pt_br": "Quebrar o pasto dropa o que estiver no compartimento e devolve os Pokémon, como num pasto normal."
+      }
+    }
+  ]
+}

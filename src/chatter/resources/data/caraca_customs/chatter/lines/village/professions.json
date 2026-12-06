@@ -1,0 +1,1537 @@
+{
+  "lines": [
+    {
+      "id": "pf_01",
+      "text": {
+        "en_us": "{sound}! That's a {mob_job}! Look at the hat. They always smell like wheat and soil.",
+        "pt_br": "{sound}! Aquele é um {mob_job}! Olha o chapéu. Eles sempre têm cheiro de trigo e terra."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer"
+      }
+    },
+    {
+      "id": "pf_02",
+      "text": {
+        "en_us": "{sound}~ A {mob_job}! We both love growing things. Maybe they'll let me help with the field.",
+        "pt_br": "{sound}~ Um {mob_job}! Nós dois amamos coisas que crescem. Quem sabe ele me deixa ajudar no campo."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pf_03",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! That means bread, carrots, potatoes! Make friends with them, {trainer}!",
+        "pt_br": "{sound}! Um {mob_job}! Isso quer dizer pão, cenoura, batata! Faz amizade com ele, {trainer}!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pf_04",
+      "text": {
+        "en_us": "{sound}... the {mob_job} looks at me like I'm going to burn the crops. I won't! I promise!",
+        "pt_br": "{sound}... o {mob_job} me olha como se eu fosse queimar a plantação. Não vou! Prometo!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pf_05",
+      "text": {
+        "en_us": "{sound}! Hey, {mob_job}! Need water for the field? I can spray the whole thing!",
+        "pt_br": "{sound}! Ei, {mob_job}! Precisa de água pro campo? Eu molho tudo de uma vez!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pf_06",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. Spends all day hitting the dirt with a hoe. And they call me simple.",
+        "pt_br": "{sound}. Um {mob_job}. Passa o dia batendo na terra com a enxada. E ainda dizem que eu que sou simples."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pf_07",
+      "text": {
+        "en_us": "{sound}... farmers don't like bugs in their fields. Don't tell them I'm a Bug type, okay?",
+        "pt_br": "{sound}... fazendeiro não gosta de inseto na plantação. Não conta que eu sou do tipo Inseto, tá?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "bug"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pf_08",
+      "text": {
+        "en_us": "{sound_long}. The {mob_job} plants, waits and harvests. Patience is the whole job. I respect that.",
+        "pt_br": "{sound_long}. O {mob_job} planta, espera e colhe. Paciência é o trabalho todo. Respeito isso."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pf_09",
+      "text": {
+        "en_us": "{sound}. Good soil around here. The {mob_job} knows it, I know it. We dirt lovers know.",
+        "pt_br": "{sound}. Terra boa por aqui. O {mob_job} sabe, eu sei. A gente que gosta de terra sabe."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "ground"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pf_10",
+      "text": {
+        "en_us": "{sound}! The {mob_job} chased off a bird from the seeds. Not me! I'm a Pokémon! I just looked!",
+        "pt_br": "{sound}! O {mob_job} espantou um pássaro das sementes. Não eu! Eu sou Pokémon! Eu só olhei!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "type": "flying",
+        "body": "bird"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pfw_01",
+      "text": {
+        "en_us": "{sound}! That {mob_job} must be the one taking care of the wheat field nearby. All that gold!",
+        "pt_br": "{sound}! Esse {mob_job} deve ser quem cuida do trigal aqui perto. Todo aquele dourado!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "wheat"
+      }
+    },
+    {
+      "id": "pfw_02",
+      "text": {
+        "en_us": "{sound}! The wheat field the {mob_job} tends... so many seeds. I'll just look. Only look.",
+        "pt_br": "{sound}! O trigal que o {mob_job} cuida... tanta semente. Vou só olhar. Só olhar."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "wheat",
+        "body": [
+          "bird",
+          "rodent"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pfw_03",
+      "text": {
+        "en_us": "{sound}! Wheat! The {mob_job} grows wheat! Ask for some, {trainer}, please!",
+        "pt_br": "{sound}! Trigo! O {mob_job} planta trigo! Pede um pouco, {trainer}, por favor!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "wheat",
+        "body": [
+          "bovine",
+          "sheep",
+          "goat"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pfb_01",
+      "text": {
+        "en_us": "{sound}! The red beetroots around here! That {mob_job} must be growing them. They look so juicy.",
+        "pt_br": "{sound}! As beterrabas vermelhas aqui em volta! Aquele {mob_job} deve ser quem planta. Parecem tão suculentas."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "beetroot"
+      }
+    },
+    {
+      "id": "pfb_02",
+      "text": {
+        "en_us": "{sound}. The beetroot field is the same color as my flame. The {mob_job} has good taste.",
+        "pt_br": "{sound}. O campo de beterraba tem a cor da minha chama. O {mob_job} tem bom gosto."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "beetroot",
+        "type": "fire"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pfc_01",
+      "text": {
+        "en_us": "{sound}! Carrots and potatoes in the ground nearby! This {mob_job} is the reason this place smells so good.",
+        "pt_br": "{sound}! Cenoura e batata na terra aqui perto! Esse {mob_job} é o motivo desse lugar ter um cheiro tão bom."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": [
+          "carrot",
+          "potato"
+        ]
+      }
+    },
+    {
+      "id": "pfc_02",
+      "text": {
+        "en_us": "{sound}! The {mob_job} has a whole field of roots! I'm a great digger, I could help harvest!",
+        "pt_br": "{sound}! O {mob_job} tem um campo inteiro de raízes! Eu cavo muito bem, podia ajudar a colher!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": [
+          "carrot",
+          "potato"
+        ],
+        "body": "rodent"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pfc_03",
+      "text": {
+        "en_us": "{sound}. If one carrot from that field goes missing, the {mob_job} won't notice. Right? Kidding. Mostly.",
+        "pt_br": "{sound}. Se sumir uma cenoura daquele campo, o {mob_job} nem vai perceber. Né? Brincadeira. Quase."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": [
+          "carrot",
+          "potato"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pfp_01",
+      "text": {
+        "en_us": "{sound}! Pumpkins and melons growing nearby! That {mob_job} must have the biggest stems around.",
+        "pt_br": "{sound}! Abóbora e melancia crescendo aqui perto! Esse {mob_job} deve ter os maiores ramos da região."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": [
+          "pumpkin",
+          "melon"
+        ]
+      }
+    },
+    {
+      "id": "pfp_02",
+      "text": {
+        "en_us": "{sound}. Pumpkins near the {mob_job}'s house. One carved face and I'd have a new friend. Hehe.",
+        "pt_br": "{sound}. Abóboras perto da casa do {mob_job}. Uma cara entalhada e eu ganho um amigo novo. Hehe."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": [
+          "pumpkin",
+          "melon"
+        ],
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pfbig_01",
+      "text": {
+        "en_us": "{sound}! Such a big field around here! That {mob_job} must work from sunrise to sunset.",
+        "pt_br": "{sound}! Que campo grande aqui em volta! Esse {mob_job} deve trabalhar do nascer ao pôr do sol."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "big"
+      }
+    },
+    {
+      "id": "pfbig_02",
+      "text": {
+        "en_us": "{sound}! A field this big! The {mob_job} must feel how I feel in a forest. Green everywhere!",
+        "pt_br": "{sound}! Um campo desse tamanho! O {mob_job} deve se sentir como eu numa floresta. Verde pra todo lado!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "farmer",
+        "farm": "big",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pl_01",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. They keep all those books with words and pictures. I like the pictures.",
+        "pt_br": "{sound}. Um {mob_job}. Eles guardam aqueles livros todos com palavras e desenhos. Eu gosto dos desenhos."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian"
+      }
+    },
+    {
+      "id": "pl_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job}'s mind is full of words. It hums like a beehive. Very soothing.",
+        "pt_br": "{sound}. A mente do {mob_job} é cheia de palavras. Zumbe que nem colmeia. Muito calmante."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pl_03",
+      "text": {
+        "en_us": "{sound}... all that paper in the {mob_job}'s house. I'll stay outside. Far outside.",
+        "pt_br": "{sound}... todo aquele papel na casa do {mob_job}. Vou ficar do lado de fora. Bem do lado de fora."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pl_04",
+      "text": {
+        "en_us": "{sound_long}. The {mob_job} and I are alike. We keep old things safe so they aren't forgotten.",
+        "pt_br": "{sound_long}. Eu e o {mob_job} somos parecidos. A gente guarda coisas antigas pra elas não serem esquecidas."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pl_05",
+      "text": {
+        "en_us": "{sound}! The {mob_job} has books! Do the books have Pokémon in them? Is there one about me?",
+        "pt_br": "{sound}! O {mob_job} tem livros! Os livros têm Pokémon dentro? Tem um sobre mim?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pl_06",
+      "text": {
+        "en_us": "{sound}! The {mob_job} sometimes trades enchanted books! Shiny, glowing books! Let's go see!",
+        "pt_br": "{sound}! O {mob_job} às vezes troca livro encantado! Livro brilhante! Vamos ver!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pl_07",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. Quiet, sits all day, judges everyone. My kind of villager, honestly.",
+        "pt_br": "{sound}. Um {mob_job}. Quieto, fica sentado o dia todo, julga todo mundo. Meu tipo de aldeão, sinceramente."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pl_08",
+      "text": {
+        "en_us": "{sound}. Dragons appear in the {mob_job}'s oldest books. Always big and fearsome. Accurate.",
+        "pt_br": "{sound}. Dragões aparecem nos livros mais velhos do {mob_job}. Sempre grandes e temidos. Correto."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "librarian",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ps_01",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! You can hear the hammer from far away. Clang, clang!",
+        "pt_br": "{sound}! Um {mob_job}! Dá pra ouvir o martelo de longe. Clang, clang!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ]
+      }
+    },
+    {
+      "id": "ps_02",
+      "text": {
+        "en_us": "{sound}! The {mob_job}'s furnace! I could make it hotter than ever. Let me help, let me help!",
+        "pt_br": "{sound}! A fornalha do {mob_job}! Eu deixava ela mais quente do que nunca. Deixa eu ajudar, deixa!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ps_03",
+      "text": {
+        "en_us": "{sound}. The {mob_job} works with iron all day. I wonder if they'd think I'm a nice piece of metal.",
+        "pt_br": "{sound}. O {mob_job} mexe com ferro o dia todo. Será que ele ia me achar um bom pedaço de metal?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "type": "steel"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ps_04",
+      "text": {
+        "en_us": "{sound}... it's so hot near the {mob_job}'s workshop. I'm melting a bit. Can we move?",
+        "pt_br": "{sound}... tá muito quente perto da oficina do {mob_job}. Tô derretendo um pouco. Dá pra sair?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "type": "ice"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ps_05",
+      "text": {
+        "en_us": "{sound}! Hiss! That's the sound when the {mob_job} cools the metal in water. I can make that sound too!",
+        "pt_br": "{sound}! Tsss! É o som de quando o {mob_job} esfria o metal na água. Eu também sei fazer esse som!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ps_06",
+      "text": {
+        "en_us": "{sound}. All that banging. Does the {mob_job} ever rest? Some of us need a nap.",
+        "pt_br": "{sound}. Essa batedeira toda. O {mob_job} nunca descansa? Tem gente aqui que precisa de um cochilo."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ps_07",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! Good weapons and good armor for you, {trainer}. Then we both fight better!",
+        "pt_br": "{sound}! Um {mob_job}! Arma boa e armadura boa pra você, {trainer}. Aí nós dois lutamos melhor!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ps_08",
+      "text": {
+        "en_us": "{sound}! The {mob_job}'s fire is so big! And the hammer is so loud! (>_<)",
+        "pt_br": "{sound}! O fogo do {mob_job} é tão grande! E o martelo é tão alto! (>_<)"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ps_09",
+      "text": {
+        "en_us": "{sound}. Our village has its own {mob_job}. That's how you know it's a good village.",
+        "pt_br": "{sound}. Nossa vila tem o próprio {mob_job}. É assim que se sabe que é uma vila boa."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": [
+          "armorer",
+          "weaponsmith",
+          "toolsmith"
+        ],
+        "home_village": "inside"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pc_01",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. They smell of strange potions and old candles.",
+        "pt_br": "{sound}. Um {mob_job}. Têm cheiro de poção estranha e vela velha."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric"
+      }
+    },
+    {
+      "id": "pc_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job} always gives me a funny look. Like they know exactly what I am. Hehe.",
+        "pt_br": "{sound}. O {mob_job} sempre me olha estranho. Como se soubesse exatamente o que eu sou. Hehe."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pc_03",
+      "text": {
+        "en_us": "{sound}. The {mob_job}'s house feels peaceful. Something gentle lives in that brewing stand.",
+        "pt_br": "{sound}. A casa do {mob_job} transmite paz. Tem alguma coisa calma morando naquele suporte de poções."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric",
+        "type": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pc_04",
+      "text": {
+        "en_us": "{sound}~ The {mob_job} heals villagers like a Pokémon Center heals us. That's a kind job.",
+        "pt_br": "{sound}~ O {mob_job} cura os aldeões que nem o Centro Pokémon cura a gente. Que trabalho bonito."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric",
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pc_05",
+      "text": {
+        "en_us": "{sound}. Some of the {mob_job}'s potions smell like my own poison. I wonder what they're for.",
+        "pt_br": "{sound}. Algumas poções do {mob_job} têm cheiro do meu veneno. Fico pensando pra que servem."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric",
+        "type": "poison"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pc_06",
+      "text": {
+        "en_us": "{sound}. The {mob_job} stares at me like I'm a bad omen. I'm Dark type, not a curse.",
+        "pt_br": "{sound}. O {mob_job} me encara como se eu fosse mau agouro. Sou do tipo Sombrio, não uma maldição."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cleric",
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pfi_01",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! Smells like the river and fresh catch.",
+        "pt_br": "{sound}! Um {mob_job}! Tem cheiro de rio e de pescaria fresca."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman"
+      }
+    },
+    {
+      "id": "pfi_02",
+      "text": {
+        "en_us": "{sound}... a {mob_job}. I swim, but I'm not a fish. Please tell them I'm not a fish, {trainer}.",
+        "pt_br": "{sound}... um {mob_job}. Eu nado, mas não sou peixe. Por favor, avisa pra ele que eu não sou peixe, {trainer}."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pfi_03",
+      "text": {
+        "en_us": "{sound}! The {mob_job} has fish! I can smell it from here! Be my friend, {mob_job}!",
+        "pt_br": "{sound}! O {mob_job} tem peixe! Sinto o cheiro daqui! Seja meu amigo, {mob_job}!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "body": "feline"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pfi_04",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! I'm not going near that barrel. Not ever.",
+        "pt_br": "{sound}! Um {mob_job}! Não chego perto daquele barril. Nunca."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "body": "fish"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pfi_05",
+      "text": {
+        "en_us": "{sound}. Fish keep better when cold. The {mob_job} should hire me. I'm the best icebox around.",
+        "pt_br": "{sound}. Peixe dura mais no frio. O {mob_job} devia me contratar. Sou a melhor caixa de gelo da região."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "type": "ice"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pfi_06",
+      "text": {
+        "en_us": "{sound_long}. The {mob_job} sits by the water and waits. Not everyone can do that. I can.",
+        "pt_br": "{sound_long}. O {mob_job} senta na beira da água e espera. Nem todo mundo consegue. Eu consigo."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pfi_07",
+      "text": {
+        "en_us": "{sound}! I could catch fish for the {mob_job} with one zap! ...They said no. They always say no.",
+        "pt_br": "{sound}! Eu pegava peixe pro {mob_job} com um choquinho! ...Ele disse não. Sempre diz não."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fisherman",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pfl_01",
+      "text": {
+        "en_us": "{sound}! A {mob_job}. Arrows, bows, sticks everywhere. They're always busy sharpening something.",
+        "pt_br": "{sound}! Um {mob_job}. Flecha, arco, graveto pra todo lado. Tão sempre afiando alguma coisa."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fletcher"
+      }
+    },
+    {
+      "id": "pfl_02",
+      "text": {
+        "en_us": "{sound}... the {mob_job} uses feathers for arrows. Where do the feathers come from? I'm not asking.",
+        "pt_br": "{sound}... o {mob_job} usa pena nas flechas. De onde vêm as penas? Não vou perguntar."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fletcher",
+        "type": "flying",
+        "body": "bird"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pfl_03",
+      "text": {
+        "en_us": "{sound}... so many sticks at the {mob_job}'s house. Poor trees. At least they become something useful.",
+        "pt_br": "{sound}... quanto graveto na casa do {mob_job}. Coitadas das árvores. Pelo menos viram coisa útil."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fletcher",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "pfl_04",
+      "text": {
+        "en_us": "{sound}. Good arrows from the {mob_job} and you won't miss, {trainer}. I'll handle whatever gets close.",
+        "pt_br": "{sound}. Flecha boa do {mob_job} e você não erra, {trainer}. O que chegar perto eu resolvo."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fletcher",
+        "type": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "pfl_05",
+      "text": {
+        "en_us": "{sound}! If I hide in the {mob_job}'s target, will they still aim at it? Let's not find out.",
+        "pt_br": "{sound}! Se eu me esconder no alvo do {mob_job}, ele ainda mira? Melhor não descobrir."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "fletcher",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "psh_01",
+      "text": {
+        "en_us": "{sound}~ A {mob_job}. They smell like wool and grass. Soft smells.",
+        "pt_br": "{sound}~ Um {mob_job}. Tem cheiro de lã e de grama. Cheiro macio."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "shepherd"
+      }
+    },
+    {
+      "id": "psh_02",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! I could herd sheep, you know. It's in my instincts. Round them up, nice and tidy!",
+        "pt_br": "{sound}! Um {mob_job}! Eu sei pastorear ovelha, sabia? Tá no meu instinto. Junto tudo, bem arrumadinho!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "shepherd",
+        "body": "canine"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "psh_03",
+      "text": {
+        "en_us": "{sound}... the {mob_job} has shears. I'm fluffy. I'm walking the other way now.",
+        "pt_br": "{sound}... o {mob_job} tem tesoura. Eu sou fofo. Tô indo pro outro lado agora."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "shepherd",
+        "body": "sheep"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "psh_04",
+      "text": {
+        "en_us": "{sound}... wool and fire don't mix. I'll keep my flame small near the {mob_job}'s loom.",
+        "pt_br": "{sound}... lã e fogo não combinam. Vou deixar minha chama pequena perto do tear do {mob_job}."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "shepherd",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "psh_05",
+      "text": {
+        "en_us": "{sound}~ The {mob_job} dyes the wool in all colors. Pink is the best one. Obviously.",
+        "pt_br": "{sound}~ O {mob_job} tinge a lã de todas as cores. Rosa é a melhor. Óbvio."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "shepherd",
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pb_01",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. Their house always smells of smoke. Strong smell.",
+        "pt_br": "{sound}. Um {mob_job}. A casa dele sempre tem cheiro de fumaça. Cheiro forte."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "butcher"
+      }
+    },
+    {
+      "id": "pb_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job} uses a smoker. Slow fire, steady heat. I know how hard that is to keep.",
+        "pt_br": "{sound}. O {mob_job} usa defumador. Fogo lento, calor constante. Sei como é difícil manter isso."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "butcher",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pb_03",
+      "text": {
+        "en_us": "{sound}... the {mob_job}'s house is smoky and dark. Can we go play somewhere else? (・_・;)",
+        "pt_br": "{sound}... a casa do {mob_job} é escura e cheia de fumaça. A gente pode brincar em outro lugar? (・_・;)"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "butcher",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pb_04",
+      "text": {
+        "en_us": "{sound}. Every village needs someone to feed it. The {mob_job} does that. Hard work.",
+        "pt_br": "{sound}. Toda vila precisa de alguém que alimente ela. O {mob_job} faz isso. Trabalho duro."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "butcher",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pb_05",
+      "text": {
+        "en_us": "{sound}... I don't like how the {mob_job} looks at me. Let's go, {trainer}. Now.",
+        "pt_br": "{sound}... não gosto do jeito que o {mob_job} me olha. Vamos, {trainer}. Agora."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "butcher",
+        "body": [
+          "bovine",
+          "sheep",
+          "goat"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pca_01",
+      "text": {
+        "en_us": "{sound}! A {mob_job}! They draw the whole world on paper. Even places we haven't been yet!",
+        "pt_br": "{sound}! Um {mob_job}! Ele desenha o mundo inteiro no papel. Até lugar que a gente ainda não foi!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cartographer"
+      }
+    },
+    {
+      "id": "pca_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job} draws maps. I just fly up and look. Same thing, less paper.",
+        "pt_br": "{sound}. O {mob_job} desenha mapa. Eu só voo e olho. Mesma coisa, menos papel."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cartographer",
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pca_03",
+      "text": {
+        "en_us": "{sound}! The {mob_job} sells maps to hidden places! Ocean temples, big mansions! Let's buy one!",
+        "pt_br": "{sound}! O {mob_job} vende mapa de lugar escondido! Templo no mar, mansão enorme! Vamos comprar um!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cartographer",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pca_04",
+      "text": {
+        "en_us": "{sound}. Does the {mob_job}'s map show where Pokémon live? It should. That's the important part.",
+        "pt_br": "{sound}. O mapa do {mob_job} mostra onde os Pokémon moram? Devia. Essa é a parte importante."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cartographer",
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pca_05",
+      "text": {
+        "en_us": "{sound}. I always know where we are without a map. But I won't tell the {mob_job}. Let them have their job.",
+        "pt_br": "{sound}. Eu sempre sei onde a gente tá sem mapa. Mas não vou contar pro {mob_job}. Deixa ele ter o trabalho dele."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "cartographer",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "plw_01",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. Their workplace has a big cauldron and smells like old boots.",
+        "pt_br": "{sound}. Um {mob_job}. O trabalho dele tem um caldeirão grande e cheiro de bota velha."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "leatherworker"
+      }
+    },
+    {
+      "id": "plw_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job}'s cauldron has water. Not the good kind. I'll pass.",
+        "pt_br": "{sound}. O caldeirão do {mob_job} tem água. Não da boa. Dispenso."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "leatherworker",
+        "type": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "plw_03",
+      "text": {
+        "en_us": "{sound}... a {mob_job}. I'm not going in there. You know why.",
+        "pt_br": "{sound}... um {mob_job}. Eu não entro ali. Você sabe por quê."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "leatherworker",
+        "body": "bovine"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "plw_04",
+      "text": {
+        "en_us": "{sound}. The {mob_job} makes saddles and horse armor. They help horses travel safe. That's nice.",
+        "pt_br": "{sound}. O {mob_job} faz sela e armadura de cavalo. Ajuda os cavalos a viajarem seguros. Que bom."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "leatherworker",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pm_01",
+      "text": {
+        "en_us": "{sound}. A {mob_job}. Stone, clay, bricks. They build the walls that keep villages standing.",
+        "pt_br": "{sound}. Um {mob_job}. Pedra, argila, tijolo. Ele faz os muros que mantêm as vilas de pé."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "mason"
+      }
+    },
+    {
+      "id": "pm_02",
+      "text": {
+        "en_us": "{sound}. The {mob_job} works with stone. Stone works with me. We'd make a good team.",
+        "pt_br": "{sound}. O {mob_job} trabalha com pedra. A pedra trabalha comigo. A gente ia fazer um bom time."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "mason",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pm_03",
+      "text": {
+        "en_us": "{sound}... the {mob_job} keeps looking at me like I'm building material. I'm not a brick!",
+        "pt_br": "{sound}... o {mob_job} fica me olhando como se eu fosse material de obra. Eu não sou tijolo!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "mason",
+        "type": "rock"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pm_04",
+      "text": {
+        "en_us": "{sound}! The {mob_job} has colored clay! Can I roll in the clay? Just once!",
+        "pt_br": "{sound}! O {mob_job} tem argila colorida! Posso rolar na argila? Só uma vez!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "mason",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pn_01",
+      "text": {
+        "en_us": "{sound}. That villager has no job yet. Looking for a workstation, I think.",
+        "pt_br": "{sound}. Aquele aldeão ainda não tem trabalho. Tá procurando um posto de trabalho, acho."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "none"
+      }
+    },
+    {
+      "id": "pn_02",
+      "text": {
+        "en_us": "{sound}~ No job yet? Don't worry, villager. We'll find you a workstation. Right, {trainer}?",
+        "pt_br": "{sound}~ Ainda sem trabalho? Não se preocupa, aldeão. A gente acha um posto pra você. Né, {trainer}?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "none",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pn_03",
+      "text": {
+        "en_us": "{sound}! That villager is free! Let's place a lectern and see what happens!",
+        "pt_br": "{sound}! Aquele aldeão tá livre! Vamos colocar um atril e ver o que acontece!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "none",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pn_04",
+      "text": {
+        "en_us": "{sound_long}. A villager without a job, wandering. I know that feeling. Before I met you, I was like that.",
+        "pt_br": "{sound_long}. Um aldeão sem trabalho, vagando. Conheço essa sensação. Antes de te conhecer, eu era assim."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "none",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pn_05",
+      "text": {
+        "en_us": "{sound}. No workstation, no work. Just walking around getting in the way. Typical.",
+        "pt_br": "{sound}. Sem posto, sem trabalho. Só andando por aí atrapalhando. Típico."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "none",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pnw_01",
+      "text": {
+        "en_us": "{sound}. The one in the green coat never takes a job. Just walks around, happy.",
+        "pt_br": "{sound}. O de casaco verde nunca pega trabalho. Só anda por aí, feliz."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "nitwit"
+      }
+    },
+    {
+      "id": "pnw_02",
+      "text": {
+        "en_us": "{sound}! The green coat villager doesn't work and nobody bothers them. That's my dream!",
+        "pt_br": "{sound}! O aldeão de casaco verde não trabalha e ninguém incomoda. Esse é meu sonho!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "nitwit",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pnw_03",
+      "text": {
+        "en_us": "{sound}... the green coat one just wanders and naps. We understand each other.",
+        "pt_br": "{sound}... o de casaco verde só vaga e cochila. A gente se entende."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "nitwit",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pnw_04",
+      "text": {
+        "en_us": "{sound}. Look at that one. Not a single trade, not a single task. Just snacks and wandering. Useless.",
+        "pt_br": "{sound}. Olha aquele. Nenhuma troca, nenhuma tarefa. Só lanche e passeio. Inútil."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "nitwit",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pnw_05",
+      "text": {
+        "en_us": "{sound}~ Not everyone needs a job to belong. The green coat villager is part of the village too.",
+        "pt_br": "{sound}~ Nem todo mundo precisa de trabalho pra pertencer. O aldeão de casaco verde também faz parte da vila."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_profession": "nitwit",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pjm_01",
+      "text": {
+        "en_us": "{sound}! That villager has a shiny badge on the belt. A master at their job!",
+        "pt_br": "{sound}! Aquele aldeão tem um distintivo brilhante no cinto. Mestre no que faz!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_job_level": "master"
+      }
+    },
+    {
+      "id": "pjm_02",
+      "text": {
+        "en_us": "{sound}. A master {mob_job}. Respect. I'm a master too. Of being me.",
+        "pt_br": "{sound}. Um {mob_job} mestre. Respeito. Eu também sou mestre. Em ser eu."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_job_level": "master",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pjm_03",
+      "text": {
+        "en_us": "{sound}. A master {mob_job}. Years of the same work, done perfectly. I admire that kind of focus.",
+        "pt_br": "{sound}. Um {mob_job} mestre. Anos do mesmo trabalho, feito com perfeição. Admiro esse tipo de foco."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_job_level": "master",
+        "type": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pjn_01",
+      "text": {
+        "en_us": "{sound}. That {mob_job} is new at it. Still a plain belt. Everyone starts somewhere.",
+        "pt_br": "{sound}. Esse {mob_job} é novato. Ainda com cinto simples. Todo mundo começa de algum lugar."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_job_level": "novice",
+        "mob_profession": [
+          "armorer",
+          "butcher",
+          "cartographer",
+          "cleric",
+          "farmer",
+          "fisherman",
+          "fletcher",
+          "leatherworker",
+          "librarian",
+          "mason",
+          "shepherd",
+          "toolsmith",
+          "weaponsmith"
+        ]
+      }
+    },
+    {
+      "id": "pjn_02",
+      "text": {
+        "en_us": "{sound}. A new {mob_job}. Like me in my first battles. We both have a long way to go.",
+        "pt_br": "{sound}. Um {mob_job} novato. Que nem eu nas primeiras batalhas. Nós dois temos muito caminho pela frente."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_job_level": "novice",
+        "mob_profession": [
+          "armorer",
+          "butcher",
+          "cartographer",
+          "cleric",
+          "farmer",
+          "fisherman",
+          "fletcher",
+          "leatherworker",
+          "librarian",
+          "mason",
+          "shepherd",
+          "toolsmith",
+          "weaponsmith"
+        ],
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "pwt_01",
+      "text": {
+        "en_us": "{sound}! The wandering trader! With llamas! They always have strange plants to sell.",
+        "pt_br": "{sound}! O vendedor ambulante! Com lhamas! Ele sempre tem planta estranha pra vender."
+      },
+      "when": {
+        "mob_kind": "wandering_trader"
+      }
+    },
+    {
+      "id": "pwt_02",
+      "text": {
+        "en_us": "{sound}. A wandering trader in our village again. Our villagers watch them like we'd watch a wild Pokémon.",
+        "pt_br": "{sound}. Um vendedor ambulante na nossa vila de novo. Nossos aldeões olham pra ele que nem a gente olha um Pokémon selvagem."
+      },
+      "when": {
+        "mob_kind": "wandering_trader",
+        "home_village": "inside"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pwt_03",
+      "text": {
+        "en_us": "{sound}. Watch the llamas, {trainer}. They spit. I've seen it. Twice.",
+        "pt_br": "{sound}. Cuidado com as lhamas, {trainer}. Elas cospem. Eu vi. Duas vezes."
+      },
+      "when": {
+        "mob_kind": "wandering_trader",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "pwt_04",
+      "text": {
+        "en_us": "{sound}! The trader sells seeds and saplings from far away! New plants! I want to smell them all!",
+        "pt_br": "{sound}! O vendedor vende semente e muda de longe! Planta nova! Quero cheirar todas!"
+      },
+      "when": {
+        "mob_kind": "wandering_trader",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

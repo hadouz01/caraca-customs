@@ -1,0 +1,143 @@
+{
+  "lines": [
+    {
+      "id": "ug_01",
+      "text": {
+        "en_us": "{sound}. Listen, {trainer}. Water dripping somewhere deep. And the walls go on and on.",
+        "pt_br": "{sound}. Escuta, {trainer}. Água pingando em algum lugar lá no fundo. E as paredes não acabam."
+      },
+      "when": {
+        "place": "underground",
+        "not_dislikes": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ug_02",
+      "text": {
+        "en_us": "{sound}. Down here it's always the same, day or night. Cool and quiet.",
+        "pt_br": "{sound}. Aqui embaixo é sempre igual, dia ou noite. Fresquinho e quieto."
+      },
+      "when": {
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ug_03",
+      "text": {
+        "en_us": "{sound}. That was a hiss. Or water. Probably water. Keep the torch close, {trainer}.",
+        "pt_br": "{sound}. Aquilo foi um chiado. Ou água. Provavelmente água. Deixa a tocha perto, {trainer}."
+      },
+      "when": {
+        "place": "underground"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wt_01",
+      "text": {
+        "en_us": "{sound}! Splash! The water is just right!",
+        "pt_br": "{sound}! Tchibum! A água tá na medida!"
+      },
+      "when": {
+        "place": "water",
+        "not_dislikes": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "wt_02",
+      "text": {
+        "en_us": "{sound}~ Floating is nice. {trainer}, let the water hold you for a while.",
+        "pt_br": "{sound}~ Boiar é bom. {trainer}, deixa a água te segurar um pouco."
+      },
+      "when": {
+        "place": "water",
+        "not_dislikes": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nt_01",
+      "text": {
+        "en_us": "{sound}... the ground is red, the sky is red, the air burns my nose. I don't like it here.",
+        "pt_br": "{sound}... o chão é vermelho, o céu é vermelho, o ar queima o focinho. Não gosto daqui."
+      },
+      "when": {
+        "dimension": "nether",
+        "not_likes": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nt_02",
+      "text": {
+        "en_us": "{sound}. Rivers of lava and floating mushrooms. This place follows its own rules.",
+        "pt_br": "{sound}. Rio de lava e cogumelo flutuando. Esse lugar segue suas próprias regras."
+      },
+      "when": {
+        "dimension": "nether"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "nt_03",
+      "text": {
+        "en_us": "{sound}. No water, no grass, no rain. Just heat. Let's find the portal home, {trainer}.",
+        "pt_br": "{sound}. Sem água, sem grama, sem chuva. Só calor. {trainer}, vamos achar o portal de volta."
+      },
+      "when": {
+        "dimension": "nether",
+        "not_likes": "nether"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "en_01",
+      "text": {
+        "en_us": "{sound}... no sun, no moon, no sound. Just the void around us. Don't go near the edge, {trainer}.",
+        "pt_br": "{sound}... sem sol, sem lua, sem som. Só o vazio em volta. Não chega perto da beirada, {trainer}."
+      },
+      "when": {
+        "dimension": "end",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "en_02",
+      "text": {
+        "en_us": "{sound}. Pale stone, purple towers, and those tall ones staring at nothing. A strange, quiet land.",
+        "pt_br": "{sound}. Pedra clara, torres roxas e aqueles altos olhando pro nada. Uma terra estranha e quieta."
+      },
+      "when": {
+        "dimension": "end"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

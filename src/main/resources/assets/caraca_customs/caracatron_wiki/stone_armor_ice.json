@@ -1,0 +1,91 @@
+{
+  "category": "explanation",
+  "group": "stone_armor",
+  "tier": "advanced",
+  "subject": "caraca_customs:ice_stone_chestplate",
+  "order": 50,
+  "title": {
+    "en_us": "Ice Stone Armor",
+    "pt_br": "Armadura de Pedra de Gelo"
+  },
+  "content": [
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/stone_armor_ice.png",
+      "width": 240,
+      "height": 52
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Effects",
+        "pt_br": "Efeitos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **Walk on water**: water freezes into frosted ice under your feet as you walk, in a circle around you, and melts a few seconds later.\n• **Powder snow can't hurt you**: it doesn't freeze you or deal damage.",
+        "pt_br": "• **Ande sobre a água**: a água vira gelo fosco sob seus pés enquanto você anda, num círculo ao seu redor, e derrete alguns segundos depois.\n• **A neve fofa não machuca**: ela não te congela nem causa dano."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Two pieces** of the set turn every effect on, and every set also gives **5 more hearts** (10 health). **Any piece** lights the place up like a **{item:minecraft:torch}**, and **four pieces**, even from different sets, shine as bright as the **{item:caraca_customs:caracatron_3000}**. It protects like netherite. It **never breaks**: at its last point of durability it stops protecting and gives no effects until it's repaired on an **{item:minecraft:anvil}** with **{item:minecraft:netherite_ingot}** (each one brings back a third, so 3 make it like new).",
+        "pt_br": "**Duas peças** do conjunto ligam todos os efeitos, e todo conjunto também dá **5 corações a mais** (10 de vida). **Qualquer peça** ilumina como uma **{item:minecraft:torch}**, e **quatro peças**, mesmo de conjuntos diferentes, brilham tanto quanto o **{item:caraca_customs:caracatron_3000}**. Ela protege como netherita. Ela **nunca quebra**: no último ponto de durabilidade para de proteger e não dá efeito nenhum até ser consertada numa **{item:minecraft:anvil}** com **{item:minecraft:netherite_ingot}** (cada um recupera um terço, então 3 a deixam nova)."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Tip: it works like Frost Walker, so a lake becomes a shortcut.",
+        "pt_br": "Dica: funciona como Passos Gelados, então um lago vira atalho."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Crafting",
+        "pt_br": "Criação"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A netherite piece and **2× {item:cobblemon:ice_stone}** on a **{item:minecraft:smithing_table}**, with no template.",
+        "pt_br": "Uma peça de netherita e **2× {item:cobblemon:ice_stone}** numa **{item:minecraft:smithing_table}**, sem molde."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "crafting",
+      "layout": "smithing",
+      "show_name": true,
+      "grid": [
+        ["minecraft:netherite_helmet", "minecraft:netherite_chestplate", "minecraft:netherite_leggings", "minecraft:netherite_boots"],
+        "cobblemon:ice_stone"
+      ],
+      "result": [
+        "caraca_customs:ice_stone_helmet",
+        "caraca_customs:ice_stone_chestplate",
+        "caraca_customs:ice_stone_leggings",
+        "caraca_customs:ice_stone_boots"
+      ]
+    }
+  ]
+}

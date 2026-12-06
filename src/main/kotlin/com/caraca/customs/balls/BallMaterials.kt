@@ -21,7 +21,7 @@ import net.minecraft.tags.TagLoader
  * recipe using the Ultra material.
  *
  * @author hadouz01
- * @since 1.42.0
+ * @since 1.7.7
  */
 object BallMaterials {
 

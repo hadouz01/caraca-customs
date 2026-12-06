@@ -8,8 +8,6 @@ import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.util.FormattedCharSequence
-import java.math.BigDecimal
-import java.math.RoundingMode
 
 /**
  * Lines of the drops page: every item the species drops, by icon, with its amount and chance, then the forms that drop
@@ -19,7 +17,7 @@ import java.math.RoundingMode
  * ([CaracatronInfoLine.link]). With Pasture Loot, each chance is followed by whether pastures drop the item.
  *
  * @author hadouz01
- * @since 1.26.0
+ * @since 1.7.5
  */
 object CaracatronDropText {
 
@@ -62,7 +60,7 @@ object CaracatronDropText {
         }
 
         if (pastureLoot != null && pastureLoot.chancePerMinute >= 0) {
-            out.add(tr("pasture_chance", percent(pastureLoot.chancePerMinute * 100)))
+            out.add(tr("pasture_chance", CaracatronSpawnText.percent(pastureLoot.chancePerMinute * 100)))
             out.space()
         }
 
@@ -72,7 +70,7 @@ object CaracatronDropText {
             if (group.entries.isEmpty()) out.add(tr("form_none"))
 
             group.entries.forEach { entry ->
-                val text = tr("entry", quantity(entry), percent(entry.percentage.toDouble()))
+                val text = tr("entry", quantity(entry), CaracatronSpawnText.percent(entry.percentage.toDouble()))
                 pastureLoot?.let { text.append(" ").append(pastureTag(entry.item in it.blacklist)) }
                 if (entry.item in matched) text.withStyle { it.withBold(true).withColor(matchColor) }
                 if (entry.item == hovered) text.withStyle(ChatFormatting.UNDERLINE)
@@ -118,13 +116,6 @@ object CaracatronDropText {
     private fun quantity(entry: ItemDropEntry): String {
         val range = entry.quantityRange ?: return entry.quantity.toString()
         return if (range.first == range.last) range.first.toString() else "${range.first}-${range.last}"
-    }
-
-    /**
-     * Writes a percentage with up to two decimals, like `2.5%` or `100%`.
-     */
-    private fun percent(value: Double): String {
-        return BigDecimal(value).setScale(2, RoundingMode.HALF_UP).stripTrailingZeros().toPlainString() + "%"
     }
 
     private fun tr(key: String, vararg args: Any): MutableComponent = Component.translatable("$KEY.$key", *args)

@@ -26,7 +26,7 @@ import net.minecraft.resources.ResourceLocation
  * @property levels Level range written in the spawn file, `null` when it has none.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 data class CaracatronSpawnEntry(
     val bucket: String,
@@ -97,11 +97,12 @@ data class CaracatronSpawnEntry(
  *
  * @property item Item identifier, the first item that fits the ingredient.
  * @property count How many slots of the recipe take it.
+ * @property foods Whether the ingredient accepts several items that are all foods, shown as one name.
  *
  * @author hadouz01
- * @since 1.15.0
+ * @since 1.7.1
  */
-data class CaracatronSnackIngredient(val item: ResourceLocation, val count: Int) {
+data class CaracatronSnackIngredient(val item: ResourceLocation, val count: Int, val foods: Boolean = false) {
 
     /**
      * Writes this ingredient to a buffer.
@@ -111,6 +112,7 @@ data class CaracatronSnackIngredient(val item: ResourceLocation, val count: Int)
     fun write(buf: FriendlyByteBuf) {
         buf.writeResourceLocation(item)
         buf.writeVarInt(count)
+        buf.writeBoolean(foods)
     }
 
     companion object {
@@ -122,7 +124,8 @@ data class CaracatronSnackIngredient(val item: ResourceLocation, val count: Int)
          */
         fun read(buf: FriendlyByteBuf): CaracatronSnackIngredient = CaracatronSnackIngredient(
             item = buf.readResourceLocation(),
-            count = buf.readVarInt()
+            count = buf.readVarInt(),
+            foods = buf.readBoolean()
         )
     }
 }
@@ -136,7 +139,7 @@ data class CaracatronSnackIngredient(val item: ResourceLocation, val count: Int)
  * @property value Weight multiplier of `typing` and `egg_group` effects, or the lure tier of `rarity_bucket` effects.
  *
  * @author hadouz01
- * @since 1.15.0
+ * @since 1.7.1
  */
 data class CaracatronSnackSeasoning(val item: ResourceLocation, val effect: String, val target: String, val value: Float) {
 
@@ -177,16 +180,18 @@ data class CaracatronSnackSeasoning(val item: ResourceLocation, val effect: Stri
  * @property grid Slots row by row, `null` for empty ones. Crafting table and Campfire Pot recipes always fill a 3 × 3
  * grid, shaped ones keeping their layout from the top left; the others list their ingredients in rows of 3.
  * @property count How many items the recipe makes.
+ * @property alternatives Every item each grid slot accepts when it accepts several (a tag), empty for the other slots.
  *
  * @author hadouz01
- * @since 1.35.0
+ * @since 1.7.6
  */
 data class CaracatronRecipe(
     val type: String,
     val ingredients: List<CaracatronSnackIngredient>,
     val width: Int,
     val grid: List<ResourceLocation?>,
-    val count: Int
+    val count: Int,
+    val alternatives: List<List<ResourceLocation>> = emptyList()
 ) {
 
     /**
@@ -200,6 +205,7 @@ data class CaracatronRecipe(
         buf.writeVarInt(width)
         buf.writeCollection(grid) { out, slot -> out.writeNullable(slot) { slotOut, id -> slotOut.writeResourceLocation(id) } }
         buf.writeVarInt(count)
+        buf.writeCollection(alternatives) { out, slot -> out.writeCollection(slot) { slotOut, id -> slotOut.writeResourceLocation(id) } }
     }
 
     companion object {
@@ -214,7 +220,8 @@ data class CaracatronRecipe(
             ingredients = buf.readList(CaracatronSnackIngredient::read),
             width = buf.readVarInt(),
             grid = buf.readList { it.readNullable { slot -> slot.readResourceLocation() } },
-            count = buf.readVarInt()
+            count = buf.readVarInt(),
+            alternatives = buf.readList { slot -> slot.readList { id -> id.readResourceLocation() } }
         )
     }
 }
@@ -230,7 +237,7 @@ data class CaracatronRecipe(
  * nothing makes it.
  *
  * @author hadouz01
- * @since 1.23.0
+ * @since 1.7.4
  */
 data class CaracatronItemSource(
     val item: ResourceLocation,
@@ -278,6 +285,7 @@ data class CaracatronItemSource(
  * with a Poké Snack.
  *
  * @property species Species the spawns belong to.
+ * @property form Form the spawns belong to when it has a slot of its own, empty for the species' slot.
  * @property firstTier First tier the species spawns in, or `0` when no tier lets it spawn.
  * @property tierMultiplier Spawn rate multiplier at the tier shown on the screen.
  * @property tierLevels Levels natural spawns roll at that tier, `null` while tier spawn levels are off.
@@ -286,12 +294,14 @@ data class CaracatronItemSource(
  * @property baitRecipe Campfire Pot recipe of the Poké Bait (fishing bait), `null` when none was found.
  * @property snackSeasonings Seasonings whose bait effects favor the species.
  * @property itemSources How to get every item of the Poké Snack tab.
+ * @property evolutions Every evolution of the species' evolution line, from its first stage.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 data class CaracatronSpawnInfoPayload(
     val species: ResourceLocation,
+    val form: String,
     val firstTier: Int,
     val tierMultiplier: Float,
     val tierLevels: IntRange?,
@@ -299,13 +309,15 @@ data class CaracatronSpawnInfoPayload(
     val snackRecipe: CaracatronRecipe?,
     val baitRecipe: CaracatronRecipe?,
     val snackSeasonings: List<CaracatronSnackSeasoning>,
-    val itemSources: List<CaracatronItemSource>
+    val itemSources: List<CaracatronItemSource>,
+    val evolutions: List<CaracatronEvolutionStep>
 ) : CustomPacketPayload {
 
     override fun type(): CustomPacketPayload.Type<CaracatronSpawnInfoPayload> = TYPE
 
     private fun write(buf: RegistryFriendlyByteBuf) {
         buf.writeResourceLocation(species)
+        buf.writeUtf(form)
         buf.writeVarInt(firstTier)
         buf.writeFloat(tierMultiplier)
         buf.writeNullable(tierLevels) { out, range ->
@@ -317,6 +329,7 @@ data class CaracatronSpawnInfoPayload(
         buf.writeNullable(baitRecipe) { out, recipe -> recipe.write(out) }
         buf.writeCollection(snackSeasonings) { out, seasoning -> seasoning.write(out) }
         buf.writeCollection(itemSources) { out, source -> source.write(out) }
+        buf.writeCollection(evolutions) { out, step -> step.write(out) }
     }
 
     companion object {
@@ -331,7 +344,7 @@ data class CaracatronSpawnInfoPayload(
         val TYPE: CustomPacketPayload.Type<CaracatronSpawnInfoPayload> = CustomPacketPayload.Type(ID)
 
         /**
-         * Codec writing the tier data, every spawn entry and the Poké Snack data.
+         * Codec writing the tier data, every spawn entry, the Poké Snack data and the evolution line.
          */
         val CODEC: StreamCodec<RegistryFriendlyByteBuf, CaracatronSpawnInfoPayload> = StreamCodec.ofMember(
             CaracatronSpawnInfoPayload::write,
@@ -340,6 +353,7 @@ data class CaracatronSpawnInfoPayload(
 
         private fun read(buf: RegistryFriendlyByteBuf): CaracatronSpawnInfoPayload = CaracatronSpawnInfoPayload(
             species = buf.readResourceLocation(),
+            form = buf.readUtf(),
             firstTier = buf.readVarInt(),
             tierMultiplier = buf.readFloat(),
             tierLevels = buf.readNullable { it.readVarInt()..it.readVarInt() },
@@ -347,7 +361,8 @@ data class CaracatronSpawnInfoPayload(
             snackRecipe = buf.readNullable(CaracatronRecipe::read),
             baitRecipe = buf.readNullable(CaracatronRecipe::read),
             snackSeasonings = buf.readList(CaracatronSnackSeasoning::read),
-            itemSources = buf.readList(CaracatronItemSource::read)
+            itemSources = buf.readList(CaracatronItemSource::read),
+            evolutions = buf.readList(CaracatronEvolutionStep::read)
         )
     }
 }

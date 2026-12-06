@@ -1,0 +1,423 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}! Feel that wind, {trainer}? It's calling me up! Just one loop! Okay, three!",
+        "pt_br": "{sound}! Sente esse vento, {trainer}? Tá me chamando lá pra cima! Só uma volta! Tá, três!"
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. From up there, everything is small. Monsters, villages, problems. Even you. Sorry.",
+        "pt_br": "{sound}. Lá de cima, tudo é pequeno. Monstros, vilas, problemas. Até você. Desculpa."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. A storm is coming from the west. I can feel it in my feathers. Let's find shelter before evening.",
+        "pt_br": "{sound}. Tem uma tempestade vindo do oeste. Sinto nas minhas penas. Vamos achar abrigo antes do anoitecer."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Electric, Ice and Rock types knock me out of the sky. Painfully. I hold grudges.",
+        "pt_br": "{sound}. Tipos Elétrico, Gelo e Pedra me derrubam do céu. Doloridamente. Eu guardo rancor."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}~ Riding the warm air is like sleeping with your eyes open. Peaceful.",
+        "pt_br": "{sound}~ Planar no ar quente é como dormir de olhos abertos. Tranquilo."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Bug types see me and freeze. Hehe. I don't even want to eat them. Most days.",
+        "pt_br": "{sound}. Os tipos Inseto me veem e congelam. Hehe. Eu nem quero comer eles. Na maioria dos dias."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}! I saw a village from above, past the hills. Big one. Want to go see, {trainer}?",
+        "pt_br": "{sound}! Vi uma vila lá de cima, depois dos morros. Grande. Quer ir ver, {trainer}?"
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}... I miss the sky when we walk too long. My wings get restless.",
+        "pt_br": "{sound}... sinto falta do céu quando a gente anda muito tempo. Minhas asas ficam inquietas."
+      },
+      "when": {
+        "type": "flying"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Every tree is a chair. Every cliff is a balcony. The world is my house, {trainer}.",
+        "pt_br": "{sound}. Toda árvore é uma cadeira. Todo penhasco é uma varanda. O mundo é minha casa, {trainer}."
+      },
+      "when": {
+        "type": "flying"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ I could fly anywhere in the world. And I keep coming back to you. Funny how that works.",
+        "pt_br": "{sound}~ Eu podia voar pra qualquer lugar do mundo. E continuo voltando pra você. Engraçado como funciona."
+      },
+      "when": {
+        "type": "flying",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I flew ahead and checked the road. Safe. I'll check again in a bit. That's my job now.",
+        "pt_br": "{sound}. Voei na frente e conferi a estrada. Segura. Daqui a pouco confiro de novo. Agora esse é o meu trabalho."
+      },
+      "when": {
+        "type": "flying",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. I could just fly away, you know. I don't. But I could. Remember that, {trainer}.",
+        "pt_br": "{sound}. Eu podia simplesmente voar embora, sabia? Não voo. Mas podia. Lembra disso, {trainer}."
+      },
+      "when": {
+        "type": "flying",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I found a feather that fell off me. It's the prettiest one. It's yours now, {trainer}.",
+        "pt_br": "{sound}~ Achei uma pena que caiu de mim. É a mais bonita. Agora é sua, {trainer}."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Walking. Again. Like a common Diglett. Can I fly now, {trainer}? No? Great.",
+        "pt_br": "{sound}. Andando. De novo. Igual um Diglett qualquer. Posso voar agora, {trainer}? Não? Ótimo."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I dropped a pinecone on that Villager's head from way up high. Bonk! Hehe!",
+        "pt_br": "{sound}! Larguei uma pinha na cabeça daquele aldeão lá de cima. Bonk! Hehe!"
+      },
+      "when": {
+        "type": "flying",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. A small bird fell from its nest back there. I put it back. Its parents didn't even see.",
+        "pt_br": "{sound}. Um passarinho caiu do ninho lá atrás. Eu coloquei ele de volta. Os pais nem viram."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Higher! Faster! I want to touch the clouds today! All of them!",
+        "pt_br": "{sound}! Mais alto! Mais rápido! Quero tocar as nuvens hoje! Todas!"
+      },
+      "when": {
+        "type": "flying",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. From high enough, borders disappear. Villages, forests, all one thing. I think the sky knows something we don't.",
+        "pt_br": "{sound}. Do alto o bastante, as fronteiras somem. Vilas, florestas, tudo uma coisa só. Acho que o céu sabe algo que a gente não sabe."
+      },
+      "when": {
+        "type": "flying",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I flapped and my feet left the ground! For one second! I flew! I flew, {trainer}! (≧▽≦)",
+        "pt_br": "{sound}! Bati as asas e meus pés saíram do chão! Por um segundo! Eu voei! Eu voei, {trainer}! (≧▽≦)"
+      },
+      "when": {
+        "type": "flying",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've crossed these skies more times than I can count. They still surprise me. That's why I keep flying.",
+        "pt_br": "{sound_long}. Já cruzei esses céus mais vezes do que consigo contar. Eles ainda me surpreendem. É por isso que eu continuo voando."
+      },
+      "when": {
+        "type": "flying",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Heavy feathers. Lightning in the sky. No flying today. Today I'm a sad walking bird.",
+        "pt_br": "{sound}. Penas pesadas. Raio no céu. Nada de voar hoje. Hoje eu sou um pássaro triste que anda."
+      },
+      "when": {
+        "type": "flying",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! Clear sky, warm air! The thermals are perfect! Let me soar for a minute, {trainer}!",
+        "pt_br": "{sound}! Céu limpo, ar quente! As correntes de ar tão perfeitas! Me deixa planar um minuto, {trainer}!"
+      },
+      "when": {
+        "type": "flying",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}~ The sky is orange and pink. I wish you could see it from up there, {trainer}. It's even better.",
+        "pt_br": "{sound}~ O céu tá laranja e rosa. Queria que você visse lá de cima, {trainer}. É ainda melhor."
+      },
+      "when": {
+        "type": "flying",
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Ceiling. Walls. Ceiling. No sky anywhere. Let's not stay long, {trainer}.",
+        "pt_br": "{sound}. Teto. Parede. Teto. Nenhum céu em lugar nenhum. Vamos não ficar muito, {trainer}."
+      },
+      "when": {
+        "type": "flying",
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}! Mountain winds! Perfect for gliding! I'll meet you at the top, {trainer}!",
+        "pt_br": "{sound}! Vento de montanha! Perfeito pra planar! Te encontro lá no alto, {trainer}!"
+      },
+      "when": {
+        "type": "flying",
+        "biome": [
+          "mountain",
+          "hill",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. No wind here. No up or down. Just void. My wings don't know what to do.",
+        "pt_br": "{sound}. Sem vento aqui. Sem cima nem baixo. Só vazio. Minhas asas não sabem o que fazer."
+      },
+      "when": {
+        "type": "flying",
+        "dimension": "end"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! Free! Open air! Give me a second to stretch my wings, then I'm all yours!",
+        "pt_br": "{sound}! Livre! Ar livre! Me dá um segundo pra esticar as asas e aí pode contar comigo!"
+      },
+      "when": {
+        "type": "flying",
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} never even saw the dive! That's the view from above!",
+        "pt_br": "{sound}! {foe} nem viu o mergulho! Essa é a vista lá de cima!"
+      },
+      "when": {
+        "type": "flying",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} clipped my wings today. They'll heal. And next time I'll fly higher.",
+        "pt_br": "{sound}... {foe} cortou minhas asas hoje. Elas saram. E da próxima vez eu voo mais alto."
+      },
+      "when": {
+        "type": "flying",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my wings are so heavy, {trainer}. I can't lift off. Let me rest a little.",
+        "pt_br": "{sound}... minhas asas tão tão pesadas, {trainer}. Não consigo decolar. Me deixa descansar um pouco."
+      },
+      "when": {
+        "type": "flying",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

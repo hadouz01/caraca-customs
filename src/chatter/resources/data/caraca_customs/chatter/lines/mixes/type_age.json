@@ -1,0 +1,346 @@
+{
+  "lines": [
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ My little flame is warm! Want to feel, {trainer}? Careful! Hot hot! (≧◡≦)",
+        "pt_br": "{sound}~ Minha chaminha tá quentinha! Quer sentir, {trainer}? Cuidado! Quente quente! (≧◡≦)"
+      },
+      "when": {
+        "type": "fire",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}! Bubbles! I made bubbles! Pop pop! (ﾉ´ヮ`)ﾉ",
+        "pt_br": "{sound}! Bolhinhas! Eu fiz bolhinhas! Pop pop! (ﾉ´ヮ`)ﾉ"
+      },
+      "when": {
+        "type": "water",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ My leaf grew a tiny bit! {trainer}, look! Look! (｡♥‿♥｡)",
+        "pt_br": "{sound}~ Minha folhinha cresceu um pouquinho! {trainer}, olha! Olha! (｡♥‿♥｡)"
+      },
+      "when": {
+        "type": "grass",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}! Bzzt! Oopsie! I zapped myself again! Hehe! (>ω<)",
+        "pt_br": "{sound}! Bzzt! Opa! Me dei choquinho de novo! Hehe! (>ω<)"
+      },
+      "when": {
+        "type": "electric",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ Boo! ...Did I do it right, {trainer}? Was it scary? (・ω・)",
+        "pt_br": "{sound}~ Bu! ...Fiz direito, {trainer}? Deu medo? (・ω・)"
+      },
+      "when": {
+        "type": "ghost",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}~ I made a sparkle! {trainer}, it's a gift for you! ✧(｡•̀ᴗ-)✧",
+        "pt_br": "{sound}~ Fiz um brilhinho! {trainer}, é presente pra você! ✧(｡•̀ᴗ-)✧"
+      },
+      "when": {
+        "type": "fairy",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... I'm small and wiggly. Please don't step on me, {trainer}! (・_・;)",
+        "pt_br": "{sound}... sou pequenininh{s:o|a|e} e molenguinh{s:o|a|e}. Por favor, não pisa em mim, {trainer}! (・_・;)"
+      },
+      "when": {
+        "type": "bug",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}~ I made a snowflake! It's shaped like a heart! Kind of! (◕ᴗ◕✿)",
+        "pt_br": "{sound}~ Fiz um floquinho de neve! Tem formato de coração! Mais ou menos! (◕ᴗ◕✿)"
+      },
+      "when": {
+        "type": "ice",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! I'm just a normal baby! Normal babies are the cutest! (^▽^)",
+        "pt_br": "{sound}! Eu sou só um bebê normal! Bebês normais são os mais fofos! (^▽^)"
+      },
+      "when": {
+        "type": "normal",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}~ I can hear you thinking about snacks, {trainer}! Me too! (๑˃̵ᴗ˂̵)",
+        "pt_br": "{sound}~ Eu ouço você pensando em lanchinho, {trainer}! Eu também! (๑˃̵ᴗ˂̵)"
+      },
+      "when": {
+        "type": "psychic",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound_long}. My flame burns lower now, but it burns longer. Such is wisdom.",
+        "pt_br": "{sound_long}. Minha chama queima mais baixo agora, mas queima por mais tempo. Isso é sabedoria."
+      },
+      "when": {
+        "type": "fire",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound_long}. I have seen rivers change their course a dozen times. Patience shapes everything.",
+        "pt_br": "{sound_long}. Já vi rios mudarem de curso dezenas de vezes. A paciência molda tudo."
+      },
+      "when": {
+        "type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_long}. The oldest trees bend the most, yet they never fall. Remember that.",
+        "pt_br": "{sound_long}. As árvores mais velhas são as que mais se curvam, e mesmo assim nunca caem. Lembre-se disso."
+      },
+      "when": {
+        "type": "grass",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}. Stone remembers what water forgets. I remember much.",
+        "pt_br": "{sound}. A pedra lembra o que a água esquece. Eu lembro de muito."
+      },
+      "when": {
+        "type": "rock",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}. I have read a thousand minds. Yours, {trainer}, is among the kindest.",
+        "pt_br": "{sound_long}. Já li mil mentes. A sua, {trainer}, está entre as mais gentis."
+      },
+      "when": {
+        "type": "psychic",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound_long}... I have haunted these lands for centuries. You are the first to keep me company, {trainer}.",
+        "pt_br": "{sound_long}... Assombro estas terras há séculos. Você é {t:o primeiro|a primeira|a primeira pessoa} a me fazer companhia, {trainer}."
+      },
+      "when": {
+        "type": "ghost",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. Old dragons do not hoard gold. We hoard memories.",
+        "pt_br": "{sound}. Dragões velhos não guardam ouro. Guardamos lembranças."
+      },
+      "when": {
+        "type": "dragon",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound_long}. Glaciers move slowly but carve mountains. I have learned from them.",
+        "pt_br": "{sound_long}. As geleiras se movem devagar, mas esculpem montanhas. Aprendi com elas."
+      },
+      "when": {
+        "type": "ice",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. My armor bears the dents of a hundred battles. Each one a lesson.",
+        "pt_br": "{sound}. Minha armadura tem os amassados de cem batalhas. Cada um, uma lição."
+      },
+      "when": {
+        "type": "steel",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound_long}~ Magic grows wiser with age, not weaker. Never forget that, young one.",
+        "pt_br": "{sound_long}~ A magia fica mais sábia com a idade, não mais fraca. Nunca esqueça disso, jovem."
+      },
+      "when": {
+        "type": "fairy",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}! Hi-yah! I'm training to be a master! {trainer}, watch my kick!",
+        "pt_br": "{sound}! Hi-yah! Tô treinando pra ser mestre! {trainer}, olha meu chute!"
+      },
+      "when": {
+        "type": "fighting",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "{sound}! One day I'll fly higher than the clouds! Higher than anyone!",
+        "pt_br": "{sound}! Um dia vou voar mais alto que as nuvens! Mais alto que todo mundo!"
+      },
+      "when": {
+        "type": "flying",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}~ I'm a shadow ninja! You can't see me, {trainer}! ...You see me, don't you?",
+        "pt_br": "{sound}~ Eu sou um ninja das sombras! Você não me vê, {trainer}! ...Você me vê, né?"
+      },
+      "when": {
+        "type": "dark",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "{sound}. My poison is still weak. But someday it'll be super scary!",
+        "pt_br": "{sound}. Meu veneno ainda é fraquinho. Mas um dia vai ser super assustador!"
+      },
+      "when": {
+        "type": "poison",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound}! I dug a tunnel! It goes all the way under that tree! Don't step there, {trainer}!",
+        "pt_br": "{sound}! Cavei um túnel! Vai até debaixo daquela árvore! Não pisa ali, {trainer}!"
+      },
+      "when": {
+        "type": "ground",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_26",
+      "text": {
+        "en_us": "{sound}. My armor's getting tougher. Soon nothing will scratch me.",
+        "pt_br": "{sound}. Minha armadura tá ficando mais dura. Logo nada vai me arranhar."
+      },
+      "when": {
+        "type": "steel",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_27",
+      "text": {
+        "en_us": "{sound}. I'm not a full dragon yet, but I can feel it coming.",
+        "pt_br": "{sound}. Ainda não sou um dragão completo, mas sinto que tá chegando."
+      },
+      "when": {
+        "type": "dragon",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_28",
+      "text": {
+        "en_us": "{sound}. I could swim the whole sea if I wanted. I just don't want to. Yet.",
+        "pt_br": "{sound}. Eu atravessava o mar inteiro nadando se quisesse. Só não quero. Ainda."
+      },
+      "when": {
+        "type": "water",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_29",
+      "text": {
+        "en_us": "{sound}. A controlled flame warms. A wild one destroys. I choose control.",
+        "pt_br": "{sound}. Uma chama controlada aquece. Uma selvagem destrói. Eu escolho o controle."
+      },
+      "when": {
+        "type": "fire",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_30",
+      "text": {
+        "en_us": "{sound}. I've grown deep roots with this team. I'm not going anywhere.",
+        "pt_br": "{sound}. Criei raízes profundas com esse time. Não vou a lugar nenhum."
+      },
+      "when": {
+        "type": "grass",
+        "age": "adult"
+      }
+    }
+  ]
+}

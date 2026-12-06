@@ -1,0 +1,13 @@
+{
+  "sounds": [
+    "Dra",
+    "Draa",
+    "Gonair"
+  ],
+  "bodies": [
+    "serpent"
+  ],
+  "groups": [
+    "pseudo_legendary"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "lines": [
+    {
+      "id": "dark_teen",
+      "text": {
+        "en_us": "{sound}. I'm not a kid anymore, {trainer}. I can take night watch alone. ...You can stay up too, if you want. Whatever.",
+        "pt_br": "{sound}. Eu não sou mais criança, {trainer}. Consigo fazer a vigia da noite sozinh{s:o|a|e}. ...Você pode ficar acordad{t:o|a|e} também, se quiser. Tanto faz."
+      },
+      "when": {
+        "type": "dark",
+        "age": "teen"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_adult",
+      "text": {
+        "en_us": "{sound}. I learned to read people before they move. It keeps us alive. It also tells me you're tired. Rest.",
+        "pt_br": "{sound}. Aprendi a ler as pessoas antes delas se mexerem. Isso mantém a gente viv{s:o|a|e}. Também me diz que você tá cansad{t:o|a|e}. Descansa."
+      },
+      "when": {
+        "type": "dark",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_elder",
+      "text": {
+        "en_us": "{sound_long}. I've watched many trainers from the shadows. You're the first one I followed out of them.",
+        "pt_br": "{sound_long}. Eu observei muitos treinadores das sombras. Você é o primeiro que eu segui pra fora delas."
+      },
+      "when": {
+        "type": "dark",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_teen",
+      "text": {
+        "en_us": "{sound}. I'm getting good at haunting. Yesterday a whole house of villagers moved their beds. Hehe.",
+        "pt_br": "{sound}. Tô ficando cada vez melhor em assombrar. Ontem uma casa inteira de aldeões mudou as camas de lugar. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "age": "teen"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ghost_adult",
+      "text": {
+        "en_us": "{sound}. The living rush so much. I've learned to drift. You could try it, {trainer}.",
+        "pt_br": "{sound}. Os vivos têm tanta pressa. Eu aprendi a flutuar sem rumo. Você podia tentar, {trainer}."
+      },
+      "when": {
+        "type": "ghost",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_teen",
+      "text": {
+        "en_us": "{sound}. My poison got stronger this season. Everyone noticed. Nobody sits near me now. Except you, {trainer}.",
+        "pt_br": "{sound}. Meu veneno ficou mais forte nessa estação. Todo mundo percebeu. Ninguém senta perto de mim agora. Só você, {trainer}."
+      },
+      "when": {
+        "type": "poison",
+        "age": "teen"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "poison_adult",
+      "text": {
+        "en_us": "{sound}. I know exactly how much venom I carry and where. With poison, control is everything.",
+        "pt_br": "{sound}. Eu sei exatamente quanto veneno eu carrego e onde. Com veneno, controle é tudo."
+      },
+      "when": {
+        "type": "poison",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_elder",
+      "text": {
+        "en_us": "{sound_long}. Many feared me. Few knew my venom heals in small amounts. Knowledge is a strange medicine.",
+        "pt_br": "{sound_long}. Muitos tiveram medo de mim. Poucos sabiam que meu veneno cura em pequenas doses. Conhecimento é um remédio estranho."
+      },
+      "when": {
+        "type": "poison",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "steel_child",
+      "text": {
+        "en_us": "{sound}! I'm made of metal! Knock on me, {trainer}! Clonk! See? Super tough!",
+        "pt_br": "{sound}! Eu sou feit{s:o|a|e} de metal! Bate em mim, {trainer}! Clonk! Viu? Super resistente!"
+      },
+      "when": {
+        "type": "steel",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "steel_elder",
+      "text": {
+        "en_us": "{sound_long}. Scratches, dents, a little rust. Every mark is a battle I walked away from.",
+        "pt_br": "{sound_long}. Arranhões, amassados, um pouco de ferrugem. Cada marca é uma batalha da qual eu saí andando."
+      },
+      "when": {
+        "type": "steel",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_adult",
+      "text": {
+        "en_us": "{sound}. Cold isn't cruel, {trainer}. It keeps things. I'm keeping our good days frozen somewhere safe.",
+        "pt_br": "{sound}. O frio não é cruel, {trainer}. Ele conserva as coisas. Tô guardando nossos dias bons congelados num lugar seguro."
+      },
+      "when": {
+        "type": "ice",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_elder",
+      "text": {
+        "en_us": "{sound_long}. I remember winters older than this village. Each one ended. This one will too.",
+        "pt_br": "{sound_long}. Eu lembro de invernos mais velhos que esta vila. Todos acabaram. Este também vai."
+      },
+      "when": {
+        "type": "ice",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dragon_teen",
+      "text": {
+        "en_us": "{sound}. I'm almost there. One day soon I'll be strong enough to carry you over the mountains, {trainer}. Just wait.",
+        "pt_br": "{sound}. Tô quase lá. Logo vou ser forte o bastante pra te carregar por cima das montanhas, {trainer}. Espera só."
+      },
+      "when": {
+        "type": "dragon",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fighting_teen",
+      "text": {
+        "en_us": "{sound}! I beat my own record today! Next week I'll beat it again! There's no ceiling, {trainer}!",
+        "pt_br": "{sound}! Bati meu próprio recorde hoje! Semana que vem eu bato de novo! Não tem teto, {trainer}!"
+      },
+      "when": {
+        "type": "fighting",
+        "age": "teen"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fighting_adult",
+      "text": {
+        "en_us": "{sound}. Real strength is knowing when not to strike. I'm still learning that one.",
+        "pt_br": "{sound}. Força de verdade é saber quando não golpear. Ainda tô aprendendo essa."
+      },
+      "when": {
+        "type": "fighting",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "psychic_teen",
+      "text": {
+        "en_us": "{sound}. Everyone's thoughts are so loud lately. Can we go somewhere quiet, {trainer}? Just us?",
+        "pt_br": "{sound}. Os pensamentos de todo mundo andam tão altos. A gente pode ir pra um lugar quieto, {trainer}? Só nós?"
+      },
+      "when": {
+        "type": "psychic",
+        "age": "teen"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "psychic_adult",
+      "text": {
+        "en_us": "{sound}. I could read every mind here. I choose not to. Leaving thoughts alone is a kindness.",
+        "pt_br": "{sound}. Eu podia ler todas as mentes daqui. Escolho não ler. Deixar os pensamentos em paz é uma gentileza."
+      },
+      "when": {
+        "type": "psychic",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fairy_teen",
+      "text": {
+        "en_us": "{sound}~ My magic is getting stronger! Flowers bloom now when I just look at them!",
+        "pt_br": "{sound}~ Minha magia tá ficando mais forte! Agora as flores desabrocham só de eu olhar pra elas!"
+      },
+      "when": {
+        "type": "fairy",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rock_teen",
+      "text": {
+        "en_us": "{sound}. Another layer of stone this season. I'm getting harder to crack, {trainer}.",
+        "pt_br": "{sound}. Mais uma camada de pedra nessa estação. Tô ficando mais difícil de rachar, {trainer}."
+      },
+      "when": {
+        "type": "rock",
+        "age": "teen"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "grass_elder",
+      "text": {
+        "en_us": "{sound_long}. I've seen seeds I planted turn into forests. Patience is the oldest kind of magic.",
+        "pt_br": "{sound_long}. Vi sementes que eu plantei virarem florestas. Paciência é o tipo mais antigo de magia."
+      },
+      "when": {
+        "type": "grass",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bug_elder",
+      "text": {
+        "en_us": "{sound_long}. I've changed shape many times. Each time I lost something and found something. That's life, {trainer}.",
+        "pt_br": "{sound_long}. Já mudei de forma muitas vezes. Cada vez perdi alguma coisa e achei outra. A vida é assim, {trainer}."
+      },
+      "when": {
+        "type": "bug",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ground_elder",
+      "text": {
+        "en_us": "{sound_long}. These hills were valleys once. The ground remembers everything. So do I.",
+        "pt_br": "{sound_long}. Esses morros já foram vales. O chão lembra de tudo. Eu também."
+      },
+      "when": {
+        "type": "ground",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "electric_teen",
+      "text": {
+        "en_us": "{sound}! I lit up a whole cave with one spark today! The whole cave, {trainer}!",
+        "pt_br": "{sound}! Iluminei uma caverna inteira com uma faísca só hoje! A caverna inteira, {trainer}!"
+      },
+      "when": {
+        "type": "electric",
+        "age": "teen"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "flying_adult",
+      "text": {
+        "en_us": "{sound}. From up high, every road looks short. Down here with you, I don't mind the long ones.",
+        "pt_br": "{sound}. Lá de cima, toda estrada parece curta. Aqui embaixo com você, eu não ligo pras longas."
+      },
+      "when": {
+        "type": "flying",
+        "age": "adult"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

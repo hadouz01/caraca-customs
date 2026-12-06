@@ -1,0 +1,1139 @@
+{
+  "lines": [
+    {
+      "id": "win_01",
+      "text": {
+        "en_us": "{sound}! A window! I can see outside without going outside. Humans are clever.",
+        "pt_br": "{sound}! Uma janela! Dá pra ver lá fora sem sair. Humanos são espertos."
+      },
+      "when": {
+        "block": "window"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "win_02",
+      "text": {
+        "en_us": "{sound}~ A sunny window. This is where I live now. Wake me for dinner.",
+        "pt_br": "{sound}~ Uma janela com sol. É aqui que eu moro agora. Me acorda pra janta."
+      },
+      "when": {
+        "block": "window",
+        "home": "inside",
+        "body": "feline"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "win_03",
+      "text": {
+        "en_us": "{sound}! I bumped my nose on the window! It's air, but hard! Sneaky air!",
+        "pt_br": "{sound}! Bati o focinho na janela! É ar, mas duro! Ar traiçoeiro!"
+      },
+      "when": {
+        "block": "window",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "win_04",
+      "text": {
+        "en_us": "{sound}... I don't like looking out the window at night. Something could be looking back.",
+        "pt_br": "{sound}... não gosto de olhar pela janela de noite. Alguma coisa pode tá olhando de volta."
+      },
+      "when": {
+        "block": "window",
+        "not_likes": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "win_05",
+      "text": {
+        "en_us": "{sound}~ Watching the rain from behind the window. Dry and cozy. The best way to enjoy rain.",
+        "pt_br": "{sound}~ Vendo a chuva de trás da janela. Sequinh{s:o|a|o} e confortável. O melhor jeito de curtir chuva."
+      },
+      "when": {
+        "block": "window",
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "win_06",
+      "text": {
+        "en_us": "{sound}. Windows. The one invisible wall every bird learns about the hard way.",
+        "pt_br": "{sound}. Janela. A parede invisível que todo pássaro aprende do jeito difícil."
+      },
+      "when": {
+        "block": "window",
+        "body": "bird"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "aq_01",
+      "text": {
+        "en_us": "{sound}! Water inside glass! You can see right through it, {trainer}! Is something swimming in there?",
+        "pt_br": "{sound}! Água dentro do vidro! Dá pra ver através, {trainer}! Tem alguma coisa nadando aí dentro?"
+      },
+      "when": {
+        "block": "aquarium"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "aq_02",
+      "text": {
+        "en_us": "{sound_twice}! A little lake with see-through walls! {trainer}, can I swim in it? Everyone can watch me!",
+        "pt_br": "{sound_twice}! Um lago pequeno com paredes transparentes! {trainer}, posso nadar nele? Todo mundo pode me ver!"
+      },
+      "when": {
+        "block": "aquarium",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "aq_03",
+      "text": {
+        "en_us": "{sound}... a tiny glass pond. Whoever lives in there must miss the river.",
+        "pt_br": "{sound}... uma lagoinha de vidro. Quem mora aí dentro deve sentir falta do rio."
+      },
+      "when": {
+        "block": "aquarium",
+        "body": "fish"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "aq_04",
+      "text": {
+        "en_us": "{sound}... the little fish in the glass box keeps swimming back and forth. I'm just watching. Very closely.",
+        "pt_br": "{sound}... o peixinho na caixa de vidro fica nadando pra lá e pra cá. Só tô olhando. Bem de perto."
+      },
+      "when": {
+        "block": "aquarium",
+        "body": "feline"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "aq_05",
+      "text": {
+        "en_us": "{sound}. A whole box of water, right in the house. I'll keep to the other side of the room.",
+        "pt_br": "{sound}. Uma caixa inteira de água, dentro de casa. Vou ficar do outro lado do cômodo."
+      },
+      "when": {
+        "block": "aquarium",
+        "home": "inside",
+        "type": "fire",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "bed_01",
+      "text": {
+        "en_us": "{sound_long}~ A bed! Soft and warm! Can I sleep at the foot of it, {trainer}? Just for an hour? Or ten?",
+        "pt_br": "{sound_long}~ Uma cama! Macia e quentinha! Posso dormir no pé dela, {trainer}? Só uma hora? Ou dez?"
+      },
+      "when": {
+        "block": "bed",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bed_02",
+      "text": {
+        "en_us": "{sound}~ I'll sleep on the floor right next to your bed, {trainer}. That way I'll hear if anything comes.",
+        "pt_br": "{sound}~ Vou dormir no chão do lado da sua cama, {trainer}. Assim eu escuto se aparecer alguma coisa."
+      },
+      "when": {
+        "block": "bed",
+        "home": "inside",
+        "body": "canine"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "bed_03",
+      "text": {
+        "en_us": "{sound}! {trainer}, your bed is so bouncy! Boing! Boing! ...I'll stop. Boing.",
+        "pt_br": "{sound}! {trainer}, sua cama é tão fofa! Boing! Boing! ...Vou parar. Boing."
+      },
+      "when": {
+        "block": "bed",
+        "home": "inside",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bed_04",
+      "text": {
+        "en_us": "{sound}. I'll stay a few steps away from the bed. Wool and flames aren't friends.",
+        "pt_br": "{sound}. Vou ficar uns passos longe da cama. Lã e chama não são amigas."
+      },
+      "when": {
+        "block": "bed",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "st_01",
+      "text": {
+        "en_us": "{sound}! Stairs! I can climb them all by myself! One... two... three! I'm on top!",
+        "pt_br": "{sound}! Escada! Consigo subir sozinh{s:o|a|o}! Um... dois... três! Cheguei lá em cima!"
+      },
+      "when": {
+        "block": "stairs",
+        "moves": "walk",
+        "size": "small"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "st_02",
+      "text": {
+        "en_us": "{sound}. These stairs are tiny for me. I'll just take them three at a time.",
+        "pt_br": "{sound}. Esses degraus são pequenos pra mim. Vou subir de três em três."
+      },
+      "when": {
+        "block": "stairs",
+        "moves": "walk",
+        "size": "tall"
+      }
+    },
+    {
+      "id": "st_03",
+      "text": {
+        "en_us": "{sound_long}... stairs. Up. Why is everything always up, {trainer}?",
+        "pt_br": "{sound_long}... escada. Pra cima. Por que tudo é sempre pra cima, {trainer}?"
+      },
+      "when": {
+        "block": "stairs",
+        "moves": "walk",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "st_04",
+      "text": {
+        "en_us": "{sound}. Stairs aren't made for those who swim. Carry me up, please.",
+        "pt_br": "{sound}. Escada não foi feita pra quem nada. Me leva lá pra cima, por favor."
+      },
+      "when": {
+        "block": "stairs",
+        "moves": "swim",
+        "not_moves": "walk"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fe_01",
+      "text": {
+        "en_us": "{sound}. The animals live behind that fence. {trainer}, do they know they can't leave? They look happy, anyway.",
+        "pt_br": "{sound}. Os bichos moram atrás daquela cerca. Será que eles sabem que não dá pra sair, {trainer}? Parecem felizes, pelo menos."
+      },
+      "when": {
+        "block": "fence",
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fe_02",
+      "text": {
+        "en_us": "{sound}... so many Chickens behind the fence. I'm not going to chase them. I'm just thinking about it.",
+        "pt_br": "{sound}... quanta Galinha atrás da cerca. Não vou correr atrás delas. Só tô pensando nisso."
+      },
+      "when": {
+        "block": "fence",
+        "near": "chicken",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "fe_03",
+      "text": {
+        "en_us": "{sound_twice}! The cows are saying moo! I'm saying {sound}! We're friends through the fence, {trainer}!",
+        "pt_br": "{sound_twice}! As vacas tão falando mu! Eu tô falando {sound}! A gente é amigo pela cerca, {trainer}!"
+      },
+      "when": {
+        "block": "fence",
+        "near": [
+          "cow",
+          "mooshroom"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fe_04",
+      "text": {
+        "en_us": "{sound}! Sheep behind a fence! Let me herd them! Into the corner! Good sheep!",
+        "pt_br": "{sound}! Ovelhas atrás da cerca! Deixa eu conduzir elas! Pro canto! Ovelhas boazinhas!"
+      },
+      "when": {
+        "block": "fence",
+        "body": "canine",
+        "near": "sheep"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fe_05",
+      "text": {
+        "en_us": "{sound}... a fence keeps them in, or keeps others out, {trainer}? Maybe both. Like a Poké Ball.",
+        "pt_br": "{sound}... a cerca prende eles ou deixa os outros de fora, {trainer}? Talvez os dois. Que nem uma Poké Bola."
+      },
+      "when": {
+        "block": "fence",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fe_06",
+      "text": {
+        "en_us": "{sound}! I could jump that fence in one hop! Watch, {trainer}! ...Okay, one and a half hops.",
+        "pt_br": "{sound}! Eu pulava essa cerca num salto! Olha, {trainer}! ...Tá, um salto e meio."
+      },
+      "when": {
+        "block": "fence",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fa_01",
+      "text": {
+        "en_us": "{sound}~ Look how neat the rows are. You take good care of your plants, {trainer}.",
+        "pt_br": "{sound}~ Olha como as fileiras tão certinhas. Você cuida bem das suas plantas, {trainer}."
+      },
+      "when": {
+        "block": "farmland",
+        "home": "inside",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fa_02",
+      "text": {
+        "en_us": "{sound}! Fresh soft dirt! Perfect for digging! ...I won't dig in the crops. I'll dig next to them.",
+        "pt_br": "{sound}! Terra fofinha! Perfeita pra cavar! ...Não vou cavar na plantação. Vou cavar do lado."
+      },
+      "when": {
+        "block": "farmland",
+        "body": "canine"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fa_03",
+      "text": {
+        "en_us": "{sound}. Your field looks thirsty, {trainer}. Want me to water it? I'm very good at it.",
+        "pt_br": "{sound}. Sua plantação parece com sede, {trainer}. Quer que eu regue? Sou ótim{s:o|a|o} nisso."
+      },
+      "when": {
+        "block": "farmland",
+        "home": "inside",
+        "type": "water"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fa_04",
+      "text": {
+        "en_us": "{sound}... freshly planted seeds. Right there. Under the soil. Waiting. I'm being good.",
+        "pt_br": "{sound}... sementes recém-plantadas. Bem ali. Debaixo da terra. Esperando. Eu tô me comportando."
+      },
+      "when": {
+        "block": "farmland",
+        "body": "bird"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pp_01",
+      "text": {
+        "en_us": "{sound}~ A little plant in a pot! Hello, cousin! Do you get enough sun in there, {trainer}?",
+        "pt_br": "{sound}~ Uma plantinha no vaso! Oi, prima! Você toma sol suficiente aí, {trainer}?"
+      },
+      "when": {
+        "block": "potted_plant",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "pp_02",
+      "text": {
+        "en_us": "{sound}! If I knock that pot over, would you notice, {trainer}? ...I'm not going to. Probably.",
+        "pt_br": "{sound}! Se eu derrubar aquele vaso, você percebe, {trainer}? ...Não vou derrubar. Provavelmente."
+      },
+      "when": {
+        "block": "potted_plant",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pp_03",
+      "text": {
+        "en_us": "{sound}. That flower pot is right at the edge. It would be so easy to push. Just a little tap...",
+        "pt_br": "{sound}. Aquele vaso tá bem na beirada. Seria tão fácil empurrar. Só um toquinho..."
+      },
+      "when": {
+        "block": "potted_plant",
+        "body": "feline"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "pp_04",
+      "text": {
+        "en_us": "{sound_long}. A home with flowers in it is a home cared for. You did well here, {trainer}.",
+        "pt_br": "{sound_long}. Casa com flor é casa bem cuidada. Você fez um bom trabalho aqui, {trainer}."
+      },
+      "when": {
+        "block": "potted_plant",
+        "home": "inside",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "do_01",
+      "text": {
+        "en_us": "{sound}. A door. Humans love doors. Open, close, open, close.",
+        "pt_br": "{sound}. Uma porta. Seres humanos adoram portas. Abre, fecha, abre, fecha."
+      },
+      "when": {
+        "block": "door"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "do_02",
+      "text": {
+        "en_us": "{sound}... Zombies can break wooden doors on nights like this. {trainer}, is ours strong enough?",
+        "pt_br": "{sound}... em noites assim os Zumbis quebram porta de madeira. {trainer}, a nossa é forte o bastante?"
+      },
+      "when": {
+        "block": "door",
+        "home": "inside",
+        "difficulty": "hard",
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "do_03",
+      "text": {
+        "en_us": "{sound}. Doors are always too small for me. I'll bend down. Again.",
+        "pt_br": "{sound}. Porta é sempre pequena demais pra mim. Vou abaixar. De novo."
+      },
+      "when": {
+        "block": "door",
+        "size": "tall"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "bk_01",
+      "text": {
+        "en_us": "{sound}. So many books. I can feel the thoughts of the people who wrote them. They hum.",
+        "pt_br": "{sound}. Quanto livro. Sinto os pensamentos de quem escreveu eles. Eles zumbem."
+      },
+      "when": {
+        "block": "bookshelf",
+        "type": "psychic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bk_02",
+      "text": {
+        "en_us": "{sound_long}. Shelves full of knowledge. I can't read it, but I respect it.",
+        "pt_br": "{sound_long}. Estantes cheias de conhecimento. Não sei ler, mas respeito."
+      },
+      "when": {
+        "block": "bookshelf",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bk_03",
+      "text": {
+        "en_us": "{sound}... paper. Lots of paper. I'm keeping my flame very far from these shelves.",
+        "pt_br": "{sound}... papel. Muito papel. Vou deixar minha chama bem longe dessas estantes."
+      },
+      "when": {
+        "block": "bookshelf",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "bk_04",
+      "text": {
+        "en_us": "{sound}! Those books smell like old paper. I just want to nibble one corner. One!",
+        "pt_br": "{sound}! Esses livros têm cheiro de papel velho. Só quero roer um cantinho. Um!"
+      },
+      "when": {
+        "block": "bookshelf",
+        "body": "rodent"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fu_01",
+      "text": {
+        "en_us": "{sound}. That furnace makes fire in a box. Cute. Mine is better.",
+        "pt_br": "{sound}. Aquela fornalha faz fogo numa caixa. Fofo. O meu é melhor."
+      },
+      "when": {
+        "block": "furnace",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fu_02",
+      "text": {
+        "en_us": "{sound}. The furnace makes this whole corner hot. I'll stay over here. Far over here.",
+        "pt_br": "{sound}. A fornalha deixa esse canto todo quente. Vou ficar aqui. Bem aqui longe."
+      },
+      "when": {
+        "block": "furnace",
+        "type": "ice"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fu_03",
+      "text": {
+        "en_us": "{sound}! Something's cooking in there! I smell it! Is it for me, {trainer}? Is some of it for me?",
+        "pt_br": "{sound}! Tem alguma coisa cozinhando aí! Tô sentindo o cheiro! É pra mim, {trainer}? Um pouco é pra mim?"
+      },
+      "when": {
+        "block": "furnace",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ct_01",
+      "text": {
+        "en_us": "{sound}! {trainer}, that's where you make things! Make me something! A ribbon! A berry! Anything!",
+        "pt_br": "{sound}! {trainer}, é ali que você faz as coisas! Faz alguma coisa pra mim! Uma fita! Uma fruta! Qualquer coisa!"
+      },
+      "when": {
+        "block": "crafting_table",
+        "home": "inside"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ct_02",
+      "text": {
+        "en_us": "{sound_long}. Your workbench, {trainer}. You turn wood and stone into tools there. A trainer's strength isn't only in Pokémon.",
+        "pt_br": "{sound_long}. Sua bancada, {trainer}. Ali você transforma madeira e pedra em ferramenta. A força de um treinador não tá só nos Pokémon."
+      },
+      "when": {
+        "block": "crafting_table",
+        "home": "inside",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "en_01",
+      "text": {
+        "en_us": "{sound}. That table whispers. The letters float around it. I don't understand them, but they like me.",
+        "pt_br": "{sound}. Aquela mesa sussurra. As letras flutuam em volta dela. Não entendo, mas elas gostam de mim."
+      },
+      "when": {
+        "block": "enchanting_table",
+        "type": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "en_02",
+      "text": {
+        "en_us": "{sound}! The book on that table is floating and flapping! {trainer}, is it alive? Is it a Pokémon?!",
+        "pt_br": "{sound}! O livro naquela mesa tá flutuando e abrindo e fechando! {trainer}, tá vivo? É um Pokémon?!"
+      },
+      "when": {
+        "block": "enchanting_table",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "br_01",
+      "text": {
+        "en_us": "{sound}. Bubbling bottles. I make my own potions. No stand needed.",
+        "pt_br": "{sound}. Garrafinhas borbulhando. Eu faço minhas próprias poções. Não preciso de suporte."
+      },
+      "when": {
+        "block": "brewing_stand",
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "br_02",
+      "text": {
+        "en_us": "{sound}. Bottles of strange liquids. Let's not knock anything over here, {trainer}.",
+        "pt_br": "{sound}. Garrafas de líquido estranho. Não vamos derrubar nada aqui, {trainer}."
+      },
+      "when": {
+        "block": "brewing_stand",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "la_01",
+      "text": {
+        "en_us": "{sound}~ A little flame inside a lantern. It's cozy in there. Hello, tiny flame!",
+        "pt_br": "{sound}~ Uma chaminha dentro da lanterna. É aconchegante aí dentro. Oi, chaminha!"
+      },
+      "when": {
+        "block": "lantern",
+        "type": "fire"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "la_02",
+      "text": {
+        "en_us": "{sound}~ The lanterns make this place feel safe. Light keeps the dark ones away.",
+        "pt_br": "{sound}~ As lanternas deixam esse lugar seguro. Luz espanta os bichos do escuro."
+      },
+      "when": {
+        "block": "lantern",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "la_03",
+      "text": {
+        "en_us": "{sound}. Bugs keep circling that lantern. Round and round. They never learn.",
+        "pt_br": "{sound}. Os bichinhos não param de rodear aquela lanterna. Volta e volta. Nunca aprendem."
+      },
+      "when": {
+        "block": "lantern",
+        "body": [
+          "bird",
+          "feline"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "co_01",
+      "text": {
+        "en_us": "{sound}. That composter turns old leaves into rich soil. Nothing is wasted. I like that.",
+        "pt_br": "{sound}. Aquele compostor transforma folha velha em terra boa. Nada se perde. Gosto disso."
+      },
+      "when": {
+        "block": "composter",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "co_02",
+      "text": {
+        "en_us": "{sound}. The composter smells. Plants love it. I don't have to.",
+        "pt_br": "{sound}. O compostor fede. As plantas adoram. Eu não preciso adorar."
+      },
+      "when": {
+        "block": "composter",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "wo_01",
+      "text": {
+        "en_us": "{sound}~ Soft floor! I'm going to knead it a little and curl up right here.",
+        "pt_br": "{sound}~ Chão macio! Vou amassar um pouquinho e me enrolar bem aqui."
+      },
+      "when": {
+        "block": [
+          "carpet",
+          "wool"
+        ],
+        "body": [
+          "feline",
+          "canine"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wo_02",
+      "text": {
+        "en_us": "{sound}. That carpet is made of the Sheep's wool. The Sheep doesn't seem to mind. Its wool grows back.",
+        "pt_br": "{sound}. Esse tapete é feito da lã da Ovelha. A Ovelha nem liga. A lã dela cresce de novo."
+      },
+      "when": {
+        "block": [
+          "carpet",
+          "wool"
+        ],
+        "near": "sheep"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "be_01",
+      "text": {
+        "en_us": "{sound}! That bell! Can I ring it, {trainer}? Just once? DONG! ...Oops. The Villagers are running inside.",
+        "pt_br": "{sound}! Aquele sino! Posso tocar, {trainer}? Só uma vez? DONG! ...Ops. Os Aldeões tão correndo pra dentro."
+      },
+      "when": {
+        "block": "bell"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "be_02",
+      "text": {
+        "en_us": "{sound_long}. The village bell calls everyone home when danger comes. An old and wise sound.",
+        "pt_br": "{sound_long}. O sino da vila chama todo mundo pra casa quando vem perigo. Um som antigo e sábio."
+      },
+      "when": {
+        "block": "bell",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mu_01",
+      "text": {
+        "en_us": "{sound_twice}! Music! I can feel it in my feet! Let's dance, {trainer}!",
+        "pt_br": "{sound_twice}! Música! Sinto ela no corpo todo! Vamos dançar, {trainer}!"
+      },
+      "when": {
+        "block": "music"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "mu_02",
+      "text": {
+        "en_us": "{sound}. That box makes music, but I sing better. Listen, {trainer}. {sound_long}~",
+        "pt_br": "{sound}. Aquela caixa faz música, mas eu canto melhor. Escuta, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "block": "music",
+        "body": "bird"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "mu_03",
+      "text": {
+        "en_us": "{sound_long}~ Soft music... perfect for a nap...",
+        "pt_br": "{sound_long}~ Musiquinha suave... perfeita pra um cochilo..."
+      },
+      "when": {
+        "block": "music",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "art_01",
+      "text": {
+        "en_us": "{sound}. A picture on the wall. {trainer}, is that a place you've been? It looks far away.",
+        "pt_br": "{sound}. Um quadro na parede. {trainer}, é um lugar onde você já foi? Parece longe."
+      },
+      "when": {
+        "block": [
+          "painting",
+          "item_frame"
+        ],
+        "home": "inside"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "art_02",
+      "text": {
+        "en_us": "{sound}! There's a little world inside that square on the wall! Can we go in, {trainer}?!",
+        "pt_br": "{sound}! Tem um mundinho dentro daquele quadrado na parede! A gente pode entrar, {trainer}?!"
+      },
+      "when": {
+        "block": [
+          "painting",
+          "item_frame"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "art_03",
+      "text": {
+        "en_us": "{sound}. Nice decoration. Would look better with a picture of me in it. Just a thought.",
+        "pt_br": "{sound}. Bela decoração. Ia ficar melhor com um retrato meu. Só uma ideia."
+      },
+      "when": {
+        "block": [
+          "painting",
+          "item_frame"
+        ],
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ar_01",
+      "text": {
+        "en_us": "{sound}! There's someone standing in the corner! ...It's not moving. It's empty armor. Phew. (°ロ°)",
+        "pt_br": "{sound}! Tem alguém parado no canto! ...Não se mexe. É uma armadura vazia. Ufa. (°ロ°)"
+      },
+      "when": {
+        "block": "armor_stand",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ar_02",
+      "text": {
+        "en_us": "{sound}! A training dummy! Can I practice my moves on it, {trainer}? I'll be gentle. Ish.",
+        "pt_br": "{sound}! Um boneco de treino! Posso treinar meus golpes nele, {trainer}? Vou com calma. Mais ou menos."
+      },
+      "when": {
+        "block": "armor_stand",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ra_01",
+      "text": {
+        "en_us": "{sound}. Long metal tracks. The boxes that ride them go so fast. Can we ride one, {trainer}?",
+        "pt_br": "{sound}. Trilhos compridos de metal. As caixas que andam neles vão tão rápido. A gente pode andar numa, {trainer}?"
+      },
+      "when": {
+        "block": "rail"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ra_02",
+      "text": {
+        "en_us": "{sound}! Some of these rails are powered! I can feel the buzz! Like a cousin!",
+        "pt_br": "{sound}! Alguns desses trilhos tão energizados! Sinto o zumbido! Parece um primo!"
+      },
+      "when": {
+        "block": "rail",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "cb_01",
+      "text": {
+        "en_us": "{sound}. What's inside that, {trainer}? Water? Fish? Treasure? Let me sniff.",
+        "pt_br": "{sound}. O que tem aí dentro, {trainer}? Água? Peixe? Tesouro? Deixa eu cheirar."
+      },
+      "when": {
+        "block": [
+          "cauldron",
+          "barrel"
+        ],
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cb_02",
+      "text": {
+        "en_us": "{sound}! I'm going to hide in that barrel and pop out when you pass, {trainer}! Act surprised!",
+        "pt_br": "{sound}! Vou me esconder naquele barril e pular quando você passar, {trainer}! Finge que levou susto!"
+      },
+      "when": {
+        "block": [
+          "cauldron",
+          "barrel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ld_01",
+      "text": {
+        "en_us": "{sound}. A ladder. Made for things with fingers. I'll find another way up.",
+        "pt_br": "{sound}. Uma escada de mão. Feita pra quem tem dedo. Vou achar outro jeito de subir."
+      },
+      "when": {
+        "block": "ladder",
+        "moves": "walk",
+        "not_moves": "fly"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ld_02",
+      "text": {
+        "en_us": "{sound}. You climb the ladder, {trainer}. I'll just fly up. See you at the top.",
+        "pt_br": "{sound}. Você sobe a escada, {trainer}. Eu vou voando. Te vejo lá em cima."
+      },
+      "when": {
+        "block": "ladder",
+        "moves": "fly"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "cs_01",
+      "text": {
+        "en_us": "{sound}~ Candles. They make shadows dance on the walls. I like this place.",
+        "pt_br": "{sound}~ Velas. Elas fazem as sombras dançarem na parede. Gosto desse lugar."
+      },
+      "when": {
+        "block": [
+          "candle",
+          "sign"
+        ],
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cs_02",
+      "text": {
+        "en_us": "{sound}. Little marks on a board. A message? Read it to me, {trainer}.",
+        "pt_br": "{sound}. Uns risquinhos numa placa. Uma mensagem? Lê pra mim, {trainer}."
+      },
+      "when": {
+        "block": [
+          "candle",
+          "sign"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gl_01",
+      "text": {
+        "en_us": "{sound}. See-through stone, {trainer}. Humans melt sand to make it. That's a strange idea. A good one, but strange.",
+        "pt_br": "{sound}. Pedra transparente, {trainer}. Os humanos derretem areia pra fazer isso. Ideia esquisita. Boa, mas esquisita."
+      },
+      "when": {
+        "block": "glass",
+        "not_block": [
+          "window",
+          "aquarium"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gl_02",
+      "text": {
+        "en_us": "{sound}. Glass is just sand that got too close to fire. I could make some. Give me a beach, {trainer}.",
+        "pt_br": "{sound}. Vidro é só areia que chegou perto demais do fogo. Eu faço um pouco. Me dá uma praia, {trainer}."
+      },
+      "when": {
+        "block": "glass",
+        "not_block": [
+          "window",
+          "aquarium"
+        ],
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

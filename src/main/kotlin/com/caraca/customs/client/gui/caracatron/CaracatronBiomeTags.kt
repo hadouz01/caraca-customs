@@ -1,20 +1,19 @@
 package com.caraca.customs.client.gui.caracatron
 
-import net.fabricmc.loader.api.FabricLoader
+import com.caraca.customs.util.Names
 import net.minecraft.ChatFormatting
 import net.minecraft.client.Minecraft
 import net.minecraft.core.registries.Registries
 import net.minecraft.network.chat.Component
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.tags.TagKey
-import java.util.Locale
 
 /**
  * Tooltip listing the biomes of a biome tag on the Caracatron, like every biome in "Forest". Tags come from the server,
  * so modded biomes show up too, each one with where it comes from (Vanilla, the mod's name or the datapack namespace).
  *
  * @author hadouz01
- * @since 1.19.0
+ * @since 1.7.3
  */
 object CaracatronBiomeTags {
 
@@ -90,10 +89,5 @@ object CaracatronBiomeTags {
     /**
      * Names where a biome comes from: the mod owning its namespace, or the namespace itself with capitalized words.
      */
-    private fun sourceName(namespace: String): String {
-        FabricLoader.getInstance().getModContainer(namespace).orElse(null)?.let { return it.metadata.name }
-        return namespace.split('_', '-')
-            .filter { it.isNotEmpty() }
-            .joinToString(" ") { word -> word.replaceFirstChar { it.titlecase(Locale.ROOT) } }
-    }
+    private fun sourceName(namespace: String): String = Names.modName(namespace)
 }

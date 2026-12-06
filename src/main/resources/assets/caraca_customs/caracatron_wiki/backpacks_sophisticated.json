@@ -1,0 +1,57 @@
+{
+  "category": "crafting",
+  "group": "backpacks",
+  "tier": "basic",
+  "subject": [
+    "sophisticatedbackpacks:backpack",
+    "sophisticatedbackpacks:copper_backpack",
+    "sophisticatedbackpacks:iron_backpack",
+    "sophisticatedbackpacks:gold_backpack",
+    "sophisticatedbackpacks:diamond_backpack",
+    "sophisticatedbackpacks:netherite_backpack"
+  ],
+  "order": 85,
+  "title": {
+    "en_us": "Backpacks",
+    "pt_br": "Mochilas"
+  },
+  "requires": [
+    "sophisticatedbackpacks"
+  ],
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A **Backpack** carries your items on your back and opens with a key, so your hands stay free. Better materials give a bigger backpack and more room for upgrades, one tier after the other.",
+        "pt_br": "Uma **Mochila** carrega seus itens nas costas e abre com uma tecla, deixando as mãos livres. Materiais melhores dão uma mochila maior e mais espaço para melhorias, um nível depois do outro."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipes come straight from the game, so they always match the version of the mod you have.",
+        "pt_br": "As receitas vêm direto do jogo, então sempre batem com a versão do mod que você tem."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

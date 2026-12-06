@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Evolution Stone Armor",
+    "pt_br": "Armaduras de Pedra Evolutiva"
+  },
+  "subject": ["caraca_customs:fire_stone_chestplate", "caraca_customs:water_stone_chestplate", "caraca_customs:dusk_stone_chestplate", "caraca_customs:dawn_stone_chestplate"],
+  "order": 30
+}

@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A frozen mind is a clear mind. Nothing distracts me. Not even you, {trainer}. Mostly.",
+        "pt_br": "{sound}. Mente congelada é mente clara. Nada me distrai. Nem você, {trainer}. Quase."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Ice and Psychic barely touch me. Few things do. My thoughts are as sharp as icicles.",
+        "pt_br": "{sound}. Gelo e Psíquico mal me atingem. Pouca coisa atinge. Meus pensamentos são afiados como pingente de gelo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Bug, Rock, Ghost, Dark and Steel. Many ways to break ice and many ways to cloud the mind.",
+        "pt_br": "{sound}. Fogo, Inseto, Pedra, Fantasma, Sombrio e Aço. Muitos jeitos de quebrar o gelo e de nublar a mente."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I can see the future in ice crystals. Most of it is snow. Some of it is you, {trainer}.",
+        "pt_br": "{sound}. Consigo ver o futuro em cristais de gelo. A maior parte é neve. Uma parte é você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Cold slows everything. Hearts, rivers, thoughts. When everything is slow, I can read it all.",
+        "pt_br": "{sound}. O frio desacelera tudo. Coração, rio, pensamento. Quando tudo tá devagar, consigo ler tudo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I made the Villager's thoughts freeze for a second. He stood there with his mouth open. Then he forgot what he was saying! Hehe.",
+        "pt_br": "{sound}~ Fiz o pensamento do aldeão congelar por um segundo. Ele ficou de boca aberta. Depois esqueceu o que tava falando! Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Ice holds memories. Bubbles of old air, from long ago. If I touch it, I can hear the past. Faintly.",
+        "pt_br": "{sound}. O gelo guarda memória. Bolhas de ar antigo, de muito tempo atrás. Se eu encostar, ouço o passado. Bem baixinho."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I dance in the snow. Slowly. Each step is a thought. Each spin is a feeling. You're watching, {trainer}. I know.",
+        "pt_br": "{sound}. Danço na neve. Devagar. Cada passo é um pensamento. Cada giro é um sentimento. Você tá olhando, {trainer}. Eu sei."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold outside, clear inside. People think I'm distant. I'm just very, very focused.",
+        "pt_br": "{sound}. Frio por fora, claro por dentro. As pessoas acham que eu sou distante. Só sou muito, muito focad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I read a thought I didn't want to read. Now it's frozen in my head. Some things are hard to melt.",
+        "pt_br": "{sound}... li um pensamento que eu não queria ler. Agora tá congelado na minha cabeça. Algumas coisas são difíceis de derreter."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts are the only warm thing I let into my mind, {trainer}. I keep them in a special corner.",
+        "pt_br": "{sound}~ Seus pensamentos são a única coisa quente que eu deixo entrar na minha mente, {trainer}. Guardo eles num cantinho especial."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I can freeze your body and read your mind. Choose your next thought carefully, {trainer}.",
+        "pt_br": "{sound}. Consigo congelar seu corpo e ler sua mente. Escolhe bem o próximo pensamento, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Bad dream? I froze it for you. It won't come back tonight. I promise, {trainer}.",
+        "pt_br": "{sound}~ Pesadelo? Congelei ele pra você. Não volta hoje. Prometo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's thoughts are so loud and so warm. Quiet down, minds. I'm trying to stay cold here.",
+        "pt_br": "{sound}. Os pensamentos de todo mundo são tão altos e tão quentes. Silêncio, mentes. Tô tentando ficar fri{s:o|a|e} aqui."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager think his house was made of ice! He wore three coats inside! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão achar que a casa dele era de gelo! Ele usou três casacos dentro de casa! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was burning with fever. I cooled its body and calmed its mind. It sleeps now.",
+        "pt_br": "{sound}. Um Pokémon tava queimando de febre. Esfriei o corpo e acalmei a mente dele. Agora ele dorme."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Spin! Freeze! Float! Spin! I'm a psychic snowstorm! Look at all the crystals, {trainer}!",
+        "pt_br": "{sound}! Gira! Congela! Flutua! Gira! Sou uma nevasca psíquica! Olha todos os cristais, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I froze this moment forever, would it still be happening? Or would it just be a memory in ice?",
+        "pt_br": "{sound}. Se eu congelasse esse momento pra sempre, ele ainda estaria acontecendo? Ou seria só uma memória no gelo?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow. The world gets quiet. Fewer thoughts in the air. I can finally breathe.",
+        "pt_br": "{sound}~ Neve. O mundo fica quieto. Menos pensamento no ar. Finalmente consigo respirar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Heat makes minds loud and messy. Mine is melting too. Somewhere cold. Please.",
+        "pt_br": "{sound}. Calor deixa a mente barulhenta e bagunçada. A minha tá derretendo também. Um lugar frio. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night I see dreams like frost on a window. Yours are pretty tonight, {trainer}.",
+        "pt_br": "{sound}. À noite vejo sonhos feito geada na janela. Os seus tão bonitos hoje, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Frozen silence. No noise. No warm thoughts. Just ice and clarity. Perfect.",
+        "pt_br": "{sound}~ Silêncio congelado. Sem barulho. Sem pensamento quente. Só gelo e clareza. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "biome": [
+          "snowy",
+          "ice_spikes",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. So many warm, noisy thoughts. My head is getting foggy. Let's pass quickly.",
+        "pt_br": "{sound}. Uma vila. Tanto pensamento quente e barulhento. Minha cabeça tá ficando nublada. Vamos passar rápido."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Books. Frozen thoughts. Someone thought them long ago and they're still here. Like ice.",
+        "pt_br": "{sound}. Livros. Pensamentos congelados. Alguém pensou eles há muito tempo e ainda tão aqui. Igual gelo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Mind clear. Body cold. Ready.",
+        "pt_br": "{sound}. Saí. Mente clara. Corpo frio. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe}'s thoughts froze before {foe} could move. I saw it all coming.",
+        "pt_br": "{sound}. Os pensamentos de {foe} congelaram antes de {foe} se mexer. Vi tudo chegando."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was dark and warm. I couldn't read it or freeze it. Strange.",
+        "pt_br": "{sound}... a mente de {foe} era escura e quente. Não consegui ler nem congelar. Estranho."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my mind is thawing, {trainer}. Thoughts everywhere. Somewhere cold and quiet. Please.",
+        "pt_br": "{sound}... minha mente tá derretendo, {trainer}. Pensamento pra todo lado. Um lugar frio e quieto. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind is closed to me. Cold and dark. Like the bottom of a frozen lake. Interesting.",
+        "pt_br": "{sound}. A mente de {mate} é fechada pra mim. Fria e escura. Tipo o fundo de um lago congelado. Interessante."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Cold mind, clear sight. And somewhere in all that ice, a warm spot shaped like you, {trainer}.",
+        "pt_br": "{sound}. Mente fria, visão clara. E em algum lugar no meio desse gelo, um cantinho quente com o seu formato, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

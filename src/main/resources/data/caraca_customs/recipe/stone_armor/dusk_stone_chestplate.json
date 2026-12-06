@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_chestplate"
+  },
+  "addition": {
+    "item": "cobblemon:dusk_stone"
+  },
+  "result": {
+    "id": "caraca_customs:dusk_stone_chestplate",
+    "count": 1
+  }
+}

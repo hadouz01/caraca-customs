@@ -18,7 +18,7 @@ import java.util.Map;
  * before the recipe JSONs are parsed.
  *
  * @author hadouz01
- * @since 1.42.0
+ * @since 1.7.7
  */
 @Mixin(RecipeManager.class)
 public abstract class BallCornerFillMixin {

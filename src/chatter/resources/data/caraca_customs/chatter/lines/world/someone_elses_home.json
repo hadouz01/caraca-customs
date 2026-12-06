@@ -1,0 +1,633 @@
+{
+  "lines": [
+    {
+      "id": "sa_bed_1",
+      "text": {
+        "en_us": "{sound}. A bed. Not yours, though, {trainer}. Someone else sleeps here.",
+        "pt_br": "{sound}. Uma cama. Mas não é a sua, {trainer}. Outra pessoa dorme aqui."
+      },
+      "when": {
+        "home": "away",
+        "block": "bed"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_bed_2",
+      "text": {
+        "en_us": "{sound}~ Someone sleeps here. Let's not mess up their bed, {trainer}.",
+        "pt_br": "{sound}~ Alguém dorme aqui. Vamos não bagunçar a cama de ninguém, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "block": "bed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_bed_3",
+      "text": {
+        "en_us": "{sound}... this bed smells like a stranger. I miss our bed back home, {trainer}.",
+        "pt_br": "{sound}... essa cama tem cheiro de estranho. {trainer}, sinto falta da nossa cama lá de casa."
+      },
+      "when": {
+        "home": "away",
+        "block": "bed"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sa_door_1",
+      "text": {
+        "en_us": "{sound}. Whose door is this? Should we knock, {trainer}?",
+        "pt_br": "{sound}. De quem é essa porta? A gente bate, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "block": "door"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_door_2",
+      "text": {
+        "en_us": "{sound}. Someone lives behind that door. Let's be polite guests, {trainer}.",
+        "pt_br": "{sound}. Alguém mora atrás dessa porta. Vamos ser visitas educadas, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "block": "door"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_door_3",
+      "text": {
+        "en_us": "{sound}! A stranger's door! Let's knock and hide, {trainer}! ...No? Fine.",
+        "pt_br": "{sound}! A porta de um estranho! {trainer}, vamos bater e esconder! ...Não? Tá bom."
+      },
+      "when": {
+        "home": "away",
+        "block": "door",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sa_chest_1",
+      "text": {
+        "en_us": "{sound}. A chest that isn't ours. We shouldn't open it.",
+        "pt_br": "{sound}. Um baú que não é nosso. A gente não devia abrir."
+      },
+      "when": {
+        "home": "away",
+        "block": "chest"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_chest_2",
+      "text": {
+        "en_us": "{sound}. Someone keeps their things here. I wonder what. ...Just wondering.",
+        "pt_br": "{sound}. Alguém guarda as coisas aqui. Fico pensando o quê. ...Só pensando."
+      },
+      "when": {
+        "home": "away",
+        "block": "chest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_chest_3",
+      "text": {
+        "en_us": "{sound}! Someone else's chest! {trainer}, just a peek? A tiny peek?",
+        "pt_br": "{sound}! O baú de outra pessoa! {trainer}, só uma espiadinha? Bem pequenininha?"
+      },
+      "when": {
+        "home": "away",
+        "block": "chest",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sa_furnace_1",
+      "text": {
+        "en_us": "{sound}. Someone was cooking here. The furnace is still warm.",
+        "pt_br": "{sound}. Alguém tava cozinhando aqui. A fornalha ainda tá quente."
+      },
+      "when": {
+        "home": "away",
+        "block": "furnace"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_furnace_2",
+      "text": {
+        "en_us": "{sound}. A furnace in someone else's place. Smells different from ours.",
+        "pt_br": "{sound}. Uma fornalha na casa de outra pessoa. Tem um cheiro diferente da nossa."
+      },
+      "when": {
+        "home": "away",
+        "block": "furnace"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_furnace_3",
+      "text": {
+        "en_us": "{sound}. Whoever lives here has a decent furnace. Not as good as me, though.",
+        "pt_br": "{sound}. Quem mora aqui tem uma fornalha decente. Mas não tão boa quanto eu."
+      },
+      "when": {
+        "home": "away",
+        "block": "furnace",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sa_craft_1",
+      "text": {
+        "en_us": "{sound}. Someone else's workbench. I wonder what they build.",
+        "pt_br": "{sound}. A bancada de outra pessoa. Fico pensando o que ela constrói."
+      },
+      "when": {
+        "home": "away",
+        "block": "crafting_table"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_craft_2",
+      "text": {
+        "en_us": "{sound}. A workbench. Not yours, but it looks used a lot, {trainer}.",
+        "pt_br": "{sound}. Uma bancada. Não é a sua, mas parece bem usada, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "block": "crafting_table"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_craft_3",
+      "text": {
+        "en_us": "{sound}~ Yours is better, {trainer}. You know that, right?",
+        "pt_br": "{sound}~ A sua é melhor, {trainer}. Você sabe disso, né?"
+      },
+      "when": {
+        "home": "away",
+        "block": "crafting_table"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sa_window_1",
+      "text": {
+        "en_us": "{sound}. Someone looks out this window every morning, I bet.",
+        "pt_br": "{sound}. Aposto que alguém olha por essa janela toda manhã."
+      },
+      "when": {
+        "home": "away",
+        "block": "window"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_window_2",
+      "text": {
+        "en_us": "{sound}. A window in a house that isn't ours. Nice view, though.",
+        "pt_br": "{sound}. Uma janela numa casa que não é nossa. Bela vista, pelo menos."
+      },
+      "when": {
+        "home": "away",
+        "block": "window"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_window_3",
+      "text": {
+        "en_us": "{sound}... our window has a better view. I think. I miss it.",
+        "pt_br": "{sound}... nossa janela tem uma vista melhor. Acho. Sinto falta."
+      },
+      "when": {
+        "home": "away",
+        "block": "window"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sa_aquarium_1",
+      "text": {
+        "en_us": "{sound}. Someone built a little pond in glass here. Whose fish are those, {trainer}?",
+        "pt_br": "{sound}. Alguém fez uma lagoinha de vidro aqui. De quem são esses peixes, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "block": "aquarium"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_aquarium_2",
+      "text": {
+        "en_us": "{sound}~ Someone here loves water things. I like them already.",
+        "pt_br": "{sound}~ Alguém aqui gosta de coisas de água. Já gosto dessa pessoa."
+      },
+      "when": {
+        "home": "away",
+        "block": "aquarium"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_aquarium_3",
+      "text": {
+        "en_us": "{sound}. Even other people's houses have water boxes. {trainer}, is there no escape?",
+        "pt_br": "{sound}. Até a casa dos outros tem caixa de água. {trainer}, não tem escapatória?"
+      },
+      "when": {
+        "home": "away",
+        "block": "aquarium",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sa_shelf_1",
+      "text": {
+        "en_us": "{sound}. Someone else's books. They must know a lot.",
+        "pt_br": "{sound}. Os livros de outra pessoa. Ela deve saber muita coisa."
+      },
+      "when": {
+        "home": "away",
+        "block": "bookshelf"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_shelf_2",
+      "text": {
+        "en_us": "{sound}. This place smells like old paper. A quiet person lives here, I think.",
+        "pt_br": "{sound}. Esse lugar tem cheiro de papel velho. Acho que mora uma pessoa quieta aqui."
+      },
+      "when": {
+        "home": "away",
+        "block": "bookshelf"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_shelf_3",
+      "text": {
+        "en_us": "{sound}. The thoughts in these books are not from anyone I know. Strangers' minds.",
+        "pt_br": "{sound}. Os pensamentos desses livros não são de ninguém que eu conheço. Mentes de estranhos."
+      },
+      "when": {
+        "home": "away",
+        "block": "bookshelf",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_pot_1",
+      "text": {
+        "en_us": "{sound}~ Whoever lives here takes care of their plants. Good people.",
+        "pt_br": "{sound}~ Quem mora aqui cuida das plantas. Gente boa."
+      },
+      "when": {
+        "home": "away",
+        "block": "potted_plant"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sa_pot_2",
+      "text": {
+        "en_us": "{sound}~ A potted cousin in a stranger's house. Are they treating you well, {trainer}?",
+        "pt_br": "{sound}~ Uma prima no vaso na casa de um estranho. Tão te tratando bem, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "block": "potted_plant",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_pot_3",
+      "text": {
+        "en_us": "{sound}. Flowers in pots. Someone here likes pretty things.",
+        "pt_br": "{sound}. Flor no vaso. Alguém aqui gosta de coisas bonitas."
+      },
+      "when": {
+        "home": "away",
+        "block": "potted_plant"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_carpet_1",
+      "text": {
+        "en_us": "{sound}~ Soft floors in someone else's place. Should I wipe my feet, {trainer}?",
+        "pt_br": "{sound}~ Chão macio na casa de outra pessoa. Será que eu limpo os pés, {trainer}?"
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "carpet",
+          "wool"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_carpet_2",
+      "text": {
+        "en_us": "{sound}. Colorful carpets. Someone here loves colors.",
+        "pt_br": "{sound}. Tapete colorido. Alguém aqui adora cor."
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "carpet",
+          "wool"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_carpet_3",
+      "text": {
+        "en_us": "{sound}... soft, but it doesn't smell like home.",
+        "pt_br": "{sound}... macio, mas não tem cheiro de casa."
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "carpet",
+          "wool"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sa_art_1",
+      "text": {
+        "en_us": "{sound}. Pictures on someone else's wall. I wonder what they mean to them.",
+        "pt_br": "{sound}. Quadro na parede de outra pessoa. Fico pensando o que significam pra ela."
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "painting",
+          "item_frame"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_art_2",
+      "text": {
+        "en_us": "{sound}. A stranger's decorations. Every home is a little different.",
+        "pt_br": "{sound}. A decoração de um estranho. Cada casa é um pouco diferente."
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "painting",
+          "item_frame"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_art_3",
+      "text": {
+        "en_us": "{sound}! That picture looks funny. Don't tell whoever lives here I said that, {trainer}.",
+        "pt_br": "{sound}! Aquele quadro é engraçado. {trainer}, não conta pra quem mora aqui que eu disse isso."
+      },
+      "when": {
+        "home": "away",
+        "block": [
+          "painting",
+          "item_frame"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sa_armor_1",
+      "text": {
+        "en_us": "{sound}. Someone's armor on a stand. A fighter lives here.",
+        "pt_br": "{sound}. A armadura de alguém num suporte. Um lutador mora aqui."
+      },
+      "when": {
+        "home": "away",
+        "block": "armor_stand"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_armor_2",
+      "text": {
+        "en_us": "{sound}. I hope whoever wears that armor is friendly.",
+        "pt_br": "{sound}. Espero que quem usa essa armadura seja amigável."
+      },
+      "when": {
+        "home": "away",
+        "block": "armor_stand"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sa_armor_3",
+      "text": {
+        "en_us": "{sound}. Polished armor. Someone here takes good care of their things.",
+        "pt_br": "{sound}. Armadura polida. Alguém aqui cuida bem das coisas."
+      },
+      "when": {
+        "home": "away",
+        "block": "armor_stand"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_farm_1",
+      "text": {
+        "en_us": "{sound}~ Someone else's field. Let's not step on their crops, {trainer}.",
+        "pt_br": "{sound}~ A plantação de outra pessoa. Vamos não pisar nas plantinhas, {trainer}."
+      },
+      "when": {
+        "home": "away",
+        "block": "farmland"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_farm_2",
+      "text": {
+        "en_us": "{sound}. Someone farms here. Carrots, {trainer}? Potatoes? It smells like work.",
+        "pt_br": "{sound}. Alguém planta aqui. Cenoura, {trainer}? Batata? Tem cheiro de trabalho."
+      },
+      "when": {
+        "home": "away",
+        "block": "farmland"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_farm_3",
+      "text": {
+        "en_us": "{sound}... their crops look so good. We shouldn't. We really shouldn't.",
+        "pt_br": "{sound}... as plantas deles parecem tão boas. A gente não devia. Não devia mesmo."
+      },
+      "when": {
+        "home": "away",
+        "block": "farmland",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "sa_pen_1",
+      "text": {
+        "en_us": "{sound}. Someone else's animals. They look well fed.",
+        "pt_br": "{sound}. Os bichos de outra pessoa. Parecem bem alimentados."
+      },
+      "when": {
+        "home": "away",
+        "block": "fence",
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "sa_pen_2",
+      "text": {
+        "en_us": "{sound}. A farm that isn't ours. Peaceful, though.",
+        "pt_br": "{sound}. Uma fazenda que não é nossa. Tranquila, pelo menos."
+      },
+      "when": {
+        "home": "away",
+        "block": "fence",
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sa_pen_3",
+      "text": {
+        "en_us": "{sound}! Their Chickens are louder than ours would be. If we had Chickens. {trainer}, can we?",
+        "pt_br": "{sound}! As Galinhas deles são mais barulhentas que as nossas seriam. Se a gente tivesse Galinha. {trainer}, pode?"
+      },
+      "when": {
+        "home": "away",
+        "block": "fence",
+        "near": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

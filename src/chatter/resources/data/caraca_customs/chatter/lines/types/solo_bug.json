@@ -1,0 +1,420 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}! I can carry fifty times my weight! Watch! ...Okay, that leaf was heavy. But I did it!",
+        "pt_br": "{sound}! Eu consigo carregar cinquenta vezes o meu peso! Olha! ...Tá, aquela folha era pesada. Mas eu consegui!"
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}... a bird just flew over us. I held very, very still. Is it gone, {trainer}?",
+        "pt_br": "{sound}... um pássaro acabou de voar por cima da gente. Fiquei bem, bem paradinh{s:o|a|e}. Ele foi embora, {trainer}?"
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Every flower here has a different smell. I've counted thirty. Thirty-one! There's another!",
+        "pt_br": "{sound}. Cada flor aqui tem um cheiro diferente. Já contei trinta. Trinta e uma! Tem mais uma!"
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Grass, Psychic and Dark types fear my bite. Small, but sharp.",
+        "pt_br": "{sound}. Tipos Planta, Psíquico e Sombrio temem minha mordida. Pequena, mas afiada."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Small doesn't mean weak. Ask any anthill. They built a city while you weren't looking.",
+        "pt_br": "{sound}. Pequeno não quer dizer fraco. Pergunta pra qualquer formigueiro. Eles construíram uma cidade enquanto você não olhava."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. One day this body will change. I don't know into what. I'm not scared. Bugs are made for changing.",
+        "pt_br": "{sound}. Um dia esse corpo vai mudar. Não sei em quê. Não tenho medo. Inseto foi feito pra mudar."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Fire, Flying and Rock types. Everything I'm afraid of has a name. And a type.",
+        "pt_br": "{sound}. Tipos Fogo, Voador e Pedra. Tudo que eu temo tem nome. E tipo."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}~ I built a tiny web in your bag, {trainer}. It's a gift. Don't break it.",
+        "pt_br": "{sound}~ Fiz uma teiazinha na sua bolsa, {trainer}. É um presente. Não quebra."
+      },
+      "when": {
+        "type": "bug"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. I can hear the trees creaking. They're old and tired. I'll be quiet around them.",
+        "pt_br": "{sound}. Consigo ouvir as árvores rangendo. Estão velhas e cansadas. Vou ficar quiet{s:o|a|e} perto delas."
+      },
+      "when": {
+        "type": "bug"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ Most trainers shoo bugs away. You kept me, {trainer}. I'll never forget it. Bugs remember.",
+        "pt_br": "{sound}~ A maioria dos treinadores espanta os insetos. Você ficou comigo, {trainer}. Nunca vou esquecer. Inseto lembra."
+      },
+      "when": {
+        "type": "bug",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I spun a thread from my spot to yours while you slept. So I always know where you are.",
+        "pt_br": "{sound}. Fiz um fio de seda do meu canto até o seu enquanto você dormia. Assim eu sempre sei onde você tá."
+      },
+      "when": {
+        "type": "bug",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}... you made a face when I crawled near you. I saw it. Bugs see a lot.",
+        "pt_br": "{sound}... você fez uma careta quando eu cheguei perto. Eu vi. Inseto vê muita coisa."
+      },
+      "when": {
+        "type": "bug",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ I found the softest leaf in the whole forest. It's for you, {trainer}. Use it as a pillow!",
+        "pt_br": "{sound}~ Achei a folha mais macia da floresta inteira. É pra você, {trainer}. Usa de travesseiro!"
+      },
+      "when": {
+        "type": "bug",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Step on my leaf one more time, {trainer}. One more. I'm counting. I have many legs to count with.",
+        "pt_br": "{sound}. Pisa na minha folha mais uma vez, {trainer}. Mais uma. Tô contando. Tenho muitas pernas pra contar."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I hid in your hood, {trainer}. You've been carrying me for an hour. Hehe. Thanks for the ride.",
+        "pt_br": "{sound}. Me escondi no seu capuz, {trainer}. Você tá me carregando faz uma hora. Hehe. Valeu pela carona."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I only take what the flower can spare. The flower lives, I live. That's the deal.",
+        "pt_br": "{sound}. Só levo o que a flor pode dar. A flor vive, eu vivo. Esse é o acordo."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! That tree! And that one! And that one! I want to climb all of them! Bzz!",
+        "pt_br": "{sound}! Aquela árvore! E aquela! E aquela! Quero subir em todas! Bzz!"
+      },
+      "when": {
+        "type": "bug",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. When I change forms, will I remember this road, {trainer}? I hope so. I like this road.",
+        "pt_br": "{sound}. Quando eu mudar de forma, será que vou lembrar dessa estrada, {trainer}? Espero que sim. Gosto dessa estrada."
+      },
+      "when": {
+        "type": "bug",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! What's this leaf? Can I eat it? What about this one? And this, {trainer}? And this? (◕‿◕)",
+        "pt_br": "{sound}! Que folha é essa? Posso comer? E essa? E essa, {trainer}? E essa? (◕‿◕)"
+      },
+      "when": {
+        "type": "bug",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've changed shape many times. Each time I lost something and found something. That's life.",
+        "pt_br": "{sound_long}. Já mudei de forma muitas vezes. Cada vez perdi alguma coisa e achei outra. A vida é assim."
+      },
+      "when": {
+        "type": "bug",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}... raindrops are huge when you're small. Let's hide under a leaf, {trainer}. A big one.",
+        "pt_br": "{sound}... gota de chuva é enorme quando você é pequen{s:o|a|e}. Vamos nos esconder debaixo de uma folha, {trainer}. Uma grande."
+      },
+      "when": {
+        "type": "bug",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! Sunshine and flowers! Every bug in the meadow is out! Party time!",
+        "pt_br": "{sound}! Sol e flores! Todo inseto do campo saiu! Hora da festa!"
+      },
+      "when": {
+        "type": "bug",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}! A light! Over there! I need to go look at it. I NEED to. Bugs can't help it.",
+        "pt_br": "{sound}! Uma luz! Ali! Preciso ir olhar. PRECISO. Inseto não consegue evitar."
+      },
+      "when": {
+        "type": "bug",
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}! Flowers right here! So much nectar! Don't move, {trainer}, I'll be quick!",
+        "pt_br": "{sound}! Flores bem aqui! Tanto néctar! Não se mexe, {trainer}, vou ser rápid{s:o|a|e}!"
+      },
+      "when": {
+        "type": "bug",
+        "block": "flowers"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. A beehive. I respect bees. Hard workers. Pointy, though. Let's not knock.",
+        "pt_br": "{sound}. Uma colmeia. Eu respeito abelhas. Trabalhadoras. Pontudas, porém. Vamos não bater."
+      },
+      "when": {
+        "type": "bug",
+        "block": "beehive"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. That spider has eight legs and no manners. Still, nice web. I'll give it that.",
+        "pt_br": "{sound}. Aquela aranha tem oito pernas e nenhuma educação. Mesmo assim, teia bonita. Isso eu admito."
+      },
+      "when": {
+        "type": "bug",
+        "near": [
+          "spider",
+          "cave_spider"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}! Out! Grass! Dirt! Leaves! So many little things to look at!",
+        "pt_br": "{sound}! Saí! Grama! Terra! Folhas! Tanta coisinha pra olhar!"
+      },
+      "when": {
+        "type": "bug",
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} thought I was too small to matter! Small and fast beats big and slow!",
+        "pt_br": "{sound}! {foe} achou que eu era pequen{s:o|a|e} demais pra importar! Pequeno e rápido vence grande e lento!"
+      },
+      "when": {
+        "type": "bug",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} was too big. For now. One day I'll change. Then we'll see.",
+        "pt_br": "{sound}... {foe} era grande demais. Por enquanto. Um dia eu vou mudar. Aí a gente vê."
+      },
+      "when": {
+        "type": "bug",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my legs don't want to move, {trainer}. Any of them. Carry me? I'm light.",
+        "pt_br": "{sound}... minhas pernas não querem andar, {trainer}. Nenhuma delas. Me carrega? Eu sou leve."
+      },
+      "when": {
+        "type": "bug",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

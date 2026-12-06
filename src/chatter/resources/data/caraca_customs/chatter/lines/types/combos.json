@@ -1,0 +1,172 @@
+{
+  "lines": [
+    {
+      "id": "fire_flying_1",
+      "text": {
+        "en_us": "I love the hot winds above volcanoes. Nothing feels better on my wings. {sound}~",
+        "pt_br": "Eu amo os ventos quentes em cima dos vulcões. Nada é melhor nas minhas asas. {sound}~"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fire_flying_2",
+      "text": {
+        "en_us": "{trainer}, sun and wind together? Perfect flying weather! {sound}!",
+        "pt_br": "{trainer}, sol e vento juntos? Tempo perfeito pra voar! {sound}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "steel_electric_1",
+      "text": {
+        "en_us": "That machine over there looks delicious. Can I eat it, {trainer}? Just a little bit? {sound}.",
+        "pt_br": "Aquela máquina ali parece deliciosa. Posso comer, {trainer}? Só um pouquinho? {sound}."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "steel_electric_2",
+      "text": {
+        "en_us": "I can feel redstone dust nearby. Yum. {sound_twice}.",
+        "pt_br": "Sinto pó de redstone por perto. Delícia. {sound_twice}."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": "water_ground_1",
+      "text": {
+        "en_us": "Mud is just water and dirt holding hands. My favorite! {sound}~",
+        "pt_br": "Lama é só água e terra de mãos dadas. Minha favorita! {sound}~"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ground"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "grass_poison_1",
+      "text": {
+        "en_us": "My petals smell nice, but don't sniff too close. Trust me, {trainer}. {sound}.",
+        "pt_br": "Minhas pétalas cheiram bem, mas não cheira muito de perto. Confia, {trainer}. {sound}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "ghost_poison_1",
+      "text": {
+        "en_us": "Want to see me make a really scary face, {trainer}? Hehehe... {sound}~",
+        "pt_br": "Quer me ver fazer uma cara bem assustadora, {trainer}? Hehehe... {sound}~"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "ice_flying_1",
+      "text": {
+        "en_us": "Cold winds under my wings... this is freedom. {sound}~",
+        "pt_br": "Vento gelado debaixo das asas... isso é liberdade. {sound}~"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "flying"
+        ],
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "dragon_flying_1",
+      "text": {
+        "en_us": "Let's fly above the clouds someday, {trainer}. Just you and me. {sound_twice}!",
+        "pt_br": "Vamos voar acima das nuvens algum dia, {trainer}. Só eu e você. {sound_twice}!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "bug_steel_1",
+      "text": {
+        "en_us": "My shell is metal now. Birds can't bully me anymore. {sound}.",
+        "pt_br": "{sound}! Minha casca agora é de metal. Pássaro nenhum me ameaça mais."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "fairy_psychic_1",
+      "text": {
+        "en_us": "I can see your feelings, {trainer}. They're pink today. {sound}~",
+        "pt_br": "Eu consigo ver seus sentimentos, {trainer}. Hoje eles tão cor-de-rosa. {sound}~"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "dark_ghost_1",
+      "text": {
+        "en_us": "{sound}! Shadows and spirits... the night belongs to me. Hehehe.",
+        "pt_br": "{sound}! Sombras e espíritos... a noite é minha. Hehehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "ghost"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I'm an Electric type that Ground can't hurt. Most people think I'm a mistake. I'm a surprise.",
+        "pt_br": "{sound}. Sou um tipo Elétrico que o Terrestre não machuca. A maioria acha que eu sou um erro. Sou uma surpresa."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing to me. Poison, Rock, Flying and Steel barely touch me. Grounded. Literally.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada comigo. Veneno, Pedra, Voador e Aço mal me atingem. Aterrad{s:o|a|e}. Literalmente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice and Ground. They don't care about my sparks. Annoying.",
+        "pt_br": "{sound}. Água, Planta, Gelo e Terrestre. Não ligam pras minhas faíscas. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I lie flat in the mud and wait. When something steps on me, zap! Ambush from below!",
+        "pt_br": "{sound}. Fico deitad{s:o|a|e} na lama e espero. Quando algo pisa em mim, zap! Emboscada por baixo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I'm flat, brown and buried. Nobody sees me. Then I smile. Then they scream. Hehe.",
+        "pt_br": "{sound}~ Sou achatad{s:o|a|e}, marrom e enterrad{s:o|a|e}. Ninguém me vê. Aí eu sorrio. Aí eles gritam. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Lightning goes into the ground. I'm what's left there afterward. Buzzing quietly in the dirt.",
+        "pt_br": "{sound}. O raio entra no chão. Eu sou o que sobra lá depois. Zumbindo baixinho na terra."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! A storm hit the field and the ground is still tingling! I love this feeling!",
+        "pt_br": "{sound}! Uma tempestade caiu no campo e o chão ainda tá formigando! Amo essa sensação!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Underground, I can feel the iron and copper veins. They hum when I'm near. Like old friends.",
+        "pt_br": "{sound}. Debaixo da terra, sinto os veios de ferro e cobre. Eles zumbem quando eu chego perto. Como velhos amigos."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Some Electric types fear the ground. I live in it. That's my secret strength.",
+        "pt_br": "{sound}. Alguns tipos Elétrico temem o chão. Eu moro nele. Essa é minha força secreta."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Other Electric types run from Ground moves. I just laugh. Hehe.",
+        "pt_br": "{sound}. Outros tipos Elétrico fogem de golpe Terrestre. Eu só rio. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd bury myself under your door to guard it all night, {trainer}. Don't step on me in the morning, though!",
+        "pt_br": "{sound}~ Eu me enterraria debaixo da sua porta pra vigiar a noite toda, {trainer}. Só não pisa em mim de manhã!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Step on me one more time, {trainer}. I'm flat, not invisible. And I zap.",
+        "pt_br": "{sound}. Pisa em mim mais uma vez, {trainer}. Sou achatad{s:o|a|e}, não invisível. E dou choque."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I warmed the mud with a little current so you could rest your feet in it, {trainer}. Warm mud spa!",
+        "pt_br": "{sound}~ Esquentei a lama com uma correntezinha pra você descansar os pés, {trainer}. Spa de lama quentinha!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Dry ground. No mud. My skin is cracking and my mood is crackling. Bad day.",
+        "pt_br": "{sound}. Chão seco. Sem lama. Minha pele tá rachando e meu humor tá estalando. Dia ruim."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I buried myself in the Villager's path. He stepped on me and jumped three blocks! Hehe!",
+        "pt_br": "{sound}! Me enterrei no caminho do aldeão. Ele pisou em mim e pulou três blocos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I warn the little ones before they step on me. A tiny tingle. Not a shock. They learn fast.",
+        "pt_br": "{sound}. Aviso os pequenos antes de pisarem em mim. Um formigamento. Não um choque. Eles aprendem rápido."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Dig! Zap! Dig! Zap! I'm tunneling and sparking at the same time!",
+        "pt_br": "{sound}! Cava! Zap! Cava! Zap! Tô cavando e faiscando ao mesmo tempo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The ground is supposed to swallow lightning. I'm the lightning it couldn't swallow. Lucky me, I guess.",
+        "pt_br": "{sound}. O chão devia engolir o raio. Eu sou o raio que ele não conseguiu engolir. Sorte minha, acho."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Thunder! Lightning hitting the ground all around me! Free charging! Best weather!",
+        "pt_br": "{sound}! Trovão! Raio caindo no chão em volta de mim! Recarga grátis! Melhor clima!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! Mud! Fresh, soft mud! Time to bury myself! See you later, {trainer}!",
+        "pt_br": "{sound}! Chuva! Lama! Lama fresquinha e macia! Hora de me enterrar! Até mais, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Hot and dry. No mud anywhere. I'm going to crack like old clay. Water, {trainer}.",
+        "pt_br": "{sound}. Quente e seco. Nenhuma lama em lugar nenhum. Vou rachar feito argila velha. Água, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Mud everywhere! This is paradise! Let me sink in for a while!",
+        "pt_br": "{sound}! Lama pra todo lado! Isso é o paraíso! Me deixa afundar um pouco!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "river"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Underground. Metal veins humming in the walls. I feel right at home.",
+        "pt_br": "{sound}. Debaixo da terra. Veios de metal zumbindo nas paredes. Me sinto em casa."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Mud blocks! Clay! The good stuff! Let me lie down in it!",
+        "pt_br": "{sound}! Bloco de lama! Argila! Coisa boa! Me deixa deitar nisso!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Any mud? I want to hide. Then surprise someone. Hehe.",
+        "pt_br": "{sound}~ Saí! Tem lama? Quero me esconder. Depois surpreender alguém. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} stepped on me and got zapped! Ambush complete!",
+        "pt_br": "{sound}! {foe} pisou em mim e levou choque! Emboscada completa!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used water and dug me up. Not fair. My hiding spot!",
+        "pt_br": "{sound}... {foe} usou água e me desenterrou. Não é justo. Meu esconderijo!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm drying out and running low, {trainer}. Mud and rest, please.",
+        "pt_br": "{sound}... tô secando e com pouca carga, {trainer}. Lama e descanso, por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is scared of Ground moves. I'm not! I'll protect {mate}! Hehe. Flat bodyguard!",
+        "pt_br": "{sound}~ {mate} tem medo de golpe Terrestre. Eu não! Vou proteger {mate}! Hehe. Guarda-costas achatado!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ],
+        "mate_type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Buried, buzzing, grinning. Not the prettiest Pokémon. But very, very hard to beat.",
+        "pt_br": "{sound}. Enterrad{s:o|a|e}, zumbindo, sorrindo. Não é o Pokémon mais bonito. Mas é muito, muito difícil de vencer."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

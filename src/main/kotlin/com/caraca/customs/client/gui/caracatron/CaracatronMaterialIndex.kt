@@ -15,7 +15,7 @@ import net.minecraft.world.item.Items
  * @param normalize Lowercases a text and strips its accents, the same way species names are searched.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 class CaracatronMaterialIndex private constructor(normalize: (String) -> String) {
 

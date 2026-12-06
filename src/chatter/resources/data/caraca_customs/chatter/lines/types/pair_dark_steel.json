@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Blades for hands. Blades for a head. A cold heart under steel. I cut first. I ask never.",
+        "pt_br": "{sound}. Lâmina no lugar das patas. Lâmina na cabeça. Coração frio debaixo do aço. Corto primeiro. Nunca pergunto."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Grass, Flying, Ghost, Dark, Ice, Rock, Steel and Dragon barely touch me. Psychic and Poison do nothing.",
+        "pt_br": "{sound}. Normal, Planta, Voador, Fantasma, Sombrio, Gelo, Pedra, Aço e Dragão mal me atingem. Psíquico e Veneno não fazem nada."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fighting types. Four times the pain. Fire and Ground too. Only three. I keep my eye on all of them.",
+        "pt_br": "{sound}. Tipos Lutador. Quatro vezes a dor. Fogo e Terrestre também. Só três. Fico de olho em todos."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My kind lives in packs, with a leader at the top. Leaders get challenged. Leaders get replaced. I'm still the leader.",
+        "pt_br": "{sound}. Minha espécie vive em bando, com um líder no topo. Líder é desafiado. Líder é trocado. Eu ainda sou o líder."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Loyalty is earned with blood and steel. Not with treats. Remember that, {trainer}.",
+        "pt_br": "{sound}. Lealdade se conquista com sangue e aço. Não com petisco. Lembra disso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I sharpened my blades on the Villager's fence all night. Every post has a notch now. He thinks it's a warning. It is. Hehe.",
+        "pt_br": "{sound}. Afiei minhas lâminas na cerca do aldeão a noite toda. Cada estaca tem um corte agora. Ele acha que é um aviso. É. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Psychics try to read my mind. Poison tries to rot me. Neither works. Steel and shadow. Nothing gets in.",
+        "pt_br": "{sound}. Psíquico tenta ler minha mente. Veneno tenta me apodrecer. Nenhum funciona. Aço e sombra. Nada entra."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The world rewards the sharp. The soft get eaten. I chose to be sharp. Every day.",
+        "pt_br": "{sound}. O mundo recompensa os afiados. Os moles são devorados. Escolhi ser afiad{s:o|a|e}. Todo dia."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Edged armor, cold eyes, a silent pack behind me. I don't bark orders. I don't need to.",
+        "pt_br": "{sound}. Armadura com fio, olho frio, um bando silencioso atrás de mim. Não grito ordem. Não preciso."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fairies sparkle at me. Nothing happens. Steel eats sparkles. Hehe.",
+        "pt_br": "{sound}. Fada brilha pra mim. Nada acontece. Aço engole brilho. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I don't follow anyone, {trainer}. I lead. But in this pack, I'd step aside for you. Just you.",
+        "pt_br": "{sound}. Não sigo ninguém, {trainer}. Eu lidero. Mas nesse bando, eu daria um passo pro lado por você. Só por você."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You're testing me, {trainer}. Leaders who get tested either win or fall. I don't fall.",
+        "pt_br": "{sound}. Você tá me testando, {trainer}. Líder testado ou vence ou cai. Eu não caio."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something tried to get into the camp last night. My blades met it first. It's not trying anymore.",
+        "pt_br": "{sound}. Alguma coisa tentou entrar no acampamento ontem à noite. Minhas lâminas encontraram ela primeiro. Não tá mais tentando."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rust spots. Dull edges. Weak pack. Everything is falling apart. I'll sharpen everything. Including attitudes.",
+        "pt_br": "{sound}. Ferrugem. Fio cego. Bando fraco. Tá tudo desmoronando. Vou afiar tudo. Inclusive as atitudes."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I cut every rope in the Villager's barn. Slowly. Perfectly. Everything fell at once in the morning. Hehe.",
+        "pt_br": "{sound}. Cortei toda corda do celeiro do aldeão. Devagar. Perfeito. Tudo caiu de uma vez de manhã. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young one was cast out of its pack. Too weak, they said. I took it in. It's not weak. It just needed a leader.",
+        "pt_br": "{sound}. Um jovem foi expulso do bando dele. Fraco demais, disseram. Acolhi. Não é fraco. Só precisava de um líder."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Slash! Strike! Slash! Charge! The pack hunts! Follow me!",
+        "pt_br": "{sound}! Corta! Ataca! Corta! Avança! O bando caça! Me segue!"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every leader falls eventually. Blades dull. Steel rusts. The pack moves on. I just want to fall knowing I protected it.",
+        "pt_br": "{sound}. Todo líder cai um dia. Lâmina cega. Aço enferruja. O bando segue. Só quero cair sabendo que protegi ele."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Blades gleam in the dark. The pack is awake. So am I.",
+        "pt_br": "{sound}~ Noite. Lâmina brilha no escuro. O bando tá acordado. Eu também."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Rust. Dull edges. The worst weather for a blade. Shelter, {trainer}. Now.",
+        "pt_br": "{sound}. Chuva. Ferrugem. Fio cego. O pior clima pra uma lâmina. Abrigo, {trainer}. Agora."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Only my blades catch the starlight. Everything else is shadow. Perfect.",
+        "pt_br": "{sound}. Sem lua. só minhas lâminas refletem a luz das estrelas. Todo o resto é sombra. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Harsh land. Rocks and cliffs. Only the sharp survive here. I'll do fine.",
+        "pt_br": "{sound}. Terra hostil. Pedra e penhasco. Só os afiados sobrevivem aqui. Eu me viro."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "biome": [
+          "badlands",
+          "mountain",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! A grindstone! Let me sharpen, {trainer}! Every edge! Just a minute!",
+        "pt_br": "{sound}! Uma pedra de amolar! Me deixa afiar, {trainer}! Cada fio! Só um minuto!"
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "block": "metal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. Weak walls, soft people. I'll keep my blades sheathed. For you, {trainer}.",
+        "pt_br": "{sound}. Uma vila. Parede fraca, gente frágil. Vou manter minhas lâminas guardadas. Por você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Blades ready. Who leads? I do.",
+        "pt_br": "{sound}. Saí. Lâminas prontas. Quem lidera? Eu."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} challenged the leader. The leader stays.",
+        "pt_br": "{sound}. {foe} desafiou o líder. O líder fica."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} punched through. Four times the pain. I'll sharpen. I'll return. {foe} won't win twice.",
+        "pt_br": "{sound}... {foe} socou através. Quatro vezes a dor. Vou afiar. Vou voltar. {foe} não ganha duas vezes."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... blades chipped, {trainer}. Don't fuss. A grindstone and a dark corner. I'll be sharp again.",
+        "pt_br": "{sound}... lâminas lascadas, {trainer}. Não faz alvoroço. Uma pedra de amolar e um canto escuro. Vou ficar afiad{s:o|a|e} de novo."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} wants to spar again. Four times the pain, {mate}. I know what you're doing. ...Fine. One round. Pack rules.",
+        "pt_br": "{sound}. {mate} quer treinar de novo. Quatro vezes a dor, {mate}. Sei o que você tá fazendo. ...Tá. Um round. Regra do bando."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I lead the pack. You lead me, {trainer}. Nobody else ever has. Don't waste it.",
+        "pt_br": "{sound}. Eu lidero o bando. Você me lidera, {trainer}. Ninguém mais conseguiu. Não desperdiça."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

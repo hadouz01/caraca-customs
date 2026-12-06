@@ -1,0 +1,11 @@
+{
+  "belt_conveyor.working": {
+    "subtitle": "subtitles.caraca_customs.belt_conveyor.working",
+    "sounds": [
+      {
+        "name": "caraca_customs:belt_conveyor/working",
+        "stream": true
+      }
+    ]
+  }
+}

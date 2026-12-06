@@ -1,0 +1,398 @@
+{
+  "lines": [
+    {
+      "id": "td_01",
+      "text": {
+        "en_us": "{sound}. Daylight. Everything's easier to see. Even the far hills.",
+        "pt_br": "{sound}. Luz do dia. Tudo fica mais fácil de ver. Até os morros lá longe."
+      },
+      "when": {
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "td_02",
+      "text": {
+        "en_us": "{sound}. The bees, the birds, the Villagers, everyone's busy during the day.",
+        "pt_br": "{sound}. As abelhas, os pássaros, os Aldeões, todo mundo fica ocupado de dia."
+      },
+      "when": {
+        "time": "day"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tk_01",
+      "text": {
+        "en_us": "{sound}~ The light is turning orange. The day is winding down.",
+        "pt_br": "{sound}~ A luz tá ficando laranja. O dia tá acabando."
+      },
+      "when": {
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tk_02",
+      "text": {
+        "en_us": "{sound}. Dusk. The monsters will be waking up soon. Let's head somewhere safe, {trainer}.",
+        "pt_br": "{sound}. Entardecer. Os monstros vão acordar logo. Vamos pra um lugar seguro, {trainer}."
+      },
+      "when": {
+        "time": "dusk"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ta_01",
+      "text": {
+        "en_us": "{sound}~ Dawn. Dew on the grass, the sky going pale. A fresh start.",
+        "pt_br": "{sound}~ Amanhecer. Orvalho na grama, o céu clareando. Um recomeço."
+      },
+      "when": {
+        "time": "dawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ta_02",
+      "text": {
+        "en_us": "{sound}. The monsters are burning up or running into the shade. Morning is our time again.",
+        "pt_br": "{sound}. Os monstros tão pegando fogo ou correndo pra sombra. A manhã é nossa de novo."
+      },
+      "when": {
+        "time": "dawn"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tn_01",
+      "text": {
+        "en_us": "{sound}. Night. The world is darker and the sounds are different. Owls, crickets, wind.",
+        "pt_br": "{sound}. Noite. O mundo fica mais escuro e os sons mudam. Coruja, grilo, vento."
+      },
+      "when": {
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tn_02",
+      "text": {
+        "en_us": "{sound}. Groans in the distance. {trainer}, stay where the light is.",
+        "pt_br": "{sound}. Gemido lá longe. {trainer}, fica onde tem luz."
+      },
+      "when": {
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pp_01",
+      "text": {
+        "en_us": "{sound}. The darkest hour is passing. I can feel the morning coming.",
+        "pt_br": "{sound}. A hora mais escura tá passando. Já dá pra sentir a manhã chegando."
+      },
+      "when": {
+        "period": "predawn"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pp_02",
+      "text": {
+        "en_us": "{sound}. The birds are already whispering in the trees. They know before anyone.",
+        "pt_br": "{sound}. Os pássaros já tão cochichando nas árvores. Eles sabem antes de todo mundo."
+      },
+      "when": {
+        "period": "predawn"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pa_01",
+      "text": {
+        "en_us": "{sound}~ Lazy afternoon. Even the wind is taking its time.",
+        "pt_br": "{sound}~ Tarde preguiçosa. Até o vento tá sem pressa."
+      },
+      "when": {
+        "period": "afternoon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pa_02",
+      "text": {
+        "en_us": "{sound_long}... afternoon nap time. It's a real thing. Look it up, {trainer}.",
+        "pt_br": "{sound_long}... hora do cochilo da tarde. É uma coisa séria. Pode perguntar, {trainer}."
+      },
+      "when": {
+        "period": "afternoon",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pa_03",
+      "text": {
+        "en_us": "{sound}. The sun is starting to lean west. Plenty of day left, though.",
+        "pt_br": "{sound}. O sol tá começando a ir pro oeste. Mas ainda tem bastante dia."
+      },
+      "when": {
+        "period": "afternoon"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "ps_01",
+      "text": {
+        "en_us": "{sound}~ The shadows are getting really long. The sun is almost gone.",
+        "pt_br": "{sound}~ As sombras tão ficando compridas. O sol já tá quase indo."
+      },
+      "when": {
+        "period": "sunset"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ps_02",
+      "text": {
+        "en_us": "{sound}. The birds are flying home. Everyone knows the day is ending.",
+        "pt_br": "{sound}. Os pássaros tão voando pra casa. Todo mundo sabe que o dia tá acabando."
+      },
+      "when": {
+        "period": "sunset"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pl_01",
+      "text": {
+        "en_us": "{sound}. Everything is asleep except us and the owls.",
+        "pt_br": "{sound}. Tá tudo dormindo menos a gente e as corujas."
+      },
+      "when": {
+        "period": "late_night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pl_02",
+      "text": {
+        "en_us": "{sound}. This late, the monsters are everywhere. Let's not wander, {trainer}.",
+        "pt_br": "{sound}. Tarde assim, tem monstro por todo lado. {trainer}, vamos não ficar zanzando."
+      },
+      "when": {
+        "period": "late_night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pn_noon_01",
+      "text": {
+        "en_us": "{sound}. Midday. The sun is at its strongest. Good time to rest in the shade.",
+        "pt_br": "{sound}. Meio-dia. O sol tá no mais forte. Boa hora pra descansar na sombra."
+      },
+      "when": {
+        "period": "noon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pn_noon_02",
+      "text": {
+        "en_us": "{sound}! It's the middle of the day! Lunch! Right, {trainer}? Lunch?",
+        "pt_br": "{sound}! É o meio do dia! Almoço! Né, {trainer}? Almoço?"
+      },
+      "when": {
+        "period": "noon",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "pn_noon_03",
+      "text": {
+        "en_us": "{sound}. My shadow got so short. It's hiding right under me.",
+        "pt_br": "{sound}. Minha sombra ficou tão curtinha. Tá escondida bem embaixo de mim."
+      },
+      "when": {
+        "period": "noon"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pt_01",
+      "text": {
+        "en_us": "{sound}~ The first stars are out. The night has just begun.",
+        "pt_br": "{sound}~ As primeiras estrelas apareceram. A noite acabou de começar."
+      },
+      "when": {
+        "period": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pt_02",
+      "text": {
+        "en_us": "{sound}. It's getting dark fast. Torch, {trainer}?",
+        "pt_br": "{sound}. Tá escurecendo rápido. Tocha, {trainer}?"
+      },
+      "when": {
+        "period": "night",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pr_01",
+      "text": {
+        "en_us": "{sound}! The sun is coming up! The sky is turning gold!",
+        "pt_br": "{sound}! O sol tá nascendo! O céu tá ficando dourado!"
+      },
+      "when": {
+        "period": "sunrise"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pr_02",
+      "text": {
+        "en_us": "{sound}~ First light. Everything is waking up. Me too.",
+        "pt_br": "{sound}~ Primeira luz. Tudo tá acordando. Eu também."
+      },
+      "when": {
+        "period": "sunrise"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pm_01",
+      "text": {
+        "en_us": "{sound}~ Morning dew everywhere. The grass sparkles.",
+        "pt_br": "{sound}~ Orvalho por todo lado. A grama brilha."
+      },
+      "when": {
+        "period": "morning"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pm_02",
+      "text": {
+        "en_us": "{sound}! A whole new day! {trainer}, what are we doing today?",
+        "pt_br": "{sound}! Um dia novinho! {trainer}, o que a gente vai fazer hoje?"
+      },
+      "when": {
+        "period": "morning"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "pe_01",
+      "text": {
+        "en_us": "{sound}~ Evening. The light is soft and golden. My favorite light.",
+        "pt_br": "{sound}~ Fim de tarde. A luz tá suave e dourada. Minha luz favorita."
+      },
+      "when": {
+        "period": "evening"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pe_02",
+      "text": {
+        "en_us": "{sound}. The Villagers are heading home. We should think about a bed too, {trainer}.",
+        "pt_br": "{sound}. Os Aldeões tão voltando pra casa. A gente devia pensar numa cama também, {trainer}."
+      },
+      "when": {
+        "period": "evening"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "pd_01",
+      "text": {
+        "en_us": "{sound}. Midnight. The moon is high. Halfway through the dark.",
+        "pt_br": "{sound}. Meia-noite. A lua tá alta. Metade do escuro já foi."
+      },
+      "when": {
+        "period": "midnight"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pd_02",
+      "text": {
+        "en_us": "{sound}. Midnight. The hour when things move in the dark. Stay close, {trainer}.",
+        "pt_br": "{sound}. Meia-noite. A hora em que as coisas se mexem no escuro. Fica pertinho, {trainer}."
+      },
+      "when": {
+        "period": "midnight",
+        "not_likes": "dark"
+      },
+      "tone": [
+        "scared"
+      ]
+    }
+  ]
+}

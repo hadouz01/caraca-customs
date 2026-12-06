@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ A dragon with fairy magic! Soft scales, sparkly wings, and a roar that sounds like bells! ✧",
+        "pt_br": "{sound}~ Um dragão com magia de fada! Escama macia, asa brilhante e um rugido que parece sino! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Electric, Fighting, Bug and Dark barely touch me. Dragons can't touch me at all!",
+        "pt_br": "{sound}. Fogo, Água, Planta, Elétrico, Lutador, Inseto e Sombrio mal me atingem. Dragões nem encostam!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice, Poison, Steel and Fairy. Things that freeze me, sour me, ignore my magic or out-sparkle me. Hmph.",
+        "pt_br": "{sound}. Gelo, Veneno, Aço e Fada. Coisas que me congelam, me azedam, ignoram minha magia ou brilham mais que eu. Hmpf."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Other dragons hunt. I sing. Flowers bloom wherever I land. It's a different kind of dragon. A better kind.",
+        "pt_br": "{sound}. Outros dragões caçam. Eu canto. Flor desabrocha onde eu pouso. É outro tipo de dragão. Um tipo melhor."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Fairy tales talk about dragons guarding princesses. Some of them were dragons like me. Guarding friends. Not prisoners.",
+        "pt_br": "{sound_long}. Contos de fada falam de dragões guardando princesas. Alguns eram dragões como eu. Guardando amigos. Não prisioneiros."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I landed in the Villager's field and flowers bloomed everywhere! He has no room for his wheat now! Hehe~ Sorry!",
+        "pt_br": "{sound}~ Pousei no campo do aldeão e nasceu flor pra todo lado! Ele não tem mais espaço pro trigo! Hehe~ Desculpa!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! I can fly AND do magic! Most dragons can only fly! I'm a dragon with extras! ✧",
+        "pt_br": "{sound}! Consigo voar E fazer magia! A maioria dos dragões só voa! Sou um dragão com bônus! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I'll give you a ride on my back, {trainer}! I'm soft! Very comfy! And I'll sing while we fly!",
+        "pt_br": "{sound}~ Te dou uma carona nas minhas costas, {trainer}! Sou maci{s:o|a|e}! Bem confortável! E canto enquanto a gente voa!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pastel scales, gentle eyes, a heart as big as the sky. A dragon from a storybook. The kind ones.",
+        "pt_br": "{sound}. Escama pastel, olho gentil, um coração do tamanho do céu. Um dragão de livro de história. Dos gentis."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... other dragons laugh at me. \"Too soft.\" \"Too sparkly.\" I'm still a dragon. I just choose to be nice.",
+        "pt_br": "{sound}... outros dragões riem de mim. \"Muito mole.\" \"Muito brilhante.\" Ainda sou um dragão. Só escolho ser legal."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Storybook dragons always have one special friend. You're mine, {trainer}! Our story is my favorite! ✧",
+        "pt_br": "{sound}~ Dragão de livro de história sempre tem um amigo especial. Você é {t:o meu|a minha|o meu}, {trainer}! Nossa história é minha favorita! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... I'm a nice dragon, {trainer}. But even nice dragons get sad when they're ignored.",
+        "pt_br": "{sound}... sou um dragão legal, {trainer}. Mas até dragão legal fica triste quando é ignorado."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You're cold! Come here, I'll wrap my wings around you! Fairy-warm dragon wings! (◕‿◕✿)",
+        "pt_br": "{sound}~ Você tá com frio! Vem, te envolvo com minhas asas! Asa de dragão quentinha de fada! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone expects me to be scary because I'm a dragon. Then they expect me to be silly because I'm a fairy. I'm neither. I'm me.",
+        "pt_br": "{sound}. Todo mundo espera que eu assuste porque sou dragão. Depois esperam que eu faça bobagem porque sou fada. Não faço nenhum dos dois. Sou eu."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I roared at the Villager! But my roar sounds like bells! He started dancing! Hehe~",
+        "pt_br": "{sound}~ Rugi pro aldeão! Mas meu rugido parece sino! Ele começou a dançar! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A field burned in a storm. I flew over it all day, singing. By evening, little sprouts had started to grow.",
+        "pt_br": "{sound}. Um campo queimou numa tempestade. Sobrevoei o dia todo, cantando. No fim da tarde, broto pequeno começou a nascer."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Fly! Sing! Sparkle! Loop! Flowers everywhere! Dragon parade! ✧",
+        "pt_br": "{sound}! Voa! Canta! Brilha! Looping! Flor pra todo lado! Desfile de dragão! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Dragons are supposed to be fierce. Fairies are supposed to be gentle. I'm both. Maybe the best strength is the kind you choose not to use.",
+        "pt_br": "{sound}. Dragão devia ser feroz. Fada devia ser gentil. Sou os dois. Talvez a maior força seja aquela que você escolhe não usar."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Sunny sky! Perfect for flying and singing! Come on, {trainer}! Up we go!",
+        "pt_br": "{sound}! Céu de sol! Perfeito pra voar e cantar! Vem, {trainer}! Pra cima!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. Ice. Four times the pain for me. Let's go somewhere warm, {trainer}. Please. Quickly.",
+        "pt_br": "{sound}. Frio. Gelo. Quatro vezes a dor pra mim. Vamos pra um lugar quente, {trainer}. Por favor. Rápido."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon! Let's fly up and say hello to it! I'll sing it a song!",
+        "pt_br": "{sound}~ Lua cheia! Vamos voar lá em cima e dar oi pra ela! Vou cantar uma música pra ela!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Flowers! A storybook meadow! I belong here! Can we stay, {trainer}?",
+        "pt_br": "{sound}! Flores! Um campo de livro de história! Eu pertenço aqui! A gente pode ficar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ A village! I'll fly low and wave! Maybe the children will wave back!",
+        "pt_br": "{sound}~ Uma vila! Vou voar baixinho e acenar! Talvez as crianças acenem de volta!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. A sad, angry one. Maybe it just needs a song. ...Or a fight. We'll see.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Triste e bravo. Talvez só precise de uma música. ...Ou de uma luta. Vamos ver."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! A storybook dragon, at your service! ✧",
+        "pt_br": "{sound}~ Saí! Um dragão de livro de história, ao seu dispor! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} expected a scary dragon! {foe} got a sparkly one! And still lost! Hehe~",
+        "pt_br": "{sound}~ {foe} esperava um dragão assustador! Recebeu um brilhante! E perdeu mesmo assim! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used ice. Four times the pain. I'll warm up. And sing myself better.",
+        "pt_br": "{sound}... {foe} usou gelo. Quatro vezes a dor. Vou me esquentar. E cantar até melhorar."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, song quiet, {trainer}. A warm place and something sweet, please.",
+        "pt_br": "{sound}... asas cansadas, música baixinha, {trainer}. Um lugar quente e alguma coisa doce, por favor."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} is a dragon too! But {mate} can't hurt me! Hehe~ Fairy magic! Let's be friends instead, {mate}!",
+        "pt_br": "{sound}~ {mate} também é dragão! Mas {mate} não me machuca! Hehe~ Magia de fada! Vamos ser amigos em vez disso, {mate}!"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Every storybook needs a dragon and a hero. You're my hero, {trainer}! And I'm your dragon! Forever! ✧",
+        "pt_br": "{sound}~ Todo livro de história precisa de um dragão e de um herói. Você é {t:meu herói|minha heroína|meu herói}, {trainer}! E eu sou seu dragão! Pra sempre! ✧"
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

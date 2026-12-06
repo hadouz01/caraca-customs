@@ -1,0 +1,641 @@
+{
+  "lines": [
+    {
+      "id": "gr_ki_01",
+      "text": {
+        "en_us": "{sound}. Funny land. If you fall, your things come back with you, {trainer}.",
+        "pt_br": "{sound}. Terra engraçada. Se você cai, suas coisas voltam junto, {trainer}."
+      },
+      "when": {
+        "rules": "keep_inventory"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_ki_02",
+      "text": {
+        "en_us": "{sound}. Here, nothing in your bag gets lost, {trainer}. I wonder who decided that.",
+        "pt_br": "{sound}. Aqui, nada da sua bolsa se perde, {trainer}. Fico pensando quem decidiu isso."
+      },
+      "when": {
+        "rules": "keep_inventory"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_ki_03",
+      "text": {
+        "en_us": "{sound}. Careful out here. {trainer}, if you fall, your things stay behind.",
+        "pt_br": "{sound}. Cuidado aqui. {trainer}, se você cair, suas coisas ficam pra trás."
+      },
+      "when": {
+        "not_rules": "keep_inventory"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_ki_04",
+      "text": {
+        "en_us": "{sound}. Let's not take risks near lava today. Your bag is full, {trainer}.",
+        "pt_br": "{sound}. Vamos não arriscar perto da lava hoje. Sua bolsa tá cheia, {trainer}."
+      },
+      "when": {
+        "not_rules": "keep_inventory"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_fd_01",
+      "text": {
+        "en_us": "{sound}. That's a long drop. Let's take the long way down, {trainer}.",
+        "pt_br": "{sound}. Essa queda é grande. Vamos descer pelo caminho mais longo, {trainer}."
+      },
+      "when": {
+        "rules": "fall_damage"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_fd_02",
+      "text": {
+        "en_us": "{sound}. Watch your step near edges, {trainer}. Falls hurt here.",
+        "pt_br": "{sound}. Olha onde pisa perto da beirada, {trainer}. Queda machuca aqui."
+      },
+      "when": {
+        "rules": "fall_damage"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_fd_03",
+      "text": {
+        "en_us": "{sound}! Big drop, {trainer}? No problem here! Jump!",
+        "pt_br": "{sound}! Queda grande, {trainer}? Sem problema aqui! Pula!"
+      },
+      "when": {
+        "not_rules": "fall_damage"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gr_dd_01",
+      "text": {
+        "en_us": "{sound}. Remember to come up for air.",
+        "pt_br": "{sound}. Lembra de subir pra respirar."
+      },
+      "when": {
+        "rules": "drowning_damage",
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_dd_02",
+      "text": {
+        "en_us": "{sound}. Not too deep. You need air, {trainer}.",
+        "pt_br": "{sound}. Não vai muito fundo. Você precisa de ar, {trainer}."
+      },
+      "when": {
+        "rules": "drowning_damage",
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_ws_01",
+      "text": {
+        "en_us": "{sound}. Two little pools and the water never runs out. Handy.",
+        "pt_br": "{sound}. Duas poçinhas e a água nunca acaba. Prático."
+      },
+      "when": {
+        "rules": "water_sources"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_ws_02",
+      "text": {
+        "en_us": "{sound}. The water doesn't refill here. Every bucket counts.",
+        "pt_br": "{sound}. A água não volta aqui. Cada balde conta."
+      },
+      "when": {
+        "not_rules": "water_sources"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_ls_01",
+      "text": {
+        "en_us": "{sound}. Even the lava here never runs out. Endless fire. Brr.",
+        "pt_br": "{sound}. Até a lava daqui nunca acaba. Fogo sem fim. Brr."
+      },
+      "when": {
+        "rules": "lava_sources"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_ls_02",
+      "text": {
+        "en_us": "{sound}. Lava that refills. Strange land.",
+        "pt_br": "{sound}. Lava que se renova. Terra estranha."
+      },
+      "when": {
+        "rules": "lava_sources"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_mg_01",
+      "text": {
+        "en_us": "{sound}! Creeper! It'll blow a hole in the ground! Back off!",
+        "pt_br": "{sound}! Creeper! Vai abrir um buraco no chão! Pra trás!"
+      },
+      "when": {
+        "rules": "mob_griefing",
+        "near": "creeper"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_mg_02",
+      "text": {
+        "en_us": "{sound}. That Enderman is carrying a block it took from somewhere.",
+        "pt_br": "{sound}. Aquele Enderman tá carregando um bloco que tirou de algum lugar."
+      },
+      "when": {
+        "rules": "mob_griefing",
+        "near": "enderman"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_mg_03",
+      "text": {
+        "en_us": "{sound}. A Creeper. Here it can't break the ground. Still, let's not get close, {trainer}.",
+        "pt_br": "{sound}. Um Creeper. Aqui ele não quebra o chão. Mesmo assim, vamos não chegar perto, {trainer}."
+      },
+      "when": {
+        "not_rules": "mob_griefing",
+        "near": "creeper"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_mg_04",
+      "text": {
+        "en_us": "{sound}. That Enderman just wanders. It never takes blocks here.",
+        "pt_br": "{sound}. Aquele Enderman só fica andando. Aqui ele nunca pega bloco."
+      },
+      "when": {
+        "not_rules": "mob_griefing",
+        "near": "enderman"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_fs_01",
+      "text": {
+        "en_us": "{sound}! The fire is spreading! Get away from the grass!",
+        "pt_br": "{sound}! O fogo tá se espalhando! Sai de perto da grama!"
+      },
+      "when": {
+        "rules": "fire_spread",
+        "block": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_fs_02",
+      "text": {
+        "en_us": "{sound}. Dry forest. One spark and it all goes. Careful with fire here, {trainer}.",
+        "pt_br": "{sound}. Floresta seca. Uma faísca e vai tudo. Cuidado com fogo aqui, {trainer}."
+      },
+      "when": {
+        "rules": "fire_spread",
+        "biome": "forest"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_dl_01",
+      "text": {
+        "en_us": "{sound}. The sun just sits there. It never moves. Is it tired, {trainer}?",
+        "pt_br": "{sound}. O sol fica parado lá. Nunca se mexe. Tá cansado, {trainer}?"
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "time": "day"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_dl_02",
+      "text": {
+        "en_us": "{sound}. Still night. It's been night forever. The stars must be bored.",
+        "pt_br": "{sound}. Ainda é noite. É noite faz uma eternidade. As estrelas devem tá entediadas."
+      },
+      "when": {
+        "not_rules": "daylight_cycle",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_wc_01",
+      "text": {
+        "en_us": "{sound}. The weather never changes here. Always the same sky.",
+        "pt_br": "{sound}. O tempo nunca muda aqui. Sempre o mesmo céu."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_wc_02",
+      "text": {
+        "en_us": "{sound}. Still raining. It's been raining for so long.",
+        "pt_br": "{sound}. Ainda chovendo. Faz tanto tempo que chove."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "gr_ms_01",
+      "text": {
+        "en_us": "{sound}. So quiet. Nothing new ever shows up around here.",
+        "pt_br": "{sound}. Tão quieto. Nada de novo aparece por aqui."
+      },
+      "when": {
+        "not_rules": "mob_spawning"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_ms_02",
+      "text": {
+        "en_us": "{sound}. Where are all the wild animals, {trainer}? It's like the land stopped making them.",
+        "pt_br": "{sound}. Cadê os bichos, {trainer}? Parece que a terra parou de fazer eles."
+      },
+      "when": {
+        "not_rules": "mob_spawning"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_in_01",
+      "text": {
+        "en_us": "{sound}. Sleep soon, {trainer}. Phantoms come for those who don't.",
+        "pt_br": "{sound}. Dorme logo, {trainer}. Os Phantoms vêm atrás de quem não dorme."
+      },
+      "when": {
+        "rules": "insomnia",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_nr_01",
+      "text": {
+        "en_us": "{sound}. Wounds don't heal by themselves here. Let's carry Potions, {trainer}.",
+        "pt_br": "{sound}. Machucado não sara sozinho aqui. {trainer}, vamos levar Poções."
+      },
+      "when": {
+        "not_rules": "natural_regeneration"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_nr_02",
+      "text": {
+        "en_us": "{sound}. Here, rest alone doesn't heal. Food doesn't either. Only medicine.",
+        "pt_br": "{sound}. Aqui, descanso sozinho não cura. Comida também não. Só remédio."
+      },
+      "when": {
+        "not_rules": "natural_regeneration"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_gc_01",
+      "text": {
+        "en_us": "{sound}! You're building so fast, {trainer}! Blocks just appear in your hands!",
+        "pt_br": "{sound}! Você tá construindo tão rápido, {trainer}! Os blocos aparecem do nada!"
+      },
+      "when": {
+        "gamemode": "creative"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gr_gc_02",
+      "text": {
+        "en_us": "{sound}~ Nothing can hurt you today, {trainer}. I'll just enjoy the view.",
+        "pt_br": "{sound}~ Nada te machuca hoje, {trainer}. Vou só curtir a vista."
+      },
+      "when": {
+        "gamemode": "creative"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_gs_01",
+      "text": {
+        "en_us": "{sound}. Food, shelter, and each other. That's all we need out here, {trainer}.",
+        "pt_br": "{sound}. Comida, abrigo e um ao outro. É tudo que a gente precisa aqui fora, {trainer}."
+      },
+      "when": {
+        "gamemode": "survival"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_gs_02",
+      "text": {
+        "en_us": "{sound}. Whatever comes, we handle it together.",
+        "pt_br": "{sound}. O que vier, a gente resolve junto."
+      },
+      "when": {
+        "gamemode": "survival"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gr_ga_01",
+      "text": {
+        "en_us": "{sound}. Everything here belongs to someone. Let's look, not touch, {trainer}.",
+        "pt_br": "{sound}. Tudo aqui tem dono. {trainer}, vamos olhar, não mexer."
+      },
+      "when": {
+        "gamemode": "adventure"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_ga_02",
+      "text": {
+        "en_us": "{sound}! A new place to explore! Someone built all this for us to find!",
+        "pt_br": "{sound}! Um lugar novo pra explorar! Alguém construiu tudo isso pra gente achar!"
+      },
+      "when": {
+        "gamemode": "adventure"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gr_dp_01",
+      "text": {
+        "en_us": "{sound}~ Not a single monster. This land is so gentle.",
+        "pt_br": "{sound}~ Nenhum monstro. Essa terra é tão tranquila."
+      },
+      "when": {
+        "difficulty": "peaceful"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_dp_02",
+      "text": {
+        "en_us": "{sound}~ I can relax here. No guarding, no worrying. Just us.",
+        "pt_br": "{sound}~ Dá pra relaxar aqui. Sem vigiar, sem preocupar. Só a gente."
+      },
+      "when": {
+        "difficulty": "peaceful"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "gr_dh_01",
+      "text": {
+        "en_us": "{sound}. Everything here hits harder. Let's not take chances, {trainer}.",
+        "pt_br": "{sound}. Tudo aqui bate mais forte. Vamos não arriscar, {trainer}."
+      },
+      "when": {
+        "difficulty": "hard"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_dh_02",
+      "text": {
+        "en_us": "{sound}. A hard land makes strong Pokémon. I'm ready.",
+        "pt_br": "{sound}. Terra dura faz Pokémon forte. Tô pront{s:o|a|o}."
+      },
+      "when": {
+        "difficulty": "hard"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "gr_de_01",
+      "text": {
+        "en_us": "{sound}. The monsters here are slow and weak. Still, stay sharp.",
+        "pt_br": "{sound}. Os monstros daqui são lentos e fracos. Mesmo assim, fica de olho."
+      },
+      "when": {
+        "difficulty": "easy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_de_02",
+      "text": {
+        "en_us": "{sound}! Monsters here barely scratch you! Let's explore more, {trainer}!",
+        "pt_br": "{sound}! Os monstros daqui mal arranham! Vamos explorar mais, {trainer}!"
+      },
+      "when": {
+        "difficulty": "easy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gr_tf_01",
+      "text": {
+        "en_us": "{sound}. The plants here grow a little faster than they should.",
+        "pt_br": "{sound}. As plantas daqui crescem um pouco mais rápido do que deviam."
+      },
+      "when": {
+        "ticks": "fast"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_tf_02",
+      "text": {
+        "en_us": "{sound}~ The saplings are already tall. This land is generous.",
+        "pt_br": "{sound}~ As mudas já tão altas. Essa terra é generosa."
+      },
+      "when": {
+        "ticks": "fast"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_tr_01",
+      "text": {
+        "en_us": "{sound}. The leaves keep falling and growing back. Busy trees.",
+        "pt_br": "{sound}. As folhas caem e crescem de novo sem parar. Árvores ocupadas."
+      },
+      "when": {
+        "ticks": "faster"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_tr_02",
+      "text": {
+        "en_us": "{sound}! The wheat grew while I blinked!",
+        "pt_br": "{sound}! O trigo cresceu enquanto eu piscava!"
+      },
+      "when": {
+        "ticks": "faster"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gr_tt_01",
+      "text": {
+        "en_us": "{sound}! The grass is spreading under my feet! Everything's growing at once!",
+        "pt_br": "{sound}! A grama tá se espalhando debaixo de mim! Tudo crescendo ao mesmo tempo!"
+      },
+      "when": {
+        "ticks": "fastest"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_tt_02",
+      "text": {
+        "en_us": "{sound}. The world is in such a hurry today.",
+        "pt_br": "{sound}. O mundo tá com tanta pressa hoje."
+      },
+      "when": {
+        "ticks": "fastest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "gr_tx_01",
+      "text": {
+        "en_us": "{sound}! Too fast! Vines, trees, flowers, everything! I can't keep up!",
+        "pt_br": "{sound}! Rápido demais! Cipó, árvore, flor, tudo! Não consigo acompanhar!"
+      },
+      "when": {
+        "ticks": "too_fast"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "gr_tx_02",
+      "text": {
+        "en_us": "{sound}... a forest grew behind us while we talked. {trainer}, how?",
+        "pt_br": "{sound}... nasceu uma floresta atrás da gente enquanto a gente conversava. {trainer}, como?"
+      },
+      "when": {
+        "ticks": "too_fast"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "lines": [
+    {
+      "id": "tb_basic_1",
+      "text": {
+        "en_us": "{sound}. A {trainer_ball}. {trainer}, are we catching someone new?",
+        "pt_br": "{sound}. {trainer_ball}. {trainer}, a gente vai capturar alguém novo?"
+      },
+      "when": {
+        "trainer_ball": "basic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_basic_2",
+      "text": {
+        "en_us": "{sound}... a new friend? You won't forget me, right, {trainer}?",
+        "pt_br": "{sound}... um amigo novo? Você não vai me esquecer, né, {trainer}?"
+      },
+      "when": {
+        "trainer_ball": "basic",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tb_basic_3",
+      "text": {
+        "en_us": "{sound}. A simple ball. That's how my story with you started, too, {trainer}.",
+        "pt_br": "{sound}. Uma pokébola simples. Foi assim que minha história com você começou também, {trainer}."
+      },
+      "when": {
+        "trainer_ball": "basic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_good_1",
+      "text": {
+        "en_us": "{sound}. A {trainer_ball}. Better than a plain one. {trainer}, someone tough out there?",
+        "pt_br": "{sound}. {trainer_ball}. Melhor que uma simples. {trainer}, tem alguém difícil por aí?"
+      },
+      "when": {
+        "trainer_ball": "good"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_good_2",
+      "text": {
+        "en_us": "{sound}! Weaken it first, then throw! I'll help!",
+        "pt_br": "{sound}! Enfraquece primeiro, depois joga! Eu ajudo!"
+      },
+      "when": {
+        "trainer_ball": "good"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tb_good_3",
+      "text": {
+        "en_us": "{sound}. A good ball for a good catch.",
+        "pt_br": "{sound}. Uma boa pokébola pra uma boa captura."
+      },
+      "when": {
+        "trainer_ball": "good"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_top_1",
+      "text": {
+        "en_us": "{sound}! The strong ball! {trainer}, you're going for someone special!",
+        "pt_br": "{sound}! A pokébola forte! {trainer}, você vai atrás de alguém especial!"
+      },
+      "when": {
+        "trainer_ball": "top"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_top_2",
+      "text": {
+        "en_us": "{sound}. A {trainer_ball}. That one catches almost anything.",
+        "pt_br": "{sound}. {trainer_ball}. Essa captura quase tudo."
+      },
+      "when": {
+        "trainer_ball": "top"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_top_3",
+      "text": {
+        "en_us": "{sound}. You only bring that one out for important catches, {trainer}.",
+        "pt_br": "{sound}. Você só tira essa pra captura importante, {trainer}."
+      },
+      "when": {
+        "trainer_ball": "top"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_master_1",
+      "text": {
+        "en_us": "{sound_long}! A Master Ball! It never fails! {trainer}, who is it for?!",
+        "pt_br": "{sound_long}! Uma Master Ball! Ela nunca falha! {trainer}, é pra quem?!"
+      },
+      "when": {
+        "trainer_ball": "master"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_master_2",
+      "text": {
+        "en_us": "{sound}. Save that one for a legend, {trainer}. Really.",
+        "pt_br": "{sound}. Guarda essa pra uma lenda, {trainer}. Sério."
+      },
+      "when": {
+        "trainer_ball": "master"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_master_3",
+      "text": {
+        "en_us": "{sound}... don't drop it, {trainer}. Please don't drop it.",
+        "pt_br": "{sound}... não deixa cair, {trainer}. Por favor não deixa cair."
+      },
+      "when": {
+        "trainer_ball": "master"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tb_speed_1",
+      "text": {
+        "en_us": "{sound}! The fast ball! Throw it right away for the best chance, {trainer}!",
+        "pt_br": "{sound}! A pokébola rápida! Joga logo de cara pra ter mais chance, {trainer}!"
+      },
+      "when": {
+        "trainer_ball": "speed"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_speed_2",
+      "text": {
+        "en_us": "{sound}. A ball made for speed. My kind of ball.",
+        "pt_br": "{sound}. Uma pokébola feita pra velocidade. Meu tipo de pokébola."
+      },
+      "when": {
+        "trainer_ball": "speed",
+        "speed": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_speed_3",
+      "text": {
+        "en_us": "{sound}. That one works best when you're quick, {trainer}. Don't wait.",
+        "pt_br": "{sound}. Essa funciona melhor quando você é rápido, {trainer}. Não espera."
+      },
+      "when": {
+        "trainer_ball": "speed"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_dark_1",
+      "text": {
+        "en_us": "{sound}. A ball for the dark. Good timing, it's night.",
+        "pt_br": "{sound}. Uma pokébola pro escuro. Boa hora, é noite."
+      },
+      "when": {
+        "trainer_ball": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_dark_2",
+      "text": {
+        "en_us": "{sound}. That ball likes caves and night skies. Let's find someone in the shadows, {trainer}.",
+        "pt_br": "{sound}. Essa pokébola gosta de caverna e céu noturno. Vamos achar alguém nas sombras, {trainer}."
+      },
+      "when": {
+        "trainer_ball": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_dark_3",
+      "text": {
+        "en_us": "{sound}. A ball of the night. It understands creatures like me.",
+        "pt_br": "{sound}. Uma pokébola da noite. Ela entende criaturas como eu."
+      },
+      "when": {
+        "trainer_ball": "dark",
+        "type": [
+          "dark",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_water_1",
+      "text": {
+        "en_us": "{sound}. A ball for water friends. {trainer}, looking for someone who swims?",
+        "pt_br": "{sound}. Uma pokébola pros amigos da água. Procurando alguém que nada, {trainer}?"
+      },
+      "when": {
+        "trainer_ball": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_water_2",
+      "text": {
+        "en_us": "{sound}! That's a water ball! Are we finding me a swimming buddy, {trainer}?",
+        "pt_br": "{sound}! Essa é uma pokébola da água! Vai achar um parceiro de natação pra mim, {trainer}?"
+      },
+      "when": {
+        "trainer_ball": "water",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_water_3",
+      "text": {
+        "en_us": "{sound}. Near water, that ball shines. Let's go to the river, {trainer}.",
+        "pt_br": "{sound}. Perto da água, essa pokébola brilha. Vamos pro rio, {trainer}."
+      },
+      "when": {
+        "trainer_ball": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_care_1",
+      "text": {
+        "en_us": "{sound}~ That ball is so gentle. Whoever goes in there will feel loved.",
+        "pt_br": "{sound}~ Essa pokébola é tão gentil. Quem entrar ali vai se sentir amado."
+      },
+      "when": {
+        "trainer_ball": "care"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tb_care_2",
+      "text": {
+        "en_us": "{sound}~ A kind ball. It makes new friends feel at home faster.",
+        "pt_br": "{sound}~ Uma pokébola carinhosa. Faz os amigos novos se sentirem em casa mais rápido."
+      },
+      "when": {
+        "trainer_ball": "care"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_care_3",
+      "text": {
+        "en_us": "{sound}~ Can I go in that one sometime, {trainer}? It looks so cozy.",
+        "pt_br": "{sound}~ Posso entrar nessa um dia, {trainer}? Parece tão aconchegante."
+      },
+      "when": {
+        "trainer_ball": "care",
+        "nature": [
+          "affectionate",
+          "needy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tb_strength_1",
+      "text": {
+        "en_us": "{sound}. A special ball. It works better on certain Pokémon. {trainer}, you have a plan, don't you?",
+        "pt_br": "{sound}. Uma pokébola especial. Funciona melhor em certos Pokémon. {trainer}, você tem um plano, né?"
+      },
+      "when": {
+        "trainer_ball": "strength"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_strength_2",
+      "text": {
+        "en_us": "{sound}! That ball gets stronger with time and effort. Like us!",
+        "pt_br": "{sound}! Essa pokébola fica mais forte com tempo e esforço. Que nem a gente!"
+      },
+      "when": {
+        "trainer_ball": "strength"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tb_strength_3",
+      "text": {
+        "en_us": "{sound}. A ball for the right moment. Wait for it, {trainer}.",
+        "pt_br": "{sound}. Uma pokébola pro momento certo. Espera, {trainer}."
+      },
+      "when": {
+        "trainer_ball": "strength"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_special_1",
+      "text": {
+        "en_us": "{sound}! A rare ball! What a pretty one!",
+        "pt_br": "{sound}! Uma pokébola rara! Que bonita!"
+      },
+      "when": {
+        "trainer_ball": "special"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_special_2",
+      "text": {
+        "en_us": "{sound}. A ball for special memories. Use it well.",
+        "pt_br": "{sound}. Uma pokébola pra memórias especiais. Usa bem."
+      },
+      "when": {
+        "trainer_ball": "special"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_special_3",
+      "text": {
+        "en_us": "{sound}. Now that's a ball with style.",
+        "pt_br": "{sound}. Agora sim, uma pokébola com estilo."
+      },
+      "when": {
+        "trainer_ball": "special",
+        "temperament": "elegant"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_ancient_1",
+      "text": {
+        "en_us": "{sound}. An old-style ball. It feels like it has stories.",
+        "pt_br": "{sound}. Uma pokébola antiga. Parece que tem histórias."
+      },
+      "when": {
+        "trainer_ball": "ancient"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_ancient_2",
+      "text": {
+        "en_us": "{sound_long}. Balls like that were made long ago, by hand. I remember them.",
+        "pt_br": "{sound_long}. Pokébolas assim eram feitas há muito tempo, à mão. Eu lembro delas."
+      },
+      "when": {
+        "trainer_ball": "ancient",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_ancient_3",
+      "text": {
+        "en_us": "{sound}! You throw it like a stone, {trainer}! Old ways!",
+        "pt_br": "{sound}! Você joga que nem pedra, {trainer}! Jeito antigo!"
+      },
+      "when": {
+        "trainer_ball": "ancient"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_custom_1",
+      "text": {
+        "en_us": "{sound}. That ball looks different. {trainer}, where does it come from?",
+        "pt_br": "{sound}. Essa pokébola parece diferente. {trainer}, de onde ela vem?"
+      },
+      "when": {
+        "trainer_ball": "custom"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_custom_2",
+      "text": {
+        "en_us": "{sound}! A fancy ball! I want to see it in action!",
+        "pt_br": "{sound}! Uma pokébola chique! Quero ver ela funcionando!"
+      },
+      "when": {
+        "trainer_ball": "custom"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_custom_3",
+      "text": {
+        "en_us": "{sound}. A ball made for this land. It fits right in.",
+        "pt_br": "{sound}. Uma pokébola feita pra essa terra. Combina direitinho."
+      },
+      "when": {
+        "trainer_ball": "custom"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

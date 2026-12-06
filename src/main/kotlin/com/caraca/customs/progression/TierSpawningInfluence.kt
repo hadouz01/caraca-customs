@@ -1,6 +1,5 @@
 package com.caraca.customs.progression
 
-import com.caraca.customs.config.DynamicConfig
 import com.caraca.customs.config.Feature
 import com.cobblemon.mod.common.api.spawning.detail.PokemonHerdSpawnDetail
 import com.cobblemon.mod.common.api.spawning.detail.PokemonSpawnAction
@@ -12,7 +11,7 @@ import com.cobblemon.mod.common.api.spawning.position.SpawnablePosition
 import com.cobblemon.mod.common.api.spawning.spawner.FishingSpawnerFactory
 import com.cobblemon.mod.common.api.spawning.spawner.PlayerSpawnerFactory
 import com.cobblemon.mod.common.api.spawning.spawner.PokeSnackSpawnerFactory
-import java.util.UUID
+import net.minecraft.server.level.ServerPlayer
 import kotlin.random.Random
 
 /**
@@ -21,21 +20,26 @@ import kotlin.random.Random
  * Grouped species get their weight multiplied by [SpawnTierTable.multiplierAt] and can't spawn at `0`. Herds go member
  * by member: blocked only when every member is, weighted by their members' average, and a blocked (or much rarer)
  * member gets swapped for another one of the herd. It also sets spawn levels through [TierSpawnLevels] while
- * [Feature.SPAWN_LEVELS] is on.
+ * [Feature.SPAWN_LEVELS] is on, around the strongest party Pokémon and never below the species' evolution level, alphas
+ * always at the tier's highest level.
  *
  * @property tier Gives the tier the spawns are capped by, asked again on every check.
+ * @property strongest Gives the level of the strongest party Pokémon around, `null` for none.
  *
  * @author hadouz01
- * @since 1.5.0
+ * @since 1.2.0
  */
-class TierSpawningInfluence(private val tier: () -> Int) : SpawningInfluence {
+class TierSpawningInfluence(private val tier: () -> Int, private val strongest: () -> Int?) : SpawningInfluence {
 
     /**
-     * Caps the spawns around a player by their own tier.
+     * Caps the spawns around a player by their own tier and levels them by their own party.
      *
-     * @param playerId UUID of the player the spawns happen around.
+     * @param player Player the spawns happen around. Looked up again by UUID, since respawning makes a new one.
      */
-    constructor(playerId: UUID) : this({ PlayerTiers.cachedTier(playerId) })
+    constructor(player: ServerPlayer) : this(
+        { PlayerTiers.cachedTier(player.uuid) },
+        { (player.server.playerList.getPlayer(player.uuid) ?: player).let(TierSpawnLevels::strongestLevelOf) }
+    )
 
     override fun affectSpawnable(detail: SpawnDetail, spawnablePosition: SpawnablePosition): Boolean {
         val multiplier = multiplierFor(detail) ?: return true
@@ -51,7 +55,9 @@ class TierSpawningInfluence(private val tier: () -> Int) : SpawningInfluence {
         val spawn = action as? PokemonSpawnAction ?: return
         if (Feature.SPAWN_CAP.isEnabled) swapHerdMember(spawn)
         if (Feature.SPAWN_LEVELS.isEnabled) {
-            val level = TierSpawnLevels.rollLevel(tier())
+            val floor = EvolutionLevels.minimumOf(spawn.props)
+            val level = if (spawn.props.isAlpha == true) maxOf(TierSpawnLevels.highestLevelFor(tier()), floor)
+            else TierSpawnLevels.rollLevel(tier(), strongest(), floor, pokemonTierOf(spawn.props.species))
             spawn.levelRange = level..level
         }
     }
@@ -77,7 +83,7 @@ class TierSpawningInfluence(private val tier: () -> Int) : SpawningInfluence {
     }
 
     private fun multiplierFor(detail: SpawnDetail): Float? {
-        if (!DynamicConfig.data.spawnCapEnabled) return null
+        if (!Feature.SPAWN_CAP.isEnabled) return null
         return when (detail) {
             is PokemonSpawnDetail -> speciesMultiplier(detail.pokemon.species)
             is PokemonHerdSpawnDetail -> herdMultiplier(detail)
@@ -95,6 +101,15 @@ class TierSpawningInfluence(private val tier: () -> Int) : SpawningInfluence {
         val totalWeight = members.sumOf { it.first.weight.toDouble() }
         if (totalWeight <= 0.0) return members.maxOf { it.second ?: 1.0f }
         return (members.sumOf { (member, multiplier) -> member.weight.toDouble() * (multiplier ?: 1.0f) } / totalWeight).toFloat()
+    }
+
+    /**
+     * First tier a species spawns in, `null` for species outside every group.
+     */
+    private fun pokemonTierOf(species: String?): Int? {
+        val speciesId = species?.let(SpawnGroupRegistry::parseSpecies) ?: return null
+        val group = SpawnGroupRegistry.groupOf(speciesId) ?: return null
+        return (1..PlayerTiers.tierCount).firstOrNull { SpawnTierTable.multiplierAt(group, it) > 0.0f }
     }
 
     private fun speciesMultiplier(species: String?): Float? {
@@ -121,10 +136,11 @@ class TierSpawningInfluence(private val tier: () -> Int) : SpawningInfluence {
          * [SnackSpawnTier].
          */
         fun register() {
-            PlayerSpawnerFactory.influenceBuilders.add { player -> TierSpawningInfluence(player.uuid) }
-            FishingSpawnerFactory.positionInfluenceBuilders.add { context -> listOf(TierSpawningInfluence(context.player.uuid)) }
+            PlayerSpawnerFactory.influenceBuilders.add { player -> TierSpawningInfluence(player) }
+            FishingSpawnerFactory.positionInfluenceBuilders.add { context -> listOf(TierSpawningInfluence(context.player)) }
             PokeSnackSpawnerFactory.influenceBuilders.add { context ->
-                TierSpawningInfluence(SnackSpawnTier(context.world, context.pos)::current)
+                val snack = SnackSpawnTier(context.world, context.pos)
+                TierSpawningInfluence(snack::current, snack::strongestLevel)
             }
         }
     }

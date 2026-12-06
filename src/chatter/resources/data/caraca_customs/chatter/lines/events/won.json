@@ -1,0 +1,391 @@
+{
+  "lines": [
+    {
+      "id": "won_1",
+      "text": {
+        "en_us": "We beat {foe}! We did it! Did you see that, {trainer}? {sound_twice}!",
+        "pt_br": "A gente venceu {foe}! A gente conseguiu! Você viu isso, {trainer}? {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won"
+      }
+    },
+    {
+      "id": "won_2",
+      "text": {
+        "en_us": "{foe} fought well. A good fight. Let's keep moving. {sound_twice}!",
+        "pt_br": "{foe} lutou bem. Uma boa luta. Vamos seguir. {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "won_3",
+      "text": {
+        "en_us": "{sound}, hmph. That {foe} never stood a chance.",
+        "pt_br": "{sound}, hunf. Aquel{s:e|e|e} {foe} nunca teve chance."
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "won_4",
+      "text": {
+        "en_us": "Good battle, {foe}. I hope you're alright. {sound}.",
+        "pt_br": "{sound_twice}... Boa batalha, {foe}. Espero que esteja bem."
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "gentle"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "won_5",
+      "text": {
+        "en_us": "I beat {foe}! I won! I won! Tell everyone, {trainer}! {sound}!!",
+        "pt_br": "Eu venci {foe}! Eu ganhei! Eu ganhei! Conta pra todo mundo, {trainer}! {sound}!!"
+      },
+      "when": {
+        "event": "just_won",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "won_6",
+      "text": {
+        "en_us": "{sound}! Too easy! That {foe} fell for my trick! Hehehe.",
+        "pt_br": "{sound}! Fácil demais! Esse {foe} caiu no meu truque! Hehehe."
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "won_7",
+      "text": {
+        "en_us": "{foe} is down. That's it? Bring me someone stronger! {sound}!",
+        "pt_br": "{foe} caiu. Só isso? Me traz alguém mais forte! {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "battle_eager"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! {foe} is down! I won! I won! Did I win? I won! (ﾉ≧∀≦)ﾉ",
+        "pt_br": "{sound}! {foe} caiu! Ganhei! Ganhei! Ganhei mesmo? Ganhei! (ﾉ≧∀≦)ﾉ"
+      },
+      "when": {
+        "event": "just_won",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_twice}~ That {foe} was big and scary but I was brave! Pat me! (๑˃ᴗ˂)ﻭ",
+        "pt_br": "{sound_twice}~ Aquele {foe} era grande e assustador mas eu fui corajos{s:o|a|e}! Faz carinho! (๑˃ᴗ˂)ﻭ"
+      },
+      "when": {
+        "event": "just_won",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! I beat {foe}! Did you see my last move? That was so cool! Again!",
+        "pt_br": "{sound}! Eu venci {foe}! Viu meu último golpe? Foi muito legal! De novo!"
+      },
+      "when": {
+        "event": "just_won",
+        "age": "child"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. {foe} never stood a chance. Told you I could handle it. Not even a scratch. Okay, one scratch.",
+        "pt_br": "{sound}. {foe} não teve chance. Falei que eu dava conta. Nem um arranhão. Tá, um arranhão."
+      },
+      "when": {
+        "event": "just_won",
+        "age": "teen"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. {foe} is beaten. A clean victory. You called it well, {trainer}.",
+        "pt_br": "{sound}. {foe} já era. Uma vitória limpa. Você comandou bem, {trainer}."
+      },
+      "when": {
+        "event": "just_won",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound_long}. {foe} was a worthy opponent. A victory earned through patience tastes the sweetest.",
+        "pt_br": "{sound_long}. {foe} foi um oponente digno. Uma vitória conquistada com paciência tem o gosto mais doce."
+      },
+      "when": {
+        "event": "just_won",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}~ Bye, {foe}! We won together! Hug! Victory hug! (っ＾▿＾)っ",
+        "pt_br": "{sound}~ Tchau, {foe}! A gente ganhou junto! Abraço! Abraço da vitória! (っ＾▿＾)っ"
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "event": "just_won",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}... I beat {foe}... did I do good? Are you happy with me, {trainer}? Really? (｡•ᴗ•｡)",
+        "pt_br": "{sound}... Eu venci {foe}... eu fui bem? Você tá feliz comigo, {trainer}? Sério? (｡•ᴗ•｡)"
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}!! {foe} is DOWN! WE WON! Let's do it again! Right now!",
+        "pt_br": "{sound_twice}!! {foe} CAIU! A GENTE GANHOU! Vamos de novo! Agora!"
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}. We won. The {foe} lost. Tomorrow, who knows?",
+        "pt_br": "{sound}. A gente ganhou. O {foe} perdeu. Amanhã, quem sabe?"
+      },
+      "when": {
+        "event": "just_won",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. {foe} fell, naturally. As expected. Another victory for the collection.",
+        "pt_br": "{sound}. {foe} caiu, naturalmente. Como esperado. Mais uma vitória pra coleção."
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}! {foe} is beaten! Winning makes me hungry. Losing makes me hungry too. Snack?",
+        "pt_br": "{sound}! {foe} já era! Ganhar me dá fome. Perder também me dá fome. Lanchinho?"
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_long}... {foe} is down... we won... can I nap now? Zzz...",
+        "pt_br": "{sound_long}... {foe} caiu... a gente ganhou... posso tirar uma soneca agora? Zzz..."
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}. {foe} is beaten. Everyone safe? Good. That's what matters.",
+        "pt_br": "{sound}. {foe} já era. Todo mundo bem? Bom. É isso que importa."
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ Farewell, {foe}. Victory, with style. As it should be.",
+        "pt_br": "{sound}~ Adeus, {foe}. Vitória, com estilo. Como deve ser."
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "elegant"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound}~ Yay! Good game, {foe}! {trainer}, you were great too!",
+        "pt_br": "{sound}~ Eba! Bom jogo, {foe}! {trainer}, você também foi ótimo!"
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "cheerful"
+      },
+      "tone": [
+        "playful",
+        "excited"
+      ]
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound_long}! {foe} is done! Who's next?! Bring them all!",
+        "pt_br": "{sound_long}! {foe} acabou! Quem é o próximo?! Pode trazer todos!"
+      },
+      "when": {
+        "event": "just_won",
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound}~ Bye bye, {foe}! We make the best team, {trainer}. The very best.",
+        "pt_br": "{sound}~ Tchauzinho, {foe}! A gente forma o melhor time, {trainer}. O melhor de todos."
+      },
+      "when": {
+        "event": "just_won",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}. {foe} is beaten. We won. Don't get used to me being cooperative.",
+        "pt_br": "{sound}. {foe} já era. A gente ganhou. Não se acostuma comigo cooperando."
+      },
+      "when": {
+        "event": "just_won",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound}! {foe} felt the heat! My flame is roaring after that win! Feel the heat!",
+        "pt_br": "{sound}! {foe} sentiu o calor! Minha chama tá rugindo depois dessa vitória! Sente o calor!"
+      },
+      "when": {
+        "event": "just_won",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}~ Washed that {foe} right away. Splash!",
+        "pt_br": "{sound}~ Lavei aquele {foe} rapidinho. Splash!"
+      },
+      "when": {
+        "event": "just_won",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "{sound}~ {foe} is down! That win made my leaves stand up! Feeling fresh!",
+        "pt_br": "{sound}~ {foe} caiu! Essa vitória deixou minhas folhas em pé! Me sinto renovad{s:o|a|e}!"
+      },
+      "when": {
+        "event": "just_won",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}~ Hehehe... that {foe} never knew where I was.",
+        "pt_br": "{sound}~ Hehehe... aquele {foe} nunca soube onde eu tava."
+      },
+      "when": {
+        "event": "just_won",
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "{sound}. A dragon does not lose to the likes of that {foe}.",
+        "pt_br": "{sound}. Um dragão não perde pra alguém como aquele {foe}."
+      },
+      "when": {
+        "event": "just_won",
+        "type": "dragon"
+      }
+    }
+  ]
+}

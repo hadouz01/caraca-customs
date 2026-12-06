@@ -8,10 +8,13 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents
 import org.slf4j.LoggerFactory
 import java.lang.reflect.Field
 import java.util.WeakHashMap
+import kotlin.math.ceil
+import kotlin.math.floor
 
 /**
  * Writes the configured growth range (in minutes, like Cobblemon) into each berry's `growthTime` through reflection.
- * Stage times themselves come from `BerryBlockEntityGrowthMixin`.
+ * Cobblemon's range only holds whole minutes, so decimals are rounded outwards. Stage times themselves come from
+ * `BerryBlockEntityGrowthMixin`, with the decimals.
  *
  * Berries come from datapacks, so this runs again after every server start and datapack reload. A berry's original
  * range is kept the first time it changes, so it can be put back while [Feature.BERRY_MECHANICS] is off.
@@ -21,7 +24,7 @@ import java.util.WeakHashMap
  */
 object BerryGrowthModifier {
 
-    private val LOGGER = LoggerFactory.getLogger("caraca_customs/BerryGrowthModifier")
+    private val LOGGER = LoggerFactory.getLogger("caraca_customs/berry_growth")
 
     private val growthTimeField: Field by lazy {
         Berry::class.java.getDeclaredField("growthTime").apply { isAccessible = true }
@@ -53,8 +56,8 @@ object BerryGrowthModifier {
             }
 
             val config = DynamicConfig.getConfigFor(berry.identifier.toString())
-            val minMinutes = config.minGrowthTime.coerceAtLeast(1)
-            val maxMinutes = config.maxGrowthTime.coerceAtLeast(minMinutes)
+            val minMinutes = floor(config.minGrowthTime).toInt()
+            val maxMinutes = ceil(config.maxGrowthTime).toInt().coerceAtLeast(minMinutes)
 
             updateGrowthTime(berry, minMinutes..maxMinutes)
         }

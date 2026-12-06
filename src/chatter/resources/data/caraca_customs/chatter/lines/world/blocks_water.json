@@ -1,0 +1,184 @@
+{
+  "lines": [
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}! Water, right over there. I'm keeping one eye on it the whole time.",
+        "pt_br": "{sound}! Água, bem ali. Vou ficar de olho nela o tempo todo."
+      },
+      "when": {
+        "block": "water",
+        "type": "fire",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}... don't walk me too close to the water, okay, {trainer}? If I fall in, my flame goes out! (>_<)",
+        "pt_br": "{sound}... não me leva muito perto da água, tá, {trainer}? Se eu cair, meu fogo apaga! (>_<)"
+      },
+      "when": {
+        "block": "water",
+        "type": "fire",
+        "not_type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound}. Water. Three steps away. If anyone splashes, I'm leaving.",
+        "pt_br": "{sound}. Água. A três passos. Se alguém espirrar, eu vou embora."
+      },
+      "when": {
+        "block": "water",
+        "type": "fire",
+        "not_type": "water",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fire_4",
+      "text": {
+        "en_us": "{sound}! You wouldn't push me into that water, would you, {trainer}? ...You have that look. Stop it.",
+        "pt_br": "{sound}! Você não ia me empurrar naquela água, né, {trainer}? ...Você tá com aquela cara. Para."
+      },
+      "when": {
+        "block": "water",
+        "type": "fire",
+        "not_type": "water",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "fire_5",
+      "text": {
+        "en_us": "{sound_long}. I walk around water the way you walk around a sleeping Snorlax, {trainer}. Carefully, and without a word.",
+        "pt_br": "{sound_long}. {trainer}, eu passo longe da água do jeito que você passa longe de um Snorlax dormindo. Com cuidado e sem dar um pio."
+      },
+      "when": {
+        "block": "water",
+        "type": "fire",
+        "not_type": "water",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. Water's right there. I'll take the long way around, thanks.",
+        "pt_br": "{sound}. A água tá bem ali. Vou dar a volta pelo caminho mais longo, valeu."
+      },
+      "when": {
+        "block": "water",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": [
+          "water",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound_twice}~ Water, right there! Can I jump in, {trainer}? Just for a second? Pleeease?",
+        "pt_br": "{sound_twice}~ Água, bem ali! Posso pular, {trainer}? Só um segundinho? Por favoooor?"
+      },
+      "when": {
+        "block": "water",
+        "type": "water"
+      }
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "{sound}! I see water! Race you there, {trainer}! Last one in is a Slowpoke!",
+        "pt_br": "{sound}! Tô vendo água! Corrida até lá, {trainer}! O último a chegar é um Slowpoke!"
+      },
+      "when": {
+        "block": "water",
+        "type": "water",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "water_3",
+      "text": {
+        "en_us": "{sound_long}. The water calls to me even now. Let's rest by it a while, {trainer}.",
+        "pt_br": "{sound_long}. A água me chama até hoje. Vamos descansar perto dela um pouco, {trainer}."
+      },
+      "when": {
+        "block": "water",
+        "type": "water",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "electric_1",
+      "text": {
+        "en_us": "{sound}. Water nearby. I'll keep my sparks in. Last time someone got a shock they didn't ask for.",
+        "pt_br": "{sound}. Água por perto. Vou segurar minhas faíscas. Da última vez alguém levou um choque sem pedir."
+      },
+      "when": {
+        "block": "water",
+        "type": "electric",
+        "not_type": [
+          "ground",
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ I can smell the water from here. My roots are already reaching for it.",
+        "pt_br": "{sound}~ Sinto o cheiro da água daqui. Minhas raízes já tão se esticando pra ela."
+      },
+      "when": {
+        "block": "water",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}. Water. I can walk on it if I'm careful. ...I'm not going to be careful. Let's stay on land, {trainer}.",
+        "pt_br": "{sound}. Água. Eu consigo andar em cima dela se tomar cuidado. ...Não vou tomar cuidado. Vamos ficar na terra, {trainer}."
+      },
+      "when": {
+        "block": "water",
+        "type": "bug",
+        "not_type": "water"
+      }
+    },
+    {
+      "id": "steel_1",
+      "text": {
+        "en_us": "{sound}. Water nearby. I'll stay dry, thank you, {trainer}. Rust is a slow enemy, but a patient one.",
+        "pt_br": "{sound}. Água por perto. Vou ficar sequinho, obrigado, {trainer}. A ferrugem é uma inimiga lenta, mas paciente."
+      },
+      "when": {
+        "block": "water",
+        "type": "steel",
+        "not_type": "water"
+      },
+      "tone": [
+        "sweet",
+        "calm"
+      ]
+    }
+  ]
+}

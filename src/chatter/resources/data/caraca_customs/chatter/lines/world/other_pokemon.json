@@ -1,0 +1,294 @@
+{
+  "lines": [
+    {
+      "id": "o_01",
+      "text": {
+        "en_us": "{sound}! Look, {other}! That's {other_trainer}'s Pokémon. Hi, {other}!",
+        "pt_br": "{sound}! Olha, {other}! É Pokémon de {other_trainer}. Oi, {other}!"
+      }
+    },
+    {
+      "id": "o_02",
+      "text": {
+        "en_us": "{sound}~ {other} looks well cared for. {other_trainer} must love {o:him|her|it} a lot. Like you love me, {trainer}.",
+        "pt_br": "{sound}~ {other} parece bem cuidad{o:o|a|o}. {other_trainer} deve gostar muito del{o:e|a|e}. Que nem você gosta de mim, {trainer}."
+      },
+      "when": {
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "o_03",
+      "text": {
+        "en_us": "{sound}. {other} again. Always showing off for {other_trainer}. Nobody's impressed. I'm not impressed.",
+        "pt_br": "{sound}. {other} de novo. Sempre se exibindo pra {other_trainer}. Ninguém tá impressionado. Eu não tô."
+      },
+      "when": {
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "o_04",
+      "text": {
+        "en_us": "{sound}! {other_trainer}'s {other} keeps looking at me. That's a challenge. Let's battle them, {trainer}!",
+        "pt_br": "{sound}! {other} de {other_trainer} não para de me olhar. Isso é desafio. Vamos batalhar, {trainer}!"
+      },
+      "when": {
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "o_05",
+      "text": {
+        "en_us": "{sound_twice}! Another Pokémon with a trainer! Can {other} play with me? Ask {other_trainer}! Ask! (≧◡≦)",
+        "pt_br": "{sound_twice}! Outro Pokémon com treinador! {other} pode brincar comigo? Pergunta pra {other_trainer}! Pergunta! (≧◡≦)"
+      },
+      "when": {
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "o_06",
+      "text": {
+        "en_us": "{sound}... there's {other}... and {other_trainer}... lots of eyes on us. Can we walk the other way?",
+        "pt_br": "{sound}... ali tem {other}... e {other_trainer}... um monte de olho na gente. A gente pode ir pro outro lado?"
+      },
+      "when": {
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "o_07",
+      "text": {
+        "en_us": "{sound}. {other} is fine, I suppose. But between us, {trainer}, you clearly picked the better partner.",
+        "pt_br": "{sound}. {other} até que é ok. Mas cá entre nós, {trainer}, você claramente escolheu o melhor parceiro."
+      },
+      "when": {
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "o_08",
+      "text": {
+        "en_us": "{sound_long}. {other} and {other_trainer} walk in step. You can tell they've been through a lot together. Like us.",
+        "pt_br": "{sound_long}. {other} e {other_trainer} andam no mesmo passo. Dá pra ver que já passaram por muita coisa juntos. Que nem a gente."
+      },
+      "when": {
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "o_09",
+      "text": {
+        "en_us": "{sound}! {other} isn't looking. Let's hide behind this tree and jump out when {other} passes! Hehe!",
+        "pt_br": "{sound}! {other} não tá olhando. Vamos esconder atrás dessa árvore e pular quando {o:ele|ela|ele} passar! Hehe!"
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "o_10",
+      "text": {
+        "en_us": "{sound}... you're not going to trade me for {other}, are you? {other_trainer} can keep {o:him|her|it}.",
+        "pt_br": "{sound}... você não vai me trocar por {other}, né? {other_trainer} pode ficar com {o:ele|ela|ele}."
+      },
+      "when": {
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "o_11",
+      "text": {
+        "en_us": "{sound}! I wonder what {other} eats. {other_trainer}'s bag smells like berries. Different berries!",
+        "pt_br": "{sound}! Fico imaginando o que {other} come. A bolsa de {other_trainer} tem cheiro de fruta. Fruta diferente!"
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "o_12",
+      "text": {
+        "en_us": "{sound}. {other}. Strong posture. {other_trainer} trains {o:him|her|it} well. Noted.",
+        "pt_br": "{sound}. {other}. Postura firme. {other_trainer} treina bem. Anotado."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "on_01",
+      "text": {
+        "en_us": "{sound}! That trainer is walking with {other}! Trainers who walk around with their Pokémon out always want to battle!",
+        "pt_br": "{sound}! Aquele treinador tÃ¡ andando com {other}! Treinador que anda com o Pokémon fora da pokébola sempre quer batalhar!"
+      },
+      "when": {
+        "other_owner": "npc"
+      }
+    },
+    {
+      "id": "on_02",
+      "text": {
+        "en_us": "{sound}! {other_trainer} and {other}! I bet they guard this road. Let's show them who's passing through!",
+        "pt_br": "{sound}! {other_trainer} e {other}! Aposto que eles guardam essa estrada. Vamos mostrar quem tá passando!"
+      },
+      "when": {
+        "other_owner": "npc",
+        "temperament": "battle_eager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "os_01",
+      "text": {
+        "en_us": "{sound}... {other} looks strong. Really strong. {other_trainer} must have trained {o:him|her|it} for years.",
+        "pt_br": "{sound}... {other} parece forte. Forte mesmo. {other_trainer} deve ter treinado {o:ele|ela|ele} por anos."
+      },
+      "when": {
+        "other_vs": "stronger"
+      }
+    },
+    {
+      "id": "os_02",
+      "text": {
+        "en_us": "{sound}! {other} is stronger than me! That's who I want to battle! Then I'll be the stronger one!",
+        "pt_br": "{sound}! {other} é mais forte que eu! É contra {o:ele|ela|ele} que eu quero batalhar! Aí eu que vou ser mais forte!"
+      },
+      "when": {
+        "other_vs": "stronger",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave",
+        "excited"
+      ]
+    },
+    {
+      "id": "os_03",
+      "text": {
+        "en_us": "{sound}. {other} thinks {o:he's|she's|it's} better than me. {o:He|She|It} might be. For now. Don't tell {o:him|her|it} I said that.",
+        "pt_br": "{sound}. {other} se acha melhor que eu. Pode até ser. Por enquanto. Não conta pra {o:ele|ela|ele} que eu falei isso."
+      },
+      "when": {
+        "other_vs": "stronger",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ow_01",
+      "text": {
+        "en_us": "{sound}~ {other} is still small and new. I hope {other_trainer} goes easy on {o:him|her|it}. Everyone starts somewhere.",
+        "pt_br": "{sound}~ {other} ainda é pequen{o:o|a|o} e nov{o:o|a|o}. Espero que {other_trainer} pegue leve. Todo mundo começa de algum lugar."
+      },
+      "when": {
+        "other_vs": "weaker",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ow_02",
+      "text": {
+        "en_us": "{sound}. {other}? Hardly a rival. Wake me when {other_trainer} catches something worth my time.",
+        "pt_br": "{sound}. {other}? Nem é rival. Me acorda quando {other_trainer} capturar alguma coisa que valha meu tempo."
+      },
+      "when": {
+        "other_vs": "weaker",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "osame_01",
+      "text": {
+        "en_us": "{sound}! {other_trainer}'s {other} is the same species as me! Let's compare! Who's shinier? Me. Obviously.",
+        "pt_br": "{sound}! {other} de {other_trainer} Ã© da mesma espÃ©cie que eu! Vamos comparar! Quem brilha mais? Eu. Ãbvio."
+      },
+      "when": {
+        "other_line": "same_species"
+      }
+    },
+    {
+      "id": "osame_02",
+      "text": {
+        "en_us": "{sound_twice}! {other} is just like me but with another trainer! Is {other} my twin? Twins with different trainers!",
+        "pt_br": "{sound_twice}! {other} é igualzinh{o:o|a|o} a mim mas com outro treinador! Somos gêmeos? Gêmeos com treinadores diferentes!"
+      },
+      "when": {
+        "other_line": "same_species",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "oevo_01",
+      "text": {
+        "en_us": "{sound}! {other} is what I'll be one day! {other_trainer} raised {o:him|her|it} so well. Will I look that cool?",
+        "pt_br": "{sound}! {other} é o que eu vou ser um dia! {other_trainer} criou {o:ele|ela|ele} tão bem. Eu vou ficar bonit{s:o|a|o} assim?"
+      },
+      "when": {
+        "other_line": "my_evolution"
+      }
+    }
+  ]
+}

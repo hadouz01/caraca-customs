@@ -1,6 +1,7 @@
 package com.caraca.customs.caracatron
 
 import com.caraca.customs.network.CaracatronMaterialBlock
+import com.caraca.customs.network.CaracatronMaterialHarvest
 import com.caraca.customs.network.CaracatronMaterialInfoPayload
 import com.caraca.customs.network.CaracatronMaterialLoot
 import com.caraca.customs.network.CaracatronMaterialRequestPayload
@@ -48,16 +49,12 @@ import java.util.concurrent.Executors
  * Works out where an item comes from for the Caracatron's materials page. Worldgen isn't sent to the client, so it runs
  * on the server, reading the registries through their own codecs, which covers datapacks and other mods too.
  *
- * It looks at the item's block and every block that drops it, then at placed features (ores keep their altitude and
- * frequency), the noise terrain and ore veins, structure templates ([TEMPLATE_FOLDERS] for the non-jigsaw ones) and the
- * loot tables tied to the structures or features that fill them. Structures built in code (mineshafts, strongholds,
- * temples...) have no templates, so they're skipped.
- *
- * The index is heavy, so it's built once on a low priority thread on the first request and dropped on every datapack
- * reload.
+ * It checks the item's block and every block dropping it against ores and other features, the terrain, structures and
+ * their loot. Structures built in code (mineshafts, strongholds, temples...) have no templates, so they're left out.
+ * The index is heavy, so it's built once, in the background, and dropped on every datapack reload.
  *
  * @author hadouz01
- * @since 1.27.0
+ * @since 1.7.5
  */
 object CaracatronMaterials {
 
@@ -167,6 +164,7 @@ object CaracatronMaterials {
      * @property tableItems Items every loot table can give, nested tables included.
      * @property itemBlocks Blocks that are, or drop, each item.
      * @property lootPlaces Structures and features filling each loot table.
+     * @property lootHarvests Right-click harvests read from loot tables ([CaracatronHarvests.buildLootHarvests]).
      */
     private class Index(
         val dimensions: List<Dimension>,
@@ -175,7 +173,8 @@ object CaracatronMaterials {
         val structures: Map<ResourceLocation, Map<ResourceLocation, Set<ResourceLocation>>>,
         val tableItems: Map<ResourceLocation, Set<ResourceLocation>>,
         val itemBlocks: Map<ResourceLocation, Set<ResourceLocation>>,
-        val lootPlaces: Map<ResourceLocation, List<LootPlace>>
+        val lootPlaces: Map<ResourceLocation, List<LootPlace>>,
+        val lootHarvests: Map<ResourceLocation, List<CaracatronMaterialHarvest>>
     )
 
     private var index: Index? = null
@@ -270,7 +269,8 @@ object CaracatronMaterials {
             item = item,
             blocks = blocks,
             loot = lootOf(item, built),
-            source = CaracatronItemSources.sourcesOf(listOf(item), server).first()
+            source = CaracatronItemSources.sourcesOf(listOf(item), server).first(),
+            harvests = CaracatronHarvests.harvestsOf(item, built.lootHarvests)
         )
     }
 
@@ -465,7 +465,7 @@ object CaracatronMaterials {
                 .associate { it.key to it.value.toSet() }
         }
 
-        return Index(ordered, biomeTags, sortedSpots, structures, tableItems, itemBlocks, lootPlaces)
+        return Index(ordered, biomeTags, sortedSpots, structures, tableItems, itemBlocks, lootPlaces, CaracatronHarvests.buildLootHarvests(server))
     }
 
     /**

@@ -1,0 +1,18 @@
+{
+  "age": "elder",
+  "temperaments": [
+    "stoic",
+    "aura",
+    "curious",
+    "elegant"
+  ],
+  "sounds": [
+    "Xa",
+    "Xaa",
+    "Tu"
+  ],
+  "bodies": [
+    "bird",
+    "wide_eyes"
+  ]
+}

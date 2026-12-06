@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:leg_armor",
+  "order": 22,
+  "title": {
+    "en_us": "Leggings",
+    "pt_br": "Calças"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "7 of the material: the whole top row and both sides of the two rows below.",
+        "pt_br": "7 do material: a linha de cima inteira e os dois lados das duas linhas de baixo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every leggings the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de calça que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

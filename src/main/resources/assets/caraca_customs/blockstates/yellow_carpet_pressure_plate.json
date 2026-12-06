@@ -1,0 +1,6 @@
+{
+	"variants": {
+		"powered=false": {"model": "caraca_customs:block/carpet_pressure_plate/yellow"},
+		"powered=true": {"model": "caraca_customs:block/carpet_pressure_plate/yellow_pressed"}
+	}
+}

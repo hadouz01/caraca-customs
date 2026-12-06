@@ -1,0 +1,205 @@
+{
+  "lines": [
+    {
+      "id": "tall_attack_gentle_1",
+      "text": {
+        "en_us": "{sound}! I'm big and strong, so I always move slowly around the little ones.",
+        "pt_br": "{sound}! Eu sou grande e forte, então sempre ando devagar perto dos pequenos."
+      },
+      "when": {
+        "size": "tall",
+        "stat_high": "attack",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "small_attack_1",
+      "text": {
+        "en_us": "Small body, BIG punch. Don't forget it, {trainer}! {sound}!",
+        "pt_br": "Corpo pequeno, soco GRANDE. Não esquece, {trainer}! {sound}!"
+      },
+      "when": {
+        "size": "small",
+        "stat_high": "attack"
+      }
+    },
+    {
+      "id": "small_defense_1",
+      "text": {
+        "en_us": "I'm tiny but I'm tough as stone. Try me! {sound}.",
+        "pt_br": "Eu sou pequenininh{s:o|a|e} mas sou dur{s:o|a|e} feito pedra. Experimenta! {sound_long}~"
+      },
+      "when": {
+        "size": "small",
+        "stat_high": "defense"
+      }
+    },
+    {
+      "id": "tall_speed_low_1",
+      "text": {
+        "en_us": "Big things move slow. Mountains don't run, after all. {sound}.",
+        "pt_br": "{sound_long}... Coisas grandes andam devagar. Montanhas não correm, afinal."
+      },
+      "when": {
+        "size": "tall",
+        "speed": "low"
+      }
+    },
+    {
+      "id": "small_speed_high_1",
+      "text": {
+        "en_us": "Small and fast! You can't catch me if you can't see me, {trainer}! {sound_twice}!",
+        "pt_br": "Pequen{s:o|a|e} e rápid{s:o|a|e}! Não dá pra me pegar se não dá pra me ver, {trainer}! {sound_twice}!"
+      },
+      "when": {
+        "size": "small",
+        "speed": "high"
+      }
+    },
+    {
+      "id": "tall_friend_low_1",
+      "text": {
+        "en_us": "I tower over you, {trainer}. Remember that before giving orders. {sound}.",
+        "pt_br": "Eu sou bem mais alt{s:o|a|e} que você, {trainer}. Lembra disso antes de dar ordens. {sound}."
+      },
+      "when": {
+        "size": "tall",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}. I have been a wall for others for a long time. It's a good life.",
+        "pt_br": "{sound_long}. Faz tempo que sou uma muralha pros outros. É uma boa vida."
+      },
+      "when": {
+        "size": "tall",
+        "stat_high": "defense",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}! Tiny and zoomy! You can't catch me, {trainer}! (ﾉ´ヮ`)ﾉ",
+        "pt_br": "{sound}! Pequenininh{s:o|a|e} e rapidinh{s:o|a|e}! Você não me pega, {trainer}! (ﾉ´ヮ`)ﾉ"
+      },
+      "when": {
+        "size": "small",
+        "stat_high": "speed",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. They underestimate the small ones. Then I unleash my power.",
+        "pt_br": "{sound}. Eles subestimam os pequenos. Aí eu solto meu poder."
+      },
+      "when": {
+        "size": "small",
+        "stat_high": "sp_attack"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. Yes, I'm slow. I'm also huge. Get out of my way.",
+        "pt_br": "{sound}. Sim, sou lent{s:o|a|e}. Também sou enorme. Sai da frente."
+      },
+      "when": {
+        "size": "tall",
+        "stat_low": "speed",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}~ I'm big and sturdy, so I make the best cuddles. Come here!",
+        "pt_br": "{sound}~ Sou grande e resistente, então dou os melhores abraços. Vem cá!"
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "size": "tall",
+        "stat_high": "hp",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet",
+        "proud"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}! Hit hard, hit first. Because I can't take a hit back.",
+        "pt_br": "{sound}! Bate forte, bate primeiro. Porque eu não aguento apanhar."
+      },
+      "when": {
+        "stat_high": "attack",
+        "stat_low": "defense"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I can't hit hard, but I can outlast anyone.",
+        "pt_br": "{sound}. Não bato forte, mas aguento mais que qualquer um."
+      },
+      "when": {
+        "stat_high": "defense",
+        "stat_low": "attack"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}! Can't hit me if they can't catch me! That's my secret!",
+        "pt_br": "{sound}! Não me acertam se não me pegam! Esse é meu segredo!"
+      },
+      "when": {
+        "stat_high": "speed",
+        "stat_low": "hp"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Their spells wash over me like rain over stone.",
+        "pt_br": "{sound}. Os feitiços deles passam por mim como chuva sobre pedra."
+      },
+      "when": {
+        "stat_high": "sp_defense",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}~ I'm a strong baby! I can play all day and never get tired! (๑•̀ㅂ•́)و✧",
+        "pt_br": "{sound}~ Eu sou um bebê forte! Brinco o dia todo e nunca canso! (๑•̀ㅂ•́)و✧"
+      },
+      "when": {
+        "stat_high": "hp",
+        "age": "baby"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

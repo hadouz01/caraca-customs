@@ -1,0 +1,15 @@
+{
+  "age": "adult",
+  "temperaments": [
+    "proud",
+    "elegant"
+  ],
+  "sounds": [
+    "Ho",
+    "Hoo",
+    "Ho-Oh"
+  ],
+  "bodies": [
+    "bird"
+  ]
+}

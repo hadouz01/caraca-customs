@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Street fighter. No rules, no referee, no mercy. Only the one who walks away.",
+        "pt_br": "{sound}. Lutador de rua. Sem regra, sem juiz, sem piedade. Só quem sai andando."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Rock, Dark and Ghost barely touch me. Psychics can't touch me at all. Their mind tricks mean nothing here.",
+        "pt_br": "{sound}. Pedra, Sombrio e Fantasma mal me atingem. Os Psíquicos nem encostam. Truque de mente não vale nada aqui."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fairy types. Four times the pain. Fighting and Flying too. Smiles and sparkles that hit harder than fists.",
+        "pt_br": "{sound}. Tipos Fada. Quatro vezes a dor. Lutador e Voador também. Sorriso e brilho que batem mais forte que punho."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Honor is for tournaments. Out here, you hit first and hit hard. Nobody remembers the polite ones.",
+        "pt_br": "{sound}. Honra é pra torneio. Aqui fora, você bate primeiro e bate forte. Ninguém lembra dos educados."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I learned to fight in back alleys and dark woods. Nobody taught me. The scars did.",
+        "pt_br": "{sound}. Aprendi a lutar em beco escuro e mata fechada. Ninguém me ensinou. As cicatrizes ensinaram."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I stared at the Villager until he gave me his bread. Didn't even need to punch. Hehe. Reputation.",
+        "pt_br": "{sound}. Encarei o aldeão até ele me dar o pão dele. Nem precisei socar. Hehe. Reputação."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Fighters who bow before battle. Cute. The world doesn't bow. It hits you when you're not looking.",
+        "pt_br": "{sound}. Lutador que faz reverência antes da batalha. Fofo. O mundo não faz reverência. Ele te bate quando você não tá olhando."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Low punches. Feints. Dirt in the eyes. I fight to survive, not to be admired.",
+        "pt_br": "{sound}. Golpe baixo. Finta. Terra no olho. Luto pra sobreviver, não pra ser admirad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Cold eyes, scarred knuckles, a grudge for every scar. That's me. Nice to meet you.",
+        "pt_br": "{sound}. Olhos frios, juntas marcadas, um rancor pra cada cicatriz. Esse sou eu. Prazer."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics read minds. Mine is full of punches. They back off fast.",
+        "pt_br": "{sound}. Os Psíquicos leem mente. A minha tá cheia de soco. Eles recuam rápido."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I don't trust anyone. Life taught me not to. Then you showed up, {trainer}. Don't make me regret it.",
+        "pt_br": "{sound}. Não confio em ninguém. A vida me ensinou isso. Aí você apareceu, {trainer}. Não me faz me arrepender."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I've taken down bigger than you, {trainer}. Keep pushing me and see what happens.",
+        "pt_br": "{sound}. Já derrubei coisa maior que você, {trainer}. Continua me empurrando e vê o que acontece."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Someone was following us last night. They aren't following us anymore. Don't ask. Just sleep.",
+        "pt_br": "{sound}. Alguém tava seguindo a gente ontem à noite. Não tá mais. Não pergunta. Só dorme."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's soft. Everyone's polite. Everyone's weak. I need a real fight or I'm going to explode.",
+        "pt_br": "{sound}. Todo mundo é mole. Todo mundo é educado. Todo mundo é fraco. Preciso de uma luta de verdade ou vou explodir."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I knocked on the Villager's door at midnight and stood in the shadows cracking my knuckles. He barricaded the door. Hehe.",
+        "pt_br": "{sound}. Bati na porta do aldeão à meia-noite e fiquei na sombra estalando as juntas. Ele barricou a porta. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Bullies were picking on a small Pokémon. I had a word with them. With my fists. The little one is safe now.",
+        "pt_br": "{sound}. Uns valentões tavam implicando com um Pokémon pequeno. Tive uma conversa com eles. Com os punhos. O pequeno tá seguro agora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Night brawl! Who wants it? Anyone! Come on! I'm restless!",
+        "pt_br": "{sound}! Briga noturna! Quem quer? Qualquer um! Vem! Tô inquiet{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Every fight I win, someone loses. Every scar I give, I carry one too. Strength has a price. I've paid plenty.",
+        "pt_br": "{sound}. Cada luta que eu ganho, alguém perde. Cada cicatriz que eu dou, carrego uma também. Força tem preço. Já paguei bastante."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Night. Real fights happen now. No witnesses. No rules. Stay behind me, {trainer}.",
+        "pt_br": "{sound}. Noite. Luta de verdade acontece agora. Sem testemunha. Sem regra. Fica atrás de mim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright day. Everyone sees everything. No ambushes. No shadows. Boring.",
+        "pt_br": "{sound}. Dia claro. Todo mundo vê tudo. Sem emboscada. Sem sombra. Chato."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Black night. Perfect for a fight nobody sees coming.",
+        "pt_br": "{sound}. Sem lua. Noite preta. Perfeita pra uma luta que ninguém vê chegando."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Dark woods. Twisted trees. Things lurk here. I lurk better.",
+        "pt_br": "{sound}. Mata escura. Árvore retorcida. Coisas espreitam aqui. Eu espreito melhor."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "deep_dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Raiders. Armed and mean. My kind of opponent. Stay back, {trainer}. I'll handle this.",
+        "pt_br": "{sound}. Saqueadores. Armados e malvados. Meu tipo de oponente. Fica pra trás, {trainer}. Eu cuido disso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "near": "pillager"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. The iron giant is watching me. It thinks I'm trouble. ...It's not wrong.",
+        "pt_br": "{sound}. O gigante de ferro tá me olhando. Acha que eu sou encrenca. ...Não tá errado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Knuckles cracked. Let's settle this.",
+        "pt_br": "{sound}. Saí. Juntas estaladas. Vamos resolver isso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} is down. Should've stayed home.",
+        "pt_br": "{sound}. {foe} caiu. Devia ter ficado em casa."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} got lucky. I'll remember this. Every detail. Next time, it's my turn.",
+        "pt_br": "{sound}... {foe} teve sorte. Vou lembrar disso. Cada detalhe. Da próxima vez, é minha vez."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... bruised, bleeding a little. I've been worse. Don't fuss, {trainer}.",
+        "pt_br": "{sound}... machucad{s:o|a|e}, sangrando um pouco. Já tive pior. Não faz alvoroço, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} smiles at me every morning. I don't smile back. I don't. ...{mate} keeps smiling anyway. Annoying.",
+        "pt_br": "{sound}. {mate} sorri pra mim toda manhã. Eu não sorrio de volta. Não sorrio. ...{mate} continua sorrindo mesmo assim. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I've fought alone my whole life. If you ever need someone in your corner, {trainer}... I'm there. That's all.",
+        "pt_br": "{sound}. Lutei sozinh{s:o|a|e} a vida toda. Se você precisar de alguém do seu lado, {trainer}... tô lá. Só isso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

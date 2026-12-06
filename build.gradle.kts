@@ -33,6 +33,29 @@ repositories {
 	}
 }
 
+/**
+ * The Pokémon chatter, an optional part of the mod: its code and data live in `src/chatter`, built on top of the main code.
+ * The plain jar leaves it out; `chatterJar` makes a second jar with it.
+ */
+val chatter: SourceSet = sourceSets.create("chatter") {
+	compileClasspath += sourceSets.main.get().output + sourceSets.main.get().compileClasspath
+	runtimeClasspath += sourceSets.main.get().output + sourceSets.main.get().runtimeClasspath
+}
+
+loom {
+	mods {
+		register("caraca_customs") {
+			sourceSet(sourceSets.main.get())
+			sourceSet(chatter)
+		}
+	}
+	runs {
+		configureEach {
+			source(chatter)
+		}
+	}
+}
+
 fabricApi {
 	configureDataGeneration {
 		client = true
@@ -69,6 +92,9 @@ dependencies {
 
 	// catchrate-display
 	modCompileOnly("maven.modrinth:catch-rate-display:${providers.gradleProperty("catchrate_display_version").get()}")
+
+	// Cobbreeding, for the eggs of the Portable Pasture
+	modCompileOnly("maven.modrinth:cobbreeding:${providers.gradleProperty("cobbreeding_version").get()}")
 }
 
 tasks.processResources {
@@ -113,14 +139,38 @@ tasks.jar {
 }
 
 /**
- * Copies the remapped jar to `build/libs/<archives name>.jar`, with no version in the name, replacing the last copy, so
- * players can swap the mod without deleting the previous version first.
+ * The jar with the Pokémon chatter: the main code and resources plus `src/chatter`.
+ */
+val chatterJar by tasks.registering(Jar::class) {
+	archiveClassifier = "chatter-dev"
+	destinationDirectory = layout.buildDirectory.dir("devlibs")
+	from(sourceSets.main.get().output)
+	from(chatter.output)
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+	val projectName = project.name
+	from("LICENSE") {
+		rename { "${it}_$projectName" }
+	}
+}
+
+val remapChatterJar by tasks.registering(net.fabricmc.loom.task.RemapJarTask::class) {
+	inputFile = chatterJar.flatMap { it.archiveFile }
+	archiveClassifier = "chatter"
+}
+
+/**
+ * Copies both remapped jars to `build/libs/<archives name>.jar` and `<archives name>-chatter.jar`, with no version in
+ * the name, replacing the last copies, so players can swap the mod without deleting the previous version first.
  */
 val unversionedJar by tasks.registering(Copy::class) {
 	val archivesName = base.archivesName
-	from(tasks.remapJar.flatMap { it.archiveFile })
 	into(layout.buildDirectory.dir("libs"))
-	rename { "${archivesName.get()}.jar" }
+	from(tasks.remapJar.flatMap { it.archiveFile }) {
+		rename { "${archivesName.get()}.jar" }
+	}
+	from(remapChatterJar.flatMap { it.archiveFile }) {
+		rename { "${archivesName.get()}-chatter.jar" }
+	}
 }
 
 tasks.remapJar {

@@ -1,0 +1,425 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. I can feel footsteps through the ground. Someone's coming. Two legs. Heavy. A Villager, maybe.",
+        "pt_br": "{sound}. Consigo sentir passos pelo chão. Alguém vindo. Duas pernas. Pesado. Um aldeão, talvez."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Electric types can't touch me. I'm grounded. Literally.",
+        "pt_br": "{sound}. Tipos Elétrico não me atingem. Eu sou aterrad{s:o|a|e}. Literalmente."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Water, grass, ice. The three things I don't want to see in a battle. Or in a bath.",
+        "pt_br": "{sound}. Água, planta, gelo. As três coisas que eu não quero ver numa batalha. Nem num banho."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Solid ground under my feet. That's all I need to feel safe.",
+        "pt_br": "{sound}. Chão firme debaixo dos pés. É tudo que eu preciso pra me sentir segur{s:o|a|e}."
+      },
+      "when": {
+        "type": "ground"
+      }
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. The deeper you dig, the older the stories. There are bones down there older than villages.",
+        "pt_br": "{sound}. Quanto mais fundo você cava, mais antigas as histórias. Tem ossos lá embaixo mais velhos que as vilas."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}! Let me dig us a shortcut! ...It might take a while. But it'll be a great shortcut!",
+        "pt_br": "{sound}! Deixa eu cavar um atalho pra gente! ...Pode demorar. Mas vai ser um ótimo atalho!"
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. The earth doesn't rush. It holds everything up and asks for nothing back.",
+        "pt_br": "{sound}. A terra não tem pressa. Ela segura tudo e não pede nada em troca."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. I found buried treasure! ...It's a rock. A good rock, though. You can have it, {trainer}.",
+        "pt_br": "{sound}. Achei um tesouro enterrado! ...É uma pedra. Uma pedra boa, pelo menos. Pode ficar pra você, {trainer}."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Flying types float over my best moves. Show-offs. Come down here and say that.",
+        "pt_br": "{sound}. Os tipos Voador flutuam por cima dos meus melhores golpes. Exibidos. Desce aqui e fala isso."
+      },
+      "when": {
+        "type": "ground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. You keep me grounded, {trainer}. Ha. Ground type. That was a good one. I mean it, though.",
+        "pt_br": "{sound}. Você me mantém com os pés no chão, {trainer}. Ha. Tipo Terrestre. Essa foi boa. Mas é sério."
+      },
+      "when": {
+        "type": "ground",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. Wherever you set up camp, I flatten the ground first. You never noticed. That's how I like it.",
+        "pt_br": "{sound}. Onde você monta acampamento, eu aplaino o chão primeiro. Você nunca percebeu. É assim que eu gosto."
+      },
+      "when": {
+        "type": "ground",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. Dig your own tunnels, {trainer}. I'm not your shovel.",
+        "pt_br": "{sound}. Cava seus próprios túneis, {trainer}. Eu não sou sua pá."
+      },
+      "when": {
+        "type": "ground",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. I dug a little dry spot under the hill. For when it rains. For you, {trainer}.",
+        "pt_br": "{sound}. Cavei um cantinho seco debaixo do morro. Pra quando chover. Pra você, {trainer}."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Mud. Everywhere. I'm half mud already. Wonderful. Just wonderful.",
+        "pt_br": "{sound}. Lama. Em todo lugar. Já sou meio lama. Maravilha. Simplesmente maravilha."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "grumpy",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}! I dug a little trap on the path. Not for you, {trainer}. For the Villager. ...Okay, for you too. Hehe!",
+        "pt_br": "{sound}! Cavei uma armadilhazinha no caminho. Não é pra você, {trainer}. É pro aldeão. ...Tá, pra você também. Hehe!"
+      },
+      "when": {
+        "type": "ground",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Earthquakes start small, deep down, where nobody sees. Big changes always do.",
+        "pt_br": "{sound}. Terremotos começam pequenos, lá no fundo, onde ninguém vê. Grandes mudanças sempre começam assim."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Dig, dig, dig! I'll tunnel to the other side of this hill before you walk around it!",
+        "pt_br": "{sound}! Cava, cava, cava! Vou abrir um túnel até o outro lado desse morro antes de você dar a volta!"
+      },
+      "when": {
+        "type": "ground",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. Everything walks on the earth and goes back to it. I'm just the part that remembers.",
+        "pt_br": "{sound}. Tudo anda sobre a terra e volta pra ela. Eu sou só a parte que lembra."
+      },
+      "when": {
+        "type": "ground",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I dug the biggest burrow ever! Well, big for me! Come see, {trainer}! (≧▽≦)",
+        "pt_br": "{sound}! Cavei a maior toca de todas! Bom, grande pra mim! Vem ver, {trainer}! (≧▽≦)"
+      },
+      "when": {
+        "type": "ground",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. These hills were valleys once. The ground remembers everything. So do I.",
+        "pt_br": "{sound_long}. Esses morros já foram vales. O chão lembra de tudo. Eu também."
+      },
+      "when": {
+        "type": "ground",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Rain turns my ground to mud. My feet sink. My mood sinks too.",
+        "pt_br": "{sound}. A chuva transforma meu chão em lama. Meus pés afundam. Meu humor afunda junto."
+      },
+      "when": {
+        "type": "ground",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}! Hot sand, dry air, open sky! This is my kind of place!",
+        "pt_br": "{sound}! Areia quente, ar seco, céu aberto! Esse é o meu tipo de lugar!"
+      },
+      "when": {
+        "type": "ground",
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Down here, the walls feel like a hug from the earth. I could stay a long time.",
+        "pt_br": "{sound}. Aqui embaixo, as paredes parecem um abraço da terra. Eu podia ficar muito tempo."
+      },
+      "when": {
+        "type": "ground",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Red clay, layered stone. Time made this land. I respect it. It respects me back.",
+        "pt_br": "{sound}. Argila vermelha, pedra em camadas. O tempo fez essa terra. Eu respeito ela. Ela me respeita de volta."
+      },
+      "when": {
+        "type": "ground",
+        "biome": [
+          "badlands",
+          "desert",
+          "arid"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Tilled soil nearby. Loose, warm, soft. The best kind of earth there is.",
+        "pt_br": "{sound}. Terra arada aqui perto. Solta, quente, macia. O melhor tipo de terra que existe."
+      },
+      "when": {
+        "type": "ground",
+        "block": "farmland"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}! Water up to my belly! Get me out, {trainer}! I'm turning to mud!",
+        "pt_br": "{sound}! Água até a barriga! Me tira daqui, {trainer}! Tô virando lama!"
+      },
+      "when": {
+        "type": "ground",
+        "place": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Ground under my feet again. Good. Poké Balls have no floor.",
+        "pt_br": "{sound}. Chão debaixo dos pés de novo. Ótimo. Pokébola não tem piso."
+      },
+      "when": {
+        "type": "ground",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}! {foe} lost their footing! When the ground shakes, everyone falls but me!",
+        "pt_br": "{sound}! {foe} perdeu o equilíbrio! Quando o chão treme, todo mundo cai menos eu!"
+      },
+      "when": {
+        "type": "ground",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} just floated over me. I can't shake what doesn't touch the ground.",
+        "pt_br": "{sound}... {foe} simplesmente flutuou por cima de mim. Não dá pra sacudir o que não encosta no chão."
+      },
+      "when": {
+        "type": "ground",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I feel like crumbling dirt, {trainer}. Let me lie down on the ground for a bit. It helps.",
+        "pt_br": "{sound}... me sinto terra esfarelando, {trainer}. Me deixa deitar no chão um pouco. Ajuda."
+      },
+      "when": {
+        "type": "ground",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

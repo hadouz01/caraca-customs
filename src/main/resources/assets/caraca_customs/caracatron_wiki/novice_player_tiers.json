@@ -1,0 +1,71 @@
+{
+  "category": "explanation",
+  "group": "player_tiers",
+  "tier": "novice",
+  "subject": "caracatron",
+  "order": 1,
+  "title": {
+    "en_us": "Raising Your Tier",
+    "pt_br": "Como Aumentar sua Tier"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Your Pokémon can't go past the **level cap of your tier**. Once they reach it, they stop gaining experience until you go up a tier.",
+        "pt_br": "Seus Pokémon não passam do **nível máximo da sua tier**. Quando chegam nele, param de ganhar experiência até você subir de tier."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How to go up",
+        "pt_br": "Como subir"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Catch new species.** Only different species count, so 10 Pidgey count as one. Pokémon you get from trades and gifts count too, since they're registered in your Pokédex.",
+        "pt_br": "**Capture espécies novas.** Só espécies diferentes contam, então 10 Pidgey contam como uma. Pokémon de trocas e presentes também contam, já que ficam registrados na sua Pokédex."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Tiers in this world",
+        "pt_br": "Tiers neste mundo"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "{tier_table}",
+        "pt_br": "{tier_table}"
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "What else changes",
+        "pt_br": "O que mais muda"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• Stronger species start showing up in the wild as your tier grows, and wild Pokémon around you come at higher levels.\n• The **Progression** page of the Caracatron shows your tier, how many species you have and which ones you can find in each tier.\n• If the server shares tiers, everyone's catches count for everyone.",
+        "pt_br": "• Espécies mais fortes começam a aparecer na natureza conforme sua tier cresce, e os Pokémon selvagens perto de você vêm em níveis mais altos.\n• A página **Progressão** do Caracatron mostra sua tier, quantas espécies você tem e quais dá para encontrar em cada tier.\n• Se o servidor compartilha as tiers, as capturas de todo mundo contam para todos."
+      }
+    }
+  ]
+}

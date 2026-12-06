@@ -1,0 +1,502 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Fire inside, water outside. People think I should cancel myself out. I just turn into steam.",
+        "pt_br": "{sound}. Fogo por dentro, água por fora. As pessoas acham que eu devia me anular. Eu só viro vapor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Steel and Ice barely touch me. Two elements that hate each other make one tough Pokémon.",
+        "pt_br": "{sound}. Fogo, Aço e Gelo mal me atingem. Dois elementos que se odeiam fazem um Pokémon resistente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Hot springs are proof that fire and water can get along. I'm proof too. A walking hot spring.",
+        "pt_br": "{sound}. Fontes termais são a prova de que fogo e água podem se dar bem. Eu também sou. Uma fonte termal que anda."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Electric and Ground types are the only ones I watch. Everything else just fogs up and goes away.",
+        "pt_br": "{sound}. Tipos Elétrico e Terrestre são os únicos que eu vigio. O resto só embaça e vai embora."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I sneezed and made a cloud. A little one. It's raining on that flower now. You're welcome, flower.",
+        "pt_br": "{sound}~ Espirrei e fiz uma nuvem. Pequenininha. Tá chovendo naquela flor agora. De nada, flor."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Steam rises when I breathe on cold mornings. Like the world's slowest kettle.",
+        "pt_br": "{sound}. Sobe vapor quando eu respiro em manhãs frias. Igual a chaleira mais lenta do mundo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! I can boil water just by holding it! Tea time, {trainer}! I'll be the kettle!",
+        "pt_br": "{sound}! Consigo ferver água só segurando! Hora do chá, {trainer}! Eu sou a chaleira!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. My two halves argue sometimes. One wants the river, the other wants the campfire. We usually compromise on a warm bath.",
+        "pt_br": "{sound}. Minhas duas metades discutem às vezes. Uma quer o rio, a outra quer a fogueira. A gente costuma chegar num acordo: banho quente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Opposites inside one body. It's not chaos. It's balance. Very warm, slightly foggy balance.",
+        "pt_br": "{sound}. Opostos dentro de um corpo só. Não é caos. É equilíbrio. Equilíbrio quente e meio enevoado."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Most Fire types fear the rain. Most Water types fear nothing hot. I fear neither.",
+        "pt_br": "{sound}. A maioria dos tipos Fogo teme a chuva. A maioria dos tipos Água não teme nada quente. Eu não temo nenhum dos dois."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're the reason both my halves agree on something, {trainer}. Both want to stay with you.",
+        "pt_br": "{sound}~ Você é o motivo das minhas duas metades concordarem em alguma coisa, {trainer}. As duas querem ficar com você."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Careful. I'm steaming. That's the face I make when I'm upset, {trainer}.",
+        "pt_br": "{sound}. Cuidado. Tô soltando vapor. Essa é a cara que eu faço quando tô chatead{s:o|a|e}, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Cold hands? I can warm a little pool of water for you. Dip your fingers in, {trainer}.",
+        "pt_br": "{sound}~ Mãos frias? Posso esquentar uma pocinha de água pra você. Mergulha os dedos, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Boiling inside, simmering outside. Don't push me, {trainer}. I'll whistle like a kettle.",
+        "pt_br": "{sound}. Fervendo por dentro, borbulhando por fora. Não me provoca, {trainer}. Vou apitar igual chaleira."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I fogged up the Villager's window so he can't see out. He's wiping it and I keep fogging! Hehe!",
+        "pt_br": "{sound}! Embacei a janela do aldeão pra ele não ver lá fora. Ele limpa e eu embaço de novo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I warmed the pond a little so the small fish wouldn't freeze tonight. Just a little. Too much would cook them.",
+        "pt_br": "{sound}. Esquentei um pouco o lago pros peixinhos não congelarem hoje. Só um pouco. Demais ia cozinhar eles."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm so excited I'm steaming! Look! Puff! Puff puff!",
+        "pt_br": "{sound}! Tô tão empolgad{s:o|a|e} que tô soltando vapor! Olha! Puf! Puf puf!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Fire wants to rise, water wants to fall. Inside me they meet halfway. Maybe that's what living is.",
+        "pt_br": "{sound}. O fogo quer subir, a água quer descer. Dentro de mim eles se encontram no meio. Talvez seja isso, viver."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on my fire side, steam everywhere. I'm basically a little fog machine right now.",
+        "pt_br": "{sound}. Chuva no meu lado de fogo, vapor pra todo lado. Eu sou basicamente uma maquininha de névoa agora."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Hot and dry! My fire side loves it! My water side wants a swim! Let's do both!",
+        "pt_br": "{sound}! Quente e seco! Meu lado de fogo adora! Meu lado de água quer nadar! Vamos fazer os dois!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "weather": "clear",
+        "climate": "hot"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Cold air. Watch my breath, {trainer}. Big clouds of steam. I'm my own little weather.",
+        "pt_br": "{sound}~ Ar frio. Olha minha respiração, {trainer}. Nuvens grandes de vapor. Eu sou meu próprio climinha."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ The water around me is getting warm. Come in, {trainer}. It's a hot spring now.",
+        "pt_br": "{sound}~ A água em volta de mim tá esquentando. Entra, {trainer}. Agora é fonte termal."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A campfire. My fire half wants to sit by it. My water half wants to put it out. Behave, both of you.",
+        "pt_br": "{sound}. Uma fogueira. Minha metade de fogo quer sentar perto. Minha metade de água quer apagar. Comportem-se, vocês duas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "block": "campfire"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Lava. If I touched it, there'd be a big hiss and a cloud. I'd rather not find out how big.",
+        "pt_br": "{sound}. Lava. Se eu encostasse, ia ter um chiado enorme e uma nuvem. Prefiro não descobrir o quanto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "block": "lava"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Psshh! Sorry, that's steam! Ready, {trainer}!",
+        "pt_br": "{sound}! Saí! Psshh! Desculpa, é vapor! Pront{s:o|a|e}, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} tried fire on me, then water. Neither worked. Hehe.",
+        "pt_br": "{sound}! {foe} tentou fogo em mim, depois água. Nenhum funcionou. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} found the one thing that hurts both my halves. I'm steaming mad.",
+        "pt_br": "{sound}... {foe} achou a única coisa que machuca minhas duas metades. Tô soltando fumaça de raiva."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my steam is barely a wisp, {trainer}. I need rest. And a warm bath.",
+        "pt_br": "{sound}... meu vapor mal é um fiapo, {trainer}. Preciso de descanso. E de um banho quente."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps standing next to me to stay warm. Then I steam and {mate} jumps. Hehe. Every time.",
+        "pt_br": "{sound}. {mate} fica do meu lado pra se esquentar. Aí eu solto vapor e {mate} pula. Hehe. Toda vez."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Two things that shouldn't mix, mixed. And somehow I'm fine. Better than fine.",
+        "pt_br": "{sound}. Duas coisas que não deviam se misturar, misturadas. E mesmo assim eu tô bem. Melhor que bem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I'm the cold breath on your neck in an empty room. The chill that comes from nowhere.",
+        "pt_br": "{sound}. Sou o sopro frio no seu pescoço num quarto vazio. O arrepio que vem do nada."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass through me. Ice, Bug and Poison barely touch. A frozen spirit is hard to hold.",
+        "pt_br": "{sound}. Normal e Lutador passam por mim. Gelo, Inseto e Veneno mal encostam. Um espírito congelado é difícil de segurar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Ghost, Dark, Rock and Steel. Things that melt me, shatter me or haunt me back.",
+        "pt_br": "{sound}. Fogo, Fantasma, Sombrio, Pedra e Aço. Coisas que me derretem, me estilhaçam ou me assombram de volta."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Travelers lost in snowstorms are never found. Some say a cold spirit leads them away. I don't do that.",
+        "pt_br": "{sound}. Viajantes perdidos em nevasca nunca são achados. Dizem que um espírito frio leva eles embora. Eu não faço isso."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I froze the Villager's breath into little shapes! He saw a skull! It was supposed to be a heart. Hehe. Oops.",
+        "pt_br": "{sound}~ Congelei o hálito do aldeão em formatinhos! Ele viu uma caveira! Era pra ser um coração. Hehe. Ops."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Snow muffles everything. Footsteps, voices, heartbeats. In the silence I can hear spirits whispering.",
+        "pt_br": "{sound}. A neve abafa tudo. Passo, voz, batida de coração. No silêncio consigo ouvir espíritos sussurrando."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Frost patterns on windows. People think they're random. Some of them are messages. From us.",
+        "pt_br": "{sound}. Desenho de geada na janela. As pessoas acham que é aleatório. Alguns são mensagens. Nossas."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. I drifted through the village and made every fireplace go cold for a second. The Villagers shivered. Hehe.",
+        "pt_br": "{sound}. Atravessei a vila e fiz toda lareira esfriar por um segundo. Os aldeões tremeram. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pale and cold and quiet. Like snow at night. Like a memory you can't quite reach.",
+        "pt_br": "{sound}. Pálid{s:o|a|e}, fri{s:o|a|e} e quiet{s:o|a|e}. Feito neve à noite. Feito uma lembrança que você não alcança."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I don't remember being warm. Did I ever have a warm body? Or was I always this?",
+        "pt_br": "{sound}... não lembro de ser quente. Será que já tive um corpo quente? Ou sempre fui isso?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Everything I touch goes cold. You don't, {trainer}. You stay warm next to me. I don't understand it. I'm grateful.",
+        "pt_br": "{sound}. Tudo que eu toco esfria. Você não, {trainer}. Você continua quente do meu lado. Não entendo. Sou grat{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Be mean to me and every night will be a little colder, {trainer}. Forever. Hehe.",
+        "pt_br": "{sound}. Seja malvad{t:o|a|e} comigo e toda noite vai ser um pouco mais fria, {trainer}. Pra sempre. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I stayed far from your bed all night so you wouldn't freeze. Just watching. From the corner. It's affection. Really.",
+        "pt_br": "{sound}. Fiquei longe da sua cama a noite toda pra você não congelar. Só olhando. Do canto. É carinho. Sério."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Light the fire one more time and I'll put it out from the inside. Leave me in the cold.",
+        "pt_br": "{sound}. Acende o fogo mais uma vez e eu apago por dentro. Me deixa no frio."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I wrote \"behind you\" in frost on the Villager's mirror! He hasn't turned around in an hour! Hehe!",
+        "pt_br": "{sound}! Escrevi \"atrás de você\" com geada no espelho do aldeão! Ele não se vira faz uma hora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A lost child was freezing in the snow. I made a frost trail toward the village. It followed. It's home now.",
+        "pt_br": "{sound}. Uma criança perdida tava congelando na neve. Fiz uma trilha de geada até a vila. Ela seguiu. Tá em casa agora."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Swoop! Chill! Swirl! Shiver! Wheee! I'm a haunted blizzard! Hehe!",
+        "pt_br": "{sound}! Mergulha! Gela! Rodopia! Arrepia! Uhuul! Sou uma nevasca assombrada! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Maybe I'm someone who got lost in the snow long ago. Maybe the snow kept me. I don't mind. I have you now.",
+        "pt_br": "{sound}. Talvez eu seja alguém que se perdeu na neve há muito tempo. Talvez a neve tenha me guardado. Não ligo. Agora tenho você."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Snow at night. The quietest thing in the world. My favorite hour. Walk with me, {trainer}. Softly.",
+        "pt_br": "{sound}~ Neve à noite. A coisa mais quieta do mundo. Minha hora favorita. Anda comigo, {trainer}. Bem devagar."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "weather": "snow",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too warm. I'm fading. Ghosts don't melt, but I feel like I'm melting.",
+        "pt_br": "{sound}... quente demais. Tô sumindo. Fantasma não derrete, mas sinto que tô derretendo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. The frost spreads. The spirits wake up. I'm one of them, {trainer}. Don't be scared.",
+        "pt_br": "{sound}. Noite. A geada se espalha. Os espíritos acordam. Sou um deles, {trainer}. Não tem medo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Endless white. No footprints but ours. This is where lost spirits wander. I know the paths.",
+        "pt_br": "{sound}. Branco sem fim. Nenhuma pegada além das nossas. É aqui que espíritos perdidos vagam. Conheço os caminhos."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "biome": [
+          "snowy",
+          "ice_spikes",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Spooky place. Cold spots everywhere. Some are me. Some aren't. Stay close, {trainer}.",
+        "pt_br": "{sound}. Lugar sinistro. Ponto frio pra todo lado. Alguns sou eu. Alguns não. Fica perto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Too bright, too warm, too alive. I'll float on the other side of camp tonight.",
+        "pt_br": "{sound}. Fogo. Claro demais, quente demais, vivo demais. Vou flutuar do outro lado do acampamento hoje."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Did you feel the air go cold? That was me arriving.",
+        "pt_br": "{sound}. Saí. Sentiu o ar esfriar? Fui eu chegando."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} froze in fear before I even attacked. Hehe. That's the best kind of win.",
+        "pt_br": "{sound}~ {foe} congelou de medo antes mesmo do meu ataque. Hehe. Esse é o melhor tipo de vitória."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} brought fire. I faded a little. Spirits come back. Colder.",
+        "pt_br": "{sound}. {foe} trouxe fogo. Sumi um pouco. Espíritos voltam. Mais frios."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm thin as mist, {trainer}. Somewhere cold and dark. Let me gather myself.",
+        "pt_br": "{sound}... tô fin{s:o|a|e} como névoa, {trainer}. Um lugar frio e escuro. Me deixa me recompor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is warm and bright. I can't get close to {mate}. I watch {mate} from the edge of the light.",
+        "pt_br": "{sound}. {mate} é quente e brilhante. Não consigo chegar perto. Fico olhando da beira da luz."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. When you feel a chill on a warm night, {trainer}, don't worry. It's just me, staying close.",
+        "pt_br": "{sound}. Quando você sentir um arrepio numa noite quente, {trainer}, não se preocupa. Sou só eu, ficando perto."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

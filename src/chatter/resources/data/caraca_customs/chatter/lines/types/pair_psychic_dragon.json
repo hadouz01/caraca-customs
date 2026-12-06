@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A dragon with a mind like a mirror. I see thoughts, I see the future, I see what you're hiding.",
+        "pt_br": "{sound}. Um dragão com uma mente feito espelho. Vejo pensamento, vejo futuro, vejo o que você esconde."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Grass, Electric, Fighting and Psychic barely touch me. Few things get through a dragon's mind.",
+        "pt_br": "{sound}. Fogo, Água, Planta, Elétrico, Lutador e Psíquico mal me atingem. Pouca coisa passa pela mente de um dragão."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Bug, Ghost, Dark, Ice, Dragon and Fairy. A long list. I see each of them coming. That doesn't always help.",
+        "pt_br": "{sound}. Inseto, Fantasma, Sombrio, Gelo, Dragão e Fada. Lista longa. Vejo cada um chegando. Nem sempre ajuda."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I can turn invisible by bending light around me. Most of the time you don't see me. I'm usually there.",
+        "pt_br": "{sound}. Consigo ficar invisível curvando a luz em volta de mim. Na maior parte do tempo você não me vê. Geralmente eu tô lá."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. Dragons of the mind appear in legends from every land. Guardians of dreams. Protectors of the gentle-hearted.",
+        "pt_br": "{sound_long}. Dragões da mente aparecem nas lendas de todas as terras. Guardiões dos sonhos. Protetores de quem tem coração gentil."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I went invisible and floated next to the Villager. Then I said \"hello.\" He jumped so high! Hehe!",
+        "pt_br": "{sound}~ Fiquei invisível e flutuei do lado do aldeão. Aí falei \"oi\". Ele pulou tão alto! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I can share what I see with your mind, {trainer}. Want to see the sky from above the clouds? Close your eyes.",
+        "pt_br": "{sound}. Consigo dividir o que eu vejo com sua mente, {trainer}. Quer ver o céu acima das nuvens? Fecha os olhos."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The soft scales on my wings catch the light and bend it. I can vanish in a breath.",
+        "pt_br": "{sound}. As escamas macias das minhas asas captam a luz e curvam ela. Consigo sumir num suspiro."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Gentle wings, wise eyes, a dragon's strength. I protect those who mean well. And I can tell who does.",
+        "pt_br": "{sound}. Asa gentil, olho sábio, força de dragão. Protejo quem tem boa intenção. E sei quem tem."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I can feel when someone is sad, even far away. It's a gift. Some days it feels like a weight.",
+        "pt_br": "{sound}... sinto quando alguém tá triste, mesmo longe. É um dom. Alguns dias parece um peso."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Dragons of the mind only trust the gentle-hearted. I trust you completely, {trainer}. That says a lot about you.",
+        "pt_br": "{sound}. Dragão da mente só confia em quem tem coração gentil. Confio em você por completo, {trainer}. Isso diz muito sobre você."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I see your intentions, {trainer}. Right now, they're muddy. Clear them up. Then talk to me.",
+        "pt_br": "{sound}. Vejo suas intenções, {trainer}. Agora, tão turvas. Limpa elas. Depois fala comigo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You were lonely last night. I flew next to your thoughts until you fell asleep. Invisible. But there.",
+        "pt_br": "{sound}. Você tava se sentindo sozinh{t:o|a|e} ontem. Voei do lado dos seus pensamentos até você dormir. Invisível. Mas lá."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's intentions are so cloudy today. Selfish, petty, small. I'm going invisible for a while.",
+        "pt_br": "{sound}. As intenções de todo mundo tão tão nubladas hoje. Egoístas, mesquinhas, pequenas. Vou ficar invisível um pouco."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager see a dragon in his reflection! It was me, invisible, right behind him! Hehe!",
+        "pt_br": "{sound}! Fiz o aldeão ver um dragão no reflexo dele! Era eu, invisível, bem atrás dele! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young Pokémon was lost and scared. I showed it a picture in its mind of the way home. It followed. It made it.",
+        "pt_br": "{sound}. Um Pokémon novinho tava perdido e com medo. Mostrei na mente dele uma imagem do caminho de casa. Ele seguiu. Conseguiu."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Invisible! Visible! Invisible! Swoop! Did you see me? No? Hehe!",
+        "pt_br": "{sound}! Invisível! Visível! Invisível! Rasante! Me viu? Não? Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I can see what people mean, not just what they say. Most mean well. Some don't. It's hard to forget the ones who don't.",
+        "pt_br": "{sound}. Consigo ver o que as pessoas querem dizer, não só o que falam. A maioria tem boa intenção. Alguns não. É difícil esquecer os que não têm."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Clear sky. Clear minds. Easy to read, easy to fly. A good day.",
+        "pt_br": "{sound}~ Céu limpo. Mente limpa. Fácil de ler, fácil de voar. Bom dia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Cold. My wings stiffen. My light-bending gets clumsy. Let's find somewhere warmer, {trainer}.",
+        "pt_br": "{sound}. Frio. Minhas asas travam. Minha curva de luz fica desajeitada. Vamos achar um lugar mais quente, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. I'll fly invisible above the camp. If anything with bad intentions comes near, I'll know.",
+        "pt_br": "{sound}. Noite. Vou voar invisível em cima do acampamento. Se algo com má intenção chegar perto, eu vou saber."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ The open sea. Old legends say dragons like me guard islands out there. Maybe I'll visit one someday.",
+        "pt_br": "{sound}~ Mar aberto. Lendas antigas dizem que dragões como eu guardam ilhas lá longe. Talvez eu visite uma um dia."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "biome": [
+          "ocean",
+          "warm_ocean",
+          "beach"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Another dragon rules here. I can't read its mind. It's too ancient. Or too empty. Careful, {trainer}.",
+        "pt_br": "{sound}. Outro dragão reina aqui. Não consigo ler a mente dele. Antiga demais. Ou vazia demais. Cuidado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "dimension": "end"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. Mostly good intentions here. A few muddy ones. I'll keep my eyes open.",
+        "pt_br": "{sound}. Uma vila. Muita boa intenção aqui. Algumas turvas. Vou ficar de olho."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I see your plan, {trainer}. Let's do it.",
+        "pt_br": "{sound}. Saí. Vejo seu plano, {trainer}. Vamos fazer."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. I saw {foe}'s intentions before the first move. Easy to counter.",
+        "pt_br": "{sound}. Vi as intenções de {foe} antes do primeiro golpe. Fácil de rebater."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe}'s mind was hidden. Dark. I couldn't read it. Next time I'll fly higher.",
+        "pt_br": "{sound}. A mente de {foe} tava escondida. Escura. Não consegui ler. Da próxima vez voo mais alto."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, mind foggy, {trainer}. Let me rest. Somewhere quiet. I'll heal.",
+        "pt_br": "{sound}... asas cansadas, mente nublada, {trainer}. Me deixa descansar. Num lugar quieto. Eu me curo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a dragon too. Strong, proud. I can see {mate}'s heart. It's kinder than {mate} lets on.",
+        "pt_br": "{sound}. {mate} também é dragão. Força e orgulho. Consigo ver o coração de {mate}. É mais gentil do que {mate} deixa transparecer."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I guard the gentle-hearted. That's why I'm here, {trainer}. Because you are one.",
+        "pt_br": "{sound}. Protejo quem tem coração gentil. É por isso que eu tô aqui, {trainer}. Porque você tem."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

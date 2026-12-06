@@ -1,0 +1,58 @@
+{
+  "lines": [
+    {
+      "id": "low_01",
+      "text": {
+        "en_us": "{sound}. {other_trainer} actually plays with {other}. Must be nice.",
+        "pt_br": "{sound}. {other_trainer} brinca com {other}. Deve ser bom."
+      },
+      "when": {
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "low_02",
+      "text": {
+        "en_us": "{sound}. {other} keeps looking at me. I'll look back. Harder.",
+        "pt_br": "{sound}. {other} não para de me olhar. Vou olhar de volta. Mais forte."
+      },
+      "when": {
+        "friendship": "low",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "low_03",
+      "text": {
+        "en_us": "{sound}. If {other} gets too close, I'm stepping on {o:his|her|its} tail. On purpose.",
+        "pt_br": "{sound}. Se {other} chegar muito perto, vou pisar na cauda del{o:e|a|e}. De propósito."
+      },
+      "when": {
+        "friendship": "low",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "low_04",
+      "text": {
+        "en_us": "{sound}... {other} looks happy with {other_trainer}. ...Whatever. I don't care.",
+        "pt_br": "{sound}... {other} parece feliz com {other_trainer}. ...Tanto faz. Não ligo."
+      },
+      "when": {
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

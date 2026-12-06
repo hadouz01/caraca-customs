@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "redstone",
+	"group": "carpet_pressure_plate",
+	"ingredients": [
+		{"item": "minecraft:orange_carpet"},
+		{"item": "minecraft:stone_pressure_plate"}
+	],
+	"result": {
+		"id": "caraca_customs:orange_carpet_pressure_plate",
+		"count": 1
+	}
+}

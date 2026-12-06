@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * party keybinds stay off while scanning, through {@link CaracatronScanner}.
  *
  * @author hadouz01
- * @since 1.20.0
+ * @since 1.7.4
  */
 @Mixin(value = PlayerExtensionsKt.class, remap = false)
 public abstract class PlayerExtensionsMixin {

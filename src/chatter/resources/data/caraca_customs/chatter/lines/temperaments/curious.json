@@ -1,0 +1,179 @@
+{
+  "lines": [
+    {
+      "id": "cur_1",
+      "text": {
+        "en_us": "What's this, {trainer}? And this? And what about that? {sound}!",
+        "pt_br": "O que é isso, {trainer}? E isso? E aquilo? {sound}!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "cur_2",
+      "text": {
+        "en_us": "I want to see what's inside that cave. Just a peek! {sound}~",
+        "pt_br": "Quero ver o que tem dentro daquela caverna. Só uma espiadinha! {sound}~"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "cur_3",
+      "text": {
+        "en_us": "Why do humans wear shoes? Do your feet get cold, {trainer}? {sound}.",
+        "pt_br": "Por que humanos usam sapato? Seus pés ficam com frio, {trainer}? {sound}."
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cur_4",
+      "text": {
+        "en_us": "I sniffed every flower here. This one smells like honey! {sound}!",
+        "pt_br": "Cheirei todas as flores daqui. Essa tem cheiro de mel! {sound}!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "cur_5",
+      "text": {
+        "en_us": "{sound}, a whole new place! I need to touch EVERYTHING. Carefully.",
+        "pt_br": "{sound}, um lugar totalmente novo! Preciso tocar em TUDO. Com cuidado."
+      },
+      "when": {
+        "temperament": "curious",
+        "dimension": [
+          "nether",
+          "end"
+        ]
+      }
+    },
+    {
+      "id": "cur_6",
+      "text": {
+        "en_us": "How did that {foe} do that move? I want to learn it! {sound_twice}!",
+        "pt_br": "Como aquele {foe} fez aquele golpe? Quero aprender! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "curious",
+        "event": "just_won"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}? What's that, {trainer}? And that? Ooh, what's THAT?",
+        "pt_br": "{sound}? O que é isso, {trainer}? E isso? Ooh, o que é AQUILO?"
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "I tasted the snow. It tastes like cold. {sound}! Interesting!",
+        "pt_br": "Provei a neve. Tem gosto de frio. {sound}! Interessante!"
+      },
+      "when": {
+        "temperament": "curious",
+        "climate": "cold"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! {trainer}, why do humans need maps? I just follow my nose!",
+        "pt_br": "{sound}! {trainer}, por que humanos precisam de mapa? Eu só sigo meu nariz!"
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "There's a hollow in that tree. What lives in there? A Pikipek? A bee? {sound}~ Let's knock, {trainer}!",
+        "pt_br": "Tem um oco naquela árvore. Quem mora lá? Um Pikipek? Uma abelha? {sound}~ Vamos bater, {trainer}!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}? How do Poké Balls work, {trainer}? Am I small in there? Or is it big?",
+        "pt_br": "{sound}? Como as pokébolas funcionam, {trainer}? Eu fico pequen{s:o|a|e} lá dentro? Ou ela é grande?"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I followed a Butterfree for an hour. I learned so much! {sound}!",
+        "pt_br": "Segui uma Butterfree por uma hora. Aprendi tanta coisa! {sound}!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_twice}! A new biome! New smells! New everything!",
+        "pt_br": "{sound_twice}! Bioma novo! Cheiros novos! Tudo novo!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "What's at the bottom of the ocean? Can we go, {trainer}? {sound}? Please?",
+        "pt_br": "O que tem no fundo do oceano? A gente pode ir, {trainer}? {sound}? Por favor?"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. I poked a Ditto. It poked back. With my face.",
+        "pt_br": "{sound}. Cutuquei um Ditto. Ele me cutucou de volta. Com minha cara."
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Questions are like snacks for the brain. {sound}~ I'm always hungry!",
+        "pt_br": "Perguntas são lanchinhos pro cérebro. {sound}~ Eu tô sempre com fome!"
+      },
+      "when": {
+        "temperament": "curious"
+      }
+    }
+  ]
+}

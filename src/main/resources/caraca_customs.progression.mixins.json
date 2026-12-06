@@ -3,6 +3,7 @@
 	"package": "com.caraca.customs.mixin.progression",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
+		"AlphaLevelMatchingMixin",
 		"ExpShareAllMixin"
 	],
 	"injectors": {

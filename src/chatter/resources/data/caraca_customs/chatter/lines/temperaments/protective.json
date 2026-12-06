@@ -1,0 +1,171 @@
+{
+  "lines": [
+    {
+      "id": "pro_1",
+      "text": {
+        "en_us": "Nobody's getting close to you while I'm here, {trainer}. {sound}.",
+        "pt_br": "Ninguém chega perto de você enquanto eu tiver aqui, {trainer}. {sound_twice}!"
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "pro_2",
+      "text": {
+        "en_us": "I'm keeping an eye on the little ones. Somebody has to. {sound}~",
+        "pt_br": "Tô de olho nos pequenos. Alguém tem que ficar. {sound}~"
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "pro_3",
+      "text": {
+        "en_us": "Sleep. I'll watch the dark for you, {trainer}. {sound}.",
+        "pt_br": "Dorme. Eu vigio o escuro por você, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "protective",
+        "time": "night"
+      }
+    },
+    {
+      "id": "pro_4",
+      "text": {
+        "en_us": "{sound_long}... {foe} got past me... I'm sorry... I was supposed to protect everyone. I'll be stronger.",
+        "pt_br": "{sound_long}... {foe} passou por mim... Desculpa... eu devia proteger todo mundo. Vou ficar mais fort{s:e|e|e}."
+      },
+      "when": {
+        "temperament": "protective",
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave",
+        "sad"
+      ]
+    },
+    {
+      "id": "pro_5",
+      "text": {
+        "en_us": "{sound}, I'd stand between you and anything, {trainer}. Anything.",
+        "pt_br": "{sound}, eu ficaria entre você e qualquer coisa, {trainer}. Qualquer coisa."
+      },
+      "when": {
+        "temperament": "protective",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "Stay close, {trainer}. I don't like the look of this place. Too many dark corners for Zombies. {sound}.",
+        "pt_br": "Fica perto, {trainer}. Não gostei desse lugar. Muito canto escuro pra Zumbi. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "The little ones are safe as long as I'm standing. {sound}.",
+        "pt_br": "Os pequenos tão seguros enquanto eu tiver de pé. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Something moved in the bushes. Behind me, {trainer}!",
+        "pt_br": "{sound}! Algo se mexeu no mato. Atrás de mim, {trainer}!"
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I checked the area. No Creepers, no Spiders. It's safe to rest. {sound}.",
+        "pt_br": "Olhei a área toda. Sem Creeper, sem Aranha. Dá pra descansar. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}. Let them come. They'll have to go through me first.",
+        "pt_br": "{sound_long}. Que venham. Vão ter que passar por mim primeiro."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "When you sleep, I listen for Phantoms, {trainer}. When you walk, I watch. {sound}.",
+        "pt_br": "Quando você dorme, eu fico atent{s:o|a|e} aos Phantoms, {trainer}. Quando você anda, eu vigio. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I don't like when the team scatters. Let's stay together, {trainer}.",
+        "pt_br": "{sound}. Não gosto quando o time se espalha. Vamos ficar junt{t:o|a|e}s, {trainer}."
+      },
+      "when": {
+        "temperament": "protective"
+      },
+      "tone": [
+        "grumpy",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{trainer}, a scratch on me is better than a scratch on you. {sound}.",
+        "pt_br": "{trainer}, um arranhão em mim é melhor que um arranhão em você. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "That cliff is too close. Step back, please. You don't have a Flying type under you right now, {trainer}. {sound}.",
+        "pt_br": "Esse penhasco tá perto demais. Dá um passo pra trás, por favor. Você não tá montad{t:o|a|e} num tipo Voador agora, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Protecting you isn't my job, {trainer}. It's my choice. {sound}.",
+        "pt_br": "Te proteger não é meu trabalho, {trainer}. É minha escolha. {sound}."
+      },
+      "when": {
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "lines": [
+    {
+      "id": "tb_bovine_1",
+      "text": {
+        "en_us": "{sound}. Fresh grass, open field, no one rushing. That's all a Pokémon like me needs.",
+        "pt_br": "{sound}. Grama fresca, campo aberto, ninguém com pressa. É tudo que um Pokémon que nem eu precisa."
+      },
+      "when": {
+        "body": "bovine"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_bovine_2",
+      "text": {
+        "en_us": "{sound}. Horns up, head down. Nobody gets past me when I charge.",
+        "pt_br": "{sound}. Chifre pra cima, cabeça baixa. Ninguém passa por mim quando eu avanço."
+      },
+      "when": {
+        "body": "bovine",
+        "type": "normal"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_bovine_3",
+      "text": {
+        "en_us": "{sound}. Those cows look a little like me. They don't battle, though. Or talk. Or anything.",
+        "pt_br": "{sound}. Aquelas vacas parecem um pouco comigo. Mas não batalham. Nem falam. Nem nada."
+      },
+      "when": {
+        "body": "bovine",
+        "near": "cow"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_bovine_4",
+      "text": {
+        "en_us": "{sound}. Red things. I hate red things. Don't wave anything red at me, {trainer}.",
+        "pt_br": "{sound}. Coisa vermelha. Odeio coisa vermelha. Não balança nada vermelho na minha frente, {trainer}."
+      },
+      "when": {
+        "body": "bovine",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tb_equine_1",
+      "text": {
+        "en_us": "{sound}! Open plains! Let me gallop! Just once around! {trainer}, please!",
+        "pt_br": "{sound}! Planície aberta! Deixa eu galopar! Só uma volta! {trainer}, por favor!"
+      },
+      "when": {
+        "body": "equine"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_equine_fire",
+      "text": {
+        "en_us": "{sound}. My mane leaves a trail of fire when I run. Don't stand behind me, {trainer}.",
+        "pt_br": "{sound}. Minha crina deixa um rastro de fogo quando eu corro. Não fica atrás de mim, {trainer}."
+      },
+      "when": {
+        "body": "equine",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_equine_elec",
+      "text": {
+        "en_us": "{sound}! Thunder! My mane is crackling! I could outrun the lightning itself!",
+        "pt_br": "{sound}! Trovão! Minha crina tá estalando! Eu corria mais que o próprio raio!"
+      },
+      "when": {
+        "body": "equine",
+        "type": "electric",
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_equine_ground",
+      "text": {
+        "en_us": "{sound}. Mud on my hooves, a heavy load, a long road. I don't mind. I'm built for it.",
+        "pt_br": "{sound}. Lama nos cascos, carga pesada, estrada longa. Não ligo. Fui feito pra isso."
+      },
+      "when": {
+        "body": "equine",
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_equine_horse",
+      "text": {
+        "en_us": "{sound}. That horse keeps looking at me. Distant cousin, maybe. Doesn't have my style.",
+        "pt_br": "{sound}. Aquele cavalo não para de me olhar. Primo distante, talvez. Não tem meu estilo."
+      },
+      "when": {
+        "body": "equine",
+        "near": [
+          "horse",
+          "donkey"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_equine_ghost",
+      "text": {
+        "en_us": "{sound}. My hooves leave no tracks when I want. Silent as the cold night.",
+        "pt_br": "{sound}. Meus cascos não deixam rastro quando eu quero. Silencioso que nem noite fria."
+      },
+      "when": {
+        "body": "equine",
+        "type": [
+          "ghost",
+          "ice"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_cicada_1",
+      "text": {
+        "en_us": "{sound}. I spent so long underground before I could see the sky. Now I don't waste a minute of it.",
+        "pt_br": "{sound}. Passei tanto tempo debaixo da terra antes de ver o céu. Agora não desperdiço um minuto."
+      },
+      "when": {
+        "body": "cicada"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_cicada_2",
+      "text": {
+        "en_us": "{sound}! Bzzzz! I'm so fast you can't even see my wings, {trainer}! Try! You can't!",
+        "pt_br": "{sound}! Bzzzz! Sou tão rápid{s:o|a|e} que você nem vê minhas asas, {trainer}! Tenta! Não dá!"
+      },
+      "when": {
+        "body": "cicada",
+        "type": [
+          "bug",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_cicada_3",
+      "text": {
+        "en_us": "{sound}. The soil is warm here. It reminds me of before. When everything was dark and quiet.",
+        "pt_br": "{sound}. A terra tá quentinha aqui. Me lembra de antes. Quando tudo era escuro e quieto."
+      },
+      "when": {
+        "body": "cicada",
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_cicada_4",
+      "text": {
+        "en_us": "{sound}. I'm the shell left behind. Empty, but not gone. Strange way to be alive.",
+        "pt_br": "{sound}. Eu sou a casca que ficou pra trás. Vazi{s:o|a|e}, mas não fui embora. Jeito estranho de estar vivo."
+      },
+      "when": {
+        "body": "cicada",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_sheep_1",
+      "text": {
+        "en_us": "{sound}~ My wool is extra fluffy today. Feel it! Isn't it soft, {trainer}?",
+        "pt_br": "{sound}~ Minha lã tá extra fofa hoje. Sente! Não é macia, {trainer}?"
+      },
+      "when": {
+        "body": "sheep"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tb_sheep_elec",
+      "text": {
+        "en_us": "{sound}! My wool is full of static! If you touch me now, {trainer}... zap! Hehe.",
+        "pt_br": "{sound}! Minha lã tá cheia de estática! Se você encostar agora, {trainer}... zap! Hehe."
+      },
+      "when": {
+        "body": "sheep",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_sheep_rain",
+      "text": {
+        "en_us": "{sound}. Wet wool. Heavy wool. Smelly wool. I hate rain.",
+        "pt_br": "{sound}. Lã molhada. Lã pesada. Lã fedida. Odeio chuva."
+      },
+      "when": {
+        "body": "sheep",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tb_sheep_mob",
+      "text": {
+        "en_us": "{sound}. Those sheep have wool like mine. But mine is better. Fluffier. Obviously.",
+        "pt_br": "{sound}. Aquelas ovelhas têm lã que nem a minha. Mas a minha é melhor. Mais fofa. Óbvio."
+      },
+      "when": {
+        "body": "sheep",
+        "near": "sheep"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tb_deer_1",
+      "text": {
+        "en_us": "{sound}. The forest is quiet. I can hear every leaf move. Stay still, {trainer}. Listen.",
+        "pt_br": "{sound}. A floresta tá quieta. Ouço cada folha mexer. Fica parad{t:o|a|e}, {trainer}. Escuta."
+      },
+      "when": {
+        "body": "deer"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_deer_grass",
+      "text": {
+        "en_us": "{sound}~ My antlers change with the seasons. Which season do you like best on me, {trainer}?",
+        "pt_br": "{sound}~ Meus chifres mudam com as estações. {trainer}, de qual estação você mais gosta em mim?"
+      },
+      "when": {
+        "body": "deer",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tb_deer_psy",
+      "text": {
+        "en_us": "{sound}. My antlers pick up thoughts like wind in the leaves. Yours are calm today, {trainer}. Good.",
+        "pt_br": "{sound}. Meus chifres captam pensamentos que nem vento nas folhas. Os seus tão calmos hoje, {trainer}. Bom."
+      },
+      "when": {
+        "body": "deer",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_goat_1",
+      "text": {
+        "en_us": "{sound}! A cliff! I can climb that! Watch me jump from rock to rock, {trainer}!",
+        "pt_br": "{sound}! Um penhasco! Consigo subir! Olha eu pulando de pedra em pedra, {trainer}!"
+      },
+      "when": {
+        "body": "goat"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_goat_grass",
+      "text": {
+        "en_us": "{sound}. Sun on my leaves, wind on my horns. A perfect day to be on a mountain.",
+        "pt_br": "{sound}. Sol nas minhas folhas, vento nos chifres. Dia perfeito pra estar numa montanha."
+      },
+      "when": {
+        "body": "goat",
+        "type": "grass",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_goat_mob",
+      "text": {
+        "en_us": "{sound}. Those goats think they climb well. Please, {trainer}. I'm the real mountain climber here.",
+        "pt_br": "{sound}. Aquelas cabras acham que escalam bem. Por favor, {trainer}. Quem escala de verdade aqui sou eu."
+      },
+      "when": {
+        "body": "goat",
+        "near": "goat"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_canine_fire",
+      "text": {
+        "en_us": "{sound}! Fire in my lungs, a nose for trouble. Nothing sneaks up on us, {trainer}!",
+        "pt_br": "{sound}! Fogo no peito, faro pra encrenca. Nada pega a gente de surpresa, {trainer}!"
+      },
+      "when": {
+        "body": "canine",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tb_canine_dark",
+      "text": {
+        "en_us": "{sound}. Night is when my pack hunts. I'll keep watch while you sleep, {trainer}.",
+        "pt_br": "{sound}. A noite é quando minha matilha caça. Vigio enquanto você dorme, {trainer}."
+      },
+      "when": {
+        "body": "canine",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_canine_elec",
+      "text": {
+        "en_us": "{sound}! Throw something, {trainer}! I'll fetch it so fast it'll spark!",
+        "pt_br": "{sound}! Joga alguma coisa, {trainer}! Eu busco tão rápido que vai soltar faísca!"
+      },
+      "when": {
+        "body": "canine",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_canine_fight",
+      "text": {
+        "en_us": "{sound}. Loyal and strong. That's what a good partner is. That's me.",
+        "pt_br": "{sound}. Leal e forte. É isso que um bom parceiro é. Sou eu."
+      },
+      "when": {
+        "body": "canine",
+        "type": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_canine_fairy",
+      "text": {
+        "en_us": "{sound}! Everyone thinks I'm a cute puppy. Then I growl. Hehe. Surprise!",
+        "pt_br": "{sound}! Todo mundo acha que sou um filhotinho fofo. Aí eu rosno. Hehe. Surpresa!"
+      },
+      "when": {
+        "body": "canine",
+        "type": "fairy"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_feline_dark",
+      "text": {
+        "en_us": "{sound}. Quiet paws, sharp claws. I walk where I want. You just happen to walk there too, {trainer}.",
+        "pt_br": "{sound}. Patas quietas, garras afiadas. Ando por onde quero. Você só calha de andar lá também, {trainer}."
+      },
+      "when": {
+        "body": "feline",
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_feline_elec",
+      "text": {
+        "en_us": "{sound}. My eyes glow in the dark. I see everything. Even what's behind that tree.",
+        "pt_br": "{sound}. Meus olhos brilham no escuro. Vejo tudo. Até o que tá atrás daquela árvore."
+      },
+      "when": {
+        "body": "feline",
+        "type": "electric",
+        "time": "night"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_feline_grass",
+      "text": {
+        "en_us": "{sound}~ I smell like fresh flowers. {trainer}, do cats usually smell this good? No. Only me.",
+        "pt_br": "{sound}~ Tenho cheiro de flor fresca. Gato costuma ter cheiro bom assim, {trainer}? Não. Só eu."
+      },
+      "when": {
+        "body": "feline",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tb_feline_fire",
+      "text": {
+        "en_us": "{sound}. A warm rock in the sun. My favorite spot in the whole world. Don't move me, {trainer}.",
+        "pt_br": "{sound}. Uma pedra quente no sol. Meu lugar favorito do mundo. Não me tira daqui, {trainer}."
+      },
+      "when": {
+        "body": "feline",
+        "type": "fire",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_feline_normal",
+      "text": {
+        "en_us": "{sound}. Don't pet me now. I'll tell you when, {trainer}. ...Not now either.",
+        "pt_br": "{sound}. Não me faz carinho agora. Eu aviso quando, {trainer}. ...Agora também não."
+      },
+      "when": {
+        "body": "feline",
+        "type": "normal"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tb_bird_water",
+      "text": {
+        "en_us": "{sound}! Dive! Fish! Up! That's how a water bird does it!",
+        "pt_br": "{sound}! Mergulha! Peixe! Sobe! É assim que pássaro de água faz!"
+      },
+      "when": {
+        "body": "bird",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_bird_fire",
+      "text": {
+        "en_us": "{sound}. My feathers glow like embers when I fly. The whole sky notices.",
+        "pt_br": "{sound}. Minhas penas brilham que nem brasa quando eu voo. O céu inteiro percebe."
+      },
+      "when": {
+        "body": "bird",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tb_bird_dark",
+      "text": {
+        "en_us": "{sound}. Shiny thing on the ground. Mine now. Don't argue, {trainer}.",
+        "pt_br": "{sound}. Coisa brilhante no chão. Agora é minha. Não discute, {trainer}."
+      },
+      "when": {
+        "body": "bird",
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_bird_steel",
+      "text": {
+        "en_us": "{sound}. Steel feathers don't get wet, don't burn, don't break. Not a bad way to fly.",
+        "pt_br": "{sound}. Pena de aço não molha, não queima, não quebra. Nada mau pra voar."
+      },
+      "when": {
+        "body": "bird",
+        "type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_fish_poison",
+      "text": {
+        "en_us": "{sound}. My spines are full of poison. So no, you can't hold me, {trainer}. Admire from there.",
+        "pt_br": "{sound}. Meus espinhos são cheios de veneno. Então não, não dá pra me segurar, {trainer}. Admira daí."
+      },
+      "when": {
+        "body": "fish",
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_fish_land",
+      "text": {
+        "en_us": "{sound}... it's so dry up here. Is there water nearby, {trainer}? Please tell me there's water nearby.",
+        "pt_br": "{sound}... tá tão seco aqui em cima. Tem água perto, {trainer}? Por favor, fala que tem água perto."
+      },
+      "when": {
+        "body": "fish",
+        "place": "surface"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "tb_frog_poison",
+      "text": {
+        "en_us": "{sound}. My skin is not for touching. Unless you like tingly fingers, {trainer}. You don't.",
+        "pt_br": "{sound}. Minha pele não é pra tocar. {trainer}, a não ser que você goste de dedo formigando. Você não gosta."
+      },
+      "when": {
+        "body": "frog",
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_frog_water",
+      "text": {
+        "en_us": "{sound}! Rain! Hop, hop, splash! Best weather for a frog!",
+        "pt_br": "{sound}! Chuva! Pula, pula, splash! Melhor tempo pra sapo!"
+      },
+      "when": {
+        "body": "frog",
+        "type": "water",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_frog_dark",
+      "text": {
+        "en_us": "{sound}. Night frogs move without a sound. I'm already behind you, {trainer}. See?",
+        "pt_br": "{sound}. Sapo da noite se move sem barulho. Já tô atrás de você, {trainer}. Viu?"
+      },
+      "when": {
+        "body": "frog",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_turtle_grass",
+      "text": {
+        "en_us": "{sound}. Slow and steady. The tree on my back grows faster than I walk. That's fine.",
+        "pt_br": "{sound}. Devagar e sempre. A árvore nas minhas costas cresce mais rápido do que eu ando. Tudo bem."
+      },
+      "when": {
+        "body": "turtle",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tb_turtle_fire",
+      "text": {
+        "en_us": "{sound}. Puff. Puff. I smoke when I'm thinking. And when I'm annoyed. Mostly annoyed.",
+        "pt_br": "{sound}. Puff. Puff. Solto fumaça quando tô pensando. E quando tô irritad{s:o|a|e}. Mais irritad{s:o|a|e}."
+      },
+      "when": {
+        "body": "turtle",
+        "type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tb_monkey_fire",
+      "text": {
+        "en_us": "{sound}! Tree, branch, swing, flame! I'm the fastest climber with a burning tail!",
+        "pt_br": "{sound}! Árvore, galho, balanço, chama! Sou o escalador mais rápido com cauda pegando fogo!"
+      },
+      "when": {
+        "body": "monkey",
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_monkey_grass",
+      "text": {
+        "en_us": "{sound}! I drum on this log and the plants dance. Listen, {trainer}! Bom, bom, bom!",
+        "pt_br": "{sound}! Batuco nesse tronco e as plantas dançam. Escuta, {trainer}! Bum, bum, bum!"
+      },
+      "when": {
+        "body": "monkey",
+        "type": "grass"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tb_rodent_elec",
+      "text": {
+        "en_us": "{sound}! My cheeks are full of sparks! Pinch them and see what happens! ...Don't.",
+        "pt_br": "{sound}! Minhas bochechas tão cheias de faísca! Aperta e vê o que acontece! ...Não aperta."
+      },
+      "when": {
+        "body": "rodent",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tb_bear_fight",
+      "text": {
+        "en_us": "{sound}. Big paws, big hugs, big punches. Depends who you are, {trainer}. You get the hugs.",
+        "pt_br": "{sound}. Pata grande, abraço grande, soco grande. Depende de quem você é, {trainer}. Você ganha o abraço."
+      },
+      "when": {
+        "body": "bear",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tb_bear_ice",
+      "text": {
+        "en_us": "{sound}. Snow up to my belly and I'm still warm. Bears like me were made for this.",
+        "pt_br": "{sound}. Neve até a barriga e eu ainda tô quentinh{s:o|a|e}. Urso que nem eu foi feito pra isso."
+      },
+      "when": {
+        "body": "bear",
+        "type": "ice",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

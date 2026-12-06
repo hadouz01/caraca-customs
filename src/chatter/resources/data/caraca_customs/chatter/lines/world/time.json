@@ -1,0 +1,335 @@
+{
+  "lines": [
+    {
+      "id": "dawn_1",
+      "text": {
+        "en_us": "Good morning, {trainer}! The sky is turning orange. {sound}~",
+        "pt_br": "Bom dia, {trainer}! O céu tá ficando laranja. {sound}~"
+      },
+      "when": {
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "dawn_2",
+      "text": {
+        "en_us": "It's too early... why are we awake, {trainer}... {sound}...",
+        "pt_br": "É cedo demais... por que a gente tá acordado, {trainer}... {sound}..."
+      },
+      "when": {
+        "time": "dawn",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "dusk_1",
+      "text": {
+        "en_us": "{sound_twice}... The sun is going down. The sky looks like it's on fire.",
+        "pt_br": "{sound_twice}... O sol tá se pondo. O céu parece estar pegando fogo."
+      },
+      "when": {
+        "time": "dusk",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "dusk_2",
+      "text": {
+        "en_us": "Another day with you, {trainer}. A good one. {sound}.",
+        "pt_br": "Mais um dia com você, {trainer}. Um bom dia. {sound_long}~"
+      },
+      "when": {
+        "time": "dusk",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "{sound}, it's late. Don't push yourself, {trainer}.",
+        "pt_br": "{sound}, já é tarde. Não se esforça demais, {trainer}."
+      },
+      "when": {
+        "time": "night",
+        "age": [
+          "adult",
+          "teen",
+          "elder"
+        ]
+      }
+    },
+    {
+      "id": "night_2",
+      "text": {
+        "en_us": "The night sounds are different. Do you hear them, {trainer}? {sound}...",
+        "pt_br": "Os sons da noite são diferentes. Você ouve, {trainer}? {sound}..."
+      },
+      "when": {
+        "time": "night"
+      }
+    },
+    {
+      "id": "night_3",
+      "text": {
+        "en_us": "Can we stay close tonight, {trainer}? I don't like the dark much. {sound_long}~",
+        "pt_br": "A gente pode ficar pertinho essa noite, {trainer}? Não gosto muito do escuro. {sound_long}~"
+      },
+      "when": {
+        "time": "night",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "day_1",
+      "text": {
+        "en_us": "What a beautiful day! {trainer}, the kind of day you find a whole herd of wild Pokémon in one meadow. {sound}!",
+        "pt_br": "Que dia lindo, {trainer}! Daqueles em que a gente acha uma manada inteira de Pokémon selvagens num campo só. {sound}!"
+      },
+      "when": {
+        "time": "day",
+        "weather": "clear",
+        "not_dislikes": "sun"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound_long}~ The sun is waking up! Good morning, sun! (◕ᴗ◕)",
+        "pt_br": "{sound_long}~ O sol tá acordando! Bom dia, sol! (◕ᴗ◕)"
+      },
+      "when": {
+        "time": "dawn",
+        "age": "baby",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}. Each dawn is a reminder: nothing is ever truly over.",
+        "pt_br": "{sound}. Cada amanhecer é um lembrete: nada termina de verdade."
+      },
+      "when": {
+        "time": "dawn",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ The dew makes everything sparkle. Fresh start!",
+        "pt_br": "{sound}~ O orvalho faz tudo brilhar. Recomeço!"
+      },
+      "when": {
+        "time": "dawn"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}. Too early. Way too early. Wake me at noon.",
+        "pt_br": "{sound}. Cedo demais. Muito cedo. Me acorda ao meio-dia."
+      },
+      "when": {
+        "time": "dawn",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! The sun is high! Perfect time to explore!",
+        "pt_br": "{sound}! O sol tá alto! Hora perfeita pra explorar!"
+      },
+      "when": {
+        "time": "day",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}~ Noon sun is the best snack for my leaves.",
+        "pt_br": "{sound}~ Sol do meio-dia é o melhor lanche pras minhas folhas."
+      },
+      "when": {
+        "time": "day",
+        "type": "grass",
+        "weather": "clear"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. The day is long. Let's use it well, before the Zombies come out, {trainer}.",
+        "pt_br": "{sound}. O dia é longo. Vamos aproveitar bem, antes dos Zumbis aparecerem, {trainer}."
+      },
+      "when": {
+        "time": "day",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}! {trainer}, the whole day ahead of us! What are we doing first?!",
+        "pt_br": "{sound}! {trainer}, o dia inteiro pela frente! O que a gente faz primeiro?!"
+      },
+      "when": {
+        "time": "day",
+        "age": "child"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ The sky is pink and orange. Like a berry smoothie.",
+        "pt_br": "{sound}~ O céu tá rosa e laranja. Parece vitamina de fruta."
+      },
+      "when": {
+        "time": "dusk"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}... another day ends. Where do days go when they're over, {trainer}?",
+        "pt_br": "{sound}... mais um dia acaba. Pra onde vão os dias quando terminam, {trainer}?"
+      },
+      "when": {
+        "time": "dusk",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound_long}. The evening light is kind to old eyes.",
+        "pt_br": "{sound_long}. A luz do entardecer é gentil com olhos velhos."
+      },
+      "when": {
+        "time": "dusk",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}~ Watch the sunset with me, {trainer}? Just us? ♡",
+        "pt_br": "{sound}~ Vê o pôr do sol comigo, {trainer}? Só nós dois? ♡"
+      },
+      "when": {
+        "not_type": "dark",
+        "time": "dusk",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}... the dark has noises... hold me, {trainer}? (っ˘̩╭╮˘̩)っ",
+        "pt_br": "{sound}... o escuro tem barulhinhos... me segura, {trainer}? (っ˘̩╭╮˘̩)っ"
+      },
+      "when": {
+        "not_likes": "dark",
+        "time": "night",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound_long}... sing me a song so I can sleep, {trainer}? Please? (˘ω˘)",
+        "pt_br": "{sound_long}... canta uma musiquinha pra eu dormir, {trainer}? Por favor? (˘ω˘)"
+      },
+      "when": {
+        "time": "night",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}! Let's tell scary stories, {trainer}! ...Not too scary, though.",
+        "pt_br": "{sound}! Vamos contar história de terror, {trainer}! ...Mas não muito assustadora."
+      },
+      "when": {
+        "time": "night",
+        "age": "child"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound_long}. The constellations have not changed since my youth. A comfort.",
+        "pt_br": "{sound_long}. As constelações não mudaram desde a minha juventude. Um conforto."
+      },
+      "when": {
+        "time": "night",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}~ Night is perfect for sneaking. Not that I'd sneak. Hehe.",
+        "pt_br": "{sound}~ A noite é perfeita pra andar escondido. Não que eu faria isso. Hehe."
+      },
+      "when": {
+        "time": "night",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound}. I'll take first watch. Sleep.",
+        "pt_br": "{sound}. Eu fico no primeiro turno de vigia. Dorme."
+      },
+      "when": {
+        "time": "night",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}~ I'll be your campfire tonight, {trainer}. Stay close and stay warm.",
+        "pt_br": "{sound}~ Eu vou ser sua fogueira hoje, {trainer}. Fica perto e fica quentinh{t:o|a|e}."
+      },
+      "when": {
+        "time": "night",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound}. Good night, {trainer}. You did well today.",
+        "pt_br": "{sound}. Boa noite, {trainer}. Você foi muito bem hoje."
+      },
+      "when": {
+        "time": "night",
+        "nature": "gentle"
+      }
+    }
+  ]
+}

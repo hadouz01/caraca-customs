@@ -5,7 +5,7 @@
             "identifier": "cobblemon:ancientultracinnamonball/battle/sendflash",
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "caraca_customs:textures/particles/balls/ancientultracinnamonball/battle/sendflash"
+                "texture": "caraca_customs:textures/particles/balls/ultracinnamonball/battle/sendflash"
             }
         },
         "components": {
@@ -51,6 +51,16 @@
                         ],
                         "frames_per_second": 24,
                         "max_frame": 16
+                    }
+                }
+            },
+            "minecraft:particle_appearance_tinting": {
+                "color": {
+                    "interpolant": "v.particle_age / v.particle_lifetime",
+                    "gradient": {
+                        "0.0": "#ffffffff",
+                        "0.05": "#FFFFE771",
+                        "0.08": "#FFFFFFFF"
                     }
                 }
             },

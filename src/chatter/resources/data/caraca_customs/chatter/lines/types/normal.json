@@ -1,0 +1,242 @@
+{
+  "lines": [
+    {
+      "id": "plain_1",
+      "text": {
+        "en_us": "Simple days are the best days. A walk, a berry, a nap. {sound}.",
+        "pt_br": "Dias simples são os melhores. Uma caminhada, uma fruta, uma soneca. {sound}."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "plain_2",
+      "text": {
+        "en_us": "I'm good at a little bit of everything. That's my secret. {sound}.",
+        "pt_br": "Eu sou bom em um pouquinho de tudo. Esse é meu segredo. {sound}."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "food_1",
+      "text": {
+        "en_us": "I could really go for some bread right now. Or anything, really. {sound}.",
+        "pt_br": "Eu comeria um pão agora. Ou qualquer coisa, na verdade. {sound}."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "ghost_1",
+      "text": {
+        "en_us": "{sound_twice}... I don't like Ghost types. My punches go right through them!",
+        "pt_br": "{sound_twice}... Eu não gosto de tipo Fantasma. Meus golpes passam direto por eles!"
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "This tall grass feels like home. {sound}~",
+        "pt_br": "Esse mato alto parece minha casa. {sound}~"
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "Nothing fancy about me. Just reliable. {sound}.",
+        "pt_br": "{sound_long}... Nada de especial em mim. Só confiável."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "A normal day for a normal Pokémon. I like it that way. {sound_long}~",
+        "pt_br": "Um dia normal pra um Pokémon normal. Gosto assim. {sound_long}~"
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I don't need fancy powers. A good {move:tackle} solves most problems.",
+        "pt_br": "{sound}. Não preciso de poderes chiques. Uma boa dose de {move:tackle} resolve quase tudo."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Ghost types make me nervous. I can't punch what I can't touch. {sound}...",
+        "pt_br": "Tipo Fantasma me deixa nervos{s:o|a|e}. Não dá pra socar o que não dá pra tocar. {sound}..."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}! Being normal means I fit in anywhere. Cities, forests, your lap, {trainer}.",
+        "pt_br": "{sound}! Ser normal quer dizer que eu me encaixo em qualquer lugar. Cidade, floresta, seu colo, {trainer}."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Fighting types are scary. Their punches hurt extra. {sound}.",
+        "pt_br": "Tipo Lutador dá medo. Os socos deles doem em dobro. {sound}."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_twice}! I learned a new move! It's called \"running away fast.\"",
+        "pt_br": "{sound_twice}! Aprendi um golpe novo! Chama \"fugir rápido\"."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Simple food, simple walks, simple naps. {sound}~ Life is good.",
+        "pt_br": "Comida simples, caminhada simples, soneca simples. {sound}~ A vida é boa."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Some call me plain. I call myself reliable.",
+        "pt_br": "{sound}. Uns me chamam de comum. Eu me chamo de confiável."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I can learn almost any move if I practice. {sound}! Teach me something!",
+        "pt_br": "Eu aprendo quase qualquer golpe se treinar. {sound}! Me ensina alguma coisa!"
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ Village life is nice. Lots of people to sniff.",
+        "pt_br": "{sound}~ A vida na vila é boa. Muita gente pra cheirar."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I don't have a weakness to fire, water or grass. {sound}. Lucky me.",
+        "pt_br": "Eu não tenho fraqueza a fogo, água nem planta. {sound}. Sorte minha."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}! {move:hyperbeam} is my favorite move. Watch out, world!",
+        "pt_br": "{sound}! {move:hyperbeam} é meu golpe dos sonhos. Um dia..."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Normal doesn't mean boring. {sound}. It means classic.",
+        "pt_br": "Normal não quer dizer sem graça. {sound}. Quer dizer clássico."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_long}~ The meadow smells like fresh hay. I love it here.",
+        "pt_br": "{sound_long}~ O campo tem cheiro de feno fresco. Adoro aqui."
+      },
+      "when": {
+        "type": "normal"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "When in doubt, {move:quickattack}! {sound}! Works every time. Mostly.",
+        "pt_br": "Na dúvida, {move:quickattack}! {sound}! Funciona sempre. Quase."
+      },
+      "when": {
+        "type": "normal"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. I may be ordinary, but my bond with you is extraordinary, {trainer}.",
+        "pt_br": "{sound}. Posso ser comum, mas meu laço com você é extraordinário, {trainer}."
+      },
+      "when": {
+        "type": "normal"
+      }
+    }
+  ]
+}

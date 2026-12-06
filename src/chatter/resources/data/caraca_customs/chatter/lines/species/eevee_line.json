@@ -1,0 +1,123 @@
+{
+  "lines": [
+    {
+      "id": "eevee_1",
+      "text": {
+        "en_us": "I could become so many things... which one do you think fits me, {trainer}? {sound}~",
+        "pt_br": "Eu posso virar tantas coisas... qual você acha que combina comigo, {trainer}? {sound}~"
+      },
+      "when": {
+        "species": "eevee"
+      }
+    },
+    {
+      "id": "eevee_2",
+      "text": {
+        "en_us": "{sound}! My fluffy collar keeps me warm. Want to pet it, {trainer}? It's the softest part of me!",
+        "pt_br": "{sound}! Minha golinha fofa me mantém quentinh{s:o|a|e}. Quer fazer carinho, {trainer}? É a parte mais macia de mim!"
+      },
+      "when": {
+        "species": "eevee"
+      }
+    },
+    {
+      "id": "eevee_3",
+      "text": {
+        "en_us": "Whatever I become, I'll still be yours, {trainer}. {sound_long}~",
+        "pt_br": "O que eu virar, vou continuar sendo seu, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "species": "eevee",
+        "friendship": "high"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "vaporeon_1",
+      "text": {
+        "en_us": "I can melt into water and disappear. Don't worry, I'll come back. {sound}~",
+        "pt_br": "{sound}! Eu consigo me dissolver na água e sumir. Relaxa, eu volto."
+      },
+      "when": {
+        "species": "vaporeon"
+      }
+    },
+    {
+      "id": "jolteon_1",
+      "text": {
+        "en_us": "My fur is like needles right now. Don't pet me! ...Okay, carefully. {sound}.",
+        "pt_br": "Meu pelo tá feito agulhas agora. Não faz carinho! ...Tá, com cuidado. {sound_long}~"
+      },
+      "when": {
+        "species": "jolteon"
+      }
+    },
+    {
+      "id": "flareon_1",
+      "text": {
+        "en_us": "My fur stores heat. Want a warm hug, {trainer}? {sound}~",
+        "pt_br": "{sound}, meu pelo guarda calor. Quer um abraço quentinho, {trainer}?"
+      },
+      "when": {
+        "species": "flareon"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "espeon_1",
+      "text": {
+        "en_us": "The jewel on my forehead tells me the weather tomorrow. It'll be nice. {sound}.",
+        "pt_br": "A joia da minha testa me diz o tempo de amanhã. Vai fazer bom tempo. {sound}."
+      },
+      "when": {
+        "species": "espeon"
+      }
+    },
+    {
+      "id": "umbreon_1",
+      "text": {
+        "en_us": "My rings glow under the moon. Watch, {trainer}. {sound}~",
+        "pt_br": "{sound_long}... Meus anéis brilham sob a lua. Olha, {trainer}."
+      },
+      "when": {
+        "species": "umbreon",
+        "time": "night",
+        "weather": "clear"
+      }
+    },
+    {
+      "id": "leafeon_1",
+      "text": {
+        "en_us": "I smell like fresh grass. Everyone says so. {sound}~",
+        "pt_br": "{sound}! Eu tenho cheiro de grama fresca. Todo mundo diz."
+      },
+      "when": {
+        "species": "leafeon"
+      }
+    },
+    {
+      "id": "glaceon_1",
+      "text": {
+        "en_us": "{sound}, I can make my fur freeze into little ice spikes. {trainer}, pretty, right?",
+        "pt_br": "{sound}, eu consigo congelar meu pelo em espinhos de gelo. Bonito, né, {trainer}?"
+      },
+      "when": {
+        "species": "glaceon"
+      }
+    },
+    {
+      "id": "sylveon_1",
+      "text": {
+        "en_us": "Let me wrap my ribbons around your arm, {trainer}. It calms me. {sound}~",
+        "pt_br": "Deixa eu enrolar minhas fitas no seu braço, {trainer}. Isso me acalma. {sound_twice}!"
+      },
+      "when": {
+        "species": "sylveon"
+      }
+    }
+  ]
+}

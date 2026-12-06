@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A shadow with no owner. A whisper with no mouth. I'm what the dark is made of.",
+        "pt_br": "{sound}. Uma sombra sem dono. Um sussurro sem boca. Sou aquilo de que o escuro é feito."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal, Fighting and Psychic can't touch me. Poison barely does. Few things can hurt the dark itself.",
+        "pt_br": "{sound}. Normal, Lutador e Psíquico nem encostam em mim. Veneno mal atinge. Pouca coisa machuca o próprio escuro."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fairy. My only weakness. Light and sparkles. The one thing the dark can't swallow. Hate it.",
+        "pt_br": "{sound}. Fada. Minha única fraqueza. Luz e brilho. A única coisa que o escuro não engole. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I eat gems in the deep caves. My eyes are made of them. They see everything you hide.",
+        "pt_br": "{sound}. Como joia nas cavernas fundas. Meus olhos são feitos delas. Veem tudo que você esconde."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Long ago, a ghost like me was sealed inside a stone for a hundred and eight crimes. I don't know if that was me. I don't care.",
+        "pt_br": "{sound}. Há muito tempo, um fantasma como eu foi selado numa pedra por cento e oito crimes. Não sei se era eu. Não me importa."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I hid in the Villager's shadow all day. When he went to bed, his shadow stayed standing. Hehe. He's sleeping with the lights on.",
+        "pt_br": "{sound}. Fiquei na sombra do aldeão o dia todo. Quando ele foi deitar, a sombra continuou de pé. Hehe. Ele tá dormindo de luz acesa."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Everyone fears the dark. They should. I'm in it. Watching. Always watching.",
+        "pt_br": "{sound}. Todo mundo tem medo do escuro. Deviam ter. Eu tô nele. Olhando. Sempre olhando."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Light makes shadows. Shadows make me. So every lantern you light gives me another place to stand.",
+        "pt_br": "{sound}. A luz faz sombra. A sombra me faz. Então cada lanterna que você acende me dá mais um lugar pra ficar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Gem eyes, shadow body, a grin with no face. The thing behind you in the dark. Yes. That one.",
+        "pt_br": "{sound}. Olho de joia, corpo de sombra, um sorriso sem rosto. A coisa atrás de você no escuro. É. Essa."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Almost nothing can hurt me. Ghost and Dark cancel each other's weaknesses. Only light gets through. Very little light.",
+        "pt_br": "{sound}. Quase nada me machuca. Fantasma e Sombrio anulam as fraquezas um do outro. Só a luz passa. Pouquíssima luz."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I belong to the dark. But I always come back to where you are, {trainer}. The dark can wait.",
+        "pt_br": "{sound}. Pertenço ao escuro. Mas sempre volto pra onde você tá, {trainer}. O escuro pode esperar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Turn your lantern off tonight, {trainer}. I dare you. I'll be the first thing you see. And the last.",
+        "pt_br": "{sound}. Apaga sua lanterna hoje à noite, {trainer}. Te desafio. Vou ser a primeira coisa que você vê. E a última."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Something hunted you through the dark last night. It met me first. It won't hunt again. You're welcome.",
+        "pt_br": "{sound}. Alguma coisa te caçou pelo escuro ontem à noite. Me encontrou primeiro. Não vai caçar de novo. De nada."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Torches. Lanterns. Glowstone. Everyone lighting everything. Where am I supposed to live?",
+        "pt_br": "{sound}. Tocha. Lanterna. Pedra luminosa. Todo mundo acendendo tudo. Onde eu devo morar?"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I ate the shiny gems out of the Villager's ring. Left the ring. He still hasn't noticed. Hehe.",
+        "pt_br": "{sound}. Comi as joias brilhantes do anel do aldeão. Deixei o anel. Ele ainda não percebeu. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon was scared of the dark. I sat in the corner and kept the worse things away. It never knew I was there.",
+        "pt_br": "{sound}. Um Pokémon pequeno tinha medo do escuro. Sentei no canto e mantive coisas piores longe. Ele nunca soube que eu tava lá."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Shadow jump! Shadow jump! I'm in every shadow at once! Find me! Hehe!",
+        "pt_br": "{sound}! Pulo de sombra! Pulo de sombra! Tô em toda sombra ao mesmo tempo! Me acha! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. When all the lights go out at the end of everything, I'll still be here. Waiting. I hope I'm not waiting alone.",
+        "pt_br": "{sound}. Quando todas as luzes apagarem no fim de tudo, eu ainda vou tá aqui. Esperando. Espero não esperar sozinh{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. The world goes dark. Everything is mine again.",
+        "pt_br": "{sound}~ Noite. O mundo escurece. Tudo é meu de novo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Sun. No dark corners. Only thin shadows. I'll hide in yours, {trainer}. Don't step on me.",
+        "pt_br": "{sound}. Sol. Nenhum canto escuro. Só sombra fina. Vou me esconder na sua, {trainer}. Não pisa em mim."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Total darkness. My gem eyes are the only light. Everything that sees them freezes.",
+        "pt_br": "{sound}. Sem lua. Escuridão total. Meus olhos de joia são a única luz. Tudo que vê eles congela."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Deep underground. Gems in the walls. Dark everywhere. A feast and a home.",
+        "pt_br": "{sound}~ Bem fundo debaixo da terra. Joia na parede. Escuro pra todo lado. Banquete e lar."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Gems! Food! Can I, {trainer}? Just one! Just a little bite!",
+        "pt_br": "{sound}! Joias! Comida! Posso, {trainer}? Só uma! Só uma mordidinha!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "block": [
+          "gems",
+          "amethyst"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Light. Too much light. Put it out, {trainer}. ...Fine. Leave it. I'll stand behind it.",
+        "pt_br": "{sound}. Luz. Luz demais. Apaga, {trainer}. ...Tá. Deixa. Fico atrás dela."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "block": [
+          "torch",
+          "lantern"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. From your shadow. Where I always am.",
+        "pt_br": "{sound}. Saí. Da sua sombra. Onde eu sempre tô."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} couldn't find a single weakness. There's only one. {foe} didn't have it.",
+        "pt_br": "{sound}. {foe} não achou uma fraqueza sequer. Só tem uma. {foe} não tinha."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} brought light. Sparkles. The one thing I can't stand. Disgusting.",
+        "pt_br": "{sound}... {foe} trouxe luz. Brilho. A única coisa que eu não suporto. Nojento."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my shadow is thin, {trainer}. A dark place. Some gems. Leave me. I'll thicken.",
+        "pt_br": "{sound}... minha sombra tá fina, {trainer}. Um lugar escuro. Umas joias. Me deixa. Eu me refaço."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} sparkles. Constantly. I stay in {mate}'s shadow. It's the only way to survive {mate}.",
+        "pt_br": "{sound}. {mate} brilha. O tempo todo. Fico na sombra de {mate}. É o único jeito de sobreviver a {mate}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I live in every shadow. But the one I always choose is yours, {trainer}. Don't ask why. Just know I'm there.",
+        "pt_br": "{sound}. Moro em toda sombra. Mas a que eu sempre escolho é a sua, {trainer}. Não pergunta por quê. Só sabe que eu tô lá."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A toxic haze that lingers in empty rooms. Breathe me in and you'll feel cold. Then sick. Then nothing.",
+        "pt_br": "{sound}. Uma névoa tóxica que fica em quarto vazio. Me respira e você sente frio. Depois enjoo. Depois nada."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting pass through me. Poison, Bug, Grass and Fairy barely touch me. I'm hard to grab.",
+        "pt_br": "{sound}. Normal e Lutador passam por mim. Veneno, Inseto, Planta e Fada mal me atingem. Sou difícil de segurar."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Psychic, Ghost and Dark. Things that see through the haze or scatter it. Annoying.",
+        "pt_br": "{sound}. Terrestre, Psíquico, Fantasma e Sombrio. Coisas que enxergam pela névoa ou espalham ela. Irritante."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Old abandoned houses have a smell. Damp, sour, wrong. That smell is me. I live there.",
+        "pt_br": "{sound}. Casa abandonada tem um cheiro. Úmido, azedo, errado. Esse cheiro sou eu. Eu moro lá."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Some ghosts haunt with fear. I haunt with fumes. Either way, you leave the room faster.",
+        "pt_br": "{sound}. Alguns fantasmas assombram com medo. Eu assombro com fumaça. De qualquer jeito, você sai do quarto mais rápido."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I drifted into the Villager's kitchen. All his milk went sour. He blames the cow. Hehe.",
+        "pt_br": "{sound}. Flutuei pra cozinha do aldeão. Todo o leite dele azedou. Ele culpa a vaca. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Graveyards have gas that rises at night. Purple, glowing. Most people think it's spirits. Sometimes it's me.",
+        "pt_br": "{sound}. Cemitério tem gás que sobe à noite. Roxo, brilhando. A maioria acha que é espírito. Às vezes sou eu."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Everyone opens windows when I arrive. Rude. ...Accurate, but rude.",
+        "pt_br": "{sound}. Todo mundo abre a janela quando eu chego. Grosseria. ...Justo, mas grosseria."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Half shadow, half fumes. A ghost you can smell before you see. Not very sneaky. Very effective.",
+        "pt_br": "{sound}. Metade sombra, metade fumaça. Um fantasma que você cheira antes de ver. Pouco discreto. Muito eficaz."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. I passed through a Villager. He shivered for an hour and his nose wouldn't stop running. Hehe.",
+        "pt_br": "{sound}. Atravessei um aldeão. Ele tremeu por uma hora e o nariz não parou de escorrer. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I thin my haze when you're near, {trainer}. Almost clear. It's hard. I want you to breathe easy around me.",
+        "pt_br": "{sound}. Afino minha névoa quando você tá perto, {trainer}. Quase transparente. É difícil. Quero que você respire tranquil{t:o|a|e} perto de mim."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep treating me like this and I'll settle in your tent tonight, {trainer}. Thick. Heavy. Hehe.",
+        "pt_br": "{sound}. Continua me tratando assim e eu me instalo na sua barraca hoje à noite, {trainer}. Dens{s:o|a|e}. Pesad{s:o|a|e}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I drift near you at night. Never too close. I'd make you sick. I just want you to know I'm here.",
+        "pt_br": "{sound}... flutuo perto de você à noite. Nunca perto demais. Eu te deixaria doente. Só quero que você saiba que tô aqui."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Fresh air. Wind. Open fields. Everything that blows me apart. I hate the outdoors.",
+        "pt_br": "{sound}. Ar fresco. Vento. Campo aberto. Tudo que me espalha. Odeio ar livre."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I seeped under the Villager's door and made a purple glow in his room. He slept in the barn. Hehe.",
+        "pt_br": "{sound}. Escorri por baixo da porta do aldeão e fiz um brilho roxo no quarto dele. Ele dormiu no celeiro. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A spirit was stuck in a ruin, scared and alone. I kept it company from the far corner. It wasn't alone anymore.",
+        "pt_br": "{sound}. Um espírito tava preso numa ruína, com medo e sozinho. Fiz companhia do canto mais longe. Ele não tava mais sozinho."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Swirl! Seep! Drift! Glow! I'm everywhere in this room! Hold your breath! Hehe!",
+        "pt_br": "{sound}! Rodopia! Escorre! Flutua! Brilha! Tô em todo lugar desse quarto! Prende a respiração! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Am I a ghost that turned toxic, or poison that learned to haunt? Either way, nobody wants to stay near me. Except you, {trainer}.",
+        "pt_br": "{sound}. Sou um fantasma que ficou tóxico, ou veneno que aprendeu a assombrar? De qualquer jeito, ninguém quer ficar perto de mim. Menos você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Still air. No wind. My haze can spread out and rest. Finally.",
+        "pt_br": "{sound}~ Noite. Ar parado. Sem vento. Minha névoa pode se espalhar e descansar. Finalmente."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Sun and wind. The worst. I'm thinning out. Somewhere enclosed, {trainer}. Please.",
+        "pt_br": "{sound}. Sol e vento. O pior. Tô afinando. Um lugar fechado, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Rain. Heavy air. My haze clings to the ground. I like this weather. Nobody else does.",
+        "pt_br": "{sound}. Chuva. Ar pesado. Minha névoa gruda no chão. Gosto desse clima. Ninguém mais gosta."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ Swamp mist and rotting trees. Gas bubbling from the mud. My favorite place. Truly.",
+        "pt_br": "{sound}~ Névoa de pântano e árvore apodrecendo. Gás borbulhando da lama. Meu lugar favorito. De verdade."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp",
+          "spooky"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Underground. No wind. Stale air. I can stay thick and strong down here.",
+        "pt_br": "{sound}~ Debaixo da terra. Sem vento. Ar parado. Consigo ficar dens{s:o|a|e} e forte aqui embaixo."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. So many closed rooms. So many places to linger. Can I, {trainer}? Just one house?",
+        "pt_br": "{sound}. Uma vila. Tanto quarto fechado. Tanto lugar pra ficar. Posso, {trainer}? Só uma casa?"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Smell that? That's me. Hold your breath, everyone.",
+        "pt_br": "{sound}. Saí. Sentiu o cheiro? Sou eu. Prende a respiração, pessoal."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} breathed me in. Big mistake. Hehe.",
+        "pt_br": "{sound}. {foe} me respirou. Grande erro. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} scattered my haze. I'll gather back. In some quiet, closed room. Then we'll see.",
+        "pt_br": "{sound}... {foe} espalhou minha névoa. Vou me juntar de novo. Num quarto quieto e fechado. Aí a gente vê."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm thin as a whisper, {trainer}. Somewhere still. Don't open any windows.",
+        "pt_br": "{sound}... tô fin{s:o|a|e} como um sussurro, {trainer}. Um lugar parado. Não abre janela nenhuma."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is a ghost too. But {mate} doesn't smell. I'm jealous. A little.",
+        "pt_br": "{sound}. {mate} também é fantasma. Mas {mate} não tem cheiro. Tenho inveja. Um pouco."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Toxic, haunting, unwanted everywhere. Except next to you, {trainer}. You never open the window. I noticed.",
+        "pt_br": "{sound}. Tóxic{s:o|a|e}, assombros{s:o|a|e}, indesejad{s:o|a|e} em todo lugar. Menos do seu lado, {trainer}. Você nunca abre a janela. Eu reparei."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

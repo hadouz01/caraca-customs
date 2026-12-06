@@ -1,0 +1,6 @@
+{
+  "voice": "mob",
+  "requires": [
+    "gunchs-mobmon"
+  ]
+}

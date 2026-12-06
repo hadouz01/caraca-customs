@@ -1,0 +1,167 @@
+{
+  "lines": [
+    {
+      "id": "aura_1",
+      "text": {
+        "en_us": "Your aura is calm today, {trainer}. That's good. {sound}.",
+        "pt_br": "{sound_twice}... Sua aura tá calma hoje, {trainer}. Isso é bom."
+      },
+      "when": {
+        "temperament": "aura"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "aura_2",
+      "text": {
+        "en_us": "{sound}! I sense a strong aura nearby. Someone powerful is close.",
+        "pt_br": "{sound}! Sinto uma aura forte por perto. Alguém poderoso tá perto."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "aura_3",
+      "text": {
+        "en_us": "Auras never lie. People do. That's why I trust auras. {sound}~",
+        "pt_br": "Auras nunca mentem. Pessoas sim. Por isso eu confio em auras. {sound}~"
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "aura_4",
+      "text": {
+        "en_us": "{sound_long}... {trainer}, your aura and mine move together now. Did you notice?",
+        "pt_br": "{sound_long}... {trainer}, sua aura e a minha se movem juntas agora. Você percebeu?"
+      },
+      "when": {
+        "temperament": "aura",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "aura_5",
+      "text": {
+        "en_us": "That wild Pokémon's aura is scared. Let's leave it in peace, {trainer}. {sound_twice}!",
+        "pt_br": "A aura daquele Pokémon selvagem tá com medo. Vamos deixar ele em paz, {trainer}. {sound_twice}!"
+      },
+      "when": {
+        "temperament": "aura"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Your aura flickers when you're worried. It's flickering now.",
+        "pt_br": "{sound}. Sua aura tremula quando você tá preocupad{t:o|a|e}. Tá tremulando agora."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "The trees here have a slow, ancient aura. Peaceful. {sound}.",
+        "pt_br": "As árvores daqui têm uma aura lenta e antiga. Tranquila. {sound}."
+      },
+      "when": {
+        "temperament": "aura"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. That trainer's aura is kind. {trainer}, we can trust them.",
+        "pt_br": "{sound}. A aura daquele treinador é gentil. {trainer}, a gente pode confiar."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Close your eyes, {trainer}. Feel the world breathing. {sound}.",
+        "pt_br": "Fecha os olhos, {trainer}. Sente o mundo respirando. {sound}."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "A strong aura is approaching. Pokémon or monster, I can't tell yet. Be ready. {sound}.",
+        "pt_br": "Uma aura forte tá se aproximando. Pokémon ou monstro, ainda não sei. Fica pront{t:o|a|e}. {sound}."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I sense fear in the wild Pokémon here. Something big lives nearby. {sound}.",
+        "pt_br": "Sinto medo nos Pokémon selvagens daqui. Algo grande vive por perto. {sound}."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Auras don't lie. Faces do. I trust auras.",
+        "pt_br": "{sound}. Auras não mentem. Rostos mentem. Eu confio em auras."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Your aura glowed brighter after our last win, {trainer}. You were proud. {sound}~",
+        "pt_br": "Sua aura brilhou mais depois da nossa última vitória, {trainer}. Você ficou orgulhos{t:o|a|e}. {sound}~"
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. I can feel the team's moods. Everyone's content right now. Good.",
+        "pt_br": "{sound}. Sinto o humor do time. Todo mundo contente agora. Bom."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Our auras are in tune today, {trainer}. Let's use that. {sound}.",
+        "pt_br": "Nossas auras tão em sintonia hoje, {trainer}. Vamos aproveitar. {sound}."
+      },
+      "when": {
+        "temperament": "aura"
+      }
+    }
+  ]
+}

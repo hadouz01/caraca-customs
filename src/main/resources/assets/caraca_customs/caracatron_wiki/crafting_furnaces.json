@@ -1,0 +1,41 @@
+{
+  "category": "crafting",
+  "group": "furnaces",
+  "tier": "novice",
+  "subject": [
+    "minecraft:furnace",
+    "minecraft:smoker",
+    "minecraft:blast_furnace"
+  ],
+  "order": 61,
+  "title": {
+    "en_us": "Crafting Furnaces",
+    "pt_br": "Criando Fornalhas"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "8 cobblestone (or another stone like it) around an empty middle make a **{item:minecraft:furnace}**. The furnace with logs around it becomes a **{item:minecraft:smoker}**, and with iron ingots and smooth stone a **{item:minecraft:blast_furnace}**.",
+        "pt_br": "8 pedregulhos (ou outra pedra parecida) em volta do meio vazio fazem uma **{item:minecraft:furnace}**. A fornalha com toras em volta vira um **{item:minecraft:smoker}**, e com lingotes de ferro e pedra lisa um **{item:minecraft:blast_furnace}**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

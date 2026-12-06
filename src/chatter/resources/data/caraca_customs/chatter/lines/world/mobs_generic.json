@@ -1,0 +1,182 @@
+{
+  "lines": [
+    {
+      "id": "mg_01",
+      "text": {
+        "en_us": "{sound}. It hasn't seen us. Let's keep it that way.",
+        "pt_br": "{sound}. Ele não viu a gente. Vamos deixar assim."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "none"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mg_02",
+      "text": {
+        "en_us": "{sound}. Quiet. Slowly. Around it.",
+        "pt_br": "{sound}. Quieto. Devagar. Por fora."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "none"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mg_03",
+      "text": {
+        "en_us": "{sound}! It's coming! I'm ready!",
+        "pt_br": "{sound}! Tá vindo! Tô pront{s:o|a|o}!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "us"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mg_04",
+      "text": {
+        "en_us": "{sound}! It saw us! Move, move!",
+        "pt_br": "{sound}! Ele viu a gente! Anda, anda!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "us"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mg_05",
+      "text": {
+        "en_us": "{sound}! It's attacking someone! Over there!",
+        "pt_br": "{sound}! Tá atacando alguém! Ali!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "npc"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "mg_06",
+      "text": {
+        "en_us": "{sound}! Leave them alone! Let's go help!",
+        "pt_br": "{sound}! Deixa eles em paz! Vamos ajudar!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "now",
+        "mob_target": "npc"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "mg_07",
+      "text": {
+        "en_us": "{sound}. That monster is gone for now. Still, keep an eye out.",
+        "pt_br": "{sound}. Aquele monstro sumiu por enquanto. Mesmo assim, fica de olho."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "recent"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mg_08",
+      "text": {
+        "en_us": "{sound}. Where did that monster go, {trainer}? I don't like not knowing.",
+        "pt_br": "{sound}. Pra onde foi aquele monstro, {trainer}? Não gosto de não saber."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_seen": "recent"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mg_09",
+      "text": {
+        "en_us": "{sound}~ Hi, {mob}! {trainer}, nice to see you!",
+        "pt_br": "{sound}~ Oi, {mob}! {trainer}, que bom te ver!"
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": false,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mg_10",
+      "text": {
+        "en_us": "{sound}. {mob} looks well today.",
+        "pt_br": "{sound}. {mob} tá com uma cara boa hoje."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": false,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "mg_11",
+      "text": {
+        "en_us": "{sound}. {mob} went that way. Maybe we'll meet again.",
+        "pt_br": "{sound}. {mob} foi pra lá. Quem sabe a gente se encontra de novo."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": false,
+        "mob_seen": "recent"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "mg_12",
+      "text": {
+        "en_us": "{sound}... {mob} is gone. I liked {mob}.",
+        "pt_br": "{sound}... {mob} foi embora. Eu gostava de {mob}."
+      },
+      "when": {
+        "mob_named": true,
+        "mob_hostile": false,
+        "mob_seen": "recent"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

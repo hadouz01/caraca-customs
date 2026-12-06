@@ -1,0 +1,36 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": "#minecraft:head_armor",
+  "order": 20,
+  "title": {
+    "en_us": "Helmet",
+    "pt_br": "Capacete"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "5 of the material in an upside-down U on the top two rows.",
+        "pt_br": "5 do material num U de cabeça para baixo nas duas linhas de cima."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every helmet the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de capacete que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

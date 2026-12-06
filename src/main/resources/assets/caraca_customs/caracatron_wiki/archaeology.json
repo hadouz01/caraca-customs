@@ -1,0 +1,154 @@
+{
+  "category": "explanation",
+  "group": "archaeology",
+  "tier": "basic",
+  "subject": ["minecraft:brush", "minecraft:suspicious_sand", "minecraft:suspicious_gravel"],
+  "order": 1,
+  "title": {
+    "en_us": "Archaeology",
+    "pt_br": "Escavação"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**Archaeology** is digging up old things buried around the world. Some ruins hide blocks that look almost like sand or gravel, but carry an item inside: pottery sherds, armor trims, Sniffer eggs, emeralds and other treasures.\n\nThose blocks can't be mined like the others. You have to sweep them clean with a **{item:minecraft:brush}**.",
+        "pt_br": "A **escavação** é desenterrar coisas antigas escondidas pelo mundo. Algumas ruínas guardam blocos quase iguais à areia ou ao cascalho, mas com um item dentro: fragmentos de cerâmica, acabamentos de armadura, ovos de Farejador, esmeraldas e outros tesouros.\n\nEsses blocos não podem ser minerados como os outros. Você precisa limpar eles com um **{item:minecraft:brush}**."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "The Brush",
+        "pt_br": "O Pincel"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A {item:minecraft:feather} on top, a {item:minecraft:copper_ingot} in the middle and a {item:minecraft:stick} at the bottom:",
+        "pt_br": "Uma {item:minecraft:feather} em cima, um {item:minecraft:copper_ingot} no meio e um {item:minecraft:stick} embaixo:"
+      }
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "minecraft:brush"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Spotting suspicious blocks",
+        "pt_br": "Achando os blocos suspeitos"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Suspicious blocks have a messier, speckled texture, with darker grains where the item is buried. Look closely, they're easy to miss:",
+        "pt_br": "Os blocos suspeitos têm uma textura mais bagunçada e salpicada, com grãos mais escuros onde o item está enterrado. Olhe com calma, é fácil deixar passar:"
+      }
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/archaeology_sand.png",
+      "width": 480,
+      "height": 200,
+      "scale": 0.5
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "{item:minecraft:sand}  |  {item:minecraft:suspicious_sand}",
+        "pt_br": "{item:minecraft:sand}  |  {item:minecraft:suspicious_sand}"
+      },
+      "centered": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/archaeology_gravel.png",
+      "width": 480,
+      "height": 200,
+      "scale": 0.5
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "{item:minecraft:gravel}  |  {item:minecraft:suspicious_gravel}",
+        "pt_br": "{item:minecraft:gravel}  |  {item:minecraft:suspicious_gravel}"
+      },
+      "centered": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "How to dig",
+        "pt_br": "Como escavar"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hold **use** with the brush pointed at the block. It gets cleaner little by little, the item shows up, and when it's done the item pops out and the block turns into plain sand or gravel.\n\nBe careful: breaking a suspicious block with anything else destroys it **and** the item inside. They also fall like sand, and a suspicious block that falls breaks with its item, so don't dig right under them.",
+        "pt_br": "Segure o **usar** com o pincel apontado para o bloco. Ele vai ficando mais limpo aos poucos, o item aparece e, no final, ele salta para fora e o bloco vira areia ou cascalho comum.\n\nCuidado: quebrar um bloco suspeito com qualquer outra coisa destrói ele **e** o item de dentro. Eles também caem como areia, e um bloco suspeito que cai quebra junto com o item, então não cave logo embaixo deles."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Where to find them",
+        "pt_br": "Onde encontrar"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• **Desert Wells** and **Desert Pyramids**: suspicious sand, under the well's water and in the pyramid's hidden rooms.\n• **Warm Ocean Ruins**: suspicious sand around the sandstone ruins.\n• **Cold Ocean Ruins**: suspicious gravel around the stone brick ruins.\n• **Trail Ruins**: suspicious gravel, buried under taigas, jungles and old birch forests. Only the tip of a tower usually sticks out.\n• **Fossil sites** from Cobblemon: suspicious blocks next to old bones may hide fossils of ancient Pokémon.",
+        "pt_br": "• **Poços do Deserto** e **Pirâmides do Deserto**: areia suspeita, embaixo da água do poço e nas salas escondidas da pirâmide.\n• **Ruínas Oceânicas quentes**: areia suspeita em volta das ruínas de arenito.\n• **Ruínas Oceânicas frias**: cascalho suspeito em volta das ruínas de tijolos de pedra.\n• **Ruínas de Trilha**: cascalho suspeito, enterradas em taigas, selvas e florestas antigas de bétulas. Normalmente só a ponta de uma torre fica para fora.\n• **Sítios de fósseis** do Cobblemon: blocos suspeitos perto de ossos antigos podem guardar fósseis de Pokémon ancestrais."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "image",
+      "texture": "caraca_customs:textures/caracatron_wiki/archaeology_site_desert_well.png",
+      "textures": [
+        "caraca_customs:textures/caracatron_wiki/archaeology_site_desert_well.png",
+        "caraca_customs:textures/caracatron_wiki/archaeology_site_desert_pyramid.png",
+        "caraca_customs:textures/caracatron_wiki/archaeology_site_warm_ocean_ruin.png",
+        "caraca_customs:textures/caracatron_wiki/archaeology_site_cold_ocean_ruin.png",
+        "caraca_customs:textures/caracatron_wiki/archaeology_site_trail_ruins.png"
+      ],
+      "width": 480,
+      "height": 400,
+      "scale": 0.5,
+      "interval": 2500
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Desert Well, Desert Pyramid, Warm and Cold Ocean Ruins, Trail Ruins",
+        "pt_br": "Poço do Deserto, Pirâmide do Deserto, Ruínas Oceânicas quente e fria, Ruínas de Trilha"
+      },
+      "centered": true
+    }
+  ]
+}

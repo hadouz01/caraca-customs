@@ -1,6 +1,9 @@
 package com.caraca.customs.client.gui.caracatron
 
+import com.caraca.customs.caracatron.CaracatronForms
+import com.caraca.customs.network.CaracatronMobDrop
 import com.cobblemon.mod.common.api.drop.ItemDropEntry
+import com.cobblemon.mod.common.pokemon.FormData
 import com.cobblemon.mod.common.pokemon.Species
 import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.resources.ResourceLocation
@@ -12,24 +15,30 @@ import net.minecraft.resources.ResourceLocation
  * @property entries Item drops, in the order of the drop table.
  *
  * @author hadouz01
- * @since 1.26.0
+ * @since 1.7.5
  */
 data class CaracatronDropGroup(val formName: String?, val entries: List<ItemDropEntry>)
 
 /**
- * Item search of the drops page, built from the drop tables Cobblemon already syncs with the species, so it never asks
- * the server anything.
+ * Item search of the drops page, built from the drop tables Cobblemon already syncs with the species, plus the native
+ * drops of Mobmon's mobs sent when the Caracatron opens, so it never asks the server anything.
  *
  * Each dropped item is indexed once with its name and id, along with the species that drop it, so a search only walks a
  * few hundred items.
  *
- * @param species Listed species, in the order of the Caracatron's list.
+ * @param slots Listed slots, in the order of the Caracatron's list: each species, and the regional forms listed apart
+ * ([CaracatronForms]) with their form.
  * @param normalize Lowercases a text and strips its accents, the same way species names are searched.
+ * @param mobDrops Native drops of Mobmon's mobs, by species, used instead of their empty drop tables.
  *
  * @author hadouz01
- * @since 1.26.0
+ * @since 1.7.5
  */
-class CaracatronDropIndex(species: List<Species>, normalize: (String) -> String) {
+class CaracatronDropIndex(
+    slots: List<Pair<Species, FormData?>>,
+    normalize: (String) -> String,
+    private val mobDrops: Map<ResourceLocation, List<CaracatronMobDrop>> = emptyMap()
+) {
 
     /**
      * An indexed item.
@@ -48,7 +57,7 @@ class CaracatronDropIndex(species: List<Species>, normalize: (String) -> String)
      */
     class Result(val species: BooleanArray, val items: Set<ResourceLocation>)
 
-    private val groups: List<List<CaracatronDropGroup>> = species.map(::groupsOf)
+    private val groups: List<List<CaracatronDropGroup>> = slots.map { (species, form) -> groupsOf(species, form) }
 
     private val items: List<IndexedItem>
 
@@ -65,7 +74,7 @@ class CaracatronDropIndex(species: List<Species>, normalize: (String) -> String)
         }
     }
 
-    private val speciesCount = species.size
+    private val speciesCount = slots.size
     private val holderCounts: Map<ResourceLocation, Int> = items.associate { it.id to it.holders.size }
     private var lastQuery: String? = null
     private var lastResult: Result? = null
@@ -81,26 +90,34 @@ class CaracatronDropIndex(species: List<Species>, normalize: (String) -> String)
      * Counts the listed species that drop an item, for the materials page.
      *
      * @param item Item identifier.
-     * @since 1.27.0
+     * @since 1.7.5
      */
     fun holderCount(item: ResourceLocation): Int = holderCounts[item] ?: 0
 
     /**
-     * Scores how much of the given items a species drops: the best of its matching drops, by average amount times chance,
+     * Scores how much of the searched items a species drops: the best of its matching drops, by average amount times chance,
      * so a sure single drop and a rare stack can be compared.
      *
      * @param index Position in the species list.
      * @param items Searched items.
      */
-    fun bestDrop(index: Int, items: Set<ResourceLocation>): Double {
-        return dropsAt(index).asSequence()
-            .flatMap { it.entries }
-            .filter { it.item in items }
-            .maxOfOrNull { entry ->
-                val range = entry.quantityRange
-                val amount = if (range != null) (range.first + range.last) / 2.0 else entry.quantity.toDouble()
-                amount * entry.percentage
-            } ?: 0.0
+    fun bestDrop(index: Int, items: Set<ResourceLocation>): Double = bestEntry(index, items)?.let(::score) ?: 0.0
+
+    /**
+     * The species' drop entry of the searched items giving the most on average, the one the drops page shows on its slot.
+     *
+     * @param index Position of the species in the dex sorted list.
+     * @param items Items matching the search.
+     * @return The entry, or `null` when the species drops none of them.
+     */
+    fun bestEntry(index: Int, items: Set<ResourceLocation>): ItemDropEntry? {
+        return dropsAt(index).asSequence().flatMap { it.entries }.filter { it.item in items }.maxByOrNull(::score)
+    }
+
+    private fun score(entry: ItemDropEntry): Double {
+        val range = entry.quantityRange
+        val amount = if (range != null) (range.first + range.last) / 2.0 else entry.quantity.toDouble()
+        return amount * entry.percentage
     }
 
     /**
@@ -125,17 +142,28 @@ class CaracatronDropIndex(species: List<Species>, normalize: (String) -> String)
     }
 
     /**
-     * Groups a species' item drops: its standard form's first, then every other form with its own drop table, like
-     * regional forms.
+     * Groups a slot's item drops. A regional form listed apart gets only its own table; a species gets its standard
+     * form's first, then every other form with its own drop table that has no slot of its own. A Mobmon mob gets its
+     * native drops instead.
      */
-    private fun groupsOf(species: Species): List<CaracatronDropGroup> {
+    private fun groupsOf(species: Species, form: FormData?): List<CaracatronDropGroup> {
+        mobDrops[species.resourceIdentifier]?.let { drops -> return listOf(CaracatronDropGroup(null, drops.map(::entryOf))) }
+        if (form != null) return listOf(CaracatronDropGroup(null, itemDrops(form.drops.entries)))
         val base = species.standardForm.drops
+        val listed = CaracatronForms.listedForms(species).map { it.name }
         val groups = mutableListOf(CaracatronDropGroup(null, itemDrops(base.entries)))
-        species.forms.filter { it.drops !== base && it.name != species.standardForm.name }.forEach { form ->
-            groups += CaracatronDropGroup(form.name, itemDrops(form.drops.entries))
+        species.forms.filter { it.drops !== base && it.name != species.standardForm.name && it.name !in listed }.forEach { other ->
+            groups += CaracatronDropGroup(other.name, itemDrops(other.drops.entries))
         }
         return groups.filter { it.formName == null || it.entries.isNotEmpty() }
     }
 
     private fun itemDrops(entries: List<*>): List<ItemDropEntry> = entries.filterIsInstance<ItemDropEntry>()
+
+    private fun entryOf(drop: CaracatronMobDrop): ItemDropEntry = ItemDropEntry().apply {
+        item = drop.item
+        percentage = drop.chance
+        quantity = drop.min
+        quantityRange = if (drop.min != drop.max) drop.min..drop.max else null
+    }
 }

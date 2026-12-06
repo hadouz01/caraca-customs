@@ -1,0 +1,6 @@
+{
+  "parent": "caraca_customs:block/furnace/tiered_furnace_on",
+  "textures": {
+    "furnace": "caraca_customs:block/furnace/iron_furnace"
+  }
+}

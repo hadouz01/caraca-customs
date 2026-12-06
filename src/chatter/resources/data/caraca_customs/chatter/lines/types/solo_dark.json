@@ -1,0 +1,426 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. I prefer the shadows. People say more when they think nobody's listening.",
+        "pt_br": "{sound}. Prefiro as sombras. As pessoas falam mais quando acham que ninguém tá ouvindo."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Everything casts a shadow. Even the brightest things. Especially the brightest things.",
+        "pt_br": "{sound}. Tudo projeta uma sombra. Até as coisas mais brilhantes. Principalmente as mais brilhantes."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Cheerful Pokémon everywhere. Smiling. Singing. I'll be over here. In the dark. Where it's honest.",
+        "pt_br": "{sound}. Pokémon alegres pra todo lado. Sorrindo. Cantando. Vou ficar aqui. No escuro. Onde é sincero."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Psychic types can't read me. I'm a closed book. With the pages torn out. Hehe.",
+        "pt_br": "{sound}. Os tipos Psíquico não conseguem me ler. Sou um livro fechado. Com as páginas arrancadas. Hehe."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. I don't play dirty. I play to win. People confuse the two because they lose.",
+        "pt_br": "{sound}. Eu não jogo sujo. Eu jogo pra vencer. As pessoas confundem as duas coisas porque perdem."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Light reveals. Darkness protects. People only ever thank the light.",
+        "pt_br": "{sound}. A luz revela. A escuridão protege. As pessoas só agradecem à luz."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Being feared has its uses. Nobody steals my food. Nobody stares too long.",
+        "pt_br": "{sound}. Ser temid{s:o|a|e} tem suas utilidades. Ninguém rouba minha comida. Ninguém encara por muito tempo."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. I keep an eye on everyone. Old habit. Hard to break. Not trying to.",
+        "pt_br": "{sound}. Fico de olho em todo mundo. Hábito antigo. Difícil de largar. Nem tô tentando."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Everyone lies a little. Smiles are the easiest lie of all. I'll take a frown. At least it's true.",
+        "pt_br": "{sound}. Todo mundo mente um pouco. O sorriso é a mentira mais fácil de todas. Fico com uma cara feia. Pelo menos é verdadeira."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. If the dark ever swallows everything, {trainer}, I hope I'm next to you when it does.",
+        "pt_br": "{sound}. Se um dia a escuridão engolir tudo, {trainer}, espero estar do seu lado quando acontecer."
+      },
+      "when": {
+        "type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I trust almost nobody. You're the \"almost\". Don't make me explain it.",
+        "pt_br": "{sound}. Eu quase não confio em ninguém. Você é o \"quase\". Não me faz explicar."
+      },
+      "when": {
+        "type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. I'm watching you, {trainer}. From the shadows. Always. Give me a reason to stop.",
+        "pt_br": "{sound}. Tô te observando, {trainer}. Das sombras. Sempre. Me dá um motivo pra parar."
+      },
+      "when": {
+        "type": "dark",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. Sleep. I'll take the night. I always do. I just never mentioned it.",
+        "pt_br": "{sound}. Dorme. A noite fica comigo. Sempre ficou. Só nunca comentei."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Don't talk to me before the sun goes down. Don't talk to me after, either.",
+        "pt_br": "{sound}. Não fala comigo antes do sol se pôr. Nem depois."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. That Villager had an emerald. Had. Don't look at me like that, {trainer}. He has plenty.",
+        "pt_br": "{sound}. Aquele aldeão tinha uma esmeralda. Tinha. Não me olha assim, {trainer}. Ele tem várias."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Little ones run when they see me. So I lie still and let them come closer on their own. They always do, in the end.",
+        "pt_br": "{sound}. Os pequenos fogem quando me veem. Então fico paradinh{s:o|a|e} e deixo eles chegarem sozinhos. No fim, sempre chegam."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}. Restless tonight. Let's go looking for trouble, {trainer}. Quietly. Then not so quietly.",
+        "pt_br": "{sound}. Inquiet{s:o|a|e} hoje. Vamos procurar encrenca, {trainer}. Em silêncio. Depois, nem tanto."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. A shadow only exists because there's light. So what does that make me? Don't answer. I already know.",
+        "pt_br": "{sound}. Uma sombra só existe porque existe luz. Então o que isso faz de mim? Não responde. Eu já sei."
+      },
+      "when": {
+        "type": "dark",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I hid in the shadow and you didn't find me, {trainer}! I'm the best hider in the world!",
+        "pt_br": "{sound}! Me escondi na sombra e você não me achou, {trainer}! Ninguém no mundo se esconde melhor que eu!"
+      },
+      "when": {
+        "type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've seen kingdoms of light fall. The dark was there before, and it'll be there after. So will I, maybe.",
+        "pt_br": "{sound_long}. Já vi reinos de luz caírem. A escuridão estava lá antes, e vai estar depois. Eu também, talvez."
+      },
+      "when": {
+        "type": "dark",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Too bright. Everything can see me. I'll walk in your shadow, if you don't mind. Even if you do.",
+        "pt_br": "{sound}. Claro demais. Tudo consegue me ver. Vou andar na sua sombra, se você não se importar. Mesmo se importar."
+      },
+      "when": {
+        "type": "dark",
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}. No moon tonight. The best kind of night. Nobody sees us coming.",
+        "pt_br": "{sound}. Sem lua hoje. O melhor tipo de noite. Ninguém vê a gente chegando."
+      },
+      "when": {
+        "type": "dark",
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}~ Ahh, night. Finally. My eyes work best now. I'll keep watch. Sleep, if you can.",
+        "pt_br": "{sound}~ Ahh, noite. Finalmente. Meus olhos funcionam melhor agora. Vou vigiar. Dorme, se conseguir."
+      },
+      "when": {
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. No sun gets through here. Thick shadows. Quiet. This is a good place. Stay close, {trainer}. You'd get lost.",
+        "pt_br": "{sound}. Nenhum sol passa aqui. Sombras grossas. Silêncio. Esse é um bom lugar. Fica perto, {trainer}. Você ia se perder."
+      },
+      "when": {
+        "type": "dark",
+        "biome": [
+          "dark_forest",
+          "deep_dark",
+          "spooky"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. An unguarded chest. I'm not saying anything. I'm just saying I noticed.",
+        "pt_br": "{sound}. Um baú sem vigia. Não tô dizendo nada. Só tô dizendo que eu reparei."
+      },
+      "when": {
+        "type": "dark",
+        "block": "chest"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. That iron giant keeps watching me. As if I'd do something. ...I might. But it doesn't know that.",
+        "pt_br": "{sound}. Aquele gigante de ferro não para de me olhar. Como se eu fosse fazer alguma coisa. ...Talvez eu faça. Mas ele não sabe disso."
+      },
+      "when": {
+        "type": "dark",
+        "near": "iron_golem"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. I see everything already. Two exits, one threat, zero friends. Except you.",
+        "pt_br": "{sound}. Saí. Já vi tudo. Duas saídas, uma ameaça, zero amigos. Fora você."
+      },
+      "when": {
+        "type": "dark",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} never saw the hit coming. That's the point.",
+        "pt_br": "{sound}. {foe} nunca viu de onde veio o golpe. Essa é a ideia."
+      },
+      "when": {
+        "type": "dark",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} saw through me. That doesn't happen. It won't happen twice.",
+        "pt_br": "{sound}... {foe} enxergou através de mim. Isso não acontece. Não vai acontecer duas vezes."
+      },
+      "when": {
+        "type": "dark",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... hurt. Don't make a fuss. Just stand where they can't see me while I breathe.",
+        "pt_br": "{sound}... ferid{s:o|a|e}. Não faz escândalo. Só fica onde eles não me vejam enquanto eu respiro."
+      },
+      "when": {
+        "type": "dark",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

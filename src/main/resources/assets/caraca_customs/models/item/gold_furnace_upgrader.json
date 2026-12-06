@@ -1,0 +1,6 @@
+{
+  "parent": "caraca_customs:block/furnace/tiered_furnace",
+  "textures": {
+    "furnace": "caraca_customs:item/furnace_upgrader/gold"
+  }
+}

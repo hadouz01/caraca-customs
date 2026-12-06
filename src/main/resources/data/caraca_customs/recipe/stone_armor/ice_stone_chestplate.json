@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_chestplate"
+  },
+  "addition": {
+    "item": "cobblemon:ice_stone"
+  },
+  "result": {
+    "id": "caraca_customs:ice_stone_chestplate",
+    "count": 1
+  }
+}

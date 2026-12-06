@@ -1,0 +1,12 @@
+{
+  "age": "child",
+  "temperaments": [
+    "sleepy",
+    "nocturnal",
+    "lonely",
+    "loyal"
+  ],
+  "bodies": [
+    "canine"
+  ]
+}

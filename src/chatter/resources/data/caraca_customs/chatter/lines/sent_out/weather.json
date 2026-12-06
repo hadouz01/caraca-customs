@@ -1,0 +1,415 @@
+{
+  "lines": [
+    {
+      "id": "rain_fire_1",
+      "text": {
+        "en_us": "{sound}?! You called me out in the RAIN? {trainer}, I'm a Fire type! I'm going back in!",
+        "pt_br": "{sound}?! Você me chamou pra fora na CHUVA? {trainer}, eu sou tipo Fogo! Vou voltar pra dentro!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "rain_fire_2",
+      "text": {
+        "en_us": "{sound}... oh, it's raining. That's okay. I'll just stay very close to you, {trainer}. Very close.",
+        "pt_br": "{sound}... ah, tá chovendo. Tudo bem. Vou só ficar bem pertinho de você, {trainer}. Bem pertinho mesmo."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "rain_fire_3",
+      "text": {
+        "en_us": "{sound_long}! It's raining! My flame! Cover me, cover me! Why did you open the ball, {trainer}?! (>_<)",
+        "pt_br": "{sound_long}! Tá chovendo! Meu fogo! Me cobre, me cobre! Por que você abriu a pokébola, {trainer}?! (>_<)"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "rain_fire_4",
+      "text": {
+        "en_us": "{sound}. Rain. {trainer}, you checked the sky, saw rain, and thought: this is a job for my Fire type. Brilliant.",
+        "pt_br": "{sound}. Chuva. {trainer}, você olhou o céu, viu chuva e pensou: isso é trabalho pro meu tipo Fogo. Brilhante."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": "fire",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "rain_fire_5",
+      "text": {
+        "en_us": "{sound}! A Fire type of my class, brought out into a drizzle. I'll pretend I didn't notice. For your sake, {trainer}.",
+        "pt_br": "{sound}! Um tipo Fogo da minha classe, trazido pra fora numa garoa. Vou fingir que não percebi. Pelo seu bem, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": "fire",
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "rain_rock_1",
+      "text": {
+        "en_us": "{sound}. It's raining. I'm going to be covered in mud in five minutes. Just so you know, {trainer}.",
+        "pt_br": "{sound}. Tá chovendo. Em cinco minutos eu vou tá coberto de lama. Só pra você saber, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "rain_rock_2",
+      "text": {
+        "en_us": "{sound}! Rain! I'm getting soft! {trainer}, am I getting soft? I feel soft! Put me back!",
+        "pt_br": "{sound}! Chuva! Tô amolecendo! {trainer}, tô amolecendo? Me sinto mole! Me guarda de volta!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "rain_like_1",
+      "text": {
+        "en_us": "{sound_twice}~ Oh, it's raining! Thank you for letting me out, {trainer}! Best timing ever!",
+        "pt_br": "{sound_twice}~ Ah, tá chovendo! Obrigad{s:o|a|e} por me deixar sair, {trainer}! Melhor hora do mundo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain",
+        "type": "water"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "rain_like_2",
+      "text": {
+        "en_us": "{sound}~ Rain! My leaves were so thirsty in that ball. Ahh...",
+        "pt_br": "{sound}~ Chuva! Minhas folhas tavam com tanta sede naquela pokébola. Ahh..."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "rain_like_3",
+      "text": {
+        "en_us": "{sound}! A thunderstorm! {trainer}, you let me out right on time! I can feel the sky buzzing!",
+        "pt_br": "{sound}! Uma tempestade! {trainer}, você me soltou bem na hora! Sinto o céu zumbindo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain",
+        "type": "electric"
+      }
+    },
+    {
+      "id": "snow_bad_1",
+      "text": {
+        "en_us": "{sound}... it's snowing. My leaves are already curling up. Can we make this quick, {trainer}?",
+        "pt_br": "{sound}... tá nevando. Minhas folhas já tão se enrolando. Dá pra ser rapidinho, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "snow_bad_2",
+      "text": {
+        "en_us": "{sound}! Snow? You brought a Fire type out in the snow, {trainer}? ...Okay, fine, I'll be your campfire. But only today.",
+        "pt_br": "{sound}! Neve? Você trouxe um tipo Fogo pra fora na neve, {trainer}? ...Tá bom, eu sou sua fogueira. Mas só hoje."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "snow_bad_3",
+      "text": {
+        "en_us": "{sound}! Brr! It's freezing out here! Couldn't we have waited until we were somewhere warm, {trainer}?",
+        "pt_br": "{sound}! Brr! Tá congelando aqui fora! {trainer}, a gente não podia ter esperado chegar num lugar quente?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": [
+          "dragon",
+          "flying",
+          "bug",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "snow_bad_4",
+      "text": {
+        "en_us": "{sound_long}... it's so cold! Hug me! I'm a little ice cube now! (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}... tá tão frio! Me abraça! Agora eu sou um cubinho de gelo! (｡•́︿•̀｡)"
+      },
+      "when": {
+        "event": "sent_out",
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "dislikes": "cold",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "snow_good_1",
+      "text": {
+        "en_us": "{sound_twice}! Snow! Cold! You know me so well, {trainer}!",
+        "pt_br": "{sound_twice}! Neve! Frio! Você me conhece tão bem, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold"
+      }
+    },
+    {
+      "id": "heat_bad_1",
+      "text": {
+        "en_us": "{sound}... too hot. Way too hot. I'm already sweating, and Ice types don't even sweat!",
+        "pt_br": "{sound}... quente demais. Quente demais mesmo. Já tô suando, e tipo Gelo nem sua!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "heat",
+        "type": "ice"
+      }
+    },
+    {
+      "id": "heat_bad_2",
+      "text": {
+        "en_us": "{sound}... it's so dry out here. Is there water close by, {trainer}? Promise me there's water close by.",
+        "pt_br": "{sound}... tá tão seco aqui fora. Tem água por perto, {trainer}? Me promete que tem água por perto."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "heat",
+        "type": "water"
+      }
+    },
+    {
+      "id": "heat_good_1",
+      "text": {
+        "en_us": "{sound}! Ahh, warm air! This is the best welcome I've had in ages!",
+        "pt_br": "{sound}! Ahh, ar quentinho! Essa é a melhor recepção que eu tive em tempos!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "heat"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sun_good_1",
+      "text": {
+        "en_us": "{sound}~ Sunlight! The first thing I feel when I come out is the sun on my leaves. Thank you, {trainer}!",
+        "pt_br": "{sound}~ Luz do sol, {trainer}! A primeira coisa que eu sinto quando saio é o sol nas folhas. Obrigad{s:o|a|e}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "sun_good_2",
+      "text": {
+        "en_us": "{sound}! Bright sun! My flame just doubled! Let's go do something, {trainer}!",
+        "pt_br": "{sound}! Sol forte! Meu fogo dobrou! Vamos fazer alguma coisa, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "sun_bad_1",
+      "text": {
+        "en_us": "{sound}... ugh, bright. So bright. Can I stay in your shadow until we find some trees, {trainer}?",
+        "pt_br": "{sound}... argh, claro. Muito claro. Posso ficar na sua sombra até a gente achar umas árvores, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "sun"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "spooky_bad_1",
+      "text": {
+        "en_us": "{sound_long}... where are we? It's so dark and the trees are so creepy... why did you let me out here, {trainer}?",
+        "pt_br": "{sound_long}... onde a gente tá? É tão escuro e as árvores são tão sinistras... por que você me soltou aqui, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky"
+      }
+    },
+    {
+      "id": "spooky_bad_2",
+      "text": {
+        "en_us": "{sound}! Too scary! Too scary! Back in the ball! Back in the ball! (°ロ°)",
+        "pt_br": "{sound}! Medo demais! Medo demais! De volta pra pokébola! De volta pra pokébola! (°ロ°)"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky",
+        "age": "baby"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "spooky_good_1",
+      "text": {
+        "en_us": "{sound_twice}~ Oh, this place is lovely. Dark, quiet, a little creepy. Perfect.",
+        "pt_br": "{sound_twice}~ Ah, esse lugar é uma graça. Escuro, quieto, um pouco sinistro. Perfeito."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cave_bad_1",
+      "text": {
+        "en_us": "{sound}. A cave. With a ceiling. I can't fly here, {trainer}. What did you need me for?",
+        "pt_br": "{sound}. Uma caverna. Com teto. Não dá pra voar aqui, {trainer}. Pra que você precisava de mim?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "underground",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "cave_good_1",
+      "text": {
+        "en_us": "{sound}! Stone all around! You know exactly where I like to be, {trainer}!",
+        "pt_br": "{sound}! Pedra pra todo lado! Você sabe exatamente onde eu gosto de ficar, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "underground"
+      }
+    },
+    {
+      "id": "water_bad_1",
+      "text": {
+        "en_us": "{sound}! Why am I in the water, {trainer}?! Get me to dry land, quick!",
+        "pt_br": "{sound}! Por que eu tô na água, {trainer}?! Me leva pra terra firme, rápido!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "water"
+      }
+    },
+    {
+      "id": "water_good_1",
+      "text": {
+        "en_us": "{sound_twice}~ Splash! Right into the water! Best entrance ever!",
+        "pt_br": "{sound_twice}~ Splash! Direto na água! Melhor entrada de todas!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nether_bad_1",
+      "text": {
+        "en_us": "{sound}... this heat is no place for me. Please don't keep me out here long, {trainer}.",
+        "pt_br": "{sound}... esse calor não é lugar pra mim. Por favor, não me deixa aqui fora muito tempo, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "nether"
+      }
+    },
+    {
+      "id": "nether_good_1",
+      "text": {
+        "en_us": "{sound}! The Nether! Lava everywhere! Thank you, {trainer}, I've been dreaming about this!",
+        "pt_br": "{sound}! O Nether! Lava pra todo lado! Obrigad{s:o|a|e}, {trainer}, eu sonhava com isso!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "nether"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

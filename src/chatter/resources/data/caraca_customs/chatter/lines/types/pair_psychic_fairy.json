@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I can feel what everyone feels! And I can make them feel a little better! That's my magic! ✧",
+        "pt_br": "{sound}~ Consigo sentir o que todo mundo sente! E consigo fazer eles se sentirem um pouco melhor! Essa é minha magia! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fighting and Psychic barely touch me. Dragons can't touch me at all! A happy mind is a strong mind!",
+        "pt_br": "{sound}. Lutador e Psíquico mal me atingem. Dragões nem encostam! Mente feliz é mente forte!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Poison, Ghost and Steel. Things that sour feelings, haunt minds or ignore magic. Mean.",
+        "pt_br": "{sound}. Veneno, Fantasma e Aço. Coisas que azedam sentimento, assombram mente ou ignoram magia. Malvados."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My head glows when someone near me is happy. It's glowing now. Are you happy, {trainer}?",
+        "pt_br": "{sound}. Minha cabeça brilha quando alguém perto de mim tá feliz. Tá brilhando agora. Você tá feliz, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Emotions have colors. Joy is gold. Sadness is blue. Love is pink. I see all of them, all the time.",
+        "pt_br": "{sound}. Emoção tem cor. Alegria é dourada. Tristeza é azul. Amor é rosa. Vejo todas, o tempo todo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I made the grumpy Villager feel happy for a whole minute! He smiled! Then he didn't know why! Hehe~",
+        "pt_br": "{sound}~ Fiz o aldeão rabugento ficar feliz por um minuto inteiro! Ele sorriu! Depois não sabia por quê! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I danced and everyone around me started smiling! Happy feelings are contagious! ✧",
+        "pt_br": "{sound}~ Dancei e todo mundo em volta começou a sorrir! Sentimento feliz é contagiante! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Some people hide their feelings even from themselves. I can see them anyway. It's like a secret garden.",
+        "pt_br": "{sound}. Algumas pessoas escondem o que sentem até delas mesmas. Eu vejo mesmo assim. É tipo um jardim secreto."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Gentle mind, warm heart, a little sparkle. I help feelings find their way home.",
+        "pt_br": "{sound}. Mente gentil, coração quentinho, um pouco de brilho. Ajudo os sentimentos a achar o caminho de casa."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... I feel everyone's sadness too. Not just the happy things. Some days it's a lot. I still wouldn't give it up.",
+        "pt_br": "{sound}... sinto a tristeza de todo mundo também. Não só as coisas felizes. Alguns dias é muito. Mesmo assim não abriria mão."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your feelings are the prettiest color I know, {trainer}! Warm gold with a little pink! ✧",
+        "pt_br": "{sound}~ Seus sentimentos são da cor mais bonita que eu conheço, {trainer}! Dourado quentinho com um pouco de rosa! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... your feelings toward me are gray today, {trainer}. Gray is the saddest color. Can we fix it?",
+        "pt_br": "{sound}... seus sentimentos por mim tão cinza hoje, {trainer}. Cinza é a cor mais triste. A gente pode consertar?"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You felt blue this morning. I sent you a little gold. Do you feel it? That's me, hugging your heart! (◕‿◕✿)",
+        "pt_br": "{sound}~ Você tava azul hoje de manhã. Te mandei um pouco de dourado. Sente? Sou eu abraçando seu coração! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's feelings are so loud today. Angry red everywhere. My head hurts. Calm down, everybody.",
+        "pt_br": "{sound}. Os sentimentos de todo mundo tão tão altos hoje. Vermelho de raiva pra todo lado. Minha cabeça dói. Calma, gente."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I made two grumpy Villagers feel like best friends for an hour! They hugged! Then they were very confused! Hehe~",
+        "pt_br": "{sound}~ Fiz dois aldeões rabugentos se sentirem melhores amigos por uma hora! Eles se abraçaram! Depois ficaram muito confusos! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was grieving. I didn't take the sadness away. I just sat with it. Shared it. Sometimes that's all that helps.",
+        "pt_br": "{sound}. Um Pokémon tava de luto. Não tirei a tristeza. Só fiquei junto. Dividi. Às vezes é só isso que ajuda."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Joy! Sparkle! Dance! Joy! I'm spreading happiness everywhere! Catch some! ✧",
+        "pt_br": "{sound}! Alegria! Brilho! Dança! Alegria! Tô espalhando felicidade pra todo lado! Fica com um pouco! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I can change how people feel, are their feelings still theirs? I try to only nudge. Never push. It matters.",
+        "pt_br": "{sound}. Se eu consigo mudar o que as pessoas sentem, os sentimentos ainda são delas? Tento só dar um empurrãozinho. Nunca forçar. Isso importa."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Sunny day! Everyone's feelings are golden! It's like the whole world is smiling!",
+        "pt_br": "{sound}~ Dia de sol! Os sentimentos de todo mundo tão dourados! É como se o mundo inteiro tivesse sorrindo!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... rain. Everyone feels a little blue. I'll try to sprinkle some gold around. It's harder in the rain.",
+        "pt_br": "{sound}... chuva. Todo mundo fica meio azul. Vou tentar salpicar um pouco de dourado. É mais difícil na chuva."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon. Dreams are softer tonight. I'll send you a nice one, {trainer}. With flowers!",
+        "pt_br": "{sound}~ Lua cheia. Os sonhos tão mais macios hoje. Vou te mandar um bonito, {trainer}. Com flores!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Flowers everywhere! Every Pokémon here is so happy! It's all gold and pink!",
+        "pt_br": "{sound}! Flor pra todo lado! Todo Pokémon aqui tá tão feliz! É tudo dourado e rosa!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. So many feelings all at once. Some happy, some lonely. Maybe I can help a few. Can we stay a bit, {trainer}?",
+        "pt_br": "{sound}. Uma vila. Tanto sentimento de uma vez. Uns felizes, uns solitários. Talvez eu possa ajudar alguns. A gente pode ficar um pouco, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Cake! Everyone's happy around cake! It's like a little party for feelings!",
+        "pt_br": "{sound}! Bolo! Todo mundo fica feliz perto de bolo! É tipo uma festinha dos sentimentos!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello, everyone! Feeling good? Let's make it better! ✧",
+        "pt_br": "{sound}~ Oi, pessoal! Tão bem? Vamos melhorar! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got overwhelmed with good feelings and forgot to fight! Hehe~",
+        "pt_br": "{sound}~ {foe} se encheu de sentimento bom e esqueceu de lutar! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s feelings were cold and steel-gray. I couldn't reach them. That's sad.",
+        "pt_br": "{sound}... os sentimentos de {foe} eram frios e cinza feito aço. Não consegui alcançar. Isso é triste."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my glow is fading, {trainer}. Something sweet. And a kind word. Please.",
+        "pt_br": "{sound}... meu brilho tá apagando, {trainer}. Alguma coisa doce. E uma palavra gentil. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} acts tough, but {mate}'s feelings have a little pink in them. I can see it! I won't tell!",
+        "pt_br": "{sound}~ {mate} se faz de forte, mas os sentimentos de {mate} têm um pouquinho de rosa. Eu vejo! Não conto!"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Of all the colors I've ever seen, yours is my favorite, {trainer}. Stay golden! ✧",
+        "pt_br": "{sound}~ De todas as cores que eu já vi, a sua é a minha favorita, {trainer}. Continua dourad{t:o|a|e}! ✧"
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

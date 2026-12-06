@@ -1,0 +1,421 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. I don't move fast. But nothing moves me.",
+        "pt_br": "{sound}. Eu não ando rápido. Mas nada me tira do lugar."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Fire, Ice, Flying and Bug. They all crack against me sooner or later.",
+        "pt_br": "{sound}. Fogo, Gelo, Voador e Inseto. Todos racham contra mim, cedo ou tarde."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Fighting, Ground, Steel. So many weaknesses. And I'm still standing. Think about that.",
+        "pt_br": "{sound}. Água, Planta, Lutador, Terrestre, Aço. Tanta fraqueza. E eu continuo de pé. Pensa nisso."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Mountains are just big rocks with patience. I'm working on the patience part.",
+        "pt_br": "{sound}. Montanhas são só pedras grandes com paciência. Tô trabalhando na parte da paciência."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. I found a geode. Plain outside, sparkling inside. Like most good things.",
+        "pt_br": "{sound}. Achei um geodo. Simples por fora, brilhante por dentro. Como a maioria das coisas boas."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Some of my ancestors are fossils now. I hope they're comfortable. I would be.",
+        "pt_br": "{sound}. Alguns dos meus antepassados são fósseis agora. Espero que estejam confortáveis. Eu estaria."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Sat in one spot for an hour. Didn't think about anything. Very productive day.",
+        "pt_br": "{sound}. Fiquei sentad{s:o|a|e} no mesmo lugar por uma hora. Não pensei em nada. Dia muito produtivo."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. A Villager sat on me thinking I was a boulder. I let him. It was nice.",
+        "pt_br": "{sound}. Um aldeão sentou em mim achando que eu era um pedregulho. Deixei. Foi legal."
+      },
+      "when": {
+        "type": "rock"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Wind, rain, years. All of it passes over me. I stay.",
+        "pt_br": "{sound}. Vento, chuva, anos. Tudo passa por cima de mim. Eu fico."
+      },
+      "when": {
+        "type": "rock"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. Rocks last forever, {trainer}. So does whatever a rock decides to protect. I decided.",
+        "pt_br": "{sound}. Pedras duram pra sempre, {trainer}. E o que uma pedra decide proteger também. Eu decidi."
+      },
+      "when": {
+        "type": "rock",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. Lean on me when you're tired, {trainer}. I never get tired of holding things up.",
+        "pt_br": "{sound}. Se apoia em mim quando cansar, {trainer}. Eu nunca canso de segurar as coisas."
+      },
+      "when": {
+        "type": "rock",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. I'm a rock. Rocks don't do cheerful. Especially not for you. Not yet.",
+        "pt_br": "{sound}. Eu sou uma pedra. Pedra não faz alegria. Principalmente não pra você. Ainda não."
+      },
+      "when": {
+        "type": "rock",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. I warmed up in the sun all afternoon. Sit against me tonight, {trainer}. Stone holds heat for hours.",
+        "pt_br": "{sound}. Esquentei no sol a tarde toda. Encosta em mim hoje à noite, {trainer}. Pedra guarda calor por horas."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Don't ask me to smile. It's not that I can't. It's that I'd crack.",
+        "pt_br": "{sound}. Não me pede pra sorrir. Não é que eu não consiga. É que eu racharia."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I pretended to be part of the wall. The Villager leaned on me and I moved. He screamed. Hehe.",
+        "pt_br": "{sound}. Fingi que era parte da parede. O aldeão se encostou em mim e eu me mexi. Ele gritou. Hehe."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I sit at the edge of the stream so the little Pokémon can cross on my back. They don't even say thanks. That's fine.",
+        "pt_br": "{sound}. Fico na beira do riacho pros Pokémon pequenos atravessarem nas minhas costas. Nem agradecem. Tudo bem."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Rolling downhill is the fastest a rock can go! Wheee! Out of the way, {trainer}!",
+        "pt_br": "{sound}! Rolar morro abaixo é o mais rápido que uma pedra consegue ir! Uhuul! Sai da frente, {trainer}!"
+      },
+      "when": {
+        "type": "rock",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. I'm made of older stones. Someday I'll be part of newer ones. I don't mind. That's how stone lives.",
+        "pt_br": "{sound}. Eu sou feit{s:o|a|e} de pedras mais velhas. Um dia vou fazer parte de pedras mais novas. Não me importo. É assim que pedra vive."
+      },
+      "when": {
+        "type": "rock",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}... I tried to roll down the hill and got stuck in the mud. Rocks shouldn't get stuck! (｡•́︿•̀｡)",
+        "pt_br": "{sound}... tentei rolar morro abaixo e fiquei atolad{s:o|a|e} na lama. Pedra não devia atolar! (｡•́︿•̀｡)"
+      },
+      "when": {
+        "type": "rock",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Mountains taught me to wait. Rivers taught me that even waiting wears you down. I wait anyway.",
+        "pt_br": "{sound_long}. As montanhas me ensinaram a esperar. Os rios me ensinaram que até esperar desgasta. Espero mesmo assim."
+      },
+      "when": {
+        "type": "rock",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Rain seeps into my cracks. Heavy. Cold. Rocks shouldn't feel soggy.",
+        "pt_br": "{sound}. A chuva entra nas minhas rachaduras. Pesada. Fria. Pedra não devia ficar encharcada."
+      },
+      "when": {
+        "type": "rock",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}~ Warm sun on warm stone. Wake me when it sets, {trainer}.",
+        "pt_br": "{sound}~ Sol quente em pedra quente. Me acorda quando ele se pôr, {trainer}."
+      },
+      "when": {
+        "type": "rock",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Caves feel like family. Walls, ceiling, floor, all relatives.",
+        "pt_br": "{sound}. Cavernas parecem família. Paredes, teto, chão, todos parentes."
+      },
+      "when": {
+        "type": "rock",
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Stone peaks, open cliffs. This whole range is my family tree.",
+        "pt_br": "{sound}. Picos de pedra, penhascos abertos. Essa cordilheira toda é minha árvore genealógica."
+      },
+      "when": {
+        "type": "rock",
+        "biome": [
+          "mountain",
+          "hill",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Crystals nearby. The fancy relatives. They never visit.",
+        "pt_br": "{sound}. Cristais aqui perto. Os parentes chiques. Nunca vêm visitar."
+      },
+      "when": {
+        "type": "rock",
+        "block": [
+          "gems",
+          "amethyst"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Water. Slowly, over years, it'll eat any stone. Keep it away from me, {trainer}.",
+        "pt_br": "{sound}. Água. Devagar, ao longo dos anos, ela desgasta qualquer pedra. Mantém ela longe de mim, {trainer}."
+      },
+      "when": {
+        "type": "rock",
+        "block": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. Solid ground. Good. I'll stand here. Tell me when to move.",
+        "pt_br": "{sound}. Saí. Chão firme. Ótimo. Vou ficar aqui. Me avisa quando for pra mexer."
+      },
+      "when": {
+        "type": "rock",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} hit me a lot. I didn't move. That's the whole strategy.",
+        "pt_br": "{sound}. {foe} me acertou bastante. Eu não me mexi. Essa é a estratégia toda."
+      },
+      "when": {
+        "type": "rock",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} found my cracks. Every rock has them. I'll fill mine in.",
+        "pt_br": "{sound}... {foe} achou minhas rachaduras. Toda pedra tem. Vou preencher as minhas."
+      },
+      "when": {
+        "type": "rock",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I'm chipped all over, {trainer}. Still here. Just smaller.",
+        "pt_br": "{sound}... tô lascad{s:o|a|e} inteir{s:o|a|e}, {trainer}. Ainda aqui. Só menor."
+      },
+      "when": {
+        "type": "rock",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "lines": [
+    {
+      "id": "toxic_1",
+      "text": {
+        "en_us": "Don't touch that plant, {trainer}. Trust me, I know poison. {sound}.",
+        "pt_br": "Não encosta nessa planta, {trainer}. Confia em mim, eu entendo de veneno. {sound}."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "swamp_1",
+      "text": {
+        "en_us": "This swamp smells lovely. What, {trainer}? It does! {sound}~",
+        "pt_br": "Esse pântano tem um cheiro ótimo. Que foi, {trainer}? Tem sim! {sound}~"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "misunderstood_1",
+      "text": {
+        "en_us": "People think poison types are mean. We're just, {trainer}... misunderstood. {sound}~",
+        "pt_br": "As pessoas acham que tipo Venenoso é malvado. {trainer}, a gente só é... incompreendido. {sound}~"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "careful_1",
+      "text": {
+        "en_us": "When I get too excited, my skin starts to ooze. Give me a step of space when I'm happy, {trainer}. {sound}.",
+        "pt_br": "Quando eu fico animad{s:o|a|e} demais, minha pele começa a soltar veneno. Me dá um passinho de espaço quando eu tô feliz, {trainer}. {sound}."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... Mushrooms around here? Some are tasty. Some... not for you, {trainer}.",
+        "pt_br": "{sound_long}... Cogumelos por aqui? Alguns são gostosos. Alguns... não são pra você, {trainer}."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "I'm careful with my poison around friends. I promise. {sound}.",
+        "pt_br": "Eu tomo cuidado com meu veneno perto dos amigos. Prometo. {sound_long}~"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Don't worry, I only use my poison on opponents, {trainer}. Never on friends.",
+        "pt_br": "{sound}. Relaxa, só uso meu veneno nos oponentes, {trainer}. Nunca nos amigos."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Psychic and ground types give me trouble. {sound}... I keep my distance.",
+        "pt_br": "Tipo Psíquico e Terra me dão trabalho. {sound}... Eu mantenho distância."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ This swamp is so cozy. Smells like home.",
+        "pt_br": "{sound}~ Esse pântano é tão aconchegante. Tem cheiro de casa."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Fairy types hate me. The feeling is mutual. {sound}. Hehe.",
+        "pt_br": "Tipo Fada me odeia. O sentimento é mútuo. {sound}. Hehe."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "grumpy",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! {move:toxic}! {move:sludgebomb}! Okay, I'll calm down.",
+        "pt_br": "{sound}! {move:toxic}! {move:sludgebomb}! Tá, vou me acalmar."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I know which mushrooms are safe and which ones aren't. {sound}. Ask me first.",
+        "pt_br": "Eu sei quais cogumelos são seguros e quais não são. {sound}. Me pergunta antes."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. People wrinkle their noses at me. Their loss.",
+        "pt_br": "{sound}. As pessoas torcem o nariz pra mim. Azar delas."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "My poison keeps the bugs away from you, {trainer}. You're welcome. {sound}~",
+        "pt_br": "Meu veneno afasta os insetos de você, {trainer}. De nada. {sound}~"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}. Purple is the best color. Don't argue, {trainer}.",
+        "pt_br": "{sound_twice}. Roxo é a melhor cor. Não discute, {trainer}."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Clean water makes me feel funny. I prefer a bit of muck. {sound}.",
+        "pt_br": "Água limpa me deixa estranh{s:o|a|e}. Prefiro uma lamazinha. {sound}."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. A little venom goes a long way. Patience wins.",
+        "pt_br": "{sound}. Um pouco de veneno vai longe. A paciência vence."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I'm misunderstood. Under all this toxin, I'm a softie. {sound}~",
+        "pt_br": "Eu sou incompreendid{s:o|a|e}. Debaixo de toda essa toxina, sou um docinho. {sound}~"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}! Steel types are immune to my poison. Not fair!",
+        "pt_br": "{sound}! Tipo Aço é imune ao meu veneno. Não é justo!"
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I cleaned up a polluted pond by eating the gunk. {sound}. Tasty, {trainer}? ...Not really. Worth it, though.",
+        "pt_br": "Limpei uma lagoa poluída comendo a sujeira. {sound}. Delícia, {trainer}? ...Nem tanto. Mas valeu a pena."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}~ You never treated me like I was dangerous. Thank you, {trainer}.",
+        "pt_br": "{sound}~ Você nunca me tratou como se eu fosse perigos{s:o|a|e}. Obrigad{s:o|a|e}, {trainer}."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

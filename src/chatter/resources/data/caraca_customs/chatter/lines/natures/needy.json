@@ -1,0 +1,454 @@
+{
+  "lines": [
+    {
+      "id": "close_1",
+      "text": {
+        "en_us": "You're not going to leave me behind, right, {trainer}? Right? {sound}...",
+        "pt_br": "Você não vai me deixar pra trás, né, {trainer}? Né? {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "close_2",
+      "text": {
+        "en_us": "Walk a little slower so I can stay next to you, {trainer}... {sound_long}~",
+        "pt_br": "Anda um pouquinho mais devagar pra eu ficar do seu lado, {trainer}... {sound_long}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "look_1",
+      "text": {
+        "en_us": "{trainer}... {trainer}... are you looking at me? Look at me! {sound}!",
+        "pt_br": "{trainer}... {trainer}... você tá olhando pra mim? Olha pra mim! {sound}!"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "miss_1",
+      "text": {
+        "en_us": "I missed you while I was in the ball, {trainer}. A lot. {sound_long}...",
+        "pt_br": "Senti sua falta enquanto tava na pokébola, {trainer}. Muita. {sound_long}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "other_1",
+      "text": {
+        "en_us": "You've been spending a lot of time with the others, {trainer}... Do you still like me? {sound}.",
+        "pt_br": "Você tem passado muito tempo com os outros, {trainer}... Ainda gosta de mim? {sound}."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "pat_1",
+      "text": {
+        "en_us": "A pat on the head would make me very happy right now. Just saying. {sound}.",
+        "pt_br": "Um carinho na cabeça me deixaria muito feliz agora. Só dizendo. {sound}."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "Promise we'll always be together, {trainer}? Pinky promise? {sound}~",
+        "pt_br": "Promete que a gente vai ficar sempre junto, {trainer}? Jura de dedinho? {sound}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "alone_1",
+      "text": {
+        "en_us": "Nobody ever notices me... {sound}...",
+        "pt_br": "Ninguém nunca repara em mim... {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... {trainer}, you looked at the other Pokémon for a long time... I was counting.",
+        "pt_br": "{sound_long}... {trainer}, você olhou pros outros Pokémon por muito tempo... eu tava contando."
+      },
+      "when": {
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Can I stay out of the ball a little longer, {trainer}? Just a little? {sound}...",
+        "pt_br": "Posso ficar fora da pokébola mais um pouquinho, {trainer}? Só um pouquinho? {sound}..."
+      },
+      "when": {
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "Say my name, {trainer}. Just once. ...Thank you. {sound}~",
+        "pt_br": "Fala meu nome, {trainer}. Só uma vez. ...Obrigad{s:o|a|e}. {sound}~"
+      },
+      "when": {
+        "nature": "needy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "I'll be really, really good today. {trainer}, will you be proud of me? {sound_long}~",
+        "pt_br": "Eu vou me comportar muito, muito bem hoje. {trainer}, você vai ter orgulho de mim? {sound_long}~"
+      },
+      "when": {
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}... you were quiet for a while, {trainer}. Are you mad at me? (・_・;)",
+        "pt_br": "{sound}... você ficou quiet{t:o|a|e} um tempão, {trainer}. Tá brav{t:o|a|e} comigo? (・_・;)"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{trainer}, can I walk right next to you? Like, RIGHT next to you? {sound}~",
+        "pt_br": "{trainer}, posso andar bem do seu lado? Tipo, BEM do seu lado? {sound}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound_long}... the other Pokémon got a pat. Can I have one too, {trainer}? (｡•́︿•̀｡)",
+        "pt_br": "{sound_long}... o outro Pokémon ganhou carinho. Posso ganhar também, {trainer}? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Don't put me in the PC, okay, {trainer}? Promise? {sound}...",
+        "pt_br": "Não me coloca no PC, tá, {trainer}? Promete? {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}! Look at me! I did a thing! {trainer}, did you see? Did you?",
+        "pt_br": "{sound}! Olha pra mim! Eu fiz uma coisa! {trainer}, você viu? Viu?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I counted how many times you said my name today, {trainer}. Three. {sound}. Can we make it four?",
+        "pt_br": "Contei quantas vezes você falou meu nome hoje, {trainer}. Três. {sound}. Dá pra fazer quatro?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... when you're far away, my chest feels tight, {trainer}. Stay close?",
+        "pt_br": "{sound}... quando você tá longe, meu coração aperta, {trainer}. Fica pertinho?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{trainer}, am I your favorite? You don't have to say it. Just nod. {sound}~",
+        "pt_br": "{trainer}, eu sou seu favorito? Não precisa falar. Só balança a cabeça. {sound}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}... I'll be extra good if you let me sleep next to you, {trainer}.",
+        "pt_br": "{sound_twice}... vou me comportar muito se você me deixar dormir do seu lado, {trainer}."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "You looked at a wild Pokémon like you wanted to catch it, {trainer}. Am I not enough? {sound}...",
+        "pt_br": "Você olhou pra um Pokémon selvagem como se quisesse capturar, {trainer}. Eu não basto? {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ Hold me for just a second. Okay, two seconds. Ten. (っ˘̩╭╮˘̩)っ",
+        "pt_br": "{sound}~ Me segura só um segundinho. Tá, dois segundos. Dez. (っ˘̩╭╮˘̩)っ"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I get nervous when I can't see you, {trainer}. Can you hold a torch so I can find you in the dark? {sound}...",
+        "pt_br": "Fico nervos{s:o|a|e} quando não te vejo, {trainer}. Segura uma tocha pra eu te achar no escuro? {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}... did I do well in that battle, {trainer}? Really well? Tell me again.",
+        "pt_br": "{sound}... eu fui bem naquela batalha, {trainer}? Bem mesmo? Fala de novo."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Let's never fight, okay, {trainer}? I mean us. Battles are fine. {sound}.",
+        "pt_br": "{trainer}, vamos nunca brigar, tá? Eu digo nós dois. Batalha pode. {sound}."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_long}~ You're here, {trainer}. Good. I just needed to check.",
+        "pt_br": "{sound_long}~ Você tá aqui, {trainer}. Que bom. Eu só precisava conferir."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "I brought you a flower so you'd smile at me, {trainer}. {sound}~ Is it working?",
+        "pt_br": "Trouxe uma flor pra você sorrir pra mim, {trainer}. {sound}~ Tá funcionando?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}... if you get a new Pokémon, will you still play with me, {trainer}?",
+        "pt_br": "{sound}... se você pegar um Pokémon novo, ainda vai brincar comigo, {trainer}?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "Talk to me! About anything! I like your voice, {trainer}. {sound_twice}!",
+        "pt_br": "Conversa comigo! Sobre qualquer coisa! Gosto da sua voz, {trainer}. {sound_twice}!"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "I don't like goodbyes. Even when you just step inside a house for a second, {trainer}. {sound}...",
+        "pt_br": "Não gosto de despedida. Nem quando você só entra numa casa por um segundo, {trainer}. {sound}..."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I'll follow you everywhere, {trainer}. Even if you tell me not to. Especially then. {sound}~",
+        "pt_br": "{trainer}, vou te seguir pra todo lado. Mesmo se você mandar eu não ir. Principalmente aí. {sound}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}~ A pat for me, a pat for you, {trainer}. Fair is fair! (*´▽`*)",
+        "pt_br": "{sound}~ Um carinho pra mim, um carinho pra você, {trainer}. Justo é justo! (*´▽`*)"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": [
+          "dark",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "I'm not jealous of the others. I just want to be first. Always. {sound}.",
+        "pt_br": "Não tenho ciúme dos outros. Só quero ser {s:o|a|e} primeir{s:o|a|e}. Sempre. {sound}."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}... I'll wait here. But come back soon. Very soon. {trainer}, now?",
+        "pt_br": "{sound}... vou esperar aqui. Mas volta logo. Bem logo. {trainer}, agora?"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "You're the best thing that ever happened to me, {trainer}. Am I that for you? {sound}~",
+        "pt_br": "Você é a melhor coisa que já me aconteceu, {trainer}. Eu sou isso pra você? {sound}~"
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound_long}... please don't forget about me, {trainer}. Never ever.",
+        "pt_br": "{sound_long}... por favor não esquece de mim, {trainer}. Nunca nunquinha."
+      },
+      "when": {
+        "nature": "needy",
+        "not_type": "dark"
+      }
+    }
+  ]
+}

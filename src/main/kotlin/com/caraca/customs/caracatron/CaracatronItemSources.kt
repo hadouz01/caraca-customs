@@ -10,12 +10,14 @@ import com.cobblemon.mod.common.item.crafting.CookingPotRecipe
 import com.cobblemon.mod.common.item.crafting.CookingPotRecipeBase
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents
 import net.minecraft.core.HolderLookup
+import net.minecraft.core.component.DataComponents
 import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.core.registries.Registries
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.server.MinecraftServer
 import net.minecraft.tags.BiomeTags
 import net.minecraft.world.item.crafting.CraftingRecipe
+import net.minecraft.world.item.crafting.Ingredient
 import net.minecraft.world.item.crafting.Recipe
 import net.minecraft.world.item.crafting.RecipeHolder
 import net.minecraft.world.item.crafting.RecipeType
@@ -25,15 +27,16 @@ import net.minecraft.world.item.crafting.ShapedRecipe
  * Works out how to get the items of the Caracatron's snack tab and materials page. It runs on the server, since
  * Cobblemon doesn't send berry spawn rules to the client.
  * Berries list the Overworld biomes their groves grow in and the berries that mutate into them. Every item also gets
- * every recipe making it, the main one first, from a recipe index rebuilt on every datapack reload.
- * the first recipe making it, crafting table first, from a recipe index rebuilt on every datapack reload.
+ * every recipe making it, the main one first, from a recipe index rebuilt on every datapack reload. Smithing table and
+ * modded recipe types are read through [CaracatronRecipeParts].
  *
  * @author hadouz01
- * @since 1.23.0
+ * @since 1.7.4
  */
 object CaracatronItemSources {
 
     private const val GRID_SIZE = 3
+    private const val MAX_ALTERNATIVES = 128
 
     private var recipes: Map<ResourceLocation, List<Recipe<*>>>? = null
 
@@ -46,7 +49,7 @@ object CaracatronItemSources {
     }
 
     /**
-     * Builds the sources of the given items.
+     * Builds where each of these items comes from.
      *
      * @param items Item identifiers, in the order they're sent.
      * @param server Running server, for its biomes and recipes.
@@ -63,15 +66,25 @@ object CaracatronItemSources {
      * their first item.
      *
      * @param recipe Any recipe.
+     * @param registries Registries of the running server.
      * @return The ingredients and their counts.
      */
-    fun ingredientsOf(recipe: Recipe<*>): List<CaracatronSnackIngredient> {
+    fun ingredientsOf(recipe: Recipe<*>, registries: HolderLookup.Provider): List<CaracatronSnackIngredient> {
         val counts = linkedMapOf<ResourceLocation, Int>()
-        recipe.ingredients
-            .filterNot { it.isEmpty }
-            .mapNotNull { ingredient -> ingredient.items.firstOrNull()?.let { BuiltInRegistries.ITEM.getKey(it.item) } }
-            .forEach { counts.merge(it, 1, Int::plus) }
-        return counts.map { (item, count) -> CaracatronSnackIngredient(item, count) }
+        val foods = HashSet<ResourceLocation>()
+        CaracatronRecipeParts.ingredientsOf(recipe, registries).filterNot { it.isEmpty }.forEach { ingredient ->
+            val first = ingredient.items.firstOrNull()?.let { BuiltInRegistries.ITEM.getKey(it.item) } ?: return@forEach
+            counts.merge(first, 1, Int::plus)
+            if (onlyFoods(ingredient)) foods += first
+        }
+        return counts.map { (item, count) -> CaracatronSnackIngredient(item, count, item in foods) }
+    }
+
+    private fun onlyFoods(ingredient: Ingredient): Boolean = ingredient.items.size > 1 && ingredient.items.count { it.has(DataComponents.FOOD) } * 2 > ingredient.items.size
+
+    private fun alternativesOf(ingredient: Ingredient): List<ResourceLocation> {
+        if (ingredient.isEmpty || ingredient.items.size < 2) return emptyList()
+        return ingredient.items.map { BuiltInRegistries.ITEM.getKey(it.item) }.distinct().take(MAX_ALTERNATIVES)
     }
 
     private fun sourceOf(item: ResourceLocation, recipes: List<Recipe<*>>, server: MinecraftServer): CaracatronItemSource {
@@ -94,36 +107,46 @@ object CaracatronItemSources {
      * @param registries Registries of the running server, read for the result.
      */
     fun recipeOf(recipe: Recipe<*>, registries: HolderLookup.Provider): CaracatronRecipe {
-        val (width, grid) = gridOf(recipe)
+        val (width, grid, alternatives) = gridOf(recipe, registries)
         val type = BuiltInRegistries.RECIPE_TYPE.getKey(recipe.type)?.toString().orEmpty()
-        val count = runCatching { recipe.getResultItem(registries).count }.getOrDefault(1).coerceAtLeast(1)
-        return CaracatronRecipe(type, ingredientsOf(recipe), width, grid, count)
+        val count = CaracatronRecipeParts.resultOf(recipe, registries).count.coerceAtLeast(1)
+        return CaracatronRecipe(type, ingredientsOf(recipe, registries), width, grid, count, alternatives)
     }
 
     /**
      * Lays a recipe out as a grid. Crafting table and Campfire Pot recipes always fill a 3 × 3 grid: shaped ones keep
      * their layout from the top left, shapeless ones fill it in order. Other recipes list their ingredients in rows of 3,
-     * so a furnace recipe is a single slot. Tag ingredients show their first item.
+     * so a furnace recipe is a single slot and a smithing table one is a row of three. Tag ingredients show their first item, and the slot also carries every item it accepts so the client can go through them.
      *
      * @return The grid's width and its slots, row by row.
      */
-    private fun gridOf(recipe: Recipe<*>): Pair<Int, List<ResourceLocation?>> {
-        val slots = recipe.ingredients.map { ingredient ->
+    private fun gridOf(recipe: Recipe<*>, registries: HolderLookup.Provider): Triple<Int, List<ResourceLocation?>, List<List<ResourceLocation>>> {
+        val ingredients = CaracatronRecipeParts.ingredientsOf(recipe, registries)
+        val slots = ingredients.map { ingredient ->
             if (ingredient.isEmpty) null else ingredient.items.firstOrNull()?.let { BuiltInRegistries.ITEM.getKey(it.item) }
         }
+        val alternatives = ingredients.map(::alternativesOf)
         if (recipe !is CraftingRecipe && recipe !is CookingPotRecipeBase) {
-            val filled = slots.filterNotNull()
-            return filled.size.coerceIn(1, GRID_SIZE) to filled
+            val filled = slots.indices.filter { slots[it] != null }
+            return Triple(filled.size.coerceIn(1, GRID_SIZE), filled.map { slots[it] }, filled.map { alternatives[it] })
         }
 
         val grid = arrayOfNulls<ResourceLocation>(GRID_SIZE * GRID_SIZE)
+        val grouped = Array(grid.size) { emptyList<ResourceLocation>() }
         val shapedWidth = shapedWidthOf(recipe)
         if (shapedWidth > 0) {
-            slots.forEachIndexed { index, slot -> grid[index / shapedWidth * GRID_SIZE + index % shapedWidth] = slot }
+            slots.indices.forEach { index ->
+                val place = index / shapedWidth * GRID_SIZE + index % shapedWidth
+                grid[place] = slots[index]
+                grouped[place] = alternatives[index]
+            }
         } else {
-            slots.filterNotNull().take(grid.size).forEachIndexed { index, slot -> grid[index] = slot }
+            slots.indices.filter { slots[it] != null }.take(grid.size).forEachIndexed { place, index ->
+                grid[place] = slots[index]
+                grouped[place] = alternatives[index]
+            }
         }
-        return GRID_SIZE to grid.toList()
+        return Triple(GRID_SIZE, grid.toList(), grouped.toList())
     }
 
     private fun shapedWidthOf(recipe: Recipe<*>): Int = when (recipe) {
@@ -145,7 +168,7 @@ object CaracatronItemSources {
     }
 
     /**
-     * Pairs of berries that mutate into the given one, each pair listed once whatever berry holds the mutation.
+     * Pairs of berries that mutate into this one, each pair listed once whatever berry holds the mutation.
      */
     private fun mutationsInto(result: Berry): List<Pair<ResourceLocation, ResourceLocation>> {
         return Berries.all()
@@ -156,12 +179,20 @@ object CaracatronItemSources {
             .distinct()
     }
 
+    /**
+     * Items of the berries that grow naturally in the world, the ones with any spawn condition. The others only come from
+     * mutations.
+     */
+    fun naturalBerries(): Set<ResourceLocation> {
+        return Berries.all().filter { it.spawnConditions.isNotEmpty() }.mapTo(HashSet()) { itemOf(it.identifier) }
+    }
+
     private fun itemOf(berry: ResourceLocation): ResourceLocation {
         return Berries.getByIdentifier(berry)?.item()?.let { BuiltInRegistries.ITEM.getKey(it) } ?: berry
     }
 
     /**
-     * Gets the first recipe making each of the given items, from the recipe index.
+     * Gets the first recipe making each of these items, from the recipe index.
      *
      * @return Each item that has a recipe, mapped to it.
      */
@@ -183,9 +214,9 @@ object CaracatronItemSources {
             { it.id().toString() }
         )
         return server.recipeManager.recipes
-            .filter { holder -> holder.value().ingredients.any { !it.isEmpty } }
+            .filter { holder -> CaracatronRecipeParts.ingredientsOf(holder.value(), registries).any { !it.isEmpty } }
             .mapNotNull { holder ->
-                val result = runCatching { holder.value().getResultItem(registries) }.getOrNull()?.takeUnless { it.isEmpty }
+                val result = CaracatronRecipeParts.resultOf(holder.value(), registries).takeUnless { it.isEmpty }
                     ?: return@mapNotNull null
                 BuiltInRegistries.ITEM.getKey(result.item) to holder
             }

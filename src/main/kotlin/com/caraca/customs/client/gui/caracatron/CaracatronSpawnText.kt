@@ -2,12 +2,14 @@ package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.customs.network.CaracatronSpawnEntry
 import com.caraca.customs.network.CaracatronSpawnInfoPayload
+import com.caraca.customs.util.Names
 import net.minecraft.ChatFormatting
 import net.minecraft.client.gui.Font
 import net.minecraft.network.chat.Component
 import net.minecraft.network.chat.MutableComponent
 import net.minecraft.resources.ResourceLocation
 import net.minecraft.util.FormattedCharSequence
+import net.minecraft.world.level.block.state.BlockState
 import java.util.Locale
 
 /**
@@ -16,15 +18,20 @@ import java.util.Locale
  * @property text Text of the line.
  * @property color Text color.
  * @property item Item icon drawn at the start of the line, spanning it and the next one.
- * @property indented Whether the text starts after the icon column ([ICON_INDENT]).
+ * @property indented Whether the text starts after the icon column ([indent]).
  * @property textOffset How far down the text is drawn, in font units. [HALF_LINE] centers a single line on its icon.
  * @property link Drops page item the line belongs to, underlined on hover and searched on click.
  * @property grid Recipe grid drawn from the line down, over the empty lines after it, centered on the panel.
  * @property centered Whether the text is centered on the panel.
  * @property stages Growth stages drawn from the line down, over the empty lines after it.
+ * @property icons Item icons drawn right after the text, joined by " + ", like the berries of a mutation.
+ * @property block Block drawn at the start of the line, like a plant harvested with a right click.
+ * @property indent Where the text starts when [indented], in font units.
+ * @property blockArea Height kept for the [block], in font units.
+ * @property evolution Evolution drawn from the line down as two species slots, over the empty lines after it.
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 data class CaracatronInfoLine(
     val text: FormattedCharSequence,
@@ -35,7 +42,12 @@ data class CaracatronInfoLine(
     val link: ResourceLocation? = null,
     val grid: CaracatronRecipeGrid? = null,
     val centered: Boolean = false,
-    val stages: CaracatronGrowthStages? = null
+    val stages: CaracatronGrowthStages? = null,
+    val icons: List<ResourceLocation> = emptyList(),
+    val block: BlockState? = null,
+    val indent: Int = ICON_INDENT,
+    val blockArea: Int = 0,
+    val evolution: CaracatronEvolutionPair? = null
 ) {
 
     companion object {
@@ -43,6 +55,12 @@ data class CaracatronInfoLine(
          * Width of the icon column, in font units: the 16 unit icon and a small gap.
          */
         const val ICON_INDENT = 20
+
+        /**
+         * Width of a [block] icon, in font units, and of its column: the icon and a small gap.
+         */
+        const val BLOCK_ICON_SIZE = 20
+        const val BLOCK_INDENT = 24
 
         /**
          * Half the 10 font unit line height, moving a single line of text to the middle of a two line icon.
@@ -59,7 +77,7 @@ data class CaracatronInfoLine(
  * identifier (`#cobblemon:is_forest` becomes "Forest").
  *
  * @author hadouz01
- * @since 1.12.0
+ * @since 1.7.0
  */
 object CaracatronSpawnText {
 
@@ -113,7 +131,7 @@ object CaracatronSpawnText {
             info.firstTier == 0 -> out.add(tr("info.never"), LOCKED_COLOR)
             info.firstTier > shownTier -> out.add(tr("info.locked", bold(CaracatronScreen.roman(info.firstTier))), LOCKED_COLOR)
             else -> {
-                val rate = bold("${number(info.tierMultiplier)}x")
+                val rate = bold("${number(info.tierMultiplier.toDouble())}x")
                 out.add(tr("info.rate", bold(CaracatronScreen.roman(info.firstTier)), rate), TITLE_COLOR)
             }
         }
@@ -182,7 +200,7 @@ object CaracatronSpawnText {
         val title = Component.translatableWithFallback("$KEY.position.${entry.position}", readable(entry.position))
             .withStyle(ChatFormatting.BOLD)
         if (entry.isHerd) title.append(" · ").append(tr("info.herd"))
-        return title.append(" · ").append(tr("info.weight", number(entry.weight)))
+        return title.append(" · ").append(tr("info.weight", number(entry.weight.toDouble())))
     }
 
     private fun heightLine(entry: CaracatronSpawnEntry): Component? = when {
@@ -220,12 +238,7 @@ object CaracatronSpawnText {
      * Makes an identifier path readable, so `is_snowy_forest` becomes "Snowy Forest".
      */
     internal fun readable(path: String): String {
-        return path.substringAfterLast('/')
-            .removePrefix("is_")
-            .removePrefix("has_")
-            .split('_', '-')
-            .filter { it.isNotEmpty() }
-            .joinToString(" ") { word -> word.replaceFirstChar { it.titlecase(Locale.ROOT) } }
+        return Names.titleCase(path.substringAfterLast('/').removePrefix("is_").removePrefix("has_"))
     }
 
     /**
@@ -243,10 +256,17 @@ object CaracatronSpawnText {
     /**
      * Writes a number with up to two decimals and no trailing zeros, like `10` or `0.25`.
      */
-    internal fun number(value: Float): String {
-        if (value % 1.0f == 0.0f) return value.toInt().toString()
+    internal fun number(value: Double): String {
         return String.format(Locale.ROOT, "%.2f", value).trimEnd('0').trimEnd('.')
     }
+
+    /**
+     * Writes a percentage the same way as [number], like `2.5%` or `100%`.
+     *
+     * @param value Percentage, from 0 to 100.
+     */
+    internal fun percent(value: Double): String = number(value) + "%"
+
 
     private fun tr(key: String, vararg args: Any): MutableComponent = Component.translatable("$KEY.$key", *args)
 }

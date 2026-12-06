@@ -1,0 +1,338 @@
+{
+  "lines": [
+    {
+      "id": "m_01",
+      "text": {
+        "en_us": "{sound}~ {mate} snores inside the Poké Ball. I can hear it from mine. Don't tell {mate} I said that.",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} ronca dentro da pokébola. Dá pra ouvir da minha. Não conta pr{m:o|a|o} {mate} que eu falei."
+      }
+    },
+    {
+      "id": "m_02",
+      "text": {
+        "en_us": "{sound}. {mate} and I had a race earlier. I won. ...Don't ask {mate}.",
+        "pt_br": "{sound}. Eu e {m:o|a|o} {mate} apostamos corrida mais cedo. Eu ganhei. ...Não pergunta pr{m:o|a|o} {mate}."
+      },
+      "when": {
+        "moves": "walk",
+        "mate_moves": "walk"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_03",
+      "text": {
+        "en_us": "{sound}~ I like having {mate} on the team. We cover each other's weak spots.",
+        "pt_br": "{sound}~ Gosto de ter {m:o|a|o} {mate} no time. Um cobre o ponto fraco do outro."
+      }
+    },
+    {
+      "id": "m_04",
+      "text": {
+        "en_us": "{sound}! {mate} found a shiny pebble and gave it to me! I'm keeping it forever!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} achou uma pedrinha brilhante e me deu de presente! Vou guardar pra sempre!"
+      }
+    },
+    {
+      "id": "m_05",
+      "text": {
+        "en_us": "{sound}. {mate} keeps talking to me. All day. I'm going to start charging berries for it.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} não para de falar comigo. O dia todo. Vou começar a cobrar em frutas."
+      },
+      "when": {
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "m_06",
+      "text": {
+        "en_us": "{sound}~ I hugged {mate} this morning. {mate} pretended not to like it. {mate} liked it.",
+        "pt_br": "{sound}~ Abracei {m:o|a|o} {mate} hoje de manhã. {m:Ele|Ela|Ele} fingiu que não gostou. {m:Ele|Ela|Ele} gostou."
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "m_07",
+      "text": {
+        "en_us": "{sound}... you've been tossing a lot of berries to {mate}. I like berries too, you know.",
+        "pt_br": "{sound}... você tem jogado muita fruta pr{m:o|a|o} {mate}. Eu também gosto de fruta, sabia?"
+      },
+      "when": {
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "m_08",
+      "text": {
+        "en_us": "{sound}~ {mate} carried me across the river! {mate} is my hero! (◕‿◕✿)",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} me levou pro outro lado do rio! {m:Ele é meu herói|Ela é minha heroína|Ele é meu herói}! (◕‿◕✿)"
+      },
+      "when": {
+        "age": "baby"
+      }
+    },
+    {
+      "id": "m_09",
+      "text": {
+        "en_us": "{sound_long}. {mate} reminds me of myself in my youth. Restless, brave, a little foolish. Fine qualities, in measure.",
+        "pt_br": "{sound_long}. {m:O|A|O} {mate} me lembra de mim mesm{s:o|a|o} na juventude. Inquiet{m:o|a|o}, corajos{m:o|a|o}, um pouco tol{m:o|a|o}. Boas qualidades, na medida certa."
+      },
+      "when": {
+        "age": "elder"
+      }
+    },
+    {
+      "id": "m_10",
+      "text": {
+        "en_us": "{sound}! {mate} knows SO many stories! Ask {mate} about the old days! Actually, don't. It takes hours.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} sabe MUITA história! Pergunta pr{m:o|a|o} {mate} dos velhos tempos! Na verdade, não pergunta. Leva horas."
+      },
+      "when": {
+        "age": "child",
+        "mate_age": "elder"
+      }
+    },
+    {
+      "id": "m_11",
+      "text": {
+        "en_us": "{sound_long}. Little {mate} asked me why the sky is blue. I answered. Then why the answer. Then why that. Ah, youth.",
+        "pt_br": "{sound_long}. {m:O|A|O} pequen{m:o|a|o} {mate} me perguntou por que o céu é azul. Respondi. Depois, o porquê da resposta. Depois, o porquê disso. Ah, a juventude."
+      },
+      "when": {
+        "age": "elder",
+        "mate_age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "m_12",
+      "text": {
+        "en_us": "{sound}. Keep an eye on {mate}, {trainer}. Little ones wander off. I'll help.",
+        "pt_br": "{sound}. Fica de olho n{m:o|a|o} {mate}, {trainer}. Os pequenos se perdem fácil. Eu ajudo."
+      },
+      "when": {
+        "mate_age": "baby",
+        "age": [
+          "adult",
+          "elder"
+        ]
+      }
+    },
+    {
+      "id": "m_13",
+      "text": {
+        "en_us": "Hehe, I hid {mate}'s favorite berry. Let's see how long until {mate} notices. {sound}.",
+        "pt_br": "Hehe, escondi a fruta favorita d{m:o|a|o} {mate}. Vamos ver quanto tempo leva pra {m:ele|ela|ele} perceber. {sound}."
+      },
+      "when": {
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_14",
+      "text": {
+        "en_us": "{sound}... {mate} makes a great pillow. Don't tell {mate}. (zzz)",
+        "pt_br": "{sound}... {m:o|a|o} {mate} é um ótimo travesseiro. Não conta pr{m:o|a|o} {mate}. (zzz)"
+      },
+      "when": {
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "m_15",
+      "text": {
+        "en_us": "{sound}. If anything happens to {mate}, it answers to me.",
+        "pt_br": "{sound}. Se acontecer alguma coisa com {m:o|a|o} {mate}, vai ter que se ver comigo."
+      },
+      "when": {
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "m_16",
+      "text": {
+        "en_us": "{sound}. {mate} is strong. Second strongest on the team, obviously. After me.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} é fort{m:e|e|e}. {m:O segundo mais forte|A segunda mais forte|O segundo mais forte} do time, obviamente. Depois de mim."
+      },
+      "when": {
+        "temperament": "proud"
+      }
+    },
+    {
+      "id": "m_17",
+      "text": {
+        "en_us": "{sound}... {mate} talks for me when strangers are around. I'm really grateful.",
+        "pt_br": "{sound}... {m:o|a|o} {mate} fala por mim quando tem estranho por perto. Sou muito grat{s:o|a|e}."
+      },
+      "when": {
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "m_18",
+      "text": {
+        "en_us": "{sound}! {mate} said I could have half of {mate}'s berry! Then I had the other half too. Oops.",
+        "pt_br": "{sound}! {m:O|A|O} {mate} disse que eu podia ficar com metade da fruta d{m:ele|ela|ele}! Aí eu fiquei com a outra metade também. Ops."
+      },
+      "when": {
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "m_19",
+      "text": {
+        "en_us": "{sound}? How does {mate} do that move? I've been watching. I almost get it.",
+        "pt_br": "{sound}? Como {m:o|a|o} {mate} faz aquele golpe? Tô observando. Quase entendi."
+      },
+      "when": {
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "m_20",
+      "text": {
+        "en_us": "{sound_twice}! {mate} and I played tag all morning! {mate} is \"it\" now! Hehe!",
+        "pt_br": "{sound_twice}! Eu e {m:o|a|o} {mate} brincamos de pega-pega a manhã toda! Agora tá com {m:ele|ela|ele}! Hehe!"
+      },
+      "when": {
+        "temperament": "playful"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "m_21",
+      "text": {
+        "en_us": "{sound}. {mate} and I made a promise: nobody gets left behind in battle.",
+        "pt_br": "{sound}. Eu e {m:o|a|o} {mate} fizemos uma promessa: ninguém fica pra trás na batalha."
+      },
+      "when": {
+        "temperament": "loyal"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "m_22",
+      "text": {
+        "en_us": "{sound}~ Before I met {mate}, I had nobody to talk to at night. Now I do.",
+        "pt_br": "{sound}~ Antes de conhecer {m:o|a|o} {mate}, eu não tinha ninguém pra conversar à noite. Agora tenho."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "m_23",
+      "text": {
+        "en_us": "{sound}. {mate} and I sparred today. {mate} hits harder than I expected. I like that.",
+        "pt_br": "{sound}. Eu e {m:o|a|o} {mate} treinamos luta hoje. {m:Ele|Ela|Ele} bate mais forte do que eu esperava. Gostei."
+      },
+      "when": {
+        "temperament": "fierce"
+      }
+    },
+    {
+      "id": "m_24",
+      "text": {
+        "en_us": "{sound}! {mate} laughed at my joke today! {mate} never laughs! I'm the funniest!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} riu da minha piada hoje! {m:Ele|Ela|Ele} nunca ri! Eu sou {s:o mais engraçado|a mais engraçada|o mais engraçado}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "m_25",
+      "text": {
+        "en_us": "{sound}. {mate} panics too easily in battle. I will teach {mate} to breathe.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} entra em pânico fácil demais na batalha. Vou ensinar {m:ele|ela|ele} a respirar."
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave",
+        "calm"
+      ]
+    },
+    {
+      "id": "m_26",
+      "text": {
+        "en_us": "{sound}... do you think {mate} wonders about the same things I do? I'm afraid to ask.",
+        "pt_br": "{sound}... será que {m:o|a|o} {mate} pensa nas mesmas coisas que eu? Tenho medo de perguntar."
+      },
+      "when": {
+        "nature": "existential"
+      },
+      "tone": [
+        "scared",
+        "curious"
+      ]
+    },
+    {
+      "id": "m_27",
+      "text": {
+        "en_us": "{sound}~ You, me, {mate}... this team feels like home.",
+        "pt_br": "{sound}~ Você, eu, {m:o|a|o} {mate}... esse time parece um lar."
+      },
+      "when": {
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "m_28",
+      "text": {
+        "en_us": "{sound}. {mate} trusts you a lot, {trainer}. Maybe I'll try that too. Slowly.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} confia muito em você, {trainer}. Talvez eu tente também. Devagar."
+      },
+      "when": {
+        "friendship": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "m_29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps copying everything I do. It's annoying. ...It's a little flattering.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} copia tudo que eu faço. É irritante. ...É meio lisonjeiro também."
+      },
+      "when": {
+        "age": "teen"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "m_30",
+      "text": {
+        "en_us": "{sound}~ {mate} and I watched the sunset from the top of a hill yesterday. You should come next time, {trainer}.",
+        "pt_br": "{sound}~ Eu e {m:o|a|o} {mate} vimos o pôr do sol do alto de um morro ontem. Você devia ir junto da próxima vez, {trainer}."
+      }
+    }
+  ]
+}

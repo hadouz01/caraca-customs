@@ -1,0 +1,13 @@
+{
+  "temperaments": [
+    "hungry",
+    "playful",
+    "curious"
+  ],
+  "bodies": [
+    "rodent"
+  ],
+  "groups": [
+    "common_rodent"
+  ]
+}

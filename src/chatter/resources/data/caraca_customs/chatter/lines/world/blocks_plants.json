@@ -1,0 +1,532 @@
+{
+  "lines": [
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ A farm! {trainer}, look at all those little sprouts! They're growing so well! Good job, sprouts!",
+        "pt_br": "{sound}~ Uma plantação! {trainer}, olha esses brotinhos todos! Tão crescendo tão bem! Bom trabalho, brotinhos!"
+      },
+      "when": {
+        "block": "crops",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound}! Baby plants! They're like me, but smaller! And they don't walk! Hi, babies! (◕ᴗ◕)",
+        "pt_br": "{sound}! Plantinhas bebês! Elas são que nem eu, só que menores! E não andam! Oi, bebês! (◕ᴗ◕)"
+      },
+      "when": {
+        "block": "crops",
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "grass_3",
+      "text": {
+        "en_us": "{sound}~ Let me sing to the crops a little. Plants grow better when someone sings to them. Everyone knows that.",
+        "pt_br": "{sound}~ Deixa eu cantar um pouco pra plantação. Planta cresce melhor quando alguém canta pra ela. Todo mundo sabe."
+      },
+      "when": {
+        "block": "crops",
+        "type": "grass",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "grass_4",
+      "text": {
+        "en_us": "{sound_long}. Seeds, soil, water and patience. The oldest magic there is. Whoever planted these understands it.",
+        "pt_br": "{sound_long}. Semente, terra, água e paciência. A magia mais antiga que existe. Quem plantou isso entende dela."
+      },
+      "when": {
+        "block": "crops",
+        "type": "grass",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_5",
+      "text": {
+        "en_us": "{sound}. Nobody tramples these crops while I'm here. Not a Rattata, not a Zombie, not you, {trainer}.",
+        "pt_br": "{sound}. Ninguém pisoteia essa plantação enquanto eu tiver aqui. Nem Rattata, nem Zumbi, nem você, {trainer}."
+      },
+      "when": {
+        "block": "crops",
+        "type": "grass",
+        "temperament": "protective"
+      }
+    },
+    {
+      "id": "fairy_1",
+      "text": {
+        "en_us": "{sound}~ A little garden! I can feel the plants' happiness from here. It's like sparkles in the air.",
+        "pt_br": "{sound}~ Uma hortinha! Sinto a felicidade das plantas daqui. É tipo brilho no ar."
+      },
+      "when": {
+        "block": "crops",
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "fairy_2",
+      "text": {
+        "en_us": "{sound}! I'm going to give every sprout a little blessing! {trainer}, you get one! And you! And you! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound}! Vou dar uma bençãozinha pra cada broto! {trainer}, uma pra você! E pra você! E pra você! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "block": "crops",
+        "type": "fairy",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}. Crops. Dry leaves, hay, wood fences. I'll keep my flame very, very small here.",
+        "pt_br": "{sound}. Plantação. Folha seca, feno, cerca de madeira. Vou deixar meu fogo bem, bem pequeno aqui."
+      },
+      "when": {
+        "block": "crops",
+        "type": "fire",
+        "not_type": "grass"
+      }
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}... those leaves look so crunchy... I won't. I won't. ...Just one nibble, {trainer}? No. I won't.",
+        "pt_br": "{sound}... essas folhas parecem tão crocantes... não vou. Não vou. ...Só uma mordidinha, {trainer}? Não. Não vou."
+      },
+      "when": {
+        "block": "crops",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "flying_1",
+      "text": {
+        "en_us": "{sound}. Seeds everywhere and nobody guarding them. Every Pidgey's dream. I'm being good, though.",
+        "pt_br": "{sound}. Semente pra todo lado e ninguém vigiando. O sonho de todo Pidgey. Mas eu tô me comportando."
+      },
+      "when": {
+        "block": "crops",
+        "type": "flying",
+        "not_type": "grass"
+      }
+    },
+    {
+      "id": "ground_1",
+      "text": {
+        "en_us": "{sound}. Good, soft soil here. Someone tilled it well. I'd dig in it, but the farmer would cry.",
+        "pt_br": "{sound}. Terra boa e fofa aqui. Alguém arou direitinho. Eu cavava nela, mas o fazendeiro ia chorar."
+      },
+      "when": {
+        "block": "crops",
+        "type": "ground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}~ The crops look a bit thirsty. Want me to water them, {trainer}? I'll be gentle, I promise.",
+        "pt_br": "{sound}~ A plantação parece com um pouco de sede. Quer que eu regue, {trainer}? Vou com cuidado, prometo."
+      },
+      "when": {
+        "block": "crops",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_1",
+      "text": {
+        "en_us": "{sound}. I'll stay away from the crops. My poison and someone's dinner shouldn't meet.",
+        "pt_br": "{sound}. Vou ficar longe da plantação. Meu veneno e o jantar de alguém não deviam se encontrar."
+      },
+      "when": {
+        "block": "crops",
+        "type": "poison",
+        "not_type": "grass"
+      }
+    },
+    {
+      "id": "normal_1",
+      "text": {
+        "en_us": "{sound}! Carrots! Potatoes! Is that wheat, {trainer}? This is a buffet that grows!",
+        "pt_br": "{sound}! Cenoura! Batata! Aquilo é trigo, {trainer}? É um bufê que cresce sozinho!"
+      },
+      "when": {
+        "block": "crops",
+        "type": "normal",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "berry_1",
+      "text": {
+        "en_us": "{sound}! Berries! Real berries, right there on the bush! Can I have one, {trainer}? Just one? Two?",
+        "pt_br": "{sound}! Frutas! Frutas de verdade, ali no pé! Posso uma, {trainer}? Só uma? Duas?"
+      },
+      "when": {
+        "block": "berries",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "berry_2",
+      "text": {
+        "en_us": "{sound_twice}! A berry tree! I want the biggest one! That one! No, that one!",
+        "pt_br": "{sound_twice}! Um pé de fruta! Quero a maior! Aquela! Não, aquela!"
+      },
+      "when": {
+        "block": "berries",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "berry_3",
+      "text": {
+        "en_us": "{sound}~ A berry tree. The flowers smell so sweet. I hope its berries grow big and round.",
+        "pt_br": "{sound}~ Um pé de fruta. As flores têm um cheiro tão doce. Espero que as frutas cresçam bem grandes e redondas."
+      },
+      "when": {
+        "block": "berries",
+        "type": [
+          "grass",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "berry_4",
+      "text": {
+        "en_us": "{sound}~ Let's leave some berries for the wild Pokémon, okay? They need them more than we do.",
+        "pt_br": "{sound}~ Vamos deixar umas frutas pros Pokémon selvagens, tá? Eles precisam mais que a gente."
+      },
+      "when": {
+        "block": "berries",
+        "nature": "gentle"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "berry_5",
+      "text": {
+        "en_us": "{sound_long}. An Oran tree saved me once, long ago. I never pass a berry tree without thanking it.",
+        "pt_br": "{sound_long}. Um pé de Oran me salvou uma vez, há muito tempo. Nunca passo por um pé de fruta sem agradecer."
+      },
+      "when": {
+        "block": "berries",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "apricorn_1",
+      "text": {
+        "en_us": "{sound}! What are those round things on the tree, {trainer}? They look like little Poké Balls!",
+        "pt_br": "{sound}! O que são aquelas coisas redondas na árvore, {trainer}? Parecem Pokébolas pequenininhas!"
+      },
+      "when": {
+        "block": "apricorns",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "apricorn_2",
+      "text": {
+        "en_us": "{sound}... Poké Balls come from Apricorns. So I was caught with a fruit. I don't know how to feel about that.",
+        "pt_br": "{sound}... Pokébolas vêm de Bolotas. Então eu fui capturad{s:o|a|o} com uma fruta. Não sei o que sentir sobre isso."
+      },
+      "when": {
+        "block": "apricorns",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "apricorn_3",
+      "text": {
+        "en_us": "{sound}! {trainer}, if I knock all the Apricorns down, you can't make Poké Balls, and nobody new joins the team. Hehe. Kidding. Mostly.",
+        "pt_br": "{sound}! {trainer}, se eu derrubar todas as Bolotas, você não faz Pokébola e ninguém novo entra no time. Hehe. Brincadeira. Quase."
+      },
+      "when": {
+        "block": "apricorns",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "apricorn_4",
+      "text": {
+        "en_us": "{sound}... you're not going to make a new Poké Ball out of those, are you, {trainer}? For someone new?",
+        "pt_br": "{sound}... você não vai fazer uma Pokébola nova com essas, né, {trainer}? Pra alguém novo?"
+      },
+      "when": {
+        "block": "apricorns",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "flower_1",
+      "text": {
+        "en_us": "{sound_long}~ Flowers! I could dance around them all day. Spin with me, {trainer}!",
+        "pt_br": "{sound_long}~ Flores! Eu dançava em volta delas o dia todo. Gira comigo, {trainer}!"
+      },
+      "when": {
+        "block": "flowers",
+        "type": "fairy"
+      }
+    },
+    {
+      "id": "flower_2",
+      "text": {
+        "en_us": "{sound}~ Flowers are my cousins. Distant, quiet cousins who smell very nice.",
+        "pt_br": "{sound}~ As flores são minhas primas. Primas distantes, quietinhas e muito cheirosas."
+      },
+      "when": {
+        "block": "flowers",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "flower_3",
+      "text": {
+        "en_us": "{sound}! Pollen! Sweet, sweet pollen! Give me a minute, {trainer}, I'm visiting every single one!",
+        "pt_br": "{sound}! Pólen! Pólen docinho! Me dá um minuto, {trainer}, vou visitar uma por uma!"
+      },
+      "when": {
+        "block": "flowers",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "flower_4",
+      "text": {
+        "en_us": "{sound}! I'm making you a flower crown, {trainer}! Hold still! ...It's a flower pile. Close enough! (≧◡≦)",
+        "pt_br": "{sound}! Tô fazendo uma coroa de flores pra você, {trainer}! Fica paradinh{t:o|a|e}! ...É um montinho de flores. Quase igual! (≧◡≦)"
+      },
+      "when": {
+        "block": "flowers",
+        "type": [
+          "fairy",
+          "grass"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "flower_5",
+      "text": {
+        "en_us": "{sound}~ Flowers. Finally, scenery worthy of me. Take a picture of us, {trainer}.",
+        "pt_br": "{sound}~ Flores. Finalmente, uma paisagem à minha altura. Tira uma foto da gente, {trainer}."
+      },
+      "when": {
+        "block": "flowers",
+        "temperament": "elegant"
+      }
+    },
+    {
+      "id": "flower_6",
+      "text": {
+        "en_us": "{sound}. Pretty flowers. I'll admire them from here. Flowers and fire aren't great friends.",
+        "pt_br": "{sound}. Flores bonitas. Vou admirar daqui. Flor e fogo não são grandes amigos."
+      },
+      "when": {
+        "block": "flowers",
+        "type": "fire",
+        "not_type": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "flower_7",
+      "text": {
+        "en_us": "{sound}. Flowers. They make me sneeze. Achoo. See, {trainer}?",
+        "pt_br": "{sound}. Flores. Me dão espirro. Atchim. Viu, {trainer}?"
+      },
+      "when": {
+        "block": "flowers",
+        "nature": "grumpy",
+        "not_type": [
+          "grass",
+          "fairy",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "mush_1",
+      "text": {
+        "en_us": "{sound}~ Mushrooms! Some of these are a little toxic. My favorite kind. Don't eat them, {trainer}.",
+        "pt_br": "{sound}~ Cogumelos! Alguns desses são meio tóxicos. Meu tipo favorito. Não come, {trainer}."
+      },
+      "when": {
+        "block": "mushroom",
+        "type": "poison"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mush_2",
+      "text": {
+        "en_us": "{sound}. Mushrooms. Paras would love this spot. I'm not sure I want to see what grows on its back.",
+        "pt_br": "{sound}. Cogumelos. Um Paras ia adorar esse lugar. Não sei se quero ver o que cresce nas costas dele."
+      },
+      "when": {
+        "block": "mushroom",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "mush_3",
+      "text": {
+        "en_us": "{sound}! A mushroom! Is it a Shroomish, {trainer}? Hello? ...It's just a mushroom. Or a very shy Shroomish.",
+        "pt_br": "{sound}! Um cogumelo! É um Shroomish, {trainer}? Oi? ...É só um cogumelo. Ou um Shroomish muito tímido."
+      },
+      "when": {
+        "block": "mushroom",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "bee_1",
+      "text": {
+        "en_us": "{sound}! A beehive! Those bees are like Combee who never learned to talk. Hello, neighbors!",
+        "pt_br": "{sound}! Uma colmeia! Essas abelhas são tipo Combee que nunca aprenderam a falar. Oi, vizinhas!"
+      },
+      "when": {
+        "block": "beehive",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "bee_2",
+      "text": {
+        "en_us": "{sound}... there's honey in that hive. I can smell it. Don't let me do anything silly, {trainer}.",
+        "pt_br": "{sound}... tem mel naquela colmeia. Sinto o cheiro. Não me deixa fazer besteira, {trainer}."
+      },
+      "when": {
+        "block": "beehive",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bee_3",
+      "text": {
+        "en_us": "{sound}! The buzzing box! Don't poke it, {trainer}! I poked one once. Never again! (╥﹏╥)",
+        "pt_br": "{sound}! A caixa que zumbe! Não cutuca, {trainer}! Eu cutuquei uma vez. Nunca mais! (╥﹏╥)"
+      },
+      "when": {
+        "block": "beehive",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_type": "bug"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "cactus_1",
+      "text": {
+        "en_us": "{sound}~ A cactus! A plant that loves the desert. I respect it. I don't understand it, but I respect it.",
+        "pt_br": "{sound}~ Um cacto! Uma planta que ama o deserto. Eu respeito. Não entendo, mas respeito."
+      },
+      "when": {
+        "block": "cactus",
+        "type": "grass",
+        "not_type": "ice"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cactus_2",
+      "text": {
+        "en_us": "{sound}. A cactus. You know you're in good dry country when you see one, {trainer}. My kind of place.",
+        "pt_br": "{sound}. Um cacto. Quando você vê um, sabe que tá numa terra boa e seca, {trainer}. Meu tipo de lugar."
+      },
+      "when": {
+        "block": "cactus",
+        "type": [
+          "ground",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "cactus_3",
+      "text": {
+        "en_us": "{sound}! Don't hug the green spiky plant, {trainer}! I tried! It hugged back with spikes! (>_<)",
+        "pt_br": "{sound}! Não abraça a planta verde espinhenta, {trainer}! Eu tentei! Ela abraçou de volta com espinhos! (>_<)"
+      },
+      "when": {
+        "block": "cactus",
+        "not_type": [
+          "grass",
+          "ground",
+          "rock",
+          "steel"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

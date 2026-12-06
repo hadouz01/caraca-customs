@@ -1,0 +1,396 @@
+{
+  "lines": [
+    {
+      "id": "tf_fire_high",
+      "text": {
+        "en_us": "{sound}~ My flame burns brightest when I'm with you, {trainer}. Have you noticed?",
+        "pt_br": "{sound}~ Minha chama brilha mais quando tô com você, {trainer}. Já reparou?"
+      },
+      "when": {
+        "type": "fire",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_fire_low",
+      "text": {
+        "en_us": "{sound}. Don't get too close, {trainer}. I'm not in a warm mood.",
+        "pt_br": "{sound}. Não chega muito perto, {trainer}. Não tô num humor caloroso."
+      },
+      "when": {
+        "type": "fire",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_water_high",
+      "text": {
+        "en_us": "{sound}~ I'd swim across any ocean to find you, {trainer}. Any ocean.",
+        "pt_br": "{sound}~ Eu atravessava qualquer oceano nadando pra te achar, {trainer}. Qualquer um."
+      },
+      "when": {
+        "type": "water",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_water_low",
+      "text": {
+        "en_us": "{sound}. You only remember me when you need to cross a river, {trainer}. I noticed.",
+        "pt_br": "{sound}. Você só lembra de mim quando precisa atravessar rio, {trainer}. Eu percebi."
+      },
+      "when": {
+        "type": "water",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_grass_high",
+      "text": {
+        "en_us": "{sound}~ My roots feel at home wherever you are. You're my good soil, {trainer}.",
+        "pt_br": "{sound}~ Minhas raízes se sentem em casa onde você estiver. Você é minha terra boa, {trainer}."
+      },
+      "when": {
+        "type": "grass",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_grass_low",
+      "text": {
+        "en_us": "{sound}... plants wilt without care, you know, {trainer}. Just saying.",
+        "pt_br": "{sound}... planta murcha sem cuidado, sabia, {trainer}? Só tô falando."
+      },
+      "when": {
+        "type": "grass",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tf_elec_high",
+      "text": {
+        "en_us": "{sound}! When you're happy, I get tingly all over! That's a good spark!",
+        "pt_br": "{sound}! Quando você fica feliz, eu formigo inteir{s:o|a|e}! Essa é uma faísca boa!"
+      },
+      "when": {
+        "type": "electric",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tf_elec_low",
+      "text": {
+        "en_us": "{sound}. Careful. I've got a short fuse today. {trainer}, with you, mostly.",
+        "pt_br": "{sound}. Cuidado. Tô com o pavio curto hoje. {trainer}, com você, principalmente."
+      },
+      "when": {
+        "type": "electric",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_ice_high",
+      "text": {
+        "en_us": "{sound}~ Everyone says I'm cold. But my heart warms up around you, {trainer}. A little. Don't melt me.",
+        "pt_br": "{sound}~ Todo mundo diz que sou fri{s:o|a|e}. Mas meu coração esquenta perto de você, {trainer}. Um pouco. Não me derrete."
+      },
+      "when": {
+        "type": "ice",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_fight_high",
+      "text": {
+        "en_us": "{sound}! Partner! We train together, we fight together. Nobody's breaking this team!",
+        "pt_br": "{sound}! Parceiro! A gente treina junto, luta junto. Ninguém separa esse time!"
+      },
+      "when": {
+        "type": "fighting",
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "tf_fight_low",
+      "text": {
+        "en_us": "{sound}. {trainer}, you call this training? I've seen Magikarp work harder.",
+        "pt_br": "{sound}. {trainer}, você chama isso de treino? Já vi Magikarp se esforçar mais."
+      },
+      "when": {
+        "type": "fighting",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_psy_high",
+      "text": {
+        "en_us": "{sound}. Your thoughts about me are warm today. I'll keep them. Thank you, {trainer}.",
+        "pt_br": "{sound}. Seus pensamentos sobre mim tão calorosos hoje. Vou guardar. Obrigad{s:o|a|e}, {trainer}."
+      },
+      "when": {
+        "type": "psychic",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tf_psy_low",
+      "text": {
+        "en_us": "{sound}. I can hear what you think of me, {trainer}. ...I'd rather not, honestly.",
+        "pt_br": "{sound}. Consigo ouvir o que você pensa de mim, {trainer}. ...Preferia não ouvir, sinceramente."
+      },
+      "when": {
+        "type": "psychic",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tf_ghost_high",
+      "text": {
+        "en_us": "{sound}~ I followed you home the first day, remember, {trainer}? Best decision of my afterlife.",
+        "pt_br": "{sound}~ Eu te segui até em casa no primeiro dia, lembra, {trainer}? Melhor decisão da minha vida depois da vida."
+      },
+      "when": {
+        "type": "ghost",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_ghost_low",
+      "text": {
+        "en_us": "{sound}. Keep ignoring me and I'll haunt your dreams, {trainer}. Literally. I can do that.",
+        "pt_br": "{sound}. Continua me ignorando e eu assombro seus sonhos, {trainer}. Literalmente. Eu sei fazer isso."
+      },
+      "when": {
+        "type": "ghost",
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tf_dragon_high",
+      "text": {
+        "en_us": "{sound}. Dragons choose one partner for life. I chose you, {trainer}. Don't make me regret it.",
+        "pt_br": "{sound}. Dragão escolhe um parceiro pra vida. Escolhi você, {trainer}. Não me faz me arrepender."
+      },
+      "when": {
+        "type": "dragon",
+        "friendship": "high"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tf_dragon_low",
+      "text": {
+        "en_us": "{sound}. A dragon doesn't obey a trainer it doesn't trust. Earn it.",
+        "pt_br": "{sound}. Dragão não obedece treinador em quem não confia. Conquista isso."
+      },
+      "when": {
+        "type": "dragon",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_dark_high",
+      "text": {
+        "en_us": "{sound}. I sleep with my back to you, {trainer}. I don't do that with anyone. Think about what that means.",
+        "pt_br": "{sound}. Eu durmo de costas pra você, {trainer}. Não faço isso com ninguém. Pensa no que isso quer dizer."
+      },
+      "when": {
+        "type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tf_dark_low",
+      "text": {
+        "en_us": "{sound}. I'm watching you, {trainer}. From the shadows. Always.",
+        "pt_br": "{sound}. Tô de olho em você, {trainer}. Das sombras. Sempre."
+      },
+      "when": {
+        "type": "dark",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_steel_high",
+      "text": {
+        "en_us": "{sound}. My armor protects me. But I'd take any hit for you, {trainer}.",
+        "pt_br": "{sound}. Minha armadura me protege. Mas eu levava qualquer golpe por você, {trainer}."
+      },
+      "when": {
+        "type": "steel",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tf_fairy_high",
+      "text": {
+        "en_us": "{sound}~ Being with you makes everything sparkle, {trainer}! Even rainy days!",
+        "pt_br": "{sound}~ Estar com você faz tudo brilhar, {trainer}! Até os dias de chuva!"
+      },
+      "when": {
+        "type": "fairy",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_fairy_low",
+      "text": {
+        "en_us": "{sound}... my sparkle has been dull lately. I wonder why. Hmm. I wonder.",
+        "pt_br": "{sound}... meu brilho tá apagado ultimamente. Por que será. Hmm. Por que será."
+      },
+      "when": {
+        "type": "fairy",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tf_bug_high",
+      "text": {
+        "en_us": "{sound}~ Most trainers shoo bugs away. {trainer}, you kept me. I'll never forget that.",
+        "pt_br": "{sound}~ A maioria dos treinadores espanta inseto. {trainer}, você ficou comigo. Nunca vou esquecer."
+      },
+      "when": {
+        "type": "bug",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "tf_rock_high",
+      "text": {
+        "en_us": "{sound}. Rocks last forever. So does what I feel for you, {trainer}. Simple as that.",
+        "pt_br": "{sound}. Pedra dura pra sempre. O que eu sinto por você também, {trainer}. Simples assim."
+      },
+      "when": {
+        "type": "rock",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tf_normal_high",
+      "text": {
+        "en_us": "{sound}! You're my favorite person in the whole world, {trainer}! The whole world!",
+        "pt_br": "{sound}! Você é minha pessoa favorita no mundo inteiro, {trainer}! No mundo inteiro!"
+      },
+      "when": {
+        "type": "normal",
+        "friendship": "high"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tf_poison_low",
+      "text": {
+        "en_us": "{sound}. Everyone keeps distance from Poison types. Even my own trainer. Fine.",
+        "pt_br": "{sound}. Todo mundo mantém distância de tipo Venenoso. Até meu próprio treinador. Tá bom."
+      },
+      "when": {
+        "type": "poison",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "tf_ground_high",
+      "text": {
+        "en_us": "{sound}. You keep me grounded, {trainer}. Ha. I'm Ground type. That was a good one.",
+        "pt_br": "{sound}. Você me mantém com os pés no chão, {trainer}. Rá. Sou tipo Terra. Essa foi boa."
+      },
+      "when": {
+        "type": "ground",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tf_flying_high",
+      "text": {
+        "en_us": "{sound}~ I could fly anywhere in the world. And I always come back to you, {trainer}.",
+        "pt_br": "{sound}~ Eu podia voar pra qualquer lugar do mundo. E sempre volto pra você, {trainer}."
+      },
+      "when": {
+        "type": "flying",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "lines": [
+    {
+      "id": "cheer_1",
+      "text": {
+        "en_us": "Everything is wonderful today! The grass! The sky! You, {trainer}! {sound}~",
+        "pt_br": "Tudo tá maravilhoso hoje! A grama! O céu! Você, {trainer}! {sound}~"
+      },
+      "when": {
+        "temperament": "cheerful"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cheer_2",
+      "text": {
+        "en_us": "I'm smiling so much my face hurts. Worth it! {sound}!",
+        "pt_br": "Tô sorrindo tanto que meu rosto dói. Vale a pena! {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "cheer_3",
+      "text": {
+        "en_us": "Let's sing a walking song, {trainer}! {sound}, {sound}, {sound_long}~",
+        "pt_br": "{trainer}, vamos cantar uma música de caminhada! {sound}, {sound}, {sound_long}~"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "cheer_4",
+      "text": {
+        "en_us": "Rain is just the sky giving everything a bath! Yay! {sound}~",
+        "pt_br": "Chuva é só o céu dando banho em tudo! Eba! {sound}~"
+      },
+      "when": {
+        "temperament": "cheerful",
+        "weather": "rain",
+        "not_dislikes": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "cheer_5",
+      "text": {
+        "en_us": "{sound_twice}... Even when things go wrong, we're together, {trainer}. That's a good thing!",
+        "pt_br": "{sound_twice}... Mesmo quando dá errado, a gente tá junto, {trainer}. Isso é bom!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cheer_6",
+      "text": {
+        "en_us": "{foe} was great! We lost, but that was fun! Let's try again! {sound}!",
+        "pt_br": "{foe} foi ótimo! A gente perdeu, mas foi divertido! Vamos tentar de novo! {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful",
+        "event": "just_lost"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Good morning, world! Good morning, {trainer}! Good morning, rock!",
+        "pt_br": "{sound}~ Bom dia, mundo! Bom dia, {trainer}! Bom dia, pedra!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Every cloud has a fun shape if you look hard enough, {trainer}! {sound}!",
+        "pt_br": "Toda nuvem tem um formato divertido se você olhar bem, {trainer}! {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful",
+        "clouds": "on"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound_twice}! I'm so happy I could burst! {trainer}, please don't let me burst.",
+        "pt_br": "{sound_twice}! Tô tão feliz que podia explodir! {trainer}, por favor, não me deixa explodir."
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Bad day, {trainer}? Here, have my smile. I've got plenty! {sound}~ (◕‿◕)",
+        "pt_br": "Dia ruim, {trainer}? Toma, fica com meu sorriso. Eu tenho de sobra! {sound}~ (◕‿◕)"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "Let's make today the best day, {trainer}! Find a Shiny, bake a cake, the works! {sound}!",
+        "pt_br": "Vamos fazer de hoje o melhor dia, {trainer}! Achar um Shiny, assar um bolo, tudo! {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I hum when I'm happy. I'm always humming. {sound}~ La la la!",
+        "pt_br": "Eu cantarolo quando tô feliz. Tô sempre cantarolando. {sound}~ Lá lá lá!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! You're doing great, {trainer}! Just wanted you to know!",
+        "pt_br": "{sound}! Você tá indo muito bem, {trainer}! Só queria que soubesse!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Happiness is contagious. Catch it! {sound_twice}!",
+        "pt_br": "Felicidade é contagiosa. Pega! {sound_twice}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "The birds are singing! Pidgey, Starly, all of them! I'll sing along! Badly! Happily! {sound}!",
+        "pt_br": "Os pássaros tão cantando! Pidgey, Starly, todos! Vou cantar junto! Mal! Feliz! {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Even the rain is pretty if you dance in it, {trainer}. {sound}!",
+        "pt_br": "Até a chuva é bonita se você dançar nela, {trainer}. {sound}!"
+      },
+      "when": {
+        "temperament": "cheerful"
+      }
+    }
+  ]
+}

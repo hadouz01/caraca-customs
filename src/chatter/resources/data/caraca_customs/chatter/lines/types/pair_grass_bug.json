@@ -1,0 +1,513 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I wear a leaf as a cloak. Or the leaf wears me. We haven't decided.",
+        "pt_br": "{sound}. Uso uma folha de capa. Ou a folha me usa. A gente ainda não decidiu."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Electric, Ground and Fighting barely touch me. Small and leafy, but sturdy.",
+        "pt_br": "{sound}. Água, Planta, Elétrico, Terrestre e Lutador mal me atingem. Pequen{s:o|a|e} e folhos{s:o|a|e}, mas resistente."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire and Flying types. Four times the pain, both of them. Birds and flames. My two nightmares.",
+        "pt_br": "{sound}. Tipos Fogo e Voador. Quatro vezes a dor, os dois. Pássaros e chamas. Meus dois pesadelos."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I sew leaves together with silk and make clothes. Well, a cloak. It's the only thing I make. I'm very good at it.",
+        "pt_br": "{sound}. Costuro folhas com seda e faço roupas. Bom, uma capa. É a única coisa que eu faço. Sou muito bo{s:m|a|m} nisso."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}... a bird is circling above us. I'm pretending to be a leaf. Don't look up, {trainer}. Be a leaf too.",
+        "pt_br": "{sound}... um pássaro tá rondando em cima da gente. Tô fingindo ser folha. Não olha pra cima, {trainer}. Finge ser folha também."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I hid in a bush and a Villager walked right past me! Best camouflage in the world!",
+        "pt_br": "{sound}~ Me escondi num arbusto e um aldeão passou do meu lado! Melhor camuflagem do mundo!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. This leaf has little bites in it. Someone else lives here. Hello? ...Nobody answers. Shy.",
+        "pt_br": "{sound}. Essa folha tem mordidinhas. Mais alguém mora aqui. Oi? ...Ninguém responde. Tímido."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Leaves are food, home and clothes. A bug of the forest needs nothing else.",
+        "pt_br": "{sound}. Folha é comida, casa e roupa. Um inseto da floresta não precisa de mais nada."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Mushrooms grow on some of my kind. They don't mind. It's a partnership. A strange one.",
+        "pt_br": "{sound}. Cogumelos crescem em alguns da minha espécie. Eles não ligam. É uma parceria. Estranha."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! Fresh leaves! Juicy ones! Can we stop for a snack, {trainer}? Just one leaf! Okay, five!",
+        "pt_br": "{sound}! Folhas fresquinhas! Suculentas! Podemos parar pra um lanche, {trainer}? Só uma folha! Tá, cinco!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I made you a little leaf cloak, {trainer}! It's tiny! It fits your thumb! But I made it with love!",
+        "pt_br": "{sound}~ Fiz uma capinha de folha pra você, {trainer}! É pequenininha! Cabe no seu dedão! Mas fiz com amor!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... you shooed me off your arm earlier. I was just resting. Bugs have feelings too, {trainer}.",
+        "pt_br": "{sound}... você me espantou do seu braço agora há pouco. Eu só tava descansando. Inseto também tem sentimento, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I'll ride on your shoulder and keep the sun off your neck with my leaf! Teamwork!",
+        "pt_br": "{sound}~ Vou no seu ombro e tiro o sol do seu pescoço com minha folha! Trabalho em equipe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Step on my leaf pile one more time, {trainer}. Go on. My mandibles are waiting.",
+        "pt_br": "{sound}. Pisa no meu monte de folhas mais uma vez, {trainer}. Vai. Minhas mandíbulas tão esperando."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stuck a leaf on the Villager's back. He's been walking around all day with it! Hehe!",
+        "pt_br": "{sound}! Grudei uma folha nas costas do aldeão. Ele tá andando com ela o dia todo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I only eat the old leaves. The young ones need to grow. A forest bug takes care of its forest.",
+        "pt_br": "{sound}. Só como as folhas velhas. As novas precisam crescer. Um inseto da floresta cuida da floresta dele."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Chew! Climb! Spin silk! Chew again! There's so much to do in the forest!",
+        "pt_br": "{sound}! Mastiga! Sobe! Fia seda! Mastiga de novo! Tem tanta coisa pra fazer na floresta!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. When I evolve, will I still love leaves? Or will I forget? I'm scared I'll forget, {trainer}.",
+        "pt_br": "{sound}. Quando eu evoluir, ainda vou amar folhas? Ou vou esquecer? Tenho medo de esquecer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. I'll sit under my leaf cloak and listen. Pitter patter. Very cozy.",
+        "pt_br": "{sound}~ Chuva. Vou sentar debaixo da minha capa de folha e escutar. Ploc ploc. Bem aconchegante."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sunny! The leaves taste sweeter in the sun! Snack time!",
+        "pt_br": "{sound}! Sol! As folhas ficam mais doces no sol! Hora do lanche!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night I wrap myself in a leaf and sleep on a branch. Goodnight, {trainer}. Don't step on my tree.",
+        "pt_br": "{sound}. À noite me enrolo numa folha e durmo num galho. Boa noite, {trainer}. Não pisa na minha árvore."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Leaves everywhere! So many! I could live here forever! I'm going to! ...Okay, a day.",
+        "pt_br": "{sound}! Folha pra todo lado! Tantas! Eu podia morar aqui pra sempre! Vou morar! ...Tá, um dia."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "biome": [
+          "forest",
+          "jungle",
+          "flower_forest"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! A whole forest of leaves! It's a buffet AND a hotel!",
+        "pt_br": "{sound}! Uma floresta inteira de folha! É um bufê E um hotel!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "biome": [
+          "forest",
+          "jungle",
+          "dark_forest"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Fire! No! Leaves AND bug! Worst combination! Keep it away from me, {trainer}!",
+        "pt_br": "{sound}! Fogo! Não! Folha E inseto! Pior combinação! Mantém longe de mim, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "block": [
+          "campfire",
+          "fire"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Leaves? Leaves! I'm happy!",
+        "pt_br": "{sound}! Saí! Folhas? Folhas! Tô feliz!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} lost to a tiny bug in a leaf! Write it down! Hehe!",
+        "pt_br": "{sound}! {foe} perdeu pra um insetinho de folha! Anota isso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} burned my cloak. I'll sew a new one. It'll take all night.",
+        "pt_br": "{sound}... {foe} queimou minha capa. Vou costurar outra. Vai levar a noite toda."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm so tired, {trainer}. Put me on a leaf and let me rest. A soft one.",
+        "pt_br": "{sound}... tô tão cansad{s:o|a|e}, {trainer}. Me põe numa folha e me deixa descansar. Uma macia."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate}! Let's share a leaf! You take that side, I'll take this side! Meet in the middle!",
+        "pt_br": "{sound}~ {mate}! Vamos dividir uma folha! Você fica com aquele lado, eu fico com esse! A gente se encontra no meio!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ],
+        "mate_type": "bug"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A small bug in a big forest, wearing a leaf. That's my whole life. It's a good life, {trainer}.",
+        "pt_br": "{sound}. Um insetinho numa floresta grande, vestindo uma folha. Essa é minha vida inteira. É uma boa vida, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

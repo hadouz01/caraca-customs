@@ -1,0 +1,953 @@
+{
+  "lines": [
+    {
+      "id": "th_sword_1",
+      "text": {
+        "en_us": "{sound}. That blade is sharp. Point it at the monsters, not at me, okay, {trainer}?",
+        "pt_br": "{sound}. Que lâmina afiada. Aponta pros monstros, não pra mim, tá, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": "sword"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_sword_2",
+      "text": {
+        "en_us": "{sound}! With your blade and my moves, nothing can stop us, {trainer}!",
+        "pt_br": "{sound}! Com sua lâmina e meus golpes, nada para a gente, {trainer}!"
+      },
+      "when": {
+        "trainer_hand": "sword"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "th_sword_3",
+      "text": {
+        "en_us": "{sound}... your sword is so shiny and pointy, {trainer}... careful with it near me...",
+        "pt_br": "{sound}... sua espada é tão brilhante e pontuda, {trainer}... cuidado com ela perto de mim..."
+      },
+      "when": {
+        "trainer_hand": "sword",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_axe_1",
+      "text": {
+        "en_us": "{sound}. An axe. For wood, I hope.",
+        "pt_br": "{sound}. Um machado. Pra madeira, espero."
+      },
+      "when": {
+        "trainer_hand": "axe"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_axe_2",
+      "text": {
+        "en_us": "{sound}... please put the axe away near the trees, {trainer}. They're my friends.",
+        "pt_br": "{sound}... por favor guarda o machado perto das árvores, {trainer}. Elas são minhas amigas."
+      },
+      "when": {
+        "trainer_hand": "axe",
+        "type": "grass"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_axe_3",
+      "text": {
+        "en_us": "{sound}! That axe hits hard! Good for monsters, too!",
+        "pt_br": "{sound}! Esse machado bate forte! Bom pra monstro também!"
+      },
+      "when": {
+        "trainer_hand": "axe"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "th_pick_1",
+      "text": {
+        "en_us": "{sound}! A pickaxe! {trainer}, are we going mining? Let's find shiny ore!",
+        "pt_br": "{sound}! Uma picareta! {trainer}, a gente vai minerar? Vamos achar minério brilhante!"
+      },
+      "when": {
+        "trainer_hand": "pickaxe"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_pick_2",
+      "text": {
+        "en_us": "{sound}. Don't point that pickaxe at me, {trainer}. I know what it does to stone.",
+        "pt_br": "{sound}. Não aponta essa picareta pra mim, {trainer}. Sei o que ela faz com pedra."
+      },
+      "when": {
+        "trainer_hand": "pickaxe",
+        "type": [
+          "rock",
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_pick_3",
+      "text": {
+        "en_us": "{sound}. Tink, tink, tink. I like the sound of your pickaxe in the caves, {trainer}.",
+        "pt_br": "{sound}. Tim, tim, tim. Gosto do som da sua picareta nas cavernas, {trainer}."
+      },
+      "when": {
+        "trainer_hand": "pickaxe"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_shovel_1",
+      "text": {
+        "en_us": "{sound}! Digging! I love digging! {trainer}, can I help?",
+        "pt_br": "{sound}! Cavar! Eu amo cavar! {trainer}, posso ajudar?"
+      },
+      "when": {
+        "trainer_hand": "shovel"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "th_shovel_2",
+      "text": {
+        "en_us": "{sound}! You dig with a tool, I dig with my paws, {trainer}! Race you!",
+        "pt_br": "{sound}! Você cava com ferramenta, eu cavo com as patas, {trainer}! Aposta corrida!"
+      },
+      "when": {
+        "trainer_hand": "shovel",
+        "body": "canine"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_shovel_3",
+      "text": {
+        "en_us": "{sound}. A shovel. Building something, or making a path, {trainer}?",
+        "pt_br": "{sound}. Uma pá. Construindo alguma coisa, ou abrindo caminho, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": "shovel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_hoe_1",
+      "text": {
+        "en_us": "{sound}~ A hoe! {trainer}, are we planting things? I love planting things!",
+        "pt_br": "{sound}~ Uma enxada! {trainer}, a gente vai plantar? Eu amo plantar!"
+      },
+      "when": {
+        "trainer_hand": "hoe",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "th_hoe_2",
+      "text": {
+        "en_us": "{sound}. Farming today, {trainer}? I'll guard the seeds from the birds.",
+        "pt_br": "{sound}. Dia de plantar, {trainer}? Eu guardo as sementes dos pássaros."
+      },
+      "when": {
+        "trainer_hand": "hoe"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_hoe_3",
+      "text": {
+        "en_us": "{sound}. Turning the soil. Good, honest work.",
+        "pt_br": "{sound}. Revirando a terra. Trabalho bom e honesto."
+      },
+      "when": {
+        "trainer_hand": "hoe"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_bow_1",
+      "text": {
+        "en_us": "{sound}. Nice bow. {trainer}, do you ever miss?",
+        "pt_br": "{sound}. Belo arco. {trainer}, você erra alguma vez?"
+      },
+      "when": {
+        "trainer_hand": [
+          "bow",
+          "crossbow"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_bow_2",
+      "text": {
+        "en_us": "{sound}! You shoot from far, I fight up close, {trainer}! Perfect team!",
+        "pt_br": "{sound}! Você atira de longe, eu luto de perto, {trainer}! Time perfeito!"
+      },
+      "when": {
+        "trainer_hand": [
+          "bow",
+          "crossbow"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "th_bow_3",
+      "text": {
+        "en_us": "{sound}... please don't aim that thing at the sky while I'm flying, {trainer}.",
+        "pt_br": "{sound}... por favor não aponta isso pro céu enquanto eu voo, {trainer}."
+      },
+      "when": {
+        "trainer_hand": [
+          "bow",
+          "crossbow"
+        ],
+        "body": "bird"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_trident_1",
+      "text": {
+        "en_us": "{sound}! A trident! {trainer}, you look like a sea king!",
+        "pt_br": "{sound}! Um tridente! {trainer}, você parece realeza do mar!"
+      },
+      "when": {
+        "trainer_hand": "trident",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_trident_2",
+      "text": {
+        "en_us": "{sound}. Three points. Where did you even find that, {trainer}?",
+        "pt_br": "{sound}. Três pontas. Onde você achou isso, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": "trident"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_trident_3",
+      "text": {
+        "en_us": "{sound}! A trident in a storm calls lightning! Can we try, {trainer}?!",
+        "pt_br": "{sound}! Tridente na tempestade chama raio! A gente pode tentar, {trainer}?!"
+      },
+      "when": {
+        "trainer_hand": "trident",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_mace_1",
+      "text": {
+        "en_us": "{sound}... that mace looks like it could flatten a mountain.",
+        "pt_br": "{sound}... essa maça parece que achata uma montanha."
+      },
+      "when": {
+        "trainer_hand": "mace"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_mace_2",
+      "text": {
+        "en_us": "{sound}! Jump and smash! That's the coolest weapon ever!",
+        "pt_br": "{sound}! Pula e esmaga! É a arma mais legal de todas!"
+      },
+      "when": {
+        "trainer_hand": "mace"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_mace_3",
+      "text": {
+        "en_us": "{sound}. Heavy. How do you even swing that, {trainer}?",
+        "pt_br": "{sound}. Pesado. Como você consegue balançar isso, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": "mace"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_shield_1",
+      "text": {
+        "en_us": "{sound}. Good. A shield. {trainer}, keep it up when the arrows come.",
+        "pt_br": "{sound}. Bom. Um escudo. Levanta quando as flechas vierem, {trainer}."
+      },
+      "when": {
+        "trainer_offhand": "shield"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_shield_2",
+      "text": {
+        "en_us": "{sound}. Nice shield. I'm a better one, though.",
+        "pt_br": "{sound}. Belo escudo. Mas eu sou um melhor."
+      },
+      "when": {
+        "trainer_offhand": "shield",
+        "type": [
+          "steel",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "th_shield_3",
+      "text": {
+        "en_us": "{sound}~ A shield to keep you safe, {trainer}. I like that.",
+        "pt_br": "{sound}~ Um escudo pra te proteger, {trainer}. Gosto disso."
+      },
+      "when": {
+        "trainer_offhand": "shield"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "th_rod_1",
+      "text": {
+        "en_us": "{sound}! Fishing! Maybe we'll catch a Magikarp, {trainer}! Or a boot!",
+        "pt_br": "{sound}! Pescaria! Talvez a gente pegue um Magikarp, {trainer}! Ou uma bota!"
+      },
+      "when": {
+        "trainer_hand": "fishing_rod"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_rod_2",
+      "text": {
+        "en_us": "{sound}~ Want me to scare the fish toward your hook, {trainer}?",
+        "pt_br": "{sound}~ Quer que eu espante os peixes pro seu anzol, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": "fishing_rod",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_rod_3",
+      "text": {
+        "en_us": "{sound}. Fishing is patience. I can be patient. Mostly.",
+        "pt_br": "{sound}. Pescar é paciência. Eu consigo ser paciente. Quase sempre."
+      },
+      "when": {
+        "trainer_hand": "fishing_rod"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_food_1",
+      "text": {
+        "en_us": "{sound}! {trainer}, is that food? For me? Please say it's for me!",
+        "pt_br": "{sound}! {trainer}, isso é comida? Pra mim? Fala que é pra mim!"
+      },
+      "when": {
+        "trainer_hand": "food",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "th_food_2",
+      "text": {
+        "en_us": "{sound}. Eat well, {trainer}. You need your strength.",
+        "pt_br": "{sound}. Come direito, {trainer}. Você precisa da sua força."
+      },
+      "when": {
+        "trainer_hand": "food"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_food_3",
+      "text": {
+        "en_us": "{sound}! Share, {trainer}? Just a bite? A tiny bite?",
+        "pt_br": "{sound}! Divide, {trainer}? Só uma mordida? Uma mordidinha?"
+      },
+      "when": {
+        "trainer_hand": "food"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "th_torch_1",
+      "text": {
+        "en_us": "{sound}. A torch. Good. The dark is less scary with a light.",
+        "pt_br": "{sound}. Uma tocha. Bom. O escuro dá menos medo com luz."
+      },
+      "when": {
+        "not_type": [
+          "ghost",
+          "dark"
+        ],
+        "trainer_hand": "torch"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "th_torch_2",
+      "text": {
+        "en_us": "{sound}. A torch? You have me, {trainer}. I'm a better light.",
+        "pt_br": "{sound}. Uma tocha? Você tem a mim, {trainer}. Eu ilumino melhor."
+      },
+      "when": {
+        "trainer_hand": "torch",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "th_torch_3",
+      "text": {
+        "en_us": "{sound}... keep that torch away from my leaves, please, {trainer}.",
+        "pt_br": "{sound}... deixa essa tocha longe das minhas folhas, por favor, {trainer}."
+      },
+      "when": {
+        "trainer_hand": "torch",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_empty_1",
+      "text": {
+        "en_us": "{sound}. Empty hands. {trainer}, are you resting, or ready to pet me?",
+        "pt_br": "{sound}. Mão vazia. {trainer}, você tá descansando, ou pront{t:o|a|e} pra me fazer carinho?"
+      },
+      "when": {
+        "trainer_hand": "empty"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_empty_2",
+      "text": {
+        "en_us": "{sound}~ No tools, no weapons. Just you and me, walking, {trainer}. I like that.",
+        "pt_br": "{sound}~ Sem ferramenta, sem arma. Só você e eu, andando, {trainer}. Gosto disso."
+      },
+      "when": {
+        "trainer_hand": "empty"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "th_empty_3",
+      "text": {
+        "en_us": "{sound}. You're not holding anything, {trainer}. If a monster comes, I'll protect you.",
+        "pt_br": "{sound}. Você não tá segurando nada, {trainer}. Se vier monstro, eu te protejo."
+      },
+      "when": {
+        "trainer_hand": "empty"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "th_block_1",
+      "text": {
+        "en_us": "{sound}. Building something, {trainer}? What is it going to be?",
+        "pt_br": "{sound}. Construindo alguma coisa, {trainer}? O que vai ser?"
+      },
+      "when": {
+        "trainer_hand": "block"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "th_block_2",
+      "text": {
+        "en_us": "{sound}! A new house, {trainer}? A tower? A berry farm? Tell me!",
+        "pt_br": "{sound}! Uma casa nova, {trainer}? Uma torre? Uma plantação de fruta? Me conta!"
+      },
+      "when": {
+        "trainer_hand": "block"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "th_block_3",
+      "text": {
+        "en_us": "{sound}. Block by block. That's how everything is built.",
+        "pt_br": "{sound}. Bloco por bloco. É assim que tudo se constrói."
+      },
+      "when": {
+        "trainer_hand": "block"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_wood_1",
+      "text": {
+        "en_us": "{sound}. A wooden one. It's a start. We'll find better soon, {trainer}.",
+        "pt_br": "{sound}. De madeira. É um começo. {trainer}, logo a gente acha melhor."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "wooden"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tm_wood_2",
+      "text": {
+        "en_us": "{sound}... made from a tree. Poor tree.",
+        "pt_br": "{sound}... feito de árvore. Coitada da árvore."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "wooden",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "tm_wood_3",
+      "text": {
+        "en_us": "{sound}! A wooden one! Toc toc! It sounds like a branch!",
+        "pt_br": "{sound}! De madeira! Toc toc! Parece um galho!"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "wooden"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "tm_stone_1",
+      "text": {
+        "en_us": "{sound}. Stone. Simple and solid.",
+        "pt_br": "{sound}. Pedra. Simples e firme."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "stone"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_stone_2",
+      "text": {
+        "en_us": "{sound}. A stone tool. Good taste.",
+        "pt_br": "{sound}. Ferramenta de pedra. Bom gosto."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "stone",
+        "type": "rock"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tm_stone_3",
+      "text": {
+        "en_us": "{sound}. Stone tools are heavy. Does your arm get tired, {trainer}?",
+        "pt_br": "{sound}. Ferramenta de pedra é pesada. Seu braço não cansa, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "stone"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tm_iron_1",
+      "text": {
+        "en_us": "{sound}. Iron. Now that's a real tool.",
+        "pt_br": "{sound}. Ferro. Agora sim, ferramenta de verdade."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "iron"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_iron_2",
+      "text": {
+        "en_us": "{sound}. Iron. Like a little piece of me.",
+        "pt_br": "{sound}. Ferro. Que nem um pedacinho de mim."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "iron",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tm_iron_3",
+      "text": {
+        "en_us": "{sound}! Shiny iron! We're getting stronger, {trainer}!",
+        "pt_br": "{sound}! Ferro brilhante! A gente tá ficando mais forte, {trainer}!"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "iron"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tm_gold_1",
+      "text": {
+        "en_us": "{sound}. {trainer}, a golden one? Pretty, but gold is soft. It won't last long.",
+        "pt_br": "{sound}. {trainer}, de ouro? Bonito, mas ouro é mole. Não vai durar muito."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "golden"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "tm_gold_2",
+      "text": {
+        "en_us": "{sound}. Gold. Finally, something fit for my trainer.",
+        "pt_br": "{sound}. Ouro. Finalmente, algo à sua altura."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "golden",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tm_gold_3",
+      "text": {
+        "en_us": "{sound}. Gold in the Nether. The Piglins will like you more, {trainer}.",
+        "pt_br": "{sound}. Ouro no Nether. Os Piglins vão gostar mais de você, {trainer}."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "golden",
+        "dimension": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_diamond_1",
+      "text": {
+        "en_us": "{sound}! Diamond! That's so rare! You're amazing, {trainer}!",
+        "pt_br": "{sound}! Diamante! Isso é tão raro! Você é incrível, {trainer}!"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "diamond"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tm_diamond_2",
+      "text": {
+        "en_us": "{sound}. Diamonds. A dragon approves.",
+        "pt_br": "{sound}. Diamante. Um dragão aprova."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "diamond",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tm_diamond_3",
+      "text": {
+        "en_us": "{sound}. Diamond. It took a long time to get that, didn't it, {trainer}?",
+        "pt_br": "{sound}. Diamante. Demorou pra conseguir, né, {trainer}?"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "diamond"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_neth_1",
+      "text": {
+        "en_us": "{sound_long}! Netherite! The strongest stuff in the world!",
+        "pt_br": "{sound_long}! Netherita! A coisa mais forte do mundo!"
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "netherite"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "tm_neth_2",
+      "text": {
+        "en_us": "{sound}. Netherite. Dark and heavy. Nothing breaks that.",
+        "pt_br": "{sound}. Netherita. Escura e pesada. Nada quebra isso."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "netherite"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "tm_neth_3",
+      "text": {
+        "en_us": "{sound}. Netherite. Now we're talking, {trainer}.",
+        "pt_br": "{sound}. Netherita. Agora sim, {trainer}."
+      },
+      "when": {
+        "trainer_hand": [
+          "sword",
+          "axe",
+          "pickaxe",
+          "shovel",
+          "hoe"
+        ],
+        "trainer_hand_material": "netherite",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "proud"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "lines": [
+    {
+      "id": "b_any_1",
+      "text": {
+        "en_us": "{sound}! This is the big one, {trainer}! Everything we've trained for!",
+        "pt_br": "{sound}! Esse é o grandão, {trainer}! Tudo pelo que a gente treinou!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_any_2",
+      "text": {
+        "en_us": "{sound}... it's enormous. But we're together, {trainer}. We can do this.",
+        "pt_br": "{sound}... é enorme. Mas a gente tá junto, {trainer}. A gente consegue."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_any_3",
+      "text": {
+        "en_us": "{sound}. {trainer}, stay calm. Learn how it moves. Strike when it opens up.",
+        "pt_br": "{sound}. {trainer}, fica calm{t:o|a|e}. Aprende como ele se mexe. Ataca quando abrir guarda."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_any_4",
+      "text": {
+        "en_us": "{sound}! A legendary fight! The others will never believe this!",
+        "pt_br": "{sound}! Uma luta lendária! Os outros nunca vão acreditar!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "b_any_5",
+      "text": {
+        "en_us": "{sound}~ Whatever happens, I'm proud to fight beside you, {trainer}.",
+        "pt_br": "{sound}~ Aconteça o que acontecer, tenho orgulho de lutar do seu lado, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "b_any_6",
+      "text": {
+        "en_us": "{sound}. Of course it's the biggest monster in the world. Why would it be anything else.",
+        "pt_br": "{sound}. Claro que é o maior monstro do mundo. Por que seria outra coisa."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "b_dragon_1",
+      "text": {
+        "en_us": "{sound}! The dragon of this land! Shoot down the crystals first, {trainer}!",
+        "pt_br": "{sound}! O dragão dessa terra! Derruba os cristais primeiro, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "ender_dragon"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_dragon_2",
+      "text": {
+        "en_us": "{sound}! Its breath! Purple fire! Move!",
+        "pt_br": "{sound}! O bafo dele! Fogo roxo! Sai daí!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "ender_dragon"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_dragon_3",
+      "text": {
+        "en_us": "{sound}. A dragon without a trainer. Let me show it what a real dragon can do.",
+        "pt_br": "{sound}. Um dragão sem treinador. Deixa eu mostrar o que um dragão de verdade faz."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "ender_dragon",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "b_wither_1",
+      "text": {
+        "en_us": "{sound}! Three heads! Black skulls everywhere! Hide, {trainer}!",
+        "pt_br": "{sound}! Três cabeças! Caveira preta pra todo lado! Se esconde, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "wither"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_wither_2",
+      "text": {
+        "en_us": "{sound}! When it's half down, it gets armor! Use your sword, {trainer}!",
+        "pt_br": "{sound}! Quando ele tiver pela metade, ganha armadura! Usa a espada, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "wither"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_wither_3",
+      "text": {
+        "en_us": "{sound}. Withering is slow but deadly. Eat something, {trainer}. Keep your strength up.",
+        "pt_br": "{sound}. Murchar é lento mas mortal. Come alguma coisa, {trainer}. Mantém a força."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "wither"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_warden_1",
+      "text": {
+        "en_us": "{sound_short}... we shouldn't fight it. Please. Let's run, {trainer}.",
+        "pt_br": "{sound_short}... a gente não devia lutar com ele. Por favor. Vamos correr, {trainer}."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_warden_2",
+      "text": {
+        "en_us": "{sound}! It can't see us! Throw something to distract it, {trainer}!",
+        "pt_br": "{sound}! Ele não enxerga! Joga alguma coisa pra distrair, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "warden"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_warden_3",
+      "text": {
+        "en_us": "{sound_short}... its chest is glowing... that blast goes through walls...",
+        "pt_br": "{sound_short}... o peito dele tá brilhando... aquele ataque atravessa parede..."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "warden"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_guardian_1",
+      "text": {
+        "en_us": "{sound}... my body feels heavy here. That old fish is cursing us.",
+        "pt_br": "{sound}... meu corpo tá pesado aqui. Aquele peixe velho tá amaldiçoando a gente."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "elder_guardian"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_guardian_2",
+      "text": {
+        "en_us": "{sound}! A water giant! My moves will hit it hard!",
+        "pt_br": "{sound}! Um gigante da água! Meus golpes vão pegar forte nele!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "elder_guardian",
+        "type": [
+          "electric",
+          "grass"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_guardian_3",
+      "text": {
+        "en_us": "{sound}. Avoid its eye beam. Strike when it's charging.",
+        "pt_br": "{sound}. Desvia do raio do olho dele. Ataca quando tiver carregando."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "foe_kind": "elder_guardian"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_fire",
+      "text": {
+        "en_us": "{sound}! My flame burns brightest against the biggest foes!",
+        "pt_br": "{sound}! Minha chama brilha mais contra os maiores inimigos!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_water",
+      "text": {
+        "en_us": "{sound}! Let the waves crash on it! I'm ready!",
+        "pt_br": "{sound}! Que as ondas caiam em cima dele! Tô pront{s:o|a|o}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "water"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_grass",
+      "text": {
+        "en_us": "{sound}! Roots hold firm! I won't be knocked over!",
+        "pt_br": "{sound}! Raiz firme! Não vou ser derrubad{s:o|a|o}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "grass"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_electric",
+      "text": {
+        "en_us": "{sound}! Fully charged! Let's light it up, {trainer}!",
+        "pt_br": "{sound}! Carga total! Vamos iluminar ele, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "b_ice",
+      "text": {
+        "en_us": "{sound}. Cold and steady. I'll freeze its tracks.",
+        "pt_br": "{sound}. Fri{s:o|a|o} e firme. Vou congelar os rastros dele."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_fighting",
+      "text": {
+        "en_us": "{sound}! A true challenge at last! My fists are ready!",
+        "pt_br": "{sound}! Um desafio de verdade, finalmente! Meus punhos tão prontos!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_poison",
+      "text": {
+        "en_us": "{sound}. Even giants feel poison. Slowly. Surely.",
+        "pt_br": "{sound}. Até gigante sente veneno. Devagar. Com certeza."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "b_ground",
+      "text": {
+        "en_us": "{sound}! I'll shake the ground under it!",
+        "pt_br": "{sound}! Vou tremer o chão debaixo dele!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "ground"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_flying",
+      "text": {
+        "en_us": "{sound}! I'll attack from the sky! It can't watch everywhere!",
+        "pt_br": "{sound}! Vou atacar do céu! Ele não consegue olhar pra todo lado!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "flying"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_psychic",
+      "text": {
+        "en_us": "{sound}. I can feel its rage. It's strong, but its mind is clouded.",
+        "pt_br": "{sound}. Sinto a fúria dele. É forte, mas a mente tá turva."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_bug",
+      "text": {
+        "en_us": "{sound}! Small things can bring down giants! Watch me, {trainer}!",
+        "pt_br": "{sound}! Coisa pequena derruba gigante! Olha eu, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "bug"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_rock",
+      "text": {
+        "en_us": "{sound}. Let it hit me. Stone doesn't break easily.",
+        "pt_br": "{sound}. Deixa ele me bater. Pedra não quebra fácil."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_ghost",
+      "text": {
+        "en_us": "{sound}~ Big and scary, {trainer}? I'm scarier. Boo!",
+        "pt_br": "{sound}~ Grande e assustador, {trainer}? Eu sou mais. Bu!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_dragon",
+      "text": {
+        "en_us": "{sound}. A worthy foe for a dragon. Finally.",
+        "pt_br": "{sound}. Um inimigo à altura de um dragão. Finalmente."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "b_dark",
+      "text": {
+        "en_us": "{sound}. I'll find its weak spot from the shadows.",
+        "pt_br": "{sound}. Vou achar o ponto fraco dele pelas sombras."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_steel",
+      "text": {
+        "en_us": "{sound}! My armor can take it! Stand behind me!",
+        "pt_br": "{sound}! Minha armadura aguenta! Fica atrás de mim!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "steel"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_fairy",
+      "text": {
+        "en_us": "{sound}~ Even the biggest darkness fears a little light!",
+        "pt_br": "{sound}~ Até a maior escuridão tem medo de um pouco de luz!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "fairy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_normal",
+      "text": {
+        "en_us": "{sound}! I'm just a normal Pokémon. Normal Pokémon don't give up!",
+        "pt_br": "{sound}! Sou só um Pokémon normal. Pokémon normal não desiste!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "type": "normal"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "b_affectionate",
+      "text": {
+        "en_us": "{sound}~ Stay safe, {trainer}! I'll take the hits for you!",
+        "pt_br": "{sound}~ Fica segur{t:o|a|e}, {trainer}! Eu levo os golpes por você!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "b_needy",
+      "text": {
+        "en_us": "{sound}... don't leave me alone with that thing, {trainer}! Stay close!",
+        "pt_br": "{sound}... não me deixa sozinh{s:o|a|o} com essa coisa, {trainer}! Fica perto!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "b_gentle",
+      "text": {
+        "en_us": "{sound}. It's only a creature too. Let's end this quickly and kindly, {trainer}.",
+        "pt_br": "{sound}. Também é só uma criatura. {trainer}, vamos acabar com isso rápido e com gentileza."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_energetic",
+      "text": {
+        "en_us": "{sound}! Biggest fight ever! I'm so ready! Let's go, let's go, {trainer}!",
+        "pt_br": "{sound}! Maior luta de todas! Tô tão pront{s:o|a|o}! Vamos, vamos, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "b_trickster",
+      "text": {
+        "en_us": "{sound}! I'll distract it with a silly face! You hit it while it's confused, {trainer}!",
+        "pt_br": "{sound}! Vou distrair ele com uma careta! Você bate enquanto ele fica confuso, {trainer}!"
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "b_grumpy",
+      "text": {
+        "en_us": "{sound}. Big monster. Big problem. Let's solve it, {trainer}.",
+        "pt_br": "{sound}. Monstro grande. Problema grande. {trainer}, vamos resolver."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "b_stoic",
+      "text": {
+        "en_us": "{sound}. Breathe. Focus. One strike at a time.",
+        "pt_br": "{sound}. Respira. Foca. Um golpe de cada vez."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_existential",
+      "text": {
+        "en_us": "{sound}... does it know why it fights? Do we, {trainer}? ...Later. Fight now.",
+        "pt_br": "{sound}... será que ele sabe por que luta? E a gente, {trainer}? ...Depois. Agora luta."
+      },
+      "when": {
+        "event": "fight",
+        "foe_rank": "boss",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

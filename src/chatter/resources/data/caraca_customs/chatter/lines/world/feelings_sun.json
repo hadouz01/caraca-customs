@@ -1,0 +1,215 @@
+{
+  "lines": [
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}! The sun and my flame are working together today. I feel like I could melt stone!",
+        "pt_br": "{sound}! O sol e meu fogo tão trabalhando juntos hoje. Sinto que eu derretia pedra!"
+      },
+      "when": {
+        "likes": "sun",
+        "type": "fire"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}~ The sun is warm like me! We're friends, {trainer}! Hi, sun! (◕ᴗ◕)",
+        "pt_br": "{sound}~ O sol é quentinho que nem eu! A gente é amigo, {trainer}! Oi, sol! (◕ᴗ◕)"
+      },
+      "when": {
+        "likes": "sun",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound}! Sunny day, hot flame, strong moves. If a wild Pokémon wants a fight, it picked the wrong day.",
+        "pt_br": "{sound}! Dia de sol, chama quente, golpe forte. Se um Pokémon selvagem quer briga, escolheu o dia errado."
+      },
+      "when": {
+        "likes": "sun",
+        "type": "fire",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fire_4",
+      "text": {
+        "en_us": "{sound_long}. The sun warms these old scales better than any campfire. Let's walk slowly today, {trainer}.",
+        "pt_br": "{sound_long}. O sol esquenta essas escamas velhas melhor que qualquer fogueira. Vamos andar devagar hoje, {trainer}."
+      },
+      "when": {
+        "likes": "sun",
+        "type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ Sunlight! I'm making so much energy right now I could use {move:solarbeam} without even charging!",
+        "pt_br": "{sound}~ Luz do sol! Tô fazendo tanta energia agora que eu usava {move:solarbeam} sem nem carregar!"
+      },
+      "when": {
+        "likes": "sun",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound}! My leaves are turning towards the sun all by themselves! They just do it! {trainer}, look!",
+        "pt_br": "{sound}! Minhas folhas tão virando pro sol sozinhas! Elas fazem isso! {trainer}, olha!"
+      },
+      "when": {
+        "likes": "sun",
+        "type": "grass",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "grass_3",
+      "text": {
+        "en_us": "{sound}~ Stand in the sun with me a moment, {trainer}. It's good for leaves and for people too.",
+        "pt_br": "{sound}~ Fica no sol comigo um pouquinho, {trainer}. Faz bem pras folhas e pras pessoas também."
+      },
+      "when": {
+        "likes": "sun",
+        "type": "grass",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "grass_4",
+      "text": {
+        "en_us": "{sound_long}... sun on my leaves, a full tummy... photosynthesis is just a nap that counts as eating.",
+        "pt_br": "{sound_long}... sol nas folhas, barriga cheia... fotossíntese é só um cochilo que conta como refeição."
+      },
+      "when": {
+        "likes": "sun",
+        "type": "grass",
+        "temperament": "sleepy"
+      }
+    },
+    {
+      "id": "grass_5",
+      "text": {
+        "en_us": "{sound}! Full sun, full power! Race you to that tree, {trainer}! And the next! And the one after!",
+        "pt_br": "{sound}! Sol cheio, energia cheia! Aposto corrida até aquela árvore, {trainer}! E a próxima! E a outra!"
+      },
+      "when": {
+        "likes": "sun",
+        "type": "grass",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dark_1",
+      "text": {
+        "en_us": "{sound}. Too bright. Everything can see me. I prefer it when they can't.",
+        "pt_br": "{sound}. Claro demais. Todo mundo me vê. Prefiro quando não veem."
+      },
+      "when": {
+        "dislikes": "sun",
+        "type": "dark",
+        "not_type": [
+          "fire",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "dark_2",
+      "text": {
+        "en_us": "{sound_long}... my shadow is so short at noon. I feel half there. Let's find a tree, {trainer}.",
+        "pt_br": "{sound_long}... minha sombra fica tão curtinha ao meio-dia. Me sinto pela metade. Vamos achar uma árvore, {trainer}."
+      },
+      "when": {
+        "dislikes": "sun",
+        "type": "ghost",
+        "not_type": [
+          "fire",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "dark_3",
+      "text": {
+        "en_us": "{sound}... the sun is poking my eyes. Can I walk in your shadow, {trainer}? It's the comfiest shadow.",
+        "pt_br": "{sound}... o sol tá cutucando meus olhos. Posso andar na sua sombra, {trainer}? É a sombra mais confortável."
+      },
+      "when": {
+        "dislikes": "sun",
+        "type": [
+          "ghost",
+          "dark"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "dark_4",
+      "text": {
+        "en_us": "{sound}. The sun is up. Everyone's cheerful. Everything is shining. I hate it here.",
+        "pt_br": "{sound}. O sol tá alto. Todo mundo animado. Tudo brilhando. Odeio aqui."
+      },
+      "when": {
+        "dislikes": "sun",
+        "type": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_5",
+      "text": {
+        "en_us": "{sound}. Pranks don't work in daylight. Nobody gets scared. We'll come back at night, {trainer}. Hehe.",
+        "pt_br": "{sound}. Pegadinha não funciona de dia. Ninguém se assusta. A gente volta de noite, {trainer}. Hehe."
+      },
+      "when": {
+        "dislikes": "sun",
+        "type": [
+          "ghost",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

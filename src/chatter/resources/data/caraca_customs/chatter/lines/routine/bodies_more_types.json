@@ -1,0 +1,414 @@
+{
+  "lines": [
+    {
+      "id": "dt_01",
+      "text": {
+        "en_us": "{sound}~ My fur is warm. Stay close and I'll keep you warm, {trainer}.",
+        "pt_br": "{sound}~ Meu pelo é quentinho. Fica pertinho que eu te esquento, {trainer}."
+      },
+      "when": {
+        "body": "canine",
+        "type": "fire",
+        "climate": "cold"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "dt_02",
+      "text": {
+        "en_us": "{sound}. Wet fur on a Fire type. It smells like a campfire someone poured water on.",
+        "pt_br": "{sound}. Pelo molhado num tipo Fogo. Fica com cheiro de fogueira que alguém jogou água."
+      },
+      "when": {
+        "body": "canine",
+        "type": "fire",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dt_03",
+      "text": {
+        "en_us": "{sound}! My fur is full of static! Pet me and your hair will stand up, {trainer}! Try it!",
+        "pt_br": "{sound}! Meu pelo tá cheio de estática! Faz carinho e seu cabelo vai arrepiar, {trainer}! Tenta!"
+      },
+      "when": {
+        "body": "canine",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dt_04",
+      "text": {
+        "en_us": "{sound}. Night is when I hunt best. My nose and my eyes do the work. Nothing sneaks past me.",
+        "pt_br": "{sound}. A noite é quando eu caço melhor. Meu focinho e meus olhos fazem o trabalho. Nada passa por mim."
+      },
+      "when": {
+        "body": "canine",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dt_05",
+      "text": {
+        "en_us": "{sound}~ I'm not as scary as I look. My bark is way worse than my bite. {trainer}, promise.",
+        "pt_br": "{sound}~ Eu não sou tão assustador quanto pareço. Meu latido é muito pior que minha mordida. Prometo, {trainer}."
+      },
+      "when": {
+        "body": "canine",
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "dt_06",
+      "text": {
+        "en_us": "{sound}... I can smell the old trails of those who walked here long ago. Not all of them are still alive.",
+        "pt_br": "{sound}... sinto o cheiro de rastros antigos de quem andou por aqui há muito tempo. Nem todos ainda estão vivos."
+      },
+      "when": {
+        "body": "canine",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ft_01",
+      "text": {
+        "en_us": "{sound}! My fur crackles when I stretch. Bzzt! Did you feel that, {trainer}?",
+        "pt_br": "{sound}! Meu pelo estala quando eu me espreguiço. Bzzt! Sentiu, {trainer}?"
+      },
+      "when": {
+        "body": "feline",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ft_02",
+      "text": {
+        "en_us": "{sound}~ A warm spot and my own warm fur. The perfect nap.",
+        "pt_br": "{sound}~ Um cantinho quente e meu próprio pelo quentinho. O cochilo perfeito."
+      },
+      "when": {
+        "body": "feline",
+        "type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ft_03",
+      "text": {
+        "en_us": "{sound}! The tall grass is perfect for hiding. I blend right in. You can't see me, {trainer}.",
+        "pt_br": "{sound}! O mato alto é perfeito pra se esconder. Eu me misturo nele. Você não me vê, {trainer}."
+      },
+      "when": {
+        "body": "feline",
+        "type": "grass"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ft_04",
+      "text": {
+        "en_us": "{sound}. In the dark I'm only two eyes. Watch them blink, {trainer}. ...Now they're gone.",
+        "pt_br": "{sound}. No escuro eu sou só dois olhos. Olha eles piscando, {trainer}. ...Agora sumiram."
+      },
+      "when": {
+        "body": "feline",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bt_01",
+      "text": {
+        "en_us": "{sound}! I swim better than I fly! {trainer}, watch me dive!",
+        "pt_br": "{sound}! Eu nado melhor do que voo! {trainer}, olha eu mergulhando!"
+      },
+      "when": {
+        "body": "bird",
+        "type": "water",
+        "place": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bt_02",
+      "text": {
+        "en_us": "{sound}. Not every bird flies. Some of us rule the water instead.",
+        "pt_br": "{sound}. Nem todo pássaro voa. Alguns de nós mandam na água."
+      },
+      "when": {
+        "body": "bird",
+        "type": "water",
+        "not_moves": "fly"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "bt_03",
+      "text": {
+        "en_us": "{sound}! When I fly fast, my feathers glow like embers! Look at the trail, {trainer}!",
+        "pt_br": "{sound}! Quando eu voo rápido, minhas penas brilham que nem brasa! Olha o rastro, {trainer}!"
+      },
+      "when": {
+        "body": "bird",
+        "type": "fire",
+        "moves": "fly"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bt_04",
+      "text": {
+        "en_us": "{sound}. Black feathers at night. Nobody sees me coming. That's the point.",
+        "pt_br": "{sound}. Penas pretas de noite. Ninguém me vê chegando. É essa a ideia."
+      },
+      "when": {
+        "body": "bird",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bt_05",
+      "text": {
+        "en_us": "{sound}. My feathers are sharp as blades. Preening takes a while. Careful, they cut, {trainer}.",
+        "pt_br": "{sound}. Minhas penas são afiadas que nem lâmina. Arrumar elas demora. Cuidado, cortam, {trainer}."
+      },
+      "when": {
+        "body": "bird",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fit_01",
+      "text": {
+        "en_us": "{sound}~ In deep water, my light is the only light. The little fish follow it.",
+        "pt_br": "{sound}~ Na água funda, minha luz é a única luz. Os peixinhos seguem ela."
+      },
+      "when": {
+        "body": "fish",
+        "type": "electric",
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fit_02",
+      "text": {
+        "en_us": "{sound}. My spikes are full of poison. Anything that tries to swallow me regrets it.",
+        "pt_br": "{sound}. Meus espinhos tão cheios de veneno. Quem tenta me engolir se arrepende."
+      },
+      "when": {
+        "body": "fish",
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fit_03",
+      "text": {
+        "en_us": "{sound}. I like lying flat in the mud, waiting. Patience is my best move.",
+        "pt_br": "{sound}. Gosto de ficar deitad{s:o|a|o} reto na lama, esperando. Paciência é meu melhor golpe."
+      },
+      "when": {
+        "body": "fish",
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sv_01",
+      "text": {
+        "en_us": "{sound}~ I shed my skin and grow a little longer each time. One day I'll be enormous.",
+        "pt_br": "{sound}~ Eu troco de pele e cresço um pouquinho a cada vez. Um dia eu vou ser enorme."
+      },
+      "when": {
+        "body": "serpent",
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sv_02",
+      "text": {
+        "en_us": "{sound}! Sand! Endless sand! I can slither under it and pop out anywhere!",
+        "pt_br": "{sound}! Areia! Areia sem fim! Posso deslizar por baixo dela e aparecer em qualquer lugar!"
+      },
+      "when": {
+        "body": "serpent",
+        "type": "ground",
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sv_03",
+      "text": {
+        "en_us": "{sound}. Snakes shed their skin. I don't have skin to shed. I'm made of stone. Better.",
+        "pt_br": "{sound}. Cobra troca de pele. Eu não tenho pele pra trocar. Sou feit{s:o|a|o} de pedra. Melhor."
+      },
+      "when": {
+        "body": "serpent",
+        "type": [
+          "rock",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sv_04",
+      "text": {
+        "en_us": "{sound}. My fangs drip a little when I'm hungry. Don't worry, not for you, {trainer}. For that Rattata.",
+        "pt_br": "{sound}. Minhas presas pingam um pouco quando eu tô com fome. Relaxa, não é por você, {trainer}. É pelo Rattata."
+      },
+      "when": {
+        "body": "serpent",
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rt_01",
+      "text": {
+        "en_us": "{sound}! My cheeks are tingling! I stored up too much electricity! Stand back, I need to let some out!",
+        "pt_br": "{sound}! Minhas bochechas tão formigando! Guardei eletricidade demais! Sai de perto, preciso soltar um pouco!"
+      },
+      "when": {
+        "body": "rodent",
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rt_02",
+      "text": {
+        "en_us": "{sound}! My tail floats! It keeps me from sinking! I'm a little boat!",
+        "pt_br": "{sound}! Minha cauda boia! Ela não me deixa afundar! Sou um barquinho!"
+      },
+      "when": {
+        "body": "rodent",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "rt_03",
+      "text": {
+        "en_us": "{sound}. My teeth never stop growing. That's why I keep chewing on things. Not your things, {trainer}. Mostly.",
+        "pt_br": "{sound}. Meus dentes nunca param de crescer. Por isso vivo roendo coisas. Não as suas, {trainer}. Quase sempre."
+      },
+      "when": {
+        "body": "rodent",
+        "type": "normal"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bet_01",
+      "text": {
+        "en_us": "{sound}. Cold wind, deep snow. This is my kind of weather. I don't need to sleep through it.",
+        "pt_br": "{sound}. Vento frio, neve funda. Esse é o meu clima. Não preciso dormir até passar."
+      },
+      "when": {
+        "body": "bear",
+        "type": "ice",
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bet_02",
+      "text": {
+        "en_us": "{sound}! A bear with fighting moves. Nobody messes with the honey around here.",
+        "pt_br": "{sound}! Um urso que sabe lutar. Ninguém mexe no mel por aqui."
+      },
+      "when": {
+        "body": "bear",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "bet_03",
+      "text": {
+        "en_us": "{sound_long}... I'll curl up and sleep a while. Bears sleep a lot. It's important bear business.",
+        "pt_br": "{sound_long}... vou me enrolar e dormir um pouco. Urso dorme muito. É coisa séria de urso."
+      },
+      "when": {
+        "body": "bear",
+        "type": "normal",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Ancient stone with a mind inside. I remember things the earth has forgotten.",
+        "pt_br": "{sound}. Pedra antiga com uma mente dentro. Lembro de coisas que a terra esqueceu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing to me. Fighting, Poison, Rock and Psychic barely touch me.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada comigo. Lutador, Veneno, Pedra e Psíquico mal me atingem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice, Bug, Ghost and Dark. Plenty of ways to wash away an old mind. I watch them all.",
+        "pt_br": "{sound}. Água, Planta, Gelo, Inseto, Fantasma e Sombrio. Muito jeito de lavar uma mente antiga. Fico de olho em todos."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. Ancient people buried figures like me with their dead. To guard them. I still remember the songs they sang.",
+        "pt_br": "{sound_long}. Povos antigos enterravam figuras como eu com seus mortos. Pra proteger. Ainda lembro das canções que eles cantavam."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I spin when I think. The faster I spin, the bigger the thought. I'm spinning slowly now. A small thought. About lunch.",
+        "pt_br": "{sound}. Giro quando penso. Quanto mais rápido, maior o pensamento. Tô girando devagar agora. Pensamento pequeno. Sobre almoço."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I spun in the Villager's yard and made a perfect circle in the dirt! He thinks it's a sign! Hehe!",
+        "pt_br": "{sound}~ Girei no quintal do aldeão e fiz um círculo perfeito na terra! Ele acha que é um sinal! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. The ground remembers footsteps. Old roads, old armies, old travelers. I can hear them if I listen.",
+        "pt_br": "{sound}. O chão lembra das pegadas. Estradas antigas, exércitos antigos, viajantes antigos. Consigo ouvir se eu escutar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Clay and mind. People think I'm a statue. I let them. Statues hear a lot.",
+        "pt_br": "{sound}. Argila e mente. As pessoas acham que eu sou estátua. Deixo. Estátua escuta muita coisa."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Old as the desert, quiet as a tomb. I see the past more clearly than the present.",
+        "pt_br": "{sound}. Velh{s:o|a|e} como o deserto, quiet{s:o|a|e} como um túmulo. Vejo o passado mais claro que o presente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... the people who made me are long gone. Their cities are sand now. I'm still here. Sometimes that's lonely.",
+        "pt_br": "{sound}... as pessoas que me fizeram já se foram faz tempo. As cidades delas viraram areia. Eu continuo aqui. Às vezes isso é solitário."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've watched civilizations rise and fall, {trainer}. You're the first one I wanted to follow.",
+        "pt_br": "{sound}. Já vi civilizações nascerem e caírem, {trainer}. Você é a primeira pessoa que eu quis seguir."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I've outlasted kings, {trainer}. I can outlast your bad mood. Can you outlast mine?",
+        "pt_br": "{sound}. Já durei mais que reis, {trainer}. Consigo durar mais que seu mau humor. Você consegue durar mais que o meu?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You couldn't sleep. I hummed an old song from the desert people. You were asleep before the second verse.",
+        "pt_br": "{sound}. Você não conseguia dormir. Cantarolei uma música antiga do povo do deserto. Você dormiu antes do segundo verso."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rain. It softens clay. It softens minds. I'm cranky and crumbly. Leave me alone.",
+        "pt_br": "{sound}. Chuva. Amolece argila. Amolece mente. Tô rabugent{s:o|a|e} e esfarelando. Me deixa em paz."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I stood perfectly still in the Villager's garden like a statue. Then I spun. He fell into his own pumpkin patch! Hehe!",
+        "pt_br": "{sound}! Fiquei parad{s:o|a|e} no jardim do aldeão feito estátua. Aí girei. Ele caiu na plantação de abóbora! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A Pokémon was afraid of an earthquake. I showed it a calm memory. The ground has shaken before and always settled. It calmed down.",
+        "pt_br": "{sound}. Um Pokémon tava com medo de terremoto. Mostrei uma lembrança calma. A terra já tremeu antes e sempre assentou. Ele se acalmou."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Spin! Spin! Spin! The dust is flying! The thoughts are flying! Wheee!",
+        "pt_br": "{sound}! Gira! Gira! Gira! A poeira tá voando! Os pensamentos tão voando! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. I was made to guard the dead. Now I guard the living. Maybe that's a promotion. Maybe it's the same job.",
+        "pt_br": "{sound_long}. Fui feit{s:o|a|e} pra proteger os mortos. Agora protejo os vivos. Talvez seja promoção. Talvez seja o mesmo trabalho."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Hot, dry, quiet. Desert weather. My clay feels strong. My mind feels clear.",
+        "pt_br": "{sound}~ Quente, seco, quieto. Clima de deserto. Minha argila tá firme. Minha mente tá clara."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. My clay softens. My thoughts get muddy. Literally. Shelter, {trainer}.",
+        "pt_br": "{sound}. Chuva. Minha argila amolece. Meus pensamentos ficam enlameados. Literalmente. Abrigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Night. The old spirits of the desert whisper. I listen. They're telling stories. Want to hear one?",
+        "pt_br": "{sound}. Noite. Os espíritos antigos do deserto sussurram. Escuto. Tão contando histórias. Quer ouvir uma?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}~ The desert. Sand over old cities. I can feel them below us. Sleeping.",
+        "pt_br": "{sound}~ O deserto. Areia sobre cidades antigas. Sinto elas debaixo da gente. Dormindo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "biome": [
+          "desert",
+          "badlands"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. A village. Young. Very young. In a thousand years, it'll be sand too. I'll still be here.",
+        "pt_br": "{sound}. Uma vila. Nova. Muito nova. Em mil anos, vai ser areia também. Eu ainda vou tá aqui."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Old stone, carved by hands. I know these patterns. I saw them being made. Long ago.",
+        "pt_br": "{sound}. Pedra antiga, esculpida por mãos. Conheço esses desenhos. Vi serem feitos. Há muito tempo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "structure": [
+          "temple",
+          "ruins"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Spinning. Thinking. Ready.",
+        "pt_br": "{sound}. Saí. Girando. Pensando. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} fought an ancient mind. Ancient minds don't lose easily.",
+        "pt_br": "{sound}. {foe} lutou contra uma mente antiga. Mente antiga não perde fácil."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} washed me down. It's happened before. Empires fell too. I'm still here.",
+        "pt_br": "{sound}. {foe} me lavou. Já aconteceu antes. Impérios caíram também. Continuo aqui."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracks in my clay, {trainer}. Dry sand and quiet. I'll mend. I always do.",
+        "pt_br": "{sound}... rachadura na minha argila, {trainer}. Areia seca e silêncio. Eu me conserto. Sempre conserto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} reminds me of the old tombs. Quiet, cold, watching. I feel at home with {mate}.",
+        "pt_br": "{sound}. {mate} me lembra dos túmulos antigos. Quietude, frio, olhar atento. Me sinto em casa com {mate}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. I've waited a thousand years for someone worth guarding. You, {trainer}. Finally.",
+        "pt_br": "{sound}. Esperei mil anos por alguém que valesse a pena proteger. Você, {trainer}. Finalmente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

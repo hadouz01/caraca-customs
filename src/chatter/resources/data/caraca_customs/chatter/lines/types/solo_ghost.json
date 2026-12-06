@@ -1,0 +1,428 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}~ I hid in your shadow all morning, {trainer}. You never noticed. Hehehe.",
+        "pt_br": "{sound}~ Fiquei escondid{s:o|a|e} na sua sombra a manhã toda, {trainer}. Você nem percebeu. Hehehe."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Graveyards are peaceful. Everyone there is very quiet. And very good company.",
+        "pt_br": "{sound}. Cemitérios são tranquilos. Todo mundo lá é muito quieto. E ótima companhia."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound_long}. I don't remember much from before. Sometimes a smell, a song. Then it's gone.",
+        "pt_br": "{sound_long}. Não lembro muito de antes. Às vezes um cheiro, uma música. Depois some."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting moves pass right through me. Try it. ...Wait, don't, {trainer}.",
+        "pt_br": "{sound}. Golpes Normal e Lutador passam direto por mim. Tenta. ...Espera, não, {trainer}."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. I'm not scary. I'm spooky. There's a difference. Scary hurts. Spooky just stays.",
+        "pt_br": "{sound}. Eu não assusto. Eu assombro. Tem diferença. Assustar machuca. Assombrar só fica."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Night is my morning. Morning is my night. It works for me.",
+        "pt_br": "{sound}. A noite é minha manhã. A manhã é minha noite. Funciona pra mim."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound_twice}~ Boo! ...Still not scared? You're a tough one, {trainer}. I like that.",
+        "pt_br": "{sound_twice}~ Bu! ...Ainda sem medo? Você tem coragem, {trainer}. Gosto disso."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. Dark types bite through my tricks. I don't fear them. I just don't like them.",
+        "pt_br": "{sound}. Os tipos Sombrio mordem através dos meus truques. Não tenho medo deles. Só não gosto."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. Even ghosts get lonely. Thanks for keeping me company. Don't make a big deal out of it.",
+        "pt_br": "{sound}. Até fantasma fica sozinho. Valeu pela companhia. Não faz disso um grande momento."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}~ I haunt you because I like you, {trainer}. If I didn't, I'd haunt someone else.",
+        "pt_br": "{sound}~ Eu te assombro porque gosto de você, {trainer}. Se não gostasse, assombraria outra pessoa."
+      },
+      "when": {
+        "type": "ghost",
+        "friendship": "high"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I followed you home the first day, remember? Best decision of my whole afterlife.",
+        "pt_br": "{sound}. Eu te segui até em casa no primeiro dia, lembra? Melhor decisão da minha vida após a morte inteira."
+      },
+      "when": {
+        "type": "ghost",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. Keep ignoring me and I'll visit your dreams, {trainer}. I'm very good at that.",
+        "pt_br": "{sound}. Continua me ignorando e eu visito seus sonhos, {trainer}. Sou ótim{s:o|a|e} nisso."
+      },
+      "when": {
+        "type": "ghost",
+        "friendship": "low"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}. I watched over you while you slept. Not in a scary way. ...Okay, a little in a scary way.",
+        "pt_br": "{sound}. Fiquei te vigiando enquanto você dormia. Não de um jeito assustador. ...Tá, um pouquinho assustador."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Living things are so loud. Breathing, chewing, talking. Hush, all of you.",
+        "pt_br": "{sound}. Os vivos são tão barulhentos. Respirando, mastigando, falando. Silêncio, todos vocês."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I moved the Villager's bed one block to the left every night this week. He thinks he's losing his mind. Hehe.",
+        "pt_br": "{sound}. Mudei a cama do aldeão um bloco pra esquerda toda noite essa semana. Ele acha que tá ficando louco. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. Lost spirits are scared, not scary. I sit with them until they remember where to go.",
+        "pt_br": "{sound}. Espíritos perdidos estão assustados, não são assustadores. Fico com eles até lembrarem pra onde ir."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! Through the wall, through the tree, through the rock! Catch me if you can, {trainer}!",
+        "pt_br": "{sound}! Pela parede, pela árvore, pela pedra! Me alcança se puder, {trainer}!"
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. Everything ends, {trainer}. I'm what's left after. It's quieter than you'd think.",
+        "pt_br": "{sound}. Tudo acaba, {trainer}. Eu sou o que sobra depois. É mais quieto do que você imagina."
+      },
+      "when": {
+        "type": "ghost",
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! Boo! Did I do it right, {trainer}? Was it scary? Say it was scary!",
+        "pt_br": "{sound}! Bu! Fiz certo, {trainer}? Foi assustador? Fala que foi assustador!"
+      },
+      "when": {
+        "type": "ghost",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I have drifted through these lands for centuries. You are the first to walk next to me.",
+        "pt_br": "{sound_long}. Eu vago por essas terras há séculos. Você é a primeira pessoa a andar do meu lado."
+      },
+      "when": {
+        "type": "ghost",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}~ Thunder at night. Flash, boom, and there I am in the window. Perfect timing. Hehe.",
+        "pt_br": "{sound}~ Trovão à noite. Clarão, estrondo, e lá estou eu na janela. Momento perfeito. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "weather": "thunder",
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}. Too bright. My shadow is short and I feel half here. Find me a tree, {trainer}.",
+        "pt_br": "{sound}. Claro demais. Minha sombra tá curta e eu me sinto meio aqui. Me acha uma árvore, {trainer}."
+      },
+      "when": {
+        "type": "ghost",
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}~ Ahh, night. The world goes quiet and finally sounds like me.",
+        "pt_br": "{sound}~ Ahh, noite. O mundo fica quieto e finalmente soa como eu."
+      },
+      "when": {
+        "type": "ghost",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Fog, crooked trees, silence. Home sweet gloom. Don't worry, {trainer}. I know everyone here.",
+        "pt_br": "{sound}. Névoa, árvores tortas, silêncio. Lar, doce lar sombrio. Fica tranquil{t:o|a|e}, {trainer}. Eu conheço todo mundo aqui."
+      },
+      "when": {
+        "type": "ghost",
+        "biome": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Blue fire, little candles. It feels like someone left the lights on for me.",
+        "pt_br": "{sound}. Fogo azul, velinhas. Parece que alguém deixou a luz acesa pra mim."
+      },
+      "when": {
+        "type": "ghost",
+        "block": [
+          "soul",
+          "candle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. Walking dead. Amateurs. They still have bodies. How unoriginal.",
+        "pt_br": "{sound}. Mortos que andam. Amadores. Ainda têm corpo. Que falta de originalidade."
+      },
+      "when": {
+        "type": "ghost",
+        "near": [
+          "skeleton",
+          "zombie"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}~ Did you miss me? I was in the Poké Ball, but part of me was floating around you the whole time. Hehe.",
+        "pt_br": "{sound}~ Sentiu minha falta? Eu tava na pokébola, mas uma parte de mim ficou flutuando em volta de você o tempo todo. Hehe."
+      },
+      "when": {
+        "type": "ghost",
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}~ {foe} never knew where I was. Left, right, behind. Hehehe. Boo.",
+        "pt_br": "{sound}~ {foe} nunca soube onde eu tava. Esquerda, direita, atrás. Hehehe. Bu."
+      },
+      "when": {
+        "type": "ghost",
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}. {foe} got me. It's fine. I've been through worse. Literally, I've been through walls.",
+        "pt_br": "{sound}. {foe} me venceu. Tudo bem. Já passei por coisa pior. Literalmente, já passei por paredes."
+      },
+      "when": {
+        "type": "ghost",
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I'm fading, {trainer}. More see-through than usual. Don't let me fade all the way.",
+        "pt_br": "{sound}... tô sumindo, {trainer}. Mais transparente que o normal. Não me deixa sumir de vez."
+      },
+      "when": {
+        "type": "ghost",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

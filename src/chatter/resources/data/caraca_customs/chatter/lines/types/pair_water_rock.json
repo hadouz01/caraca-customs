@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Old shell, old sea. My kind swam here long before anyone had a name for it.",
+        "pt_br": "{sound}. Concha antiga, mar antigo. Minha espécie nadava aqui muito antes de alguém dar nome pra ele."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Ice, Flying, Normal and Poison barely scratch me. My shell has survived worse.",
+        "pt_br": "{sound}. Fogo, Gelo, Voador, Normal e Veneno mal me arranham. Minha concha já sobreviveu a coisa pior."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass types. Four times the pain. Roots crack stone and drink the sea. My worst enemy.",
+        "pt_br": "{sound}. Tipos Planta. Quatro vezes a dor. Raiz racha pedra e bebe o mar. Meu pior inimigo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Fossils of my ancestors lie under these cliffs. I visit them sometimes. Quietly.",
+        "pt_br": "{sound}. Os fósseis dos meus antepassados estão debaixo desses penhascos. Visito eles às vezes. Em silêncio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound_long}. The tides come and go. I stay on my rock. That's been enough for millions of years.",
+        "pt_br": "{sound_long}. As marés vêm e vão. Eu fico na minha pedra. Isso basta há milhões de anos."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Tide pools are tiny worlds. Crabs, shells, little fish. I could watch them all day.",
+        "pt_br": "{sound}. Poças de maré são mundos pequenos. Caranguejos, conchas, peixinhos. Eu podia olhar o dia todo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}~ I pretended to be a rock on the beach. A Villager sat on me. I didn't move for an hour. Hehe.",
+        "pt_br": "{sound}~ Fingi ser uma pedra na praia. Um aldeão sentou em mim. Não me mexi por uma hora. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Waves crash on me all day. I don't move. The waves are the ones who give up.",
+        "pt_br": "{sound}. As ondas batem em mim o dia todo. Eu não saio do lugar. As ondas é que desistem."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Heavy shell, slow swim. I don't need speed. I've had all the time in the world.",
+        "pt_br": "{sound}. Concha pesada, nado lento. Não preciso de velocidade. Sempre tive todo o tempo do mundo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... my kind used to fill these seas. Now there are so few of us. The ocean feels emptier.",
+        "pt_br": "{sound}... minha espécie enchia esses mares. Agora somos tão poucos. O oceano parece mais vazio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Shells protect what's soft inside. Mine protects me. And now it protects you too, {trainer}.",
+        "pt_br": "{sound}. Conchas protegem o que é macio por dentro. A minha me protege. E agora protege você também, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I'll stay in my shell today, {trainer}. Knock all you want. Nobody's home.",
+        "pt_br": "{sound}. Vou ficar na minha concha hoje, {trainer}. Bate quanto quiser. Não tem ninguém em casa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I found a pretty shell on the beach. Not mine! Another one! It's for you, {trainer}!",
+        "pt_br": "{sound}~ Achei uma concha bonita na praia. Não a minha! Outra! É pra você, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop tapping on my shell. It's rude. It's also very old. Show some respect.",
+        "pt_br": "{sound}. Para de bater na minha concha. É falta de educação. E ela é muito antiga. Mostra respeito."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I hid among the beach rocks. When the Villager walked by, I popped out! He dropped his fish! Hehe!",
+        "pt_br": "{sound}! Me escondi entre as pedras da praia. Quando o aldeão passou, eu saí! Ele derrubou o peixe! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Little crabs live under my shell when I rest. I don't move until they leave. It's only polite.",
+        "pt_br": "{sound}. Caranguejinhos moram debaixo da minha concha quando eu descanso. Não me mexo até eles saírem. É só educação."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm swimming as fast as I can! ...Which isn't fast! But I'm trying very hard!",
+        "pt_br": "{sound}! Tô nadando o mais rápido que consigo! ...Que não é rápido! Mas tô me esforçando muito!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. One day I'll be a fossil too. Someone will dig me up and wonder who I was. I hope they guess \"happy\".",
+        "pt_br": "{sound_long}. Um dia eu também vou ser fóssil. Alguém vai me desenterrar e se perguntar quem eu era. Espero que adivinhem \"feliz\"."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain. Fresh water on my shell. It washes the salt away. Feels nice.",
+        "pt_br": "{sound}~ Chuva. Água doce na minha concha. Tira o sal. É bom."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Storm waves. I'll hold on to my rock. I've held on through much worse.",
+        "pt_br": "{sound}. Ondas de tempestade. Vou me segurar na minha pedra. Já me segurei em coisa muito pior."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night the tide comes in and the stars come out. I sit on my rock and watch both.",
+        "pt_br": "{sound}. À noite a maré sobe e as estrelas aparecem. Sento na minha pedra e olho as duas coisas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Rocky coast! Tide pools! Old cliffs! This is where my kind lived! I'm home!",
+        "pt_br": "{sound}! Costa de pedra! Poças de maré! Penhascos antigos! Era aqui que minha espécie morava! Tô em casa!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "biome": [
+          "beach",
+          "stony_shore",
+          "ocean"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Water nearby. I'll go sit in it a while. My shell needs a soak.",
+        "pt_br": "{sound}~ Água aqui perto. Vou sentar nela um pouco. Minha concha precisa de um banho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "block": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fossils in the walls. Old shells like mine. Ancestors. Hello, everyone.",
+        "pt_br": "{sound}. Fósseis nas paredes. Conchas antigas como a minha. Antepassados. Oi, pessoal."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Shell secure. Sea nearby? Good. Ready.",
+        "pt_br": "{sound}. Saí. Concha firme. Mar perto? Bom. Pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} broke against my shell like a wave on a rock!",
+        "pt_br": "{sound}! {foe} quebrou contra minha concha que nem onda em pedra!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} used grass. Roots in my shell. I hate roots.",
+        "pt_br": "{sound}... {foe} usou planta. Raiz na minha concha. Odeio raiz."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracks in my shell, {trainer}. Put me in shallow water. I'll heal. Slowly.",
+        "pt_br": "{sound}... rachaduras na minha concha, {trainer}. Me põe na água rasa. Eu saro. Devagar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is made of stone like me. We sit together and don't talk. It's the best kind of company.",
+        "pt_br": "{sound}. {mate} é feit{m:o|a|e} de pedra igual eu. A gente senta junto e não conversa. É o melhor tipo de companhia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound_long}. Older than villages, slower than rivers, steady as a cliff. That's me, {trainer}.",
+        "pt_br": "{sound_long}. Mais velh{s:o|a|e} que as vilas, mais lent{s:o|a|e} que os rios, firme como um penhasco. Esse sou eu, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

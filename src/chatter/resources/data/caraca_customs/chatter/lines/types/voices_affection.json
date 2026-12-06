@@ -1,0 +1,590 @@
+{
+  "lines": [
+    {
+      "id": "normal_1",
+      "text": {
+        "en_us": "{sound}~ I don't have fire or water or anything fancy, {trainer}. Just me, all of me, right here next to you.",
+        "pt_br": "{sound}~ Eu não tenho fogo, nem água, nem nada chique, {trainer}. Só eu, inteirinh{s:o|a|e}, aqui do seu lado."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "normal"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "normal_2",
+      "text": {
+        "en_us": "{sound}! I saved you the spot by the fire. And the softest grass. And the best berry. I keep a list, {trainer}.",
+        "pt_br": "{sound}! Guardei pra você o lugar perto da fogueira. E a grama mais macia. E a melhor fruta. Eu tenho uma lista, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "normal"
+      }
+    },
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}~ You know my flame jumps when you laugh, {trainer}? I can't hide it. I don't want to.",
+        "pt_br": "{sound}~ Sabia que minha chama pula quando você ri, {trainer}? Não consigo esconder. Nem quero."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fire"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}. Anyone who makes you cry will have to get past my flame first. That's a promise, {trainer}.",
+        "pt_br": "{sound}. Quem te fizer chorar vai ter que passar pela minha chama primeiro. Isso é uma promessa, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fire"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}~ Water takes the shape of whatever holds it. I think I've taken yours, {trainer}.",
+        "pt_br": "{sound}~ A água toma a forma de quem a segura. Acho que eu tomei a sua, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "{sound}! A little splash means I like you. A big splash means I like you a lot. Ready, {trainer}?",
+        "pt_br": "{sound}! Um respingo pequeno quer dizer que eu gosto de você. Um respingo grande quer dizer que eu gosto muito. Pront{t:o|a|e}, {trainer}?"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ Plants grow toward the sun. I keep growing toward you, {trainer}. I think you're my sun.",
+        "pt_br": "{sound}~ As plantas crescem na direção do sol. Eu continuo crescendo na sua direção, {trainer}. Acho que você é o meu sol."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "grass"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound}. Sit with me in the shade a while, {trainer}. My leaves will keep the sun off you.",
+        "pt_br": "{sound}. Senta na sombra comigo um pouco, {trainer}. Minhas folhas te protegem do sol."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "electric_1",
+      "text": {
+        "en_us": "{sound}! Every time you call my name I get a little zap inside! Do it again, {trainer}! Again!",
+        "pt_br": "{sound}! Toda vez que você chama meu nome, eu levo um choquinho por dentro! Chama de novo, {trainer}! De novo!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "electric_2",
+      "text": {
+        "en_us": "{sound}~ I hold my sparks in when I'm next to you, {trainer}. It's hard. I do it anyway.",
+        "pt_br": "{sound}~ Eu seguro minhas faíscas quando tô do seu lado, {trainer}. É difícil. Faço mesmo assim."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "electric"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_1",
+      "text": {
+        "en_us": "{sound}. My frost bites everyone, {trainer}. Except you. I keep it away from you without even thinking now.",
+        "pt_br": "{sound}. Minha geada morde todo mundo, {trainer}. Menos você. Eu afasto ela de você sem nem pensar agora."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ice"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_2",
+      "text": {
+        "en_us": "{sound}... I can't give you warmth, {trainer}. But I can stay. Ice is very good at staying.",
+        "pt_br": "{sound}... eu não consigo te dar calor, {trainer}. Mas consigo ficar. O gelo é muito bom em ficar."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ice"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fighting_1",
+      "text": {
+        "en_us": "{sound}. I don't say nice things, {trainer}. I stand in front of you in every fight. That's how I say them.",
+        "pt_br": "{sound}. Eu não falo coisas bonitas, {trainer}. Eu fico na sua frente em toda luta. É assim que eu falo."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fighting_2",
+      "text": {
+        "en_us": "{sound}! I trained extra today so I'm strong enough to keep you safe tomorrow. Don't thank me. Just watch.",
+        "pt_br": "{sound}! Treinei a mais hoje pra estar forte o bastante pra te proteger amanhã. Não agradece. Só olha."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fighting"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "poison_1",
+      "text": {
+        "en_us": "{sound}... I'd hug you if I could, {trainer}. Really. But my skin... let's just sit close. Not too close.",
+        "pt_br": "{sound}... eu te abraçaria se pudesse, {trainer}. Sério. Mas a minha pele... vamos só sentar pertinho. Não perto demais."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "poison_2",
+      "text": {
+        "en_us": "{sound}. I hold my poison in when you're near, {trainer}. It's tiring. It's worth it.",
+        "pt_br": "{sound}. Eu seguro meu veneno quando você tá perto, {trainer}. Cansa. Vale a pena."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_3",
+      "text": {
+        "en_us": "{sound}~ Look, {trainer}, I'm standing exactly one step away from you. The closest safe spot. I measured.",
+        "pt_br": "{sound}~ Olha, {trainer}, tô exatamente a um passo de você. O lugar seguro mais perto. Eu medi."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ground_1",
+      "text": {
+        "en_us": "{sound}. I dug us a dry spot under the hill. For when it rains. You'd forget, {trainer}. I don't.",
+        "pt_br": "{sound}. Cavei pra gente um cantinho seco debaixo do morro. Pra quando chover. Você ia esquecer, {trainer}. Eu não."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ground_2",
+      "text": {
+        "en_us": "{sound}. Wherever you set up camp, {trainer}, I'll make the ground flat and firm. That's my way of caring.",
+        "pt_br": "{sound}. Onde você montar acampamento, {trainer}, eu deixo o chão plano e firme. É o meu jeito de cuidar."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ground"
+      }
+    },
+    {
+      "id": "flying_1",
+      "text": {
+        "en_us": "{sound}~ The sky is huge and I could go anywhere, {trainer}. I keep circling back to you. Funny, isn't it?",
+        "pt_br": "{sound}~ O céu é enorme e eu podia ir pra qualquer lugar, {trainer}. E eu sempre volto voando pra você. Engraçado, né?"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "flying"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "flying_2",
+      "text": {
+        "en_us": "{sound}! I flew up to check the road ahead. No danger. I'll check again in a bit. Just for you, {trainer}.",
+        "pt_br": "{sound}! Subi pra olhar a estrada lá na frente. Nenhum perigo. Daqui a pouco olho de novo. Só por você, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "psychic_1",
+      "text": {
+        "en_us": "{sound}. Your mind is the only one I like to listen to, {trainer}. It's quiet in a kind way.",
+        "pt_br": "{sound}. A sua mente é a única que eu gosto de escutar, {trainer}. Ela é quieta de um jeito gentil."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "psychic_2",
+      "text": {
+        "en_us": "{sound}. I saw a hundred futures last night, {trainer}. I liked the ones where we stay together. I'm steering us there.",
+        "pt_br": "{sound}. Vi cem futuros ontem à noite, {trainer}. Gostei dos que a gente continua junto. Tô guiando a gente pra lá."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "psychic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}~ I spun a little thread from my spot to yours, {trainer}. So I always know where you are.",
+        "pt_br": "{sound}~ Fiz um fiozinho de seda do meu canto até o seu, {trainer}. Assim eu sempre sei onde você tá."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "bug"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "bug_2",
+      "text": {
+        "en_us": "{sound}! I found the softest leaf in the forest and kept it for you, {trainer}. Bugs know the best leaves.",
+        "pt_br": "{sound}! Achei a folha mais macia da floresta e guardei pra você, {trainer}. Inseto conhece as melhores folhas."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. Rocks don't say much, {trainer}. But I'll be here in a hundred years. Same spot. Next to you.",
+        "pt_br": "{sound}. Pedras não falam muito, {trainer}. Mas daqui a cem anos eu vou estar aqui. No mesmo lugar. Do seu lado."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "rock"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rock_2",
+      "text": {
+        "en_us": "{sound}. Lean on me when you're tired, {trainer}. I never get tired of holding things up.",
+        "pt_br": "{sound}. Se apoia em mim quando cansar, {trainer}. Eu nunca canso de segurar as coisas."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "rock"
+      }
+    },
+    {
+      "id": "ghost_1",
+      "text": {
+        "en_us": "{sound}~ I haunt you because I like you, {trainer}. If I didn't, I'd haunt someone else. Hehe.",
+        "pt_br": "{sound}~ Eu te assombro porque gosto de você, {trainer}. Se não gostasse, ia assombrar outra pessoa. Hehe."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ghost_2",
+      "text": {
+        "en_us": "{sound_long}. Long ago I drifted with nobody. Now I drift with you. I don't want to go back to before, {trainer}.",
+        "pt_br": "{sound_long}. Muito tempo atrás eu vagava com ninguém. Agora eu vago com você. Não quero voltar pro antes, {trainer}."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ghost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ghost_3",
+      "text": {
+        "en_us": "{sound}. I watched over you while you slept, {trainer}. Not in a scary way. ...Okay, a little in a scary way.",
+        "pt_br": "{sound}. Fiquei te vigiando enquanto você dormia, {trainer}. Não de um jeito assustador. ...Tá, um pouquinho assustador."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragons guard their treasure with their lives. I counted mine, {trainer}. There's only one thing in the pile.",
+        "pt_br": "{sound}. Dragões protegem seu tesouro com a própria vida. Contei o meu, {trainer}. Só tem uma coisa na pilha."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "dragon_2",
+      "text": {
+        "en_us": "{sound}. I let you touch my scales. Do you know how many beings have done that and walked away, {trainer}? One.",
+        "pt_br": "{sound}. Eu deixo você tocar nas minhas escamas. Sabe quantos seres fizeram isso e saíram andando, {trainer}? Um."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dragon"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_1",
+      "text": {
+        "en_us": "{sound}. If the dark ever swallows all of us, {trainer}, I hope I'm next to you when it does.",
+        "pt_br": "{sound}. Se a escuridão um dia engolir a gente, {trainer}, espero estar do seu lado quando acontecer."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_2",
+      "text": {
+        "en_us": "{sound}. I don't do kind words. But nobody touches you while I'm around. Nobody.",
+        "pt_br": "{sound}. Eu não sou de palavras bonitas. Mas ninguém toca em você enquanto eu estiver por perto. Ninguém."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_3",
+      "text": {
+        "en_us": "{sound}. Stop looking at me like that, {trainer}. ...Fine. I stayed up watching the camp. Happy now?",
+        "pt_br": "{sound}. Para de me olhar assim, {trainer}. ...Tá bom. Fiquei acordad{s:o|a|e} vigiando o acampamento. Satisfeit{t:o|a|e}?"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_4",
+      "text": {
+        "en_us": "{sound}. Sleep, {trainer}. I'll take the night. I always do. I just never told you.",
+        "pt_br": "{sound}. Dorme, {trainer}. A noite fica comigo. Sempre ficou. Só nunca te contei."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_5",
+      "text": {
+        "en_us": "{sound}. I trust almost nobody, {trainer}. You're the \"almost\". Don't make me explain it.",
+        "pt_br": "{sound}. Eu quase não confio em ninguém, {trainer}. Você é o \"quase\". Não me faz explicar."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_6",
+      "text": {
+        "en_us": "{sound}. That berry you liked? There was one left in the bush. It's in your bag now. Don't ask how.",
+        "pt_br": "{sound}. Aquela fruta que você gostou? Tinha uma sobrando no arbusto. Agora tá na sua bolsa. Não pergunta como."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark"
+      }
+    },
+    {
+      "id": "dark_7",
+      "text": {
+        "en_us": "{sound}... the shadows used to be the only place I felt safe. Lately it's your shadow. That's all I'll say.",
+        "pt_br": "{sound}... as sombras eram o único lugar onde eu me sentia segur{s:o|a|e}. Ultimamente é a sua sombra. É só o que eu vou dizer."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "dark"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "steel_1",
+      "text": {
+        "en_us": "{sound}. My armor was made to keep things out, {trainer}. Somehow you got in. I don't know how. I'm keeping you.",
+        "pt_br": "{sound}. Minha armadura foi feita pra manter as coisas do lado de fora, {trainer}. Mesmo assim você entrou. Não sei como. Vou ficar com você."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "steel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "steel_2",
+      "text": {
+        "en_us": "{sound}. Stand behind me, {trainer}. Not because you're weak. Because I want every hit to find me first.",
+        "pt_br": "{sound}. Fica atrás de mim, {trainer}. Não porque você é frac{t:o|a|e}. Porque eu quero que todo golpe me encontre primeiro."
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fairy_1",
+      "text": {
+        "en_us": "{sound}~ I put a tiny blessing on you while you slept, {trainer}. Good dreams for a week! ✧",
+        "pt_br": "{sound}~ Coloquei uma bênção pequenininha em você enquanto dormia, {trainer}. Sonhos bons por uma semana! ✧"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fairy_2",
+      "text": {
+        "en_us": "{sound}~ I can feel your happiness like warm sunlight, {trainer}. So I'll make sure it never sets!",
+        "pt_br": "{sound}~ Eu sinto a sua felicidade como sol quentinho, {trainer}. Então vou garantir que ela nunca se ponha!"
+      },
+      "when": {
+        "nature": "affectionate",
+        "type": "fairy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

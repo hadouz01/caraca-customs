@@ -1,0 +1,796 @@
+{
+  "lines": [
+    {
+      "id": "wet_fire_01",
+      "text": {
+        "en_us": "{sound}! Water! Right there! {trainer}, you let me out right next to the water?! I'm stepping back. Way back.",
+        "pt_br": "{sound}! Água! Bem ali! {trainer}, você me soltou do lado da água?! Vou dar um passo pra trás. Bem pra trás."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_fire_02",
+      "text": {
+        "en_us": "{sound_long}! Water! It's so close! If it splashes my flame, it goes out! Pick me up! (°ロ°)",
+        "pt_br": "{sound_long}! Água! Tá pertinho! Se espirrar na minha chama, ela apaga! Me segura bem no alto! (°ロ°)"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_fire_03",
+      "text": {
+        "en_us": "{sound}... water. I don't like it. But I'm not running. I'll just... keep my flame on the other side, {trainer}.",
+        "pt_br": "{sound}... água. Não gosto. Mas não vou correr. Só vou... deixar minha chama do outro lado, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "wet_fire_04",
+      "text": {
+        "en_us": "{sound}. {trainer}, of all the places to let a Fire type out, you picked the edge of the water. Remarkable.",
+        "pt_br": "{sound}. {trainer}, de todos os lugares pra soltar um tipo Fogo, você escolheu a beira da água. Notável."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "wet_fire_05",
+      "text": {
+        "en_us": "{sound}... there's water just there. I'll stay close to you and away from it, okay, {trainer}?",
+        "pt_br": "{sound}... tem água bem ali. Vou ficar pertinho de você e longe dela, tá, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_fire_06",
+      "text": {
+        "en_us": "{sound_long}. Water nearby. I have lived long by keeping my distance from it. I'll keep doing so.",
+        "pt_br": "{sound_long}. Água por perto. Vivi muito tempo mantendo distância dela. Vou continuar assim."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wet_fire_07",
+      "text": {
+        "en_us": "{sound}! Water! Okay, okay, I'm fast, I'll just run past it! Very fast! Away from it!",
+        "pt_br": "{sound}! Água! Tá, tá, eu sou rápid{s:o|a|o}, passo correndo! Bem rápido! Pra longe dela!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": "energetic"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_fire_08",
+      "text": {
+        "en_us": "{sound}... why would you let me out next to the water, {trainer}? You know I hate it... pick a dry spot next time?",
+        "pt_br": "{sound}... por que você me soltou do lado da água, {trainer}? Você sabe que eu odeio... escolhe um lugar seco da próxima vez?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_fire_09",
+      "text": {
+        "en_us": "{sound}. Water. Noted. I will stand here. Not there.",
+        "pt_br": "{sound}. Água. Anotado. Vou ficar aqui. Não ali."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "wet_fire_10",
+      "text": {
+        "en_us": "{sound}. A Fire type of my standing, next to a puddle. I'll pretend I didn't notice.",
+        "pt_br": "{sound}. Um tipo Fogo do meu nível, do lado de uma poça. Vou fingir que não vi."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "wet_fire_11",
+      "text": {
+        "en_us": "{sound}! Ha! Water can't get me if I don't get near it! Wait, why are you smiling, {trainer}? Don't you dare splash me!",
+        "pt_br": "{sound}! Rá! A água não me pega se eu não chegar perto! Peraí, por que você tá sorrindo, {trainer}? Nem pense em me molhar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": "fire",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "wet_rock_01",
+      "text": {
+        "en_us": "{sound}. Water close by. Mud is coming. I can feel it already.",
+        "pt_br": "{sound}. Água por perto. Lama vem aí. Já tô sentindo."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "wet_rock_02",
+      "text": {
+        "en_us": "{sound}! Water! If I get wet I get soft! {trainer}, keep me on the dry ground!",
+        "pt_br": "{sound}! Água! Se eu molhar eu amoleço! {trainer}, me deixa no chão seco!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "wet_rock_03",
+      "text": {
+        "en_us": "{sound_long}. Water wears down stone, slowly, patiently. I'd rather not give it the chance.",
+        "pt_br": "{sound_long}. A água desgasta a pedra, devagar, com paciência. Prefiro não dar essa chance."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wet_rock_04",
+      "text": {
+        "en_us": "{sound}. Water nearby. I'll keep to the high ground.",
+        "pt_br": "{sound}. Água por perto. Vou ficar no chão mais alto."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "wet_like_01",
+      "text": {
+        "en_us": "{sound_twice}! Water right next to me! {trainer}, you know me so well! Can I jump in?",
+        "pt_br": "{sound_twice}! Água bem do meu lado! {trainer}, você me conhece tão bem! Posso pular?"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "wet_like_02",
+      "text": {
+        "en_us": "{sound}! Splash time! Splash time! Watch me, {trainer}! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound}! Hora do tchibum! Hora do tchibum! Olha eu, {trainer}! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "wet_like_03",
+      "text": {
+        "en_us": "{sound_long}~ The smell of water. Thank you for letting me out here, {trainer}.",
+        "pt_br": "{sound_long}~ O cheiro de água. Obrigad{s:o|a|o} por me soltar aqui, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wet_like_04",
+      "text": {
+        "en_us": "{sound}. Water. Finally, a decent place to be let out.",
+        "pt_br": "{sound}. Água. Finalmente um lugar decente pra me soltar."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "water",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "wet_like_05",
+      "text": {
+        "en_us": "{sound}~ Damp soil, water close by. My roots are happy already.",
+        "pt_br": "{sound}~ Terra úmida, água por perto. Minhas raízes já tão felizes."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "grass",
+        "not_type": "fire"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wet_like_06",
+      "text": {
+        "en_us": "{sound}! Water! My leaves want a drink! Can I go get a sip, {trainer}?",
+        "pt_br": "{sound}! Água! Minhas folhas querem beber! Posso ir tomar um gole, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet",
+        "type": "grass",
+        "not_type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "lava_bad_01",
+      "text": {
+        "en_us": "{sound}! Lava! Right there! I'll turn to steam! Back in the ball, back in the ball!",
+        "pt_br": "{sound}! Lava! Bem ali! Vou virar vapor! De volta pra pokébola, de volta pra pokébola!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava",
+        "type": [
+          "water",
+          "ice"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lava_bad_02",
+      "text": {
+        "en_us": "{sound}... lava. My leaves are curling just from the heat. Let's go somewhere else, {trainer}.",
+        "pt_br": "{sound}... lava. Minhas folhas tão enrolando só com o calor. Vamos pra outro lugar, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava",
+        "type": [
+          "grass",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lava_bad_03",
+      "text": {
+        "en_us": "{sound_long}! It's glowing and bubbling and hot! I don't like it! (°ロ°)",
+        "pt_br": "{sound_long}! Tá brilhando, borbulhando e quente! Não gosto! (°ロ°)"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lava_bad_04",
+      "text": {
+        "en_us": "{sound}. Lava, a few steps away. Every step from here, slowly.",
+        "pt_br": "{sound}. Lava, a poucos passos. Cada passo daqui, devagar."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava",
+        "nature": "careful"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "lava_bad_05",
+      "text": {
+        "en_us": "{sound}. You let an Ice type out next to lava, {trainer}. I'm melting. Out of spite, I'm melting slower.",
+        "pt_br": "{sound}. Você soltou um tipo Gelo do lado da lava, {trainer}. Tô derretendo. Por pirraça, vou derreter mais devagar."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava",
+        "type": "ice",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "lava_good_01",
+      "text": {
+        "en_us": "{sound}! Lava! Warm, glowing, beautiful! It feels like home!",
+        "pt_br": "{sound}! Lava! Quentinha, brilhante, linda! Parece minha casa!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "lava",
+        "type": "fire"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "lava_good_02",
+      "text": {
+        "en_us": "{sound_twice}! The ground is glowing orange! It's so warm! {trainer}, can I sit near it? (≧◡≦)",
+        "pt_br": "{sound_twice}! O chão tá brilhando laranja! É tão quentinho! {trainer}, posso sentar perto? (≧◡≦)"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "lava",
+        "type": "fire",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "lava_good_03",
+      "text": {
+        "en_us": "{sound_long}~ The warmth of melted stone. My flame remembers where it came from.",
+        "pt_br": "{sound_long}~ O calor da pedra derretida. Minha chama lembra de onde veio."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "lava",
+        "type": "fire",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cold_bad_01",
+      "text": {
+        "en_us": "{sound}... so cold out here. My flame is shivering. Can we find a campfire, {trainer}?",
+        "pt_br": "{sound}... tá tão frio aqui fora. Minha chama tá tremendo. A gente acha uma fogueira, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "cold_bad_02",
+      "text": {
+        "en_us": "{sound}... frost on everything. My leaves don't like it. They're closing up.",
+        "pt_br": "{sound}... geada em tudo. Minhas folhas não gostam. Tão se fechando."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "cold_bad_03",
+      "text": {
+        "en_us": "{sound}. The cold gets under my scales. Or my feathers. Either way, it's not welcome.",
+        "pt_br": "{sound}. O frio entra por baixo das escamas. Ou das penas. Tanto faz, não é bem-vindo."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold",
+        "type": [
+          "dragon",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "cold_good_01",
+      "text": {
+        "en_us": "{sound_twice}! Snow and ice all around! Perfect! You picked the best spot, {trainer}!",
+        "pt_br": "{sound_twice}! Neve e gelo pra todo lado! Perfeito! Você escolheu o melhor lugar, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold",
+        "type": "ice"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "cold_good_02",
+      "text": {
+        "en_us": "{sound}! Snow! I'm rolling in it! Join me! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound}! Neve! Vou rolar nela! Vem comigo! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold",
+        "type": "ice",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "cave_good_01",
+      "text": {
+        "en_us": "{sound}~ Stone all around, cool and quiet. I feel at home down here.",
+        "pt_br": "{sound}~ Pedra por todo lado, fresquinho e quieto. Me sinto em casa aqui embaixo."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "underground",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cave_good_02",
+      "text": {
+        "en_us": "{sound}. Ore in the walls. I can almost hear it humming.",
+        "pt_br": "{sound}. Minério nas paredes. Quase dá pra ouvir ele zumbindo."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "underground",
+        "type": "steel"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cave_bad_01",
+      "text": {
+        "en_us": "{sound}... no sky. Just stone above. My wings feel heavy in here.",
+        "pt_br": "{sound}... sem céu. Só pedra em cima. Minhas asas ficam pesadas aqui dentro."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "underground",
+        "type": "flying"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "cave_bad_02",
+      "text": {
+        "en_us": "{sound}... no sun down here. Let's not stay long, please, {trainer}.",
+        "pt_br": "{sound}... não tem sol aqui embaixo. Não vamos demorar, por favor, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "underground",
+        "type": "grass"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "spooky_bad_01",
+      "text": {
+        "en_us": "{sound}... it's dark and the trees are watching... why did you let me out here, {trainer}? (°ロ°)",
+        "pt_br": "{sound}... tá escuro e as árvores tão olhando... por que você me soltou aqui, {trainer}? (°ロ°)"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "spooky_bad_02",
+      "text": {
+        "en_us": "{sound}. It's spooky here. {trainer}, good thing I'm here to protect you. ...You're staying close, right?",
+        "pt_br": "{sound}. É assustador aqui. {trainer}, ainda bem que eu tô aqui pra te proteger. ...Você vai ficar pertinho, né?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "spooky_bad_03",
+      "text": {
+        "en_us": "{sound}... this place drinks the light. Let me glow a little brighter.",
+        "pt_br": "{sound}... esse lugar bebe a luz. Deixa eu brilhar um pouco mais."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky",
+        "type": "fairy",
+        "not_age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "spooky_good_01",
+      "text": {
+        "en_us": "{sound_twice}~ Ooh, gloomy. You let me out somewhere cozy for once, {trainer}.",
+        "pt_br": "{sound_twice}~ Uuh, sombrio. Dessa vez você me soltou num lugar aconchegante, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "spooky",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "spooky_good_02",
+      "text": {
+        "en_us": "{sound}. Thick shadows. Good. I can see everything and nobody sees me.",
+        "pt_br": "{sound}. Sombra densa. Ótimo. Eu vejo tudo e ninguém me vê."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "spooky",
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sun_good_01",
+      "text": {
+        "en_us": "{sound}! Sunshine! My leaves are opening up already!",
+        "pt_br": "{sound}! Sol! Minhas folhas já tão se abrindo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun",
+        "type": "grass"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sun_good_02",
+      "text": {
+        "en_us": "{sound}. Bright sun. My flame and the sky are in agreement today.",
+        "pt_br": "{sound}. Sol forte. Minha chama e o céu concordam hoje."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun",
+        "type": "fire"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "sun_bad_01",
+      "text": {
+        "en_us": "{sound}. Too bright. {trainer}, can you let me out in the shade next time?",
+        "pt_br": "{sound}. Claro demais. {trainer}, da próxima vez me solta na sombra?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "sun",
+        "type": [
+          "ghost",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

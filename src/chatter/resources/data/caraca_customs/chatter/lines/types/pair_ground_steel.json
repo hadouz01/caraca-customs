@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Steel drills and iron claws. I dig through anything. Rock, ore, bedrock... almost bedrock.",
+        "pt_br": "{sound}. Broca de aço e garra de ferro. Cavo qualquer coisa. Pedra, minério, rocha matriz... quase rocha matriz."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric and Poison do nothing to me. Normal, Flying, Psychic, Bug, Dragon, Steel, Fairy and Rock barely touch me.",
+        "pt_br": "{sound}. Elétrico e Veneno não fazem nada comigo. Normal, Voador, Psíquico, Inseto, Dragão, Aço, Fada e Pedra mal me atingem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Fighting and Ground. Melt, rust, dent, bury. I've got a list. I watch it.",
+        "pt_br": "{sound}. Fogo, Água, Lutador e Terrestre. Derrete, enferruja, amassa, enterra. Tenho uma lista. Fico de olho."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I can tunnel through a mountain in a day. Mines, caves, ore veins. I find everything.",
+        "pt_br": "{sound}. Consigo cavar um túnel numa montanha num dia. Mina, caverna, veio de minério. Acho tudo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Miners spend weeks on what I do in an hour. They're not happy about it. I'm not sorry.",
+        "pt_br": "{sound}. Mineradores passam semanas fazendo o que eu faço numa hora. Não ficam felizes com isso. Não me arrependo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I dug straight into the Villager's basement by accident! He was eating dinner! I said hi! Hehe!",
+        "pt_br": "{sound}~ Cavei direto pro porão do aldeão sem querer! Ele tava jantando! Dei oi! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I can feel ore through the rock. Iron hums. Gold buzzes. Diamonds sing. Very quietly.",
+        "pt_br": "{sound}. Consigo sentir minério pela rocha. Ferro zumbe. Ouro vibra. Diamante canta. Bem baixinho."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Spin! Drill! Through the stone! Through the ore! Faster! Faster!",
+        "pt_br": "{sound}! Gira! Perfura! Pela pedra! Pelo minério! Mais rápido! Mais rápido!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Steel claws, solid body, endless energy. The underground has no secrets from me.",
+        "pt_br": "{sound}. Garra de aço, corpo firme, energia sem fim. O subterrâneo não tem segredo pra mim."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water rusts my claws and turns my tunnels to mud. Double insult. I hate water.",
+        "pt_br": "{sound}. Água enferruja minha garra e transforma meu túnel em lama. Insulto duplo. Odeio água."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I'd dig to the bottom of the world for you, {trainer}. And then dig you a staircase back up.",
+        "pt_br": "{sound}. Eu cavaria até o fundo do mundo por você, {trainer}. E depois cavaria uma escada de volta pra cima."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep it up and I'll dig a tunnel under your house, {trainer}. Just a small one. Right under your bed.",
+        "pt_br": "{sound}. Continua assim e eu cavo um túnel debaixo da sua casa, {trainer}. Só um pequeno. Bem debaixo da sua cama."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Cave-in ahead. I'll dig us a new path. Stay behind me, {trainer}. Watch your head.",
+        "pt_br": "{sound}. Desabamento na frente. Vou cavar um caminho novo. Fica atrás de mim, {trainer}. Cuidado com a cabeça."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Soft dirt. No challenge. Bring me bedrock. Bring me obsidian. Bring me something worth drilling.",
+        "pt_br": "{sound}. Terra fofa. Sem desafio. Me traz rocha matriz. Me traz obsidiana. Me traz algo que valha a pena perfurar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dug under the Villager's well and drained it into my tunnel! He thinks it dried up! Hehe! I'll put it back. Probably.",
+        "pt_br": "{sound}! Cavei debaixo do poço do aldeão e escoei a água pro meu túnel! Ele acha que secou! Hehe! Vou devolver. Provavelmente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Miners were trapped in a collapsed shaft. I drilled them out one by one. Nobody got hurt. Good work.",
+        "pt_br": "{sound}. Mineradores ficaram presos num poço desabado. Perfurei pra tirar um por um. Ninguém se machucou. Bom trabalho."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Drill drill drill! Spin spin spin! I could dig all the way to the Nether! ...Should I?",
+        "pt_br": "{sound}! Perfura perfura perfura! Gira gira gira! Eu podia cavar até o Nether! ...Devo?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. I dig and dig and dig. What am I looking for? Ore? Treasure? Maybe just the next tunnel. Maybe that's enough.",
+        "pt_br": "{sound}. Cavo e cavo e cavo. O que eu tô procurando? Minério? Tesouro? Talvez só o próximo túnel. Talvez isso baste."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Rust and mud. Worst combination. I'm going underground until it stops.",
+        "pt_br": "{sound}. Chuva. Ferrugem e lama. Pior combinação. Vou pra debaixo da terra até parar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Dry day. Hard soil. Good drilling. Let's dig something, {trainer}.",
+        "pt_br": "{sound}~ Dia seco. Solo firme. Boa perfuração. Vamos cavar alguma coisa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Underground! Ore everywhere! I can hear it humming! Let me dig, {trainer}!",
+        "pt_br": "{sound}! Debaixo da terra! Minério pra todo lado! Consigo ouvir zumbindo! Me deixa cavar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Mountains full of ore! I can feel the veins from here! Let's dig in!",
+        "pt_br": "{sound}! Montanha cheia de minério! Sinto os veios daqui! Vamos cavar!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "biome": [
+          "mountain",
+          "badlands",
+          "stony_peaks"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Ore! Right there! Want it, {trainer}? I'll get it in two seconds!",
+        "pt_br": "{sound}! Minério! Bem ali! Quer, {trainer}? Tiro em dois segundos!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "block": "ore"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. That block. I've tried. My claws just scrape it. Someday. Someday I'll drill through it.",
+        "pt_br": "{sound}. Aquele bloco. Já tentei. Minha garra só arranha. Um dia. Um dia eu perfuro."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "block": "obsidian"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Drill spinning! Ready!",
+        "pt_br": "{sound}! Saí! Broca girando! Pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} got drilled! Steel beats everything! Almost everything!",
+        "pt_br": "{sound}! {foe} levou broca! Aço vence tudo! Quase tudo!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} rusted my drill with water. Cheap move. I'll polish up and come back.",
+        "pt_br": "{sound}... {foe} enferrujou minha broca com água. Golpe baixo. Vou me polir e voltar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... drill dull, claws chipped, {trainer}. Somewhere dry. Some polish, maybe.",
+        "pt_br": "{sound}... broca cega, garras lascadas, {trainer}. Um lugar seco. Um pouco de polimento, talvez."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} shakes off water right next to me after every swim. Every single time. Rust spots, {mate}. Rust spots.",
+        "pt_br": "{sound}. {mate} se sacode do meu lado depois de cada mergulho. Toda vez. Ferrugem, {mate}. Ferrugem."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Through rock, through ore, through anything. I'll always dig a way to you, {trainer}.",
+        "pt_br": "{sound}. Pela pedra, pelo minério, por qualquer coisa. Sempre vou cavar um caminho até você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

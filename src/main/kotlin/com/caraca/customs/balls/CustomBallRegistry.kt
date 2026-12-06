@@ -54,18 +54,10 @@ object CustomBallRegistry {
      * Registers every custom ball and its item, and adds them to the creative tab.
      */
     fun initialize() {
-        @Suppress("UNCHECKED_CAST")
-        val defaults = PokeBalls::class.java.getDeclaredField("defaults")
-            .apply { isAccessible = true }
-            .get(PokeBalls) as MutableMap<ResourceLocation, PokeBall>
-        val itemField = PokeBall::class.java.getDeclaredField("item").apply { isAccessible = true }
-
         CustomBalls.ALL.forEach { properties ->
             val modularBall = ModularPokeBall(properties)
 
-            defaults[modularBall.id] = modularBall.pokeBall
-            itemField.set(modularBall.pokeBall, modularBall.item)
-            Registry.register(BuiltInRegistries.ITEM, modularBall.id, modularBall.item)
+            addToCobblemon(modularBall.id, modularBall.pokeBall, modularBall.item)
 
             registeredBalls += modularBall
             ballsByName[modularBall.props.nameId.lowercase()] = modularBall
@@ -75,6 +67,23 @@ object CustomBallRegistry {
         }
 
         registerCreativeTabEntries()
+    }
+
+    /**
+     * Puts a ball in Cobblemon's own list and registers its item, so Cobblemon handles it like one of its balls.
+     *
+     * @param id Id of the ball and its item.
+     * @param pokeBall The ball.
+     * @param item Its item.
+     */
+    fun addToCobblemon(id: ResourceLocation, pokeBall: PokeBall, item: Item) {
+        @Suppress("UNCHECKED_CAST")
+        val defaults = PokeBalls::class.java.getDeclaredField("defaults")
+            .apply { isAccessible = true }
+            .get(PokeBalls) as MutableMap<ResourceLocation, PokeBall>
+        defaults[id] = pokeBall
+        PokeBall::class.java.getDeclaredField("item").apply { isAccessible = true }.set(pokeBall, item)
+        Registry.register(BuiltInRegistries.ITEM, id, item)
     }
 
     /**

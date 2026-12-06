@@ -1,0 +1,272 @@
+{
+  "lines": [
+    {
+      "id": "flying_1",
+      "text": {
+        "en_us": "{sound}... the ceiling is so low. My wings keep bumping into stone. I miss the sky already.",
+        "pt_br": "{sound}... o teto é tão baixo. Minhas asas ficam batendo na pedra. Já tô com saudade do céu."
+      },
+      "when": {
+        "dislikes": "underground",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "flying_2",
+      "text": {
+        "en_us": "{sound}! Where's the sky, {trainer}? Who took the sky? I want the sky back!",
+        "pt_br": "{sound}! Cadê o céu, {trainer}? Quem pegou o céu? Quero o céu de volta!"
+      },
+      "when": {
+        "dislikes": "underground",
+        "type": "flying",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "flying_3",
+      "text": {
+        "en_us": "{sound}. Underground. With wings. Explain the logic to me again, {trainer}. Slowly.",
+        "pt_br": "{sound}. Debaixo da terra. Com asas. Me explica a lógica de novo, {trainer}. Devagar."
+      },
+      "when": {
+        "dislikes": "underground",
+        "type": "flying",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}... no sun down here. I can feel my leaves getting pale. Let's not stay too long, okay, {trainer}?",
+        "pt_br": "{sound}... não tem sol aqui embaixo. Sinto minhas folhas ficando pálidas. Não vamos demorar, tá, {trainer}?"
+      },
+      "when": {
+        "dislikes": "underground",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "grass_2",
+      "text": {
+        "en_us": "{sound}... no sunlight means no snack for me. You did bring berries, right, {trainer}? A lot of berries?",
+        "pt_br": "{sound}... sem luz do sol, sem lanche pra mim. Você trouxe frutas, né, {trainer}? Muitas frutas?"
+      },
+      "when": {
+        "dislikes": "underground",
+        "type": "grass",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}! Stone walls, cool air, ore everywhere. This is the coziest place in the whole world!",
+        "pt_br": "{sound}! Paredes de pedra, ar fresquinho, minério pra todo lado. Esse é o lugar mais aconchegante do mundo!"
+      },
+      "when": {
+        "likes": "underground",
+        "type": [
+          "rock",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "rock_2",
+      "text": {
+        "en_us": "{sound}! I can smell iron over there! And something shinier, deeper down! Follow my nose, {trainer}!",
+        "pt_br": "{sound}! Sinto cheiro de ferro ali! E de uma coisa mais brilhante, mais lá pra baixo! Segue meu nariz, {trainer}!"
+      },
+      "when": {
+        "likes": "underground",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "rock_3",
+      "text": {
+        "en_us": "{sound}. Iron in the walls. Like walking through a family album.",
+        "pt_br": "{sound}. Ferro nas paredes. Parece um álbum de família."
+      },
+      "when": {
+        "likes": "underground",
+        "type": "steel"
+      }
+    },
+    {
+      "id": "rock_4",
+      "text": {
+        "en_us": "{sound}! Caves are the best! It echoes! Hello! Hellooo! Helloooo! {sound}!",
+        "pt_br": "{sound}! Caverna é o melhor lugar! Tem eco! Oi! Oiii! Oiiiii! {sound}!"
+      },
+      "when": {
+        "likes": "underground",
+        "type": [
+          "rock",
+          "ground",
+          "steel"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound}! Water! Up to my knees! Get me out, get me out, get me out!",
+        "pt_br": "{sound}! Água! Até o joelho! Me tira daqui, me tira daqui, me tira daqui!"
+      },
+      "when": {
+        "dislikes": "water",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "{sound}. I sink, {trainer}. Rocks sink. Can we take the bridge next time?",
+        "pt_br": "{sound}. Eu afundo, {trainer}. Pedra afunda. Da próxima vez a gente vai pela ponte?"
+      },
+      "when": {
+        "dislikes": "water",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": "fire"
+      }
+    },
+    {
+      "id": "water_3",
+      "text": {
+        "en_us": "{sound_long}... the water is pulling at me! I don't like it! Carry me! (╥﹏╥)",
+        "pt_br": "{sound_long}... a água tá me puxando! Não gosto! Me carrega! (╥﹏╥)"
+      },
+      "when": {
+        "dislikes": "water",
+        "type": [
+          "fire",
+          "rock",
+          "ground"
+        ],
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "grumpy",
+        "sad"
+      ]
+    },
+    {
+      "id": "water_4",
+      "text": {
+        "en_us": "{sound_twice}~ Ahh, water! I feel like myself again. Can we stay here a while, {trainer}?",
+        "pt_br": "{sound_twice}~ Ahh, água! Me sinto eu mesm{s:o|a|o} de novo. A gente pode ficar aqui um pouco, {trainer}?"
+      },
+      "when": {
+        "likes": "water",
+        "type": "water"
+      }
+    },
+    {
+      "id": "water_5",
+      "text": {
+        "en_us": "{sound}! I'm going to swim circles around you, {trainer}! One! Two! Three! Can you even see me?",
+        "pt_br": "{sound}! Vou nadar em círculos em volta de você, {trainer}! Um! Dois! Três! Você tá me vendo?"
+      },
+      "when": {
+        "likes": "water",
+        "type": "water",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "nether_1",
+      "text": {
+        "en_us": "{sound}... the air here dries me out with every breath. There's no water anywhere. Only lava. So much lava.",
+        "pt_br": "{sound}... o ar daqui me resseca a cada respiração. Não tem água em lugar nenhum. Só lava. Tanta lava."
+      },
+      "when": {
+        "dislikes": "nether",
+        "type": "water"
+      }
+    },
+    {
+      "id": "nether_2",
+      "text": {
+        "en_us": "{sound}... nothing green grows here that I'd call a friend. Those red and blue fungi don't talk to me.",
+        "pt_br": "{sound}... nada verde nasce aqui que eu chamaria de amigo. Esses fungos vermelhos e azuis nem falam comigo."
+      },
+      "when": {
+        "dislikes": "nether",
+        "type": "grass"
+      }
+    },
+    {
+      "id": "nether_3",
+      "text": {
+        "en_us": "{sound_long}... I'm melting faster than I can freeze. Please, let's go back through the portal, {trainer}.",
+        "pt_br": "{sound_long}... tô derretendo mais rápido do que congelo. Por favor, vamos voltar pelo portal, {trainer}."
+      },
+      "when": {
+        "dislikes": "nether",
+        "type": "ice"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nether_4",
+      "text": {
+        "en_us": "{sound}... my shell is too hot to touch. Even the Magma Cubes are looking at me funny.",
+        "pt_br": "{sound}... minha casca tá quente demais pra encostar. Até os Cubos de Magma tão me olhando estranho."
+      },
+      "when": {
+        "dislikes": "nether",
+        "type": "bug"
+      }
+    },
+    {
+      "id": "nether_5",
+      "text": {
+        "en_us": "{sound}! Lava rivers! Fire falling from the sky! It's like the whole world finally gets me!",
+        "pt_br": "{sound}! Rios de lava! Fogo caindo do céu! É como se o mundo inteiro finalmente me entendesse!"
+      },
+      "when": {
+        "likes": "nether",
+        "type": "fire"
+      }
+    },
+    {
+      "id": "nether_6",
+      "text": {
+        "en_us": "{sound_long}. The old flames of the world burn here. I feel younger just breathing this air.",
+        "pt_br": "{sound_long}. As chamas antigas do mundo queimam aqui. Me sinto mais jovem só de respirar esse ar."
+      },
+      "when": {
+        "likes": "nether",
+        "type": "fire",
+        "age": "elder"
+      }
+    }
+  ]
+}

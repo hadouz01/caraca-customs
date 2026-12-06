@@ -1,0 +1,648 @@
+{
+  "lines": [
+    {
+      "id": "sf_rain_l_1",
+      "text": {
+        "en_us": "{sound}! Out in the rain! You know just what I like, {trainer}!",
+        "pt_br": "{sound}! Fora da pokébola na chuva! Você sabe do que eu gosto, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_rain_l_2",
+      "text": {
+        "en_us": "{sound}~ Rain on my face as soon as I came out. Perfect.",
+        "pt_br": "{sound}~ Chuva no rosto assim que saí. Perfeito."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_rain_l_3",
+      "text": {
+        "en_us": "{sound}! Puddles everywhere! Let's go, {trainer}!",
+        "pt_br": "{sound}! Poça pra todo lado! Vamos, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "rain"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_rain_d_1",
+      "text": {
+        "en_us": "{sound}. You let me out in the rain, {trainer}. Really?",
+        "pt_br": "{sound}. Você me soltou na chuva, {trainer}. Sério?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_rain_d_2",
+      "text": {
+        "en_us": "{sound}... rain. {trainer}, can I go back in the ball until it stops?",
+        "pt_br": "{sound}... chuva. {trainer}, posso voltar pra pokébola até parar?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sf_rain_d_3",
+      "text": {
+        "en_us": "{sound}! Rain! Find a roof, quick!",
+        "pt_br": "{sound}! Chuva! Acha um telhado, rápido!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_sun_l_1",
+      "text": {
+        "en_us": "{sound}! Sunshine! Good timing!",
+        "pt_br": "{sound}! Sol! Boa hora!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_sun_l_2",
+      "text": {
+        "en_us": "{sound}~ Warm and bright. Just how I like it.",
+        "pt_br": "{sound}~ Quente e claro. Do jeito que eu gosto."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_sun_l_3",
+      "text": {
+        "en_us": "{sound}! I'm soaking up every bit of sun!",
+        "pt_br": "{sound}! Tô absorvendo cada pedacinho de sol!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "sun"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_sun_d_1",
+      "text": {
+        "en_us": "{sound}. Too sunny. My eyes hurt.",
+        "pt_br": "{sound}. Sol demais. Meus olhos doem."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "sun"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_sun_d_2",
+      "text": {
+        "en_us": "{sound}... find me some shade, please.",
+        "pt_br": "{sound}... me acha uma sombra, por favor."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "sun"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "sf_sun_d_3",
+      "text": {
+        "en_us": "{sound}. Bright out. I'll walk in your shadow, {trainer}.",
+        "pt_br": "{sound}. Claro aqui fora. Vou andar na sua sombra, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "sun"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_cold_l_1",
+      "text": {
+        "en_us": "{sound}! Cold! Fresh! Wonderful!",
+        "pt_br": "{sound}! Frio! Fresquinho! Maravilha!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_cold_l_2",
+      "text": {
+        "en_us": "{sound}~ The cold feels like home to me.",
+        "pt_br": "{sound}~ O frio parece casa pra mim."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_cold_l_3",
+      "text": {
+        "en_us": "{sound}! Let's play in the snow, {trainer}!",
+        "pt_br": "{sound}! Vamos brincar na neve, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "cold"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_cold_d_1",
+      "text": {
+        "en_us": "{sound}. Cold. Why is it always cold when you let me out, {trainer}?",
+        "pt_br": "{sound}. Frio. Por que é sempre frio quando você me solta, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_cold_d_2",
+      "text": {
+        "en_us": "{sound}! It's freezing! Let's move, I need to warm up, {trainer}!",
+        "pt_br": "{sound}! Tá congelando! {trainer}, vamos andar, preciso esquentar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_heat_l_1",
+      "text": {
+        "en_us": "{sound}! Warm air! I love this!",
+        "pt_br": "{sound}! Ar quente! Adoro isso!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "heat"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_heat_l_2",
+      "text": {
+        "en_us": "{sound}~ The heat feels great. Thanks, {trainer}.",
+        "pt_br": "{sound}~ O calor tá ótimo. Valeu, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "heat"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_heat_l_3",
+      "text": {
+        "en_us": "{sound}! Hot ground! Toasty feet!",
+        "pt_br": "{sound}! Chão quente! Pé quentinho!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "heat"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_heat_d_2",
+      "text": {
+        "en_us": "{sound}. Hot. Too hot. Water, please.",
+        "pt_br": "{sound}. Quente. Quente demais. Água, por favor."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "heat"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_heat_d_3",
+      "text": {
+        "en_us": "{sound}! I'm melting! Shade, now!",
+        "pt_br": "{sound}! Tô derretendo! Sombra, agora!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "heat"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_spooky_l_2",
+      "text": {
+        "en_us": "{sound}~ Dark and quiet. Nice.",
+        "pt_br": "{sound}~ Escuro e quieto. Bom."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_spooky_l_3",
+      "text": {
+        "en_us": "{sound}. Ooh, spooky. My kind of place.",
+        "pt_br": "{sound}. Uuh, assustador. Meu tipo de lugar."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "spooky"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_spooky_d_3",
+      "text": {
+        "en_us": "{sound}... I don't like it here. Can we go, {trainer}?",
+        "pt_br": "{sound}... não gosto daqui. A gente pode ir, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_spooky_d_4",
+      "text": {
+        "en_us": "{sound}... the shadows are moving. They are. Let's go, {trainer}.",
+        "pt_br": "{sound}... as sombras tão se mexendo. Tão sim. {trainer}, vamos."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_under_l_2",
+      "text": {
+        "en_us": "{sound}! A cave! Tunnels to explore!",
+        "pt_br": "{sound}! Uma caverna! Túnel pra explorar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_under_l_3",
+      "text": {
+        "en_us": "{sound}~ Cool stone walls. I feel safe here.",
+        "pt_br": "{sound}~ Parede de pedra fresquinha. Me sinto segur{s:o|a|o} aqui."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_under_d_2",
+      "text": {
+        "en_us": "{sound}... a cave. Walls everywhere. I want to see the sky.",
+        "pt_br": "{sound}... uma caverna. Parede pra todo lado. Quero ver o céu."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "underground"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_under_d_3",
+      "text": {
+        "en_us": "{sound}. Underground. Not my favorite. Let's be quick, {trainer}.",
+        "pt_br": "{sound}. Debaixo da terra. Não é meu favorito. Vamos ser rápidos, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "underground"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_water_l_2",
+      "text": {
+        "en_us": "{sound}! You let me out in the water, {trainer}! Best!",
+        "pt_br": "{sound}! Você me soltou na água, {trainer}! Melhor coisa!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_water_l_3",
+      "text": {
+        "en_us": "{sound}~ Water all around. Thank you, {trainer}.",
+        "pt_br": "{sound}~ Água por todo lado, {trainer}. Obrigad{s:o|a|o}."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_water_d_2",
+      "text": {
+        "en_us": "{sound}! I'm in the water! Get me out!",
+        "pt_br": "{sound}! Tô na água! Me tira daqui!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_water_d_3",
+      "text": {
+        "en_us": "{sound}. In the water. Of course. Thanks a lot.",
+        "pt_br": "{sound}. Na água. Claro. Muito obrigad{s:o|a|o}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_wet_l_1",
+      "text": {
+        "en_us": "{sound}~ Water close by. Good spot.",
+        "pt_br": "{sound}~ Água por perto. Lugar bom."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_wet_l_2",
+      "text": {
+        "en_us": "{sound}! I can smell water! Can we go see it, {trainer}?",
+        "pt_br": "{sound}! Sinto cheiro de água! A gente pode ir ver, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "wet"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_wet_d_1",
+      "text": {
+        "en_us": "{sound}. Water around. Not ideal. Let's keep moving, {trainer}.",
+        "pt_br": "{sound}. Água por perto. Não é o ideal. Vamos continuar andando, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_wet_d_2",
+      "text": {
+        "en_us": "{sound}... water nearby. I'll keep my distance.",
+        "pt_br": "{sound}... água por perto. Vou manter distância."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "wet"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_lava_l_4",
+      "text": {
+        "en_us": "{sound}~ Lava nearby. Warm and cozy.",
+        "pt_br": "{sound}~ Lava por perto. Quentinho e aconchegante."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "lava"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_lava_d_6",
+      "text": {
+        "en_us": "{sound}! Lava! Don't let me near it, {trainer}!",
+        "pt_br": "{sound}! Lava! Não me deixa chegar perto, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_lava_d_7",
+      "text": {
+        "en_us": "{sound}. Lava. Great. Let's go somewhere else, {trainer}.",
+        "pt_br": "{sound}. Lava. Ótimo. {trainer}, vamos pra outro lugar."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "lava"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "sf_nether_l_1",
+      "text": {
+        "en_us": "{sound}! The Nether! Warm everywhere!",
+        "pt_br": "{sound}! O Nether! Quente pra todo lado!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "sf_nether_l_2",
+      "text": {
+        "en_us": "{sound}~ The red glow feels like home.",
+        "pt_br": "{sound}~ O brilho vermelho parece casa."
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "sf_nether_l_3",
+      "text": {
+        "en_us": "{sound}! Rivers of lava! Let's go see, {trainer}!",
+        "pt_br": "{sound}! Rio de lava! {trainer}, vamos ver!"
+      },
+      "when": {
+        "event": "sent_out",
+        "likes": "nether"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "sf_nether_d_1",
+      "text": {
+        "en_us": "{sound}... it's burning here. Why did you let me out here, {trainer}?",
+        "pt_br": "{sound}... tá queimando aqui. Por que você me soltou aqui, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "sf_nether_d_2",
+      "text": {
+        "en_us": "{sound}... no water anywhere. I don't like it.",
+        "pt_br": "{sound}... sem água em lugar nenhum. Não gosto."
+      },
+      "when": {
+        "event": "sent_out",
+        "dislikes": "nether"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

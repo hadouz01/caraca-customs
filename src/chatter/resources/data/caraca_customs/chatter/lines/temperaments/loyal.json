@@ -1,0 +1,156 @@
+{
+  "lines": [
+    {
+      "id": "loy_1",
+      "text": {
+        "en_us": "Wherever you go, I go, {trainer}. That's how it is. {sound}.",
+        "pt_br": "{sound_twice}... Aonde você for, eu vou, {trainer}. É assim que é."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "loy_2",
+      "text": {
+        "en_us": "{sound}, I'll wait for you as long as it takes, {trainer}.",
+        "pt_br": "{sound}, eu te espero o tempo que for, {trainer}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "loy_3",
+      "text": {
+        "en_us": "Just tell me what you need, {trainer}. I'm ready. {sound}!",
+        "pt_br": "É só me dizer o que precisa, {trainer}. Tô pront{s:o|a|e}. {sound}!"
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "loy_4",
+      "text": {
+        "en_us": "I don't know you well yet, {trainer}. But I'll stay. That's my nature. {sound_long}~",
+        "pt_br": "Ainda não te conheço bem, {trainer}. Mas vou ficar. É da minha natureza. {sound_long}~"
+      },
+      "when": {
+        "temperament": "loyal",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "loy_5",
+      "text": {
+        "en_us": "My heart has one trainer. {trainer}, it's you. {sound}~",
+        "pt_br": "Meu coração tem um treinador só. {trainer}, é você. {sound}~"
+      },
+      "when": {
+        "temperament": "loyal",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! I'll follow you through fire, rain and snow, {trainer}. Mostly snow is fine.",
+        "pt_br": "{sound}! Eu te sigo pelo fogo, pela chuva e pela neve, {trainer}. A neve é tranquila."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Wherever you put your bed, I sleep nearby, {trainer}. Always. {sound}.",
+        "pt_br": "{trainer}, onde você colocar sua cama, eu durmo por perto. Sempre. {sound}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. You picked me, and I picked you back, {trainer}. That's forever.",
+        "pt_br": "{sound}. Você me escolheu, e eu te escolhi de volta, {trainer}. Isso é pra sempre."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Even if you put me in the PC, I'll wait, {trainer}. Right by the door. {sound}...",
+        "pt_br": "Mesmo se você me colocar no PC, eu espero, {trainer}. Bem do lado da porta. {sound}..."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_twice}! Say the word and I'll do it. Anything for you, {trainer}.",
+        "pt_br": "{sound_twice}! É só falar que eu faço. Qualquer coisa por você, {trainer}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Other trainers offered me treats. I said no. You're my trainer, {trainer}. {sound}.",
+        "pt_br": "Outros treinadores me ofereceram petisco, {trainer}. Eu disse não. Você é {t:meu|minha|} treinador{t:|a|}. {sound}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I'll never forget the first time you said my name, {trainer}.",
+        "pt_br": "{sound}. Nunca vou esquecer a primeira vez que você falou meu nome, {trainer}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Loyalty isn't a chain. It's a promise I keep choosing. {sound}.",
+        "pt_br": "Lealdade não é corrente. É uma promessa que eu continuo escolhendo. {sound}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ I'm right behind you, {trainer}. I'm always right behind you.",
+        "pt_br": "{sound}~ Tô logo atrás de você, {trainer}. Tô sempre logo atrás de você."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "If you're ever lost, call my name, {trainer}. I'll find you. {sound}.",
+        "pt_br": "Se um dia se perder, chama meu nome. Eu te acho, {trainer}. {sound}."
+      },
+      "when": {
+        "temperament": "loyal"
+      }
+    }
+  ]
+}

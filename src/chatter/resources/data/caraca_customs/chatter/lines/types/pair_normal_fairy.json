@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ I'm just a regular Pokémon with a little sparkle. Everyone has a little sparkle, {trainer}. Even you!",
+        "pt_br": "{sound}~ Sou só um Pokémon comum com um pouquinho de brilho. Todo mundo tem um pouquinho de brilho, {trainer}. Até você!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}~ I hum a little song when I walk. It makes the flowers turn to look. Try it!",
+        "pt_br": "{sound}~ Eu cantarolo uma musiquinha quando ando. Faz as flores virarem pra olhar. Experimenta!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Simple body, kind heart, a pinch of magic. That's the whole recipe for me.",
+        "pt_br": "{sound}. Corpo simples, coração gentil, uma pitada de magia. Essa é a receita inteira de mim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Poison and Steel types. Mean, smelly and shiny. I keep my sparkles away from them.",
+        "pt_br": "{sound}. Tipos Venenoso e Aço. Malvados, fedidos e brilhantes. Mantenho meu brilho longe deles."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}! Dragons can't touch me and Ghosts pass right through! I'm small but very safe!",
+        "pt_br": "{sound}! Dragões não me atingem e Fantasmas passam direto! Sou pequen{s:o|a|e} mas muito segur{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I sing lullabies. Want one, {trainer}? Careful. Most Pokémon fall asleep halfway through.",
+        "pt_br": "{sound}~ Eu canto canção de ninar. Quer uma, {trainer}? Cuidado. A maioria dos Pokémon dorme na metade."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. A little kindness every day. That's my only magic. It's enough most of the time.",
+        "pt_br": "{sound}. Um pouco de gentileza todo dia. Essa é minha única magia. Basta na maior parte do tempo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I puffed up round as a ball to make that Wooloo laugh. It worked! Now we're friends!",
+        "pt_br": "{sound}~ Me inflei redondinh{s:o|a|e} pra fazer aquele Wooloo rir. Funcionou! Agora somos amigos!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I'm not a legend. I'm not rare. I'm just the one who makes the road feel shorter.",
+        "pt_br": "{sound}. Não sou lenda. Não sou rar{s:o|a|e}. Sou só quem faz a estrada parecer mais curta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! A picnic! Can we have a picnic, {trainer}? Here, by the flowers? Pleeease?",
+        "pt_br": "{sound}! Um piquenique! Podemos fazer um piquenique, {trainer}? Aqui, perto das flores? Por favooor?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're my favorite person in the whole world, {trainer}! I'll sing that in a song someday!",
+        "pt_br": "{sound}~ Você é minha pessoa favorita no mundo inteiro, {trainer}! Um dia vou cantar isso numa música!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... I sang you my best song and you didn't even look. Oh well. I'll sing to the flowers.",
+        "pt_br": "{sound}... cantei minha melhor música pra você e você nem olhou. Tudo bem. Vou cantar pras flores."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hug? Hug! Okay, I'm hugging you whether you say yes or not! Got you, {trainer}! (っ◕‿◕)っ",
+        "pt_br": "{sound}~ Abraço? Abraço! Pronto, vou te abraçar você dizendo sim ou não! Te abracei, {trainer}! (っ◕‿◕)っ"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Yes, I'm round and pink. No, that doesn't mean I'm a pushover.",
+        "pt_br": "{sound}. Sim, eu sou redond{s:o|a|e} e rosa. Não, isso não quer dizer que qualquer um manda em mim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}~ I sang the Villager to sleep in the middle of trading! He's snoring at the counter! Hehe~",
+        "pt_br": "{sound}~ Cantei pro aldeão dormir no meio da troca! Ele tá roncando no balcão! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A wild Pokémon had a scrape. I sat with it and hummed until it stopped hurting. Little magic.",
+        "pt_br": "{sound}. Um Pokémon selvagem tava com um arranhão. Fiquei com ele cantarolando até parar de doer. Magia pequena."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Dance! Spin! Bounce! Again! Everyone's dancing! Even the trees! Kind of!",
+        "pt_br": "{sound}! Dança! Gira! Pula! De novo! Todo mundo dançando! Até as árvores! Mais ou menos!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Is a little magic still magic? I think the small kind is the realest kind.",
+        "pt_br": "{sound}. Um pouquinho de magia ainda é magia? Acho que a pequena é a mais verdadeira."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Bedtime. Lie down, {trainer}. I'll sing you something soft. You'll be asleep before the end.",
+        "pt_br": "{sound}~ Hora de dormir. Deita, {trainer}. Vou cantar algo suave. Você vai dormir antes do fim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Rain! After this, rainbow! I'm sure of it! Let's wait together, {trainer}!",
+        "pt_br": "{sound}~ Chuva! Depois disso, arco-íris! Tenho certeza! Vamos esperar, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon! It makes me want to sing all night! Can I? Just a little?",
+        "pt_br": "{sound}~ Lua cheia! Me dá vontade de cantar a noite toda! Posso? Só um pouquinho?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! So many flowers! I want to roll in all of them! Can I, {trainer}? I'm rolling!",
+        "pt_br": "{sound}! Tanta flor! Quero rolar em todas! Posso, {trainer}? Tô rolando!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "biome": [
+          "flower_forest",
+          "meadow",
+          "cherry_grove"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Cake! The sweetest thing in the world! After you, {trainer}! Can I have a slice?",
+        "pt_br": "{sound}! Bolo! A coisa mais doce do mundo! Depois de você, {trainer}! Posso comer uma fatia?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "block": "cake"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ That Villager looks sad. I'll go sing him something! Wait here, {trainer}!",
+        "pt_br": "{sound}~ Aquele aldeão parece triste. Vou cantar algo pra ele! Espera aqui, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello, hello! I'm here! Who needs cheering up?",
+        "pt_br": "{sound}~ Oi, oi! Cheguei! Quem precisa de ânimo?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} thought a round little Pokémon couldn't win! Surprise! Hehe~",
+        "pt_br": "{sound}~ {foe} achou que um Pokémon redondinho não podia vencer! Surpresa! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} didn't like my song. That's okay. Not everyone does. I'll keep singing anyway.",
+        "pt_br": "{sound}... {foe} não gostou da minha música. Tudo bem. Nem todo mundo gosta. Vou continuar cantando mesmo assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... I'm deflated, {trainer}. A berry and a nap, please. And maybe a hug.",
+        "pt_br": "{sound}... tô murch{s:o|a|e}, {trainer}. Uma fruta e uma soneca, por favor. E talvez um abraço."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} never smiles. I'm going to make {mate} smile someday. I have a plan. It's a song.",
+        "pt_br": "{sound}~ {mate} nunca sorri. Um dia vou fazer {mate} sorrir. Tenho um plano. É uma música."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Ordinary days are the best ones when you spend them with the right people. Right, {trainer}?",
+        "pt_br": "{sound}~ Dias comuns são os melhores quando a gente passa com as pessoas certas. Né, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

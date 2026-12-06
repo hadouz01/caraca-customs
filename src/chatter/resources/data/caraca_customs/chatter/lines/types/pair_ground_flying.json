@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I dig in the sand and glide over the dunes. Earth and sky. I don't pick one.",
+        "pt_br": "{sound}. Cavo na areia e plano sobre as dunas. Terra e céu. Não escolho um."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric and Ground can't touch me. Fighting, Bug and Poison barely do. Hard to hit.",
+        "pt_br": "{sound}. Elétrico e Terrestre nem encostam em mim. Lutador, Inseto e Veneno mal atingem. Difícil de acertar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ice types. Four times the pain. Water too. Frost on my wings and mud on my claws. Hate it.",
+        "pt_br": "{sound}. Tipos Gelo. Quatro vezes a dor. Água também. Geada nas asas e lama nas garras. Odeio."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I hang from cliffs and wait. When something passes below, I drop on it. Sand and claws.",
+        "pt_br": "{sound}. Fico pendurad{s:o|a|e} em penhasco e espero. Quando algo passa embaixo, caio nele. Areia e garra."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Desert winds carry sand for miles. I ride them. Silent. Patient. Watching everything below.",
+        "pt_br": "{sound}. Vento do deserto leva areia por quilômetros. Eu ando neles. Silencios{s:o|a|e}. Paciente. Olhando tudo lá embaixo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I dropped a pile of sand on the Villager's roof from way up high! He thinks it rained sand! Hehe!",
+        "pt_br": "{sound}~ Larguei um monte de areia no telhado do aldeão lá de cima! Ele acha que choveu areia! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Electric types zap me. Nothing. Ground types shake the earth. I'm in the air. Nothing. They look so confused.",
+        "pt_br": "{sound}. Tipos Elétrico me dão choque. Nada. Terrestres sacodem a terra. Tô no ar. Nada. Ficam tão confusos."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! Dive into the sand! Burst out! Fly up! Dive again! Best game ever!",
+        "pt_br": "{sound}! Mergulha na areia! Sai de repente! Voa! Mergulha de novo! Melhor brincadeira!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Sharp claws for digging, wide wings for gliding. Two worlds, one body.",
+        "pt_br": "{sound}. Garra afiada pra cavar, asa larga pra planar. Dois mundos, um corpo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ice. Every time. Frost on my wings, sand freezing to my scales. Worst feeling.",
+        "pt_br": "{sound}. Gelo. Toda vez. Geada nas asas, areia congelando nas escamas. Pior sensação."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I'd glide over the whole desert to find you, {trainer}. And dig through it, too!",
+        "pt_br": "{sound}~ Eu planaria pelo deserto inteiro pra te achar, {trainer}. E cavaria ele também!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep it up and I'll fly off and bury myself in a dune somewhere, {trainer}. Good luck finding me.",
+        "pt_br": "{sound}. Continua assim e eu voo embora e me enterro numa duna qualquer, {trainer}. Boa sorte pra me achar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Sandstorm coming? Duck under my wings, {trainer}! I'll keep the sand out of your eyes!",
+        "pt_br": "{sound}~ Tempestade de areia vindo? Abaixa debaixo das minhas asas, {trainer}! Mantenho a areia longe dos seus olhos!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rain. Mud on my claws. Heavy wings. Can't dig, can't fly. Useless day.",
+        "pt_br": "{sound}. Chuva. Lama nas garras. Asa pesada. Não dá pra cavar, não dá pra voar. Dia inútil."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dug under the Villager's path and flew out right at his feet! He jumped three blocks! Hehe!",
+        "pt_br": "{sound}! Cavei debaixo do caminho do aldeão e saí voando bem nos pés dele! Ele pulou três blocos! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon was stuck in quicksand. I flew down and pulled it out by the scruff. It's fine now.",
+        "pt_br": "{sound}. Um Pokémon pequeno ficou preso na areia movediça. Desci voando e puxei pelo cangote. Tá bem agora."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Up! Down! Dig! Fly! Sand everywhere! I can't decide where I like it best!",
+        "pt_br": "{sound}! Sobe! Desce! Cava! Voa! Areia pra todo lado! Não consigo decidir onde gosto mais!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Birds belong in the sky. Moles belong in the earth. I belong in both. Or maybe in neither. Hard to say.",
+        "pt_br": "{sound}. Pássaro é do céu. Toupeira é da terra. Eu sou dos dois. Ou de nenhum. Difícil dizer."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Hot sun! Dry wind! Sand dunes! The perfect day to glide!",
+        "pt_br": "{sound}! Sol quente! Vento seco! Duna de areia! O dia perfeito pra planar!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "climate": "hot"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Mud. Soggy wings. I'm going to sulk under a ledge until it stops.",
+        "pt_br": "{sound}. Chuva. Lama. Asa encharcada. Vou ficar emburrad{s:o|a|e} debaixo de uma saliência até parar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Cold. Frost. Ice. My one real fear. Take me somewhere warm, {trainer}. Please.",
+        "pt_br": "{sound}. Frio. Geada. Gelo. Meu único medo de verdade. Me leva pra um lugar quente, {trainer}. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Desert! Sand to dig, sky to fly! Home!",
+        "pt_br": "{sound}! Deserto! Areia pra cavar, céu pra voar! Casa!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "biome": [
+          "desert",
+          "badlands",
+          "savanna"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Underground. Good for digging. Bad for flying. I'll walk. I don't love walking.",
+        "pt_br": "{sound}. Debaixo da terra. Bom pra cavar. Ruim pra voar. Vou andar. Não amo andar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}! Sand! Let me dive in for a second! I'll be right back! ...Somewhere!",
+        "pt_br": "{sound}! Areia! Me deixa mergulhar um segundo! Já volto! ...Em algum lugar!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "biome": [
+          "desert",
+          "beach"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Wings spread! Claws ready!",
+        "pt_br": "{sound}! Saí! Asas abertas! Garras prontas!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! I dropped on {foe} from above! Never saw me in the sand!",
+        "pt_br": "{sound}! Ataquei {foe} lá de cima! Nem me viu na areia!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} froze my wings. Ice. Always ice. I'll come back when it's warm.",
+        "pt_br": "{sound}... {foe} congelou minhas asas. Gelo. Sempre gelo. Volto quando tiver quente."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... wings tired, claws sore, {trainer}. Warm sand, please. Let me rest in it.",
+        "pt_br": "{sound}... asas cansadas, garras doloridas, {trainer}. Areia quentinha, por favor. Me deixa descansar nela."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still fly a little farther every time {mate} breathes.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda voo um pouco mais longe toda vez que {mate} respira."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ],
+        "mate_type": "ice"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Earth below, sky above. I'm at home in both as long as you're nearby, {trainer}.",
+        "pt_br": "{sound}. Terra embaixo, céu em cima. Me sinto em casa nos dois, contanto que você esteja perto, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

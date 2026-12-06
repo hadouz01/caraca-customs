@@ -1,0 +1,10 @@
+{
+  "affectionate": ["docile", "bashful", "mild"],
+  "needy": ["lonely", "timid"],
+  "gentle": ["gentle", "calm", "modest", "careful"],
+  "energetic": ["jolly", "hasty", "naive", "brave"],
+  "trickster": ["naughty", "impish", "rash", "lax"],
+  "grumpy": ["adamant", "sassy", "bold"],
+  "stoic": ["hardy", "serious", "relaxed"],
+  "existential": ["quiet", "quirky"]
+}

@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.battle",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BattleAirSupplyMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

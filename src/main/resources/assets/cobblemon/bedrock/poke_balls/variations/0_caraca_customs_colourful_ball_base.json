@@ -1,0 +1,26 @@
+{
+  "pokeball": "caraca_customs:colourful_ball",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:poke_ball",
+      "model": "cobblemon:poke_ball.geo",
+      "texture": "caraca_customs:textures/item/poke_balls/models/colourful/details.png",
+      "layers": [
+        {
+          "name": "caraca_paint_top",
+          "texture": "caraca_customs:textures/item/poke_balls/models/colourful/top_teal.png"
+        },
+        {
+          "name": "caraca_paint_band",
+          "texture": "caraca_customs:textures/item/poke_balls/models/colourful/band_yellow.png"
+        },
+        {
+          "name": "caraca_paint_bottom",
+          "texture": "caraca_customs:textures/item/poke_balls/models/colourful/bottom_purple.png"
+        }
+      ]
+    }
+  ]
+}

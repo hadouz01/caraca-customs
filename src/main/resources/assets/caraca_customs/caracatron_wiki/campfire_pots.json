@@ -1,0 +1,103 @@
+{
+  "category": "crafting",
+  "group": "survival",
+  "tier": "novice",
+  "subject": [
+    "cobblemon:campfire_pot_red",
+    "cobblemon:campfire_pot_yellow",
+    "cobblemon:campfire_pot_green",
+    "cobblemon:campfire_pot_blue",
+    "cobblemon:campfire_pot_pink",
+    "cobblemon:campfire_pot_black",
+    "cobblemon:campfire_pot_white"
+  ],
+  "order": 4,
+  "title": {
+    "en_us": "Campfire Pots",
+    "pt_br": "Panelas para Fogueira"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Cobblemon's **{item:cobblemon:campfire_pot_red}** cooks on top of a lit **{item:minecraft:campfire}**: {item:cobblemon:poke_snack}, {item:cobblemon:poke_bait}, candies, sweets, medicine and dishes your Pokémon love. Every color works the same, pick the one you like best.",
+        "pt_br": "A **{item:cobblemon:campfire_pot_red}** do Cobblemon cozinha em cima de uma **{item:minecraft:campfire}** acesa: {item:cobblemon:poke_snack}, {item:cobblemon:poke_bait}, doces, balas, remédios e pratos que seus Pokémon adoram. Todas as cores funcionam igual, escolha a que mais gostar."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "One recipe per color",
+        "pt_br": "Uma receita por cor"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Copper Ingots around the edges, Glass on top and two Apricorns of the pot's color on the sides.",
+        "pt_br": "Barras de Cobre nas bordas, Vidro em cima e duas bolotas da cor da panela nas laterais."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:campfire_pot_red",
+        "cobblemon:campfire_pot_yellow",
+        "cobblemon:campfire_pot_green",
+        "cobblemon:campfire_pot_blue",
+        "cobblemon:campfire_pot_pink",
+        "cobblemon:campfire_pot_black",
+        "cobblemon:campfire_pot_white"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Cooking",
+        "pt_br": "Cozinhando"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Place the pot on a lit campfire and use it. The 3 × 3 grid takes the ingredients, the three slots on the right take seasonings (berries, sweets and more) that change what the dish does, and the result comes out under them after a while.",
+        "pt_br": "Coloque a panela numa fogueira acesa e use. A grade 3 × 3 recebe os ingredientes, os três espaços da direita recebem temperos (frutas, doces e mais) que mudam o que o prato faz, e o resultado sai embaixo deles depois de um tempo."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true,
+      "results": [
+        "cobblemon:poke_snack",
+        "cobblemon:poke_bait",
+        "cobblemon:exp_candy_s",
+        "cobblemon:big_malasada",
+        "cobblemon:ponigiri",
+        "cobblemon:revive"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "A {item:cobblemon:poke_snack} placed on the ground calls wild Pokémon, and its seasonings decide which ones come. The Progression page shows the best seasonings for each species.",
+        "pt_br": "Um {item:cobblemon:poke_snack} colocado no chão atrai Pokémon selvagens, e os temperos decidem quais vêm. A página de Progressão mostra os melhores temperos de cada espécie."
+      }
+    }
+  ]
+}

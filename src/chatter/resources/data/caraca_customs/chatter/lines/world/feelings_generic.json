@@ -1,0 +1,524 @@
+{
+  "lines": [
+    {
+      "id": "fg_rain_l_1",
+      "text": {
+        "en_us": "{sound}! Rain! I could dance in it!",
+        "pt_br": "{sound}! Chuva! Eu podia dançar nela!"
+      },
+      "when": {
+        "likes": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_rain_l_2",
+      "text": {
+        "en_us": "{sound}~ The rain feels so good. Let it pour.",
+        "pt_br": "{sound}~ A chuva é tão boa. Que caia bastante."
+      },
+      "when": {
+        "likes": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_rain_d_1",
+      "text": {
+        "en_us": "{sound}. Rain. Every drop, right on me.",
+        "pt_br": "{sound}. Chuva. Cada gota, bem em mim."
+      },
+      "when": {
+        "dislikes": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_rain_d_2",
+      "text": {
+        "en_us": "{sound}... can we wait under a tree until it stops, {trainer}?",
+        "pt_br": "{sound}... a gente pode esperar debaixo de uma árvore até parar, {trainer}?"
+      },
+      "when": {
+        "dislikes": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_sun_l_1",
+      "text": {
+        "en_us": "{sound}! Sunshine! I feel stronger already!",
+        "pt_br": "{sound}! Sol! Já me sinto mais forte!"
+      },
+      "when": {
+        "likes": "sun"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_sun_l_2",
+      "text": {
+        "en_us": "{sound}~ Warm sun on my back. Best feeling.",
+        "pt_br": "{sound}~ Sol quentinho nas costas. Melhor sensação."
+      },
+      "when": {
+        "likes": "sun"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_sun_d_1",
+      "text": {
+        "en_us": "{sound}. Too bright. Way too bright.",
+        "pt_br": "{sound}. Claro demais. Muito claro."
+      },
+      "when": {
+        "dislikes": "sun"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_sun_d_2",
+      "text": {
+        "en_us": "{sound}... shade, please. Any shade.",
+        "pt_br": "{sound}... sombra, por favor. Qualquer sombra."
+      },
+      "when": {
+        "dislikes": "sun"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_cold_l_1",
+      "text": {
+        "en_us": "{sound}! Cold air! I feel so awake!",
+        "pt_br": "{sound}! Ar gelado! Me sinto tão acordad{s:o|a|o}!"
+      },
+      "when": {
+        "likes": "cold"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_cold_l_2",
+      "text": {
+        "en_us": "{sound}~ Frost on everything. Lovely.",
+        "pt_br": "{sound}~ Geada em tudo. Lindo."
+      },
+      "when": {
+        "likes": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_cold_d_1",
+      "text": {
+        "en_us": "{sound}... so cold. I can't stop shivering.",
+        "pt_br": "{sound}... tão frio. Não paro de tremer."
+      },
+      "when": {
+        "dislikes": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_cold_d_2",
+      "text": {
+        "en_us": "{sound}. Cold. Hate it. Let's find somewhere warm, {trainer}.",
+        "pt_br": "{sound}. Frio. Odeio. {trainer}, vamos achar um lugar quente."
+      },
+      "when": {
+        "dislikes": "cold"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_heat_l_1",
+      "text": {
+        "en_us": "{sound}! Hot air! This is my kind of place!",
+        "pt_br": "{sound}! Ar quente! Esse é o meu tipo de lugar!"
+      },
+      "when": {
+        "likes": "heat"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_heat_l_2",
+      "text": {
+        "en_us": "{sound}~ The heat soaks into me. Perfect.",
+        "pt_br": "{sound}~ O calor entra em mim. Perfeito."
+      },
+      "when": {
+        "likes": "heat"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_heat_d_1",
+      "text": {
+        "en_us": "{sound}... it's too hot. I'm wilting.",
+        "pt_br": "{sound}... tá quente demais. Tô murchando."
+      },
+      "when": {
+        "dislikes": "heat"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_heat_d_2",
+      "text": {
+        "en_us": "{sound}. Heat. Everywhere. No escape.",
+        "pt_br": "{sound}. Calor. Por todo lado. Sem saída."
+      },
+      "when": {
+        "dislikes": "heat"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_spooky_l_1",
+      "text": {
+        "en_us": "{sound}~ Gloomy, quiet, dark. Cozy.",
+        "pt_br": "{sound}~ Sombrio, quieto, escuro. Aconchegante."
+      },
+      "when": {
+        "likes": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_spooky_l_2",
+      "text": {
+        "en_us": "{sound}. Perfect place to jump out of the shadows. Hehe.",
+        "pt_br": "{sound}. Lugar perfeito pra pular das sombras. Hehe."
+      },
+      "when": {
+        "likes": "spooky"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fg_spooky_d_1",
+      "text": {
+        "en_us": "{sound}... I don't like this place. Something feels wrong.",
+        "pt_br": "{sound}... não gosto desse lugar. Tem alguma coisa errada."
+      },
+      "when": {
+        "dislikes": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_spooky_d_2",
+      "text": {
+        "en_us": "{sound}... let's walk faster, {trainer}. Please.",
+        "pt_br": "{sound}... vamos andar mais rápido, {trainer}. Por favor."
+      },
+      "when": {
+        "dislikes": "spooky"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_under_l_1",
+      "text": {
+        "en_us": "{sound}~ Stone all around. I feel safe down here.",
+        "pt_br": "{sound}~ Pedra pra todo lado. Me sinto segur{s:o|a|o} aqui embaixo."
+      },
+      "when": {
+        "likes": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_under_l_2",
+      "text": {
+        "en_us": "{sound}. So many tunnels to explore!",
+        "pt_br": "{sound}. Quanto túnel pra explorar!"
+      },
+      "when": {
+        "likes": "underground"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "fg_under_d_1",
+      "text": {
+        "en_us": "{sound}... I miss the sky. Let's go back up soon, {trainer}.",
+        "pt_br": "{sound}... sinto falta do céu. Vamos voltar lá pra cima logo, {trainer}."
+      },
+      "when": {
+        "dislikes": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_under_d_2",
+      "text": {
+        "en_us": "{sound}... the walls feel too close.",
+        "pt_br": "{sound}... as paredes parecem perto demais."
+      },
+      "when": {
+        "dislikes": "underground"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_water_l_1",
+      "text": {
+        "en_us": "{sound}! In the water! Finally!",
+        "pt_br": "{sound}! Na água! Finalmente!"
+      },
+      "when": {
+        "likes": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_water_l_2",
+      "text": {
+        "en_us": "{sound}~ Water all around me. I could stay here forever.",
+        "pt_br": "{sound}~ Água em volta de mim. Eu ficava aqui pra sempre."
+      },
+      "when": {
+        "likes": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_water_d_1",
+      "text": {
+        "en_us": "{sound}! Out! Out of the water!",
+        "pt_br": "{sound}! Fora! Fora da água!"
+      },
+      "when": {
+        "dislikes": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_water_d_2",
+      "text": {
+        "en_us": "{sound}. I'm soaked to the bone. Dry land. Now.",
+        "pt_br": "{sound}. Tô encharcad{s:o|a|o} até os ossos. Terra seca. Agora."
+      },
+      "when": {
+        "dislikes": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_wet_l_1",
+      "text": {
+        "en_us": "{sound}~ Water nearby. I can smell it. I love it here.",
+        "pt_br": "{sound}~ Água por perto. Sinto o cheiro. Amo aqui."
+      },
+      "when": {
+        "likes": "wet"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_wet_l_2",
+      "text": {
+        "en_us": "{sound}! So much water around! {trainer}, can we swim later?",
+        "pt_br": "{sound}! Quanta água por aqui! {trainer}, a gente pode nadar depois?"
+      },
+      "when": {
+        "likes": "wet"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_wet_d_1",
+      "text": {
+        "en_us": "{sound}. Water close by. I'll stay on the dry side.",
+        "pt_br": "{sound}. Água por perto. Vou ficar do lado seco."
+      },
+      "when": {
+        "dislikes": "wet"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_wet_d_2",
+      "text": {
+        "en_us": "{sound}. Wet ground, wet air. Not my place.",
+        "pt_br": "{sound}. Chão úmido, ar úmido. Não é meu lugar."
+      },
+      "when": {
+        "dislikes": "wet"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "fg_lava_l_1",
+      "text": {
+        "en_us": "{sound}! Lava! So warm, so bright!",
+        "pt_br": "{sound}! Lava! Tão quente, tão brilhante!"
+      },
+      "when": {
+        "likes": "lava"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_lava_l_2",
+      "text": {
+        "en_us": "{sound}~ The heat from the lava feels like home.",
+        "pt_br": "{sound}~ O calor da lava parece casa."
+      },
+      "when": {
+        "likes": "lava"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_lava_d_1",
+      "text": {
+        "en_us": "{sound}! Lava! Too close!",
+        "pt_br": "{sound}! Lava! Perto demais!"
+      },
+      "when": {
+        "dislikes": "lava"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_lava_d_2",
+      "text": {
+        "en_us": "{sound}... the heat from that lava is hurting me.",
+        "pt_br": "{sound}... o calor daquela lava tá me machucando."
+      },
+      "when": {
+        "dislikes": "lava"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "fg_nether_l_1",
+      "text": {
+        "en_us": "{sound}! Red skies and rivers of fire! I love it here!",
+        "pt_br": "{sound}! Céu vermelho e rio de fogo! Amo aqui!"
+      },
+      "when": {
+        "likes": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fg_nether_l_2",
+      "text": {
+        "en_us": "{sound}~ The air here is so warm. Feels like a warm hug.",
+        "pt_br": "{sound}~ O ar daqui é tão quente. Parece um abraço quentinho."
+      },
+      "when": {
+        "likes": "nether"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_nether_d_1",
+      "text": {
+        "en_us": "{sound}... it's burning here. Everything is burning. Let's go home, {trainer}.",
+        "pt_br": "{sound}... tá queimando aqui. Tudo tá queimando. {trainer}, vamos pra casa."
+      },
+      "when": {
+        "dislikes": "nether"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fg_nether_d_2",
+      "text": {
+        "en_us": "{sound}... no water, no grass. I can't stay here long.",
+        "pt_br": "{sound}... sem água, sem grama. Não aguento ficar muito aqui."
+      },
+      "when": {
+        "dislikes": "nether"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

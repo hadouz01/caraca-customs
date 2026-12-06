@@ -1,0 +1,153 @@
+{
+  "lines": [
+    {
+      "id": "lonely_1",
+      "text": {
+        "en_us": "I used to be alone all the time. It's... nice, having someone. {sound}...",
+        "pt_br": "Eu ficava sozinh{s:o|a|e} o tempo todo. É... bom ter alguém. {sound}..."
+      },
+      "when": {
+        "temperament": "lonely"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "lonely_2",
+      "text": {
+        "en_us": "{sound_twice}... Do you think the others like me, {trainer}? Really?",
+        "pt_br": "{sound_twice}... Você acha que os outros gostam de mim, {trainer}? De verdade?"
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "lonely_3",
+      "text": {
+        "en_us": "{sound}! I'm not lonely anymore. Thanks to you, {trainer}.",
+        "pt_br": "{sound}! Eu não me sinto mais sozinh{s:o|a|e}. Graças a você, {trainer}."
+      },
+      "when": {
+        "temperament": "lonely",
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}... I used to talk to the moon when I had no one. {trainer}, now I talk to you.",
+        "pt_br": "{sound}... eu conversava com a lua quando não tinha ninguém. {trainer}, agora converso com você."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "It's strange having friends. Good strange. {sound}.",
+        "pt_br": "É estranho ter amigos. Estranho bom. {sound}."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... please don't leave me alone tonight, {trainer}.",
+        "pt_br": "{sound}... por favor, não me deixa sozinh{s:o|a|e} hoje à noite, {trainer}."
+      },
+      "when": {
+        "temperament": "lonely"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "I watched other Pokémon play for years. Now I play too. {sound}~",
+        "pt_br": "Fiquei anos vendo outros Pokémon brincarem. Agora eu brinco também. {sound}~"
+      },
+      "when": {
+        "temperament": "lonely"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. The team feels like a family. I never had one before.",
+        "pt_br": "{sound}. O time parece uma família. Eu nunca tive uma."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Silence used to be my only friend. It's quieter company than you, {trainer}. {sound}. I prefer you.",
+        "pt_br": "O silêncio era meu único amigo. É uma companhia mais quieta que você, {trainer}. {sound}. Prefiro você."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... do you ever feel alone, {trainer}? You're not. I'm here.",
+        "pt_br": "{sound}... você já se sentiu sozinh{t:o|a|e}, {trainer}? Você não tá. Eu tô aqui."
+      },
+      "when": {
+        "temperament": "lonely"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I keep a little pebble from the day we met. {sound}. It's my treasure.",
+        "pt_br": "Guardo uma pedrinha do dia em que a gente se conheceu. {sound}. É meu tesouro."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}... being remembered by someone is the best feeling.",
+        "pt_br": "{sound_long}... ser lembrad{s:o|a|e} por alguém é o melhor sentimento."
+      },
+      "when": {
+        "temperament": "lonely"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{trainer}, if you ever need company, you know where to find me. Right here. {sound}.",
+        "pt_br": "Se um dia precisar de companhia, já sabe onde me achar, {trainer}. Bem aqui. {sound}."
+      },
+      "when": {
+        "temperament": "lonely"
+      }
+    }
+  ]
+}

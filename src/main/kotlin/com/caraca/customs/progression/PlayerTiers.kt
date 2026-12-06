@@ -3,7 +3,7 @@ package com.caraca.customs.progression
 import com.caraca.customs.config.DynamicConfig
 import com.caraca.customs.config.Feature
 import com.cobblemon.mod.common.Cobblemon
-import com.cobblemon.mod.common.api.pokedex.CaughtCount
+import com.cobblemon.mod.common.api.pokedex.PokedexEntryProgress
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap
 import kotlin.math.max
@@ -21,7 +21,7 @@ import kotlin.math.max
  * @property nextLevelCap Level cap unlocked by the next tier, or `null` at the last tier.
  *
  * @author hadouz01
- * @since 1.4.0
+ * @since 1.1.0
  */
 data class TierInfo(
     val tier: Int,
@@ -40,22 +40,13 @@ data class TierInfo(
 }
 
 /**
- * Player tiers unlocked by the amount of different species caught.
- *
- * Both progressions split their total into equal integer steps and give the remainder to the last tier:
- * - **Level caps:** tier `t` caps at `t * floor(X / Tq)`, `X` being Cobblemon's max level, and the last tier caps at `X`.
- *   With `X = 100` and `Tq = 6`: 16, 32, 48, 64, 80 and 100.
- * - **Capture thresholds:** tier 1 needs no captures, tier `t` needs `(t - 1) * floor(M / Tq)` and the last tier
- *   needs `M`, the configured max capture count. With `M = 512` and `Tq = 6`: 0, 85, 170, 255, 340 and 512.
- *
- * Tiers are cached per player, since natural spawns check them constantly. [LevelCapHandler] keeps the cache up to date
- * when players join, leave, catch new species or the config is reloaded.
- *
- * With player-shared tiering on, players outside the blocklist progress with the species caught by everyone, kept by
- * [SharedPokedex].
+ * Player tiers unlocked by the amount of different species caught, with the level cap and capture count of each tier
+ * (captures in equal steps up to the last tier, caps set by the config: 15, 30, 45, 60, 75 and 100 by default).
+ * Tiers are cached per player, kept up to date by [LevelCapHandler]. With player-shared tiering on, the species caught
+ * by everyone count ([SharedPokedex]).
  *
  * @author hadouz01
- * @since 1.4.0
+ * @since 1.1.0
  */
 object PlayerTiers {
 
@@ -76,11 +67,8 @@ object PlayerTiers {
      * @return The highest level reachable at that tier.
      */
     fun levelCapFor(tier: Int): Int {
-        val count = tierCount
-        val clampedTier = tier.coerceIn(1, count)
-        if (clampedTier == count) return maxLevel
-        val step = maxLevel / count
-        return (clampedTier * step).coerceIn(1, maxLevel)
+        val clampedTier = tier.coerceIn(1, tierCount)
+        return DynamicConfig.data.tierLevelCaps.getOrElse(clampedTier - 1) { maxLevel }.coerceIn(1, maxLevel)
     }
 
     /**
@@ -94,9 +82,7 @@ object PlayerTiers {
         val clampedTier = tier.coerceIn(1, count)
         val maxCaptures = DynamicConfig.data.maxTierCaptureCount
         if (clampedTier == 1) return 0
-        if (clampedTier == count) return maxCaptures
-        val step = maxCaptures / count
-        return (clampedTier - 1) * step
+        return (clampedTier - 1) * maxCaptures / (count - 1)
     }
 
     private val cachedTiers = ConcurrentHashMap<UUID, Int>()
@@ -137,13 +123,16 @@ object PlayerTiers {
     }
 
     /**
-     * Counts the species registered as caught in a player's Pokédex. Works for offline players too.
+     * Counts the species registered as caught in a player's Pokédex, leaving Mobmon's mobs out ([MobmonSpecies]). Works
+     * for offline players too.
      *
      * @param playerId Player UUID.
      * @return Amount of caught species.
      */
     fun caughtSpecies(playerId: UUID): Int {
-        return Cobblemon.playerDataManager.getPokedexData(playerId).getGlobalCalculatedValue(CaughtCount)
+        return Cobblemon.playerDataManager.getPokedexData(playerId).speciesRecords.count { (species, record) ->
+            record.getKnowledge() == PokedexEntryProgress.OWNED && !MobmonSpecies.isMob(species)
+        }
     }
 
     /**

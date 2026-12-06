@@ -1,0 +1,80 @@
+{
+  "lines": [
+    {
+      "id": "e_01",
+      "text": {
+        "en_us": "{sound}... floating islands and purple towers. Is this space? {trainer}, are we in space?",
+        "pt_br": "{sound}... ilhas flutuando e torres roxas. Isso é o espaço? {trainer}, a gente tá no espaço?"
+      },
+      "when": {
+        "dimension": "end"
+      }
+    },
+    {
+      "id": "e_02",
+      "text": {
+        "en_us": "{sound}. This place bends the mind. I hear echoes of something very, very old.",
+        "pt_br": "{sound}. Esse lugar entorta a mente. Escuto ecos de algo muito, muito antigo."
+      },
+      "when": {
+        "dimension": "end",
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "e_03",
+      "text": {
+        "en_us": "{sound}! Those purple plants make you teleport when you eat their fruit, {trainer}! Can I try? Just one?",
+        "pt_br": "{sound}! Aquelas plantas roxas fazem a gente teleportar quando come a fruta, {trainer}! Posso provar? Só uma?"
+      },
+      "when": {
+        "dimension": "end",
+        "temperament": "curious"
+      }
+    },
+    {
+      "id": "e_04",
+      "text": {
+        "en_us": "{sound_long}~ Endless void below... one wrong flap and we fall forever. I'll stay close to you, {trainer}.",
+        "pt_br": "{sound_long}~ Um vazio sem fim lá embaixo... uma batida de asa errada e a gente cai pra sempre. {trainer}, vou ficar pertinho de você."
+      },
+      "when": {
+        "dimension": "end",
+        "type": "flying"
+      }
+    },
+    {
+      "id": "e_05",
+      "text": {
+        "en_us": "There's nothing down there! It's all black! Don't let go of me, {trainer}! {sound}! (>_<)",
+        "pt_br": "Não tem nada lá embaixo! É tudo preto! Não me solta, {trainer}! {sound}! (>_<)"
+      },
+      "when": {
+        "dimension": "end",
+        "age": "baby"
+      }
+    },
+    {
+      "id": "e_06",
+      "text": {
+        "en_us": "{sound}. The void does not frighten me. It does not care, and neither do I.",
+        "pt_br": "{sound}. O vazio não me assusta. Ele não se importa, e eu também não."
+      },
+      "when": {
+        "dimension": "end",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "e_07",
+      "text": {
+        "en_us": "{sound}~ Purple, black and pale yellow. Whoever decorated this place has taste.",
+        "pt_br": "{sound}~ Roxo, preto e amarelo-claro. Quem decorou esse lugar tem bom gosto."
+      },
+      "when": {
+        "dimension": "end",
+        "temperament": "elegant"
+      }
+    }
+  ]
+}

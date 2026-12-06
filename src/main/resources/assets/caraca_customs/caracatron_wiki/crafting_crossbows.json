@@ -1,0 +1,39 @@
+{
+  "category": "crafting",
+  "group": "first_steps",
+  "tier": "novice",
+  "subject": [
+    "minecraft:crossbow",
+    "#c:tools/crossbow"
+  ],
+  "order": 16,
+  "title": {
+    "en_us": "Crossbow",
+    "pt_br": "Besta"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Sticks, an iron ingot, 2 strings and a tripwire hook.",
+        "pt_br": "Gravetos, um lingote de ferro, 2 linhas e um gancho de armadilha."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe"
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The recipe goes through every crossbow the game has, mods included. Click a name under the grid to keep the recipe on it. Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "A receita passa por todo tipo de besta que o jogo tem, mods incluídos. Clique num nome embaixo da grid para fixar a receita nele. Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

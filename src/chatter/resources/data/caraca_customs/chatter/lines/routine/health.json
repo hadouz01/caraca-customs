@@ -1,0 +1,664 @@
+{
+  "lines": [
+    {
+      "id": "f_01",
+      "text": {
+        "en_us": "{sound_short}... everything's... spinning...",
+        "pt_br": "{sound_short}... tá tudo... girando..."
+      },
+      "when": {
+        "health": "fainting"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "f_02",
+      "text": {
+        "en_us": "{sound_long}... {trainer}... I can't... stand up...",
+        "pt_br": "{sound_long}... {trainer}... não consigo... ficar de pé..."
+      },
+      "when": {
+        "health": "fainting"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "f_03",
+      "text": {
+        "en_us": "{sound_short}... still... here... not... done...",
+        "pt_br": "{sound_short}... ainda... aqui... não... acabou..."
+      },
+      "when": {
+        "health": "fainting",
+        "nature": [
+          "brave",
+          "adamant",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "f_04",
+      "text": {
+        "en_us": "{sound_short}... it hurts... a lot... (╥﹏╥)",
+        "pt_br": "{sound_short}... dói... muito... (╥﹏╥)"
+      },
+      "when": {
+        "health": "fainting",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "f_05",
+      "text": {
+        "en_us": "{sound_short}...",
+        "pt_br": "{sound_short}..."
+      },
+      "when": {
+        "health": "fainting",
+        "nature": "quiet"
+      }
+    },
+    {
+      "id": "f_06",
+      "text": {
+        "en_us": "{sound_short}... stay, {trainer}... close...",
+        "pt_br": "{sound_short}... fica, {trainer}... pertinho..."
+      },
+      "when": {
+        "health": "fainting",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "e_01",
+      "text": {
+        "en_us": "{sound_long}... my legs are shaking. One more hit and I'm down. A Revive... or a long nap...",
+        "pt_br": "{sound_long}... tô tremendo inteir{s:o|a|o}. Mais um golpe e eu caio. Um Reviver... ou um cochilo bem longo..."
+      },
+      "when": {
+        "health": "exhausted"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "e_02",
+      "text": {
+        "en_us": "{sound}... I'm so tired... my body won't listen... can I go back in the ball, {trainer}? (╥﹏╥)",
+        "pt_br": "{sound}... tô tão cansadinh{s:o|a|o}... meu corpo não obedece... posso voltar pra pokébola, {trainer}? (╥﹏╥)"
+      },
+      "when": {
+        "health": "exhausted",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "e_03",
+      "text": {
+        "en_us": "{sound}. I'm barely standing. {trainer}, if you even think about another battle, I'm biting someone.",
+        "pt_br": "{sound}. Mal tô de pé. {trainer}, se você pensar em outra batalha, eu mordo alguém."
+      },
+      "when": {
+        "health": "exhausted",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "e_04",
+      "text": {
+        "en_us": "{sound}... I can still fight. Probably. Point me at it and I'll find out.",
+        "pt_br": "{sound}... ainda dá pra lutar. Provavelmente. Me aponta pro inimigo que eu descubro."
+      },
+      "when": {
+        "health": "exhausted",
+        "nature": [
+          "brave",
+          "adamant"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "e_05",
+      "text": {
+        "en_us": "{sound_long}. My body has given most of what it had today. Let it rest, {trainer}.",
+        "pt_br": "{sound_long}. Meu corpo já deu quase tudo o que tinha hoje. Deixa ele descansar, {trainer}."
+      },
+      "when": {
+        "health": "exhausted",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "e_06",
+      "text": {
+        "en_us": "{sound}... I'm so tired... can you carry me a little, {trainer}? Just a little?",
+        "pt_br": "{sound}... tô tão cansad{s:o|a|o}... você me carrega um pouquinho, {trainer}? Só um pouquinho?"
+      },
+      "when": {
+        "health": "exhausted",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "v_01",
+      "text": {
+        "en_us": "{sound}... I'm hurt pretty badly. A berry would help. An Oran Berry. Or a Sitrus. Or any berry.",
+        "pt_br": "{sound}... tô bem machucad{s:o|a|o}. Uma fruta ajudava. Uma Fruta Oran. Ou uma Sitrus. Ou qualquer fruta."
+      },
+      "when": {
+        "health": "very_low"
+      }
+    },
+    {
+      "id": "v_02",
+      "text": {
+        "en_us": "{sound}! I'm in no shape to fight right now. If something comes, let's run, {trainer}.",
+        "pt_br": "{sound}! Não tô em condição de lutar agora. Se aparecer alguma coisa, a gente corre, {trainer}."
+      },
+      "when": {
+        "health": "very_low"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "v_03",
+      "text": {
+        "en_us": "{sound}. I'm hurt, but I'll still stand between you and anything that comes, {trainer}. Just... slower.",
+        "pt_br": "{sound}. {trainer}, tô machucad{s:o|a|o}, mas ainda fico entre você e o que vier. Só que... mais devagar."
+      },
+      "when": {
+        "health": "very_low",
+        "temperament": "protective"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "v_04",
+      "text": {
+        "en_us": "{sound}... my leaves are drooping. Some sun and some water and I'll grow back.",
+        "pt_br": "{sound}... minhas folhas tão murchas. Um pouco de sol e de água e eu me recupero."
+      },
+      "when": {
+        "health": "very_low",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "v_05",
+      "text": {
+        "en_us": "{sound}... my flame is so small right now. Keep me out of the rain, please, {trainer}.",
+        "pt_br": "{sound}... minha chama tá bem pequenininha agora. Me deixa longe da chuva, por favor, {trainer}."
+      },
+      "when": {
+        "health": "very_low",
+        "type": "fire"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "v_06",
+      "text": {
+        "en_us": "{sound}... I'm fine. Totally fine. This limp is a new dance. ...Okay, I need a Potion.",
+        "pt_br": "{sound}... tô bem. Super bem. Esse mancar é uma dança nova. ...Tá, eu preciso de uma Poção."
+      },
+      "when": {
+        "health": "very_low",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "l_01",
+      "text": {
+        "en_us": "{sound}. That last fight took a lot out of me. A Healing Machine sounds really nice right now.",
+        "pt_br": "{sound}. Aquela última luta me cansou muito. Uma Máquina de Cura parece ótima agora."
+      },
+      "when": {
+        "health": "low"
+      }
+    },
+    {
+      "id": "l_02",
+      "text": {
+        "en_us": "{sound}... I have a big owie. Will you fix it, {trainer}? (・へ・)",
+        "pt_br": "{sound}... tô com um dodói grande. Você cuida, {trainer}? (・へ・)"
+      },
+      "when": {
+        "health": "low",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "l_03",
+      "text": {
+        "en_us": "{sound}. I'm wounded. It's not the first time. I'll keep walking.",
+        "pt_br": "{sound}. Tô ferid{s:o|a|o}. Não é a primeira vez. Continuo andando."
+      },
+      "when": {
+        "health": "low",
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "l_04",
+      "text": {
+        "en_us": "{sound}... I want to run around but my body says no. My body is so boring today.",
+        "pt_br": "{sound}... eu quero correr por aí mas meu corpo diz não. Meu corpo tá tão chato hoje."
+      },
+      "when": {
+        "health": "low",
+        "nature": "energetic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "l_05",
+      "text": {
+        "en_us": "{sound}... I'm going to clean up my scratches and lie down for a bit. Wake me if anything comes.",
+        "pt_br": "{sound}... vou limpar meus arranhões e deitar um pouco. Me acorda se aparecer alguma coisa."
+      },
+      "when": {
+        "health": "low",
+        "body": [
+          "canine",
+          "feline"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "l_06",
+      "text": {
+        "en_us": "{sound}... I'm hurt AND hungry. A berry fixes both. Just saying.",
+        "pt_br": "{sound}... tô machucad{s:o|a|o} E com fome. Uma fruta resolve os dois. Só tô falando."
+      },
+      "when": {
+        "health": "low",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "w_01",
+      "text": {
+        "en_us": "{sound}. I've got some bruises. Nothing a little rest won't fix.",
+        "pt_br": "{sound}. Tô com uns machucados. Nada que um descanso não resolva."
+      },
+      "when": {
+        "health": "weak"
+      }
+    },
+    {
+      "id": "w_02",
+      "text": {
+        "en_us": "{sound}! A few scratches won't stop me! Next battle, I'm ready! ...After a berry.",
+        "pt_br": "{sound}! Uns arranhões não vão me parar! Na próxima batalha, tô pront{s:o|a|o}! ...Depois de uma fruta."
+      },
+      "when": {
+        "health": "weak",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "w_03",
+      "text": {
+        "en_us": "{sound}~ I'm a bit sore. Let's walk slowly for a while, if that's okay, {trainer}.",
+        "pt_br": "{sound}~ Tô um pouco dolorid{s:o|a|o}. {trainer}, vamos andar devagar um pouco, se tudo bem pra você."
+      },
+      "when": {
+        "health": "weak",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "w_04",
+      "text": {
+        "en_us": "{sound_long}. Old bones bruise easily. They also heal well, given time.",
+        "pt_br": "{sound_long}. Osso velho machuca fácil. Também sara bem, com tempo."
+      },
+      "when": {
+        "health": "weak",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "w_05",
+      "text": {
+        "en_us": "{sound}... it stings a little... will you check on me later, {trainer}?",
+        "pt_br": "{sound}... tá ardendo um pouquinho... você vê como eu tô depois, {trainer}?"
+      },
+      "when": {
+        "health": "weak",
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "h_01",
+      "text": {
+        "en_us": "{sound}. Half my strength is gone. Half is left. I'll take the good half.",
+        "pt_br": "{sound}. Metade da minha força foi embora. Metade ficou. Fico com a metade boa."
+      },
+      "when": {
+        "health": "half"
+      }
+    },
+    {
+      "id": "h_02",
+      "text": {
+        "en_us": "{sound}. I'm at half. Half the patience, too. Fair warning.",
+        "pt_br": "{sound}. Tô pela metade. A paciência também. Tô avisando."
+      },
+      "when": {
+        "health": "half",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "h_03",
+      "text": {
+        "en_us": "{sound}! I got hurt, but only half! The other half is still super strong!",
+        "pt_br": "{sound}! Eu me machuquei, mas só metade! A outra metade continua superforte!"
+      },
+      "when": {
+        "health": "half",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "h_04",
+      "text": {
+        "en_us": "{sound}. Half my strength left. Let's avoid the dark caves until I'm better, {trainer}.",
+        "pt_br": "{sound}. Só metade da força. {trainer}, vamos evitar as cavernas escuras até eu melhorar."
+      },
+      "when": {
+        "health": "half",
+        "nature": "careful"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "b_01",
+      "text": {
+        "en_us": "{sound}. A little sore here and there. I'll shake it off.",
+        "pt_br": "{sound}. Um pouco dolorid{s:o|a|o} aqui e ali. Já passa."
+      },
+      "when": {
+        "health": "bruised"
+      }
+    },
+    {
+      "id": "b_02",
+      "text": {
+        "en_us": "{sound}! A few bumps! Who cares? Let's keep going, {trainer}!",
+        "pt_br": "{sound}! Umas batidinhas! E daí? Vamos continuar, {trainer}!"
+      },
+      "when": {
+        "health": "bruised",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "b_03",
+      "text": {
+        "en_us": "{sound}. A scratch on my coat. Don't stare, {trainer}. It'll be gone by tomorrow.",
+        "pt_br": "{sound}. Um arranhão no meu pelo. {trainer}, não fica olhando. Amanhã some."
+      },
+      "when": {
+        "health": "bruised",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "b_04",
+      "text": {
+        "en_us": "{sound}. A small dent in my shell. It'll harden again.",
+        "pt_br": "{sound}. Um amassadinho na minha carapaça. Ela endurece de novo."
+      },
+      "when": {
+        "health": "bruised",
+        "type": "bug"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s_01",
+      "text": {
+        "en_us": "{sound}. Just a scratch. I barely feel it.",
+        "pt_br": "{sound}. É só um arranhão. Mal sinto."
+      },
+      "when": {
+        "health": "scratched"
+      }
+    },
+    {
+      "id": "s_02",
+      "text": {
+        "en_us": "{sound}! I got a tiny scratch! {trainer}, look! ...It's gone already. I'm tough!",
+        "pt_br": "{sound}! Ganhei um arranhãozinho! {trainer}, olha! ...Já sumiu. Eu sou forte!"
+      },
+      "when": {
+        "health": "scratched",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s_03",
+      "text": {
+        "en_us": "{sound}~ I have a teeny scratch. Will you pat it better, {trainer}?",
+        "pt_br": "{sound}~ Tenho um arranhãozinho, {trainer}. Faz carinho que sara?"
+      },
+      "when": {
+        "health": "scratched",
+        "nature": [
+          "needy",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s_04",
+      "text": {
+        "en_us": "{sound}. Nearly whole. Good enough.",
+        "pt_br": "{sound}. Quase inteir{s:o|a|o}. Já serve."
+      },
+      "when": {
+        "health": "scratched",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "u_01",
+      "text": {
+        "en_us": "{sound}! I feel great! Full of energy! Where to now, {trainer}?",
+        "pt_br": "{sound}! Tô ótim{s:o|a|o}! Cheinh{s:o|a|o} de energia! Pra onde agora, {trainer}?"
+      },
+      "when": {
+        "health": "full"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "u_02",
+      "text": {
+        "en_us": "{sound}! Full strength! Find me someone strong to battle!",
+        "pt_br": "{sound}! Força total! Me acha alguém forte pra batalhar!"
+      },
+      "when": {
+        "health": "full",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "u_03",
+      "text": {
+        "en_us": "{sound}~ Not a single ache. It's a good day to walk slowly and smell the flowers.",
+        "pt_br": "{sound}~ Nenhuma dorzinha. É um bom dia pra andar devagar e cheirar as flores."
+      },
+      "when": {
+        "health": "full",
+        "nature": [
+          "calm",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "u_04",
+      "text": {
+        "en_us": "{sound_long}. Whole and rested. At my age, that's worth celebrating quietly.",
+        "pt_br": "{sound_long}. Inteir{s:o|a|o} e descansad{s:o|a|o}. Na minha idade, isso merece uma comemoração quietinha."
+      },
+      "when": {
+        "health": "full",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "u_05",
+      "text": {
+        "en_us": "{sound_twice}! I'm all better! Let's play! Tag! You're it, {trainer}!",
+        "pt_br": "{sound_twice}! Tô novinh{s:o|a|o} em folha! Vamos brincar! Pega-pega! Tá com você, {trainer}!"
+      },
+      "when": {
+        "health": "full",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "u_06",
+      "text": {
+        "en_us": "{sound}. Good.",
+        "pt_br": "{sound}. Bem."
+      },
+      "when": {
+        "health": "full",
+        "nature": "quiet"
+      }
+    }
+  ]
+}

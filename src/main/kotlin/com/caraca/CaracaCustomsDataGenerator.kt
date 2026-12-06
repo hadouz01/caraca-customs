@@ -11,11 +11,11 @@ import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator
  */
 object CaracaCustomsDataGenerator : DataGeneratorEntrypoint {
 
-	/**
-	 * Sets up the data generator.
-	 *
-	 * @param fabricDataGenerator Fabric's data generator.
-	 */
-	override fun onInitializeDataGenerator(fabricDataGenerator: FabricDataGenerator) {
-	}
+    /**
+     * Does nothing for now, every data file is written by hand.
+     *
+     * @param fabricDataGenerator Fabric's data generator.
+     */
+    override fun onInitializeDataGenerator(fabricDataGenerator: FabricDataGenerator) {
+    }
 }

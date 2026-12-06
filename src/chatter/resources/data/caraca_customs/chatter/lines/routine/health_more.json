@@ -1,0 +1,238 @@
+{
+  "lines": [
+    {
+      "id": "hf_01",
+      "text": {
+        "en_us": "{sound_short}... so... tired...",
+        "pt_br": "{sound_short}... tão... cansad{s:o|a|o}..."
+      },
+      "when": {
+        "health": "fainting"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hf_02",
+      "text": {
+        "en_us": "{sound_short}... need... rest...",
+        "pt_br": "{sound_short}... preciso... descansar..."
+      },
+      "when": {
+        "health": "fainting"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "he_01",
+      "text": {
+        "en_us": "{sound}... I can barely keep my eyes open. Healing Machine. {trainer}, please.",
+        "pt_br": "{sound}... mal consigo ficar de olho aberto. Máquina de Cura. {trainer}, por favor."
+      },
+      "when": {
+        "health": "exhausted"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "he_02",
+      "text": {
+        "en_us": "{sound}... everything hurts. Let's go slow, {trainer}. Very slow.",
+        "pt_br": "{sound}... dói tudo. Vamos devagar, {trainer}. Bem devagar."
+      },
+      "when": {
+        "health": "exhausted"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hv_01",
+      "text": {
+        "en_us": "{sound}... my legs feel heavy. I need a rest.",
+        "pt_br": "{sound}... minhas pernas tão pesadas. Preciso descansar."
+      },
+      "when": {
+        "health": "very_low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hv_02",
+      "text": {
+        "en_us": "{sound}... if something attacks now, I'm not sure I can fight.",
+        "pt_br": "{sound}... se alguma coisa atacar agora, não sei se consigo lutar."
+      },
+      "when": {
+        "health": "very_low"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "hl_01",
+      "text": {
+        "en_us": "{sound}. Ouch. That last hit still stings.",
+        "pt_br": "{sound}. Ai. O último golpe ainda tá ardendo."
+      },
+      "when": {
+        "health": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hl_02",
+      "text": {
+        "en_us": "{sound}. I need a berry or a Potion. Soon, please.",
+        "pt_br": "{sound}. Preciso de uma fruta ou uma Poção. Logo, por favor."
+      },
+      "when": {
+        "health": "low"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hw_01",
+      "text": {
+        "en_us": "{sound}. A bit beaten up. I'll be fine after a rest.",
+        "pt_br": "{sound}. Meio machucad{s:o|a|o}. Fico bem depois de descansar."
+      },
+      "when": {
+        "health": "weak"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hw_02",
+      "text": {
+        "en_us": "{sound}. It hurts when I move fast. Let's walk, {trainer}.",
+        "pt_br": "{sound}. Dói quando eu me mexo rápido. Vamos andando, {trainer}."
+      },
+      "when": {
+        "health": "weak"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "hh_01",
+      "text": {
+        "en_us": "{sound}. Half my strength. Still enough to keep going.",
+        "pt_br": "{sound}. Metade da força. Ainda dá pra continuar."
+      },
+      "when": {
+        "health": "half"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hh_02",
+      "text": {
+        "en_us": "{sound}. {trainer}, do we have a berry? I'd feel much better with one.",
+        "pt_br": "{sound}. {trainer}, a gente tem fruta? Eu ia me sentir bem melhor com uma."
+      },
+      "when": {
+        "health": "half"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "hb_01",
+      "text": {
+        "en_us": "{sound}. Just a few bruises. Nothing serious.",
+        "pt_br": "{sound}. Só uns hematomas. Nada sério."
+      },
+      "when": {
+        "health": "bruised"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hb_02",
+      "text": {
+        "en_us": "{sound}. A little sore, but I can still go all day.",
+        "pt_br": "{sound}. Um pouco dolorid{s:o|a|o}, mas ainda aguento o dia todo."
+      },
+      "when": {
+        "health": "bruised"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hs_01",
+      "text": {
+        "en_us": "{sound}. A tiny scratch. Already forgetting about it.",
+        "pt_br": "{sound}. Um arranhãozinho. Já tô esquecendo."
+      },
+      "when": {
+        "health": "scratched"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hs_02",
+      "text": {
+        "en_us": "{sound}. That scratch? Nothing. Let's go, {trainer}.",
+        "pt_br": "{sound}. Esse arranhão? Nada. Vamos, {trainer}."
+      },
+      "when": {
+        "health": "scratched"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hu_01",
+      "text": {
+        "en_us": "{sound}! Fully healed! I feel like I could run forever!",
+        "pt_br": "{sound}! Curad{s:o|a|o} por completo! Sinto que podia correr pra sempre!"
+      },
+      "when": {
+        "health": "full"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hu_02",
+      "text": {
+        "en_us": "{sound}~ Not a scratch on me. Good feeling.",
+        "pt_br": "{sound}~ Nenhum arranhão em mim. Sensação boa."
+      },
+      "when": {
+        "health": "full"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

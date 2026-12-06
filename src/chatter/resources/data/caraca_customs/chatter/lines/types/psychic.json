@@ -1,0 +1,236 @@
+{
+  "lines": [
+    {
+      "id": "mind_1",
+      "text": {
+        "en_us": "I know what you're thinking, {trainer}. ...Just kidding. Or am I? {sound}.",
+        "pt_br": "Eu sei o que você tá pensando, {trainer}. ...Brincadeira. Ou não? {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "mind_2",
+      "text": {
+        "en_us": "I sense strong emotions around here. Someone is very happy. {trainer}, is it you? {sound}.",
+        "pt_br": "Sinto emoções fortes por aqui. Alguém tá muito feliz. {trainer}, é você? {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "dream_1",
+      "text": {
+        "en_us": "I had a strange dream last night. You were in it, {trainer}. {sound}~",
+        "pt_br": "Tive um sonho estranho essa noite. Você tava nele, {trainer}. {sound}~"
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "future_1",
+      "text": {
+        "en_us": "I have a feeling something good is about to happen. {sound}~",
+        "pt_br": "Tenho a sensação de que algo bom vai acontecer. {sound}~"
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "headache_1",
+      "text": {
+        "en_us": "Too many thoughts in this area. My head hurts a little. {sound}...",
+        "pt_br": "Muitos pensamentos nessa área. Minha cabeça tá doendo um pouco. {sound}..."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I already know where we're going. I saw it in a dream. {sound}.",
+        "pt_br": "{sound_long}... Já sei pra onde a gente vai. Vi num sonho."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Your thoughts are very loud today, {trainer}. Hungry, are we? {sound_long}~",
+        "pt_br": "Seus pensamentos tão bem altos hoje, {trainer}. Com fome, é? {sound_long}~"
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I sensed you were about to say that, {trainer}. Go ahead, say it anyway.",
+        "pt_br": "{sound}. Senti que você ia dizer isso, {trainer}. Pode falar mesmo assim."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Dark types are a blank to my mind. Unsettling. {sound}...",
+        "pt_br": "Tipo Sombrio é um vazio pra minha mente. Inquietante. {sound}..."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ I moved a pebble with my mind. Small step, big future.",
+        "pt_br": "{sound}~ Movi uma pedrinha com a mente. Pequeno passo, grande futuro."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Fighting and poison types fall quickly to my power. {sound}.",
+        "pt_br": "Tipo Lutador e Venenoso caem rápido pro meu poder. {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Your dreams were noisy last night, {trainer}. Something about cake?",
+        "pt_br": "{sound}. Seus sonhos tavam barulhentos ontem, {trainer}. Algo sobre bolo?"
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Bug and ghost types make my head itch. {sound}. Don't ask, {trainer}.",
+        "pt_br": "Tipo Inseto e Fantasma deixam minha cabeça coçando. {sound}. Não pergunta, {trainer}."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound_long}... I see a hundred paths ahead. Let's take the kind one, {trainer}.",
+        "pt_br": "{sound_long}... Vejo cem caminhos à frente. {trainer}, vamos pelo mais gentil."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Meditation keeps my powers calm. Want to meditate with me, {trainer}? {sound}.",
+        "pt_br": "Meditar mantém meus poderes calmos. Quer meditar comigo, {trainer}? {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}! {move:psychic}! ...I bent a spoon. Proud of me, {trainer}?",
+        "pt_br": "{sound}! {move:psychic}! ...Entortei uma colher. Orgulhos{t:o|a|e} de mim, {trainer}?"
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "The feelings of the Pokémon nearby are calm. Good place to rest. {sound}.",
+        "pt_br": "Os sentimentos dos Pokémon por perto tão calmos. Bom lugar pra descansar. {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. Thoughts are like birds. Let them land, then let them fly.",
+        "pt_br": "{sound}. Pensamentos são como pássaros. Deixa pousar, depois deixa voar."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "I can tell that trainer is bluffing. {sound}. Let's battle them, {trainer}.",
+        "pt_br": "Dá pra ver que aquele treinador tá blefando. {sound}. Vamos batalhar com ele, {trainer}."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ Your mind is warm, {trainer}. Like a fireplace.",
+        "pt_br": "{sound}~ Sua mente é quentinha, {trainer}. Feito uma lareira."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "Sometimes I hear tomorrow's sounds today. It's confusing. {sound}.",
+        "pt_br": "Às vezes ouço os sons de amanhã hoje. É confuso. {sound}."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. I never read your thoughts without permission, {trainer}. Promise.",
+        "pt_br": "{sound}. Nunca leio seus pensamentos sem permissão, {trainer}. Prometo."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    }
+  ]
+}

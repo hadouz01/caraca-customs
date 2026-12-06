@@ -1,0 +1,506 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A stone shell over a bug body. Hard outside, quick inside. Crack me if you can.",
+        "pt_br": "{sound}. Uma carapaça de pedra num corpo de inseto. Resistente por fora, ágil por dentro. Me racha se conseguir."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Poison barely touch me. Fire doesn't burn stone.",
+        "pt_br": "{sound}. Normal e Veneno mal me atingem. Fogo não queima pedra."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Rock and Steel. Things that wash me, crack me or break my shell. I keep my guard up.",
+        "pt_br": "{sound}. Água, Pedra e Aço. Coisas que me lavam, me racham ou quebram minha carapaça. Mantenho a guarda alta."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound_long}. My ancestors crawled on ancient sea floors. Their shells are fossils in cliffs now. I'm what's left of them.",
+        "pt_br": "{sound_long}. Meus ancestrais andavam no fundo de mares antigos. As carapaças deles viraram fóssil em penhasco. Eu sou o que sobrou."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I hide under stones during the day. At night, I come out and scuttle. Quietly. Nobody notices a rock that moves.",
+        "pt_br": "{sound}. Me escondo debaixo das pedras de dia. À noite, saio e corro de lado. Quietinh{s:o|a|e}. Ninguém repara numa pedra que anda."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I pretended to be a rock in the Villager's garden! He tried to pick me up! Then I scuttled away! He screamed! Hehe!",
+        "pt_br": "{sound}~ Fingi ser pedra no jardim do aldeão! Ele tentou me levantar! Aí saí correndo de lado! Ele gritou! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Some stones I find have shells inside them. Old ones. Like mine. I keep them. They feel like family.",
+        "pt_br": "{sound}. Algumas pedras que eu acho têm carapaças dentro. Antigas. Iguais à minha. Guardo. Parecem família."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A cave full of loose rocks! So many places to hide! So many shells to try on!",
+        "pt_br": "{sound}! Uma caverna cheia de pedra solta! Tanto lugar pra me esconder! Tanta carapaça pra experimentar!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Stone armor, sharp claws, ancient blood. Small, but very hard to break.",
+        "pt_br": "{sound}. Armadura de pedra, garra afiada, sangue antigo. Pequen{s:o|a|e}, mas muito difícil de quebrar."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Water. My ancestors lived in it. I don't. It washes my stone. I hate it. Tradition or not.",
+        "pt_br": "{sound}. Água. Meus ancestrais viviam nela. Eu não. Lava minha pedra. Odeio. Tradição é tradição, mas não."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I found an ancient shell and kept it for you, {trainer}. Older than any village. It's my treasure. Now it's yours.",
+        "pt_br": "{sound}. Achei uma carapaça antiga e guardei pra você, {trainer}. Mais velha que qualquer vila. É meu tesouro. Agora é seu."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Step on me again and you'll find out how hard my shell is, {trainer}. And how sharp my claws are.",
+        "pt_br": "{sound}. Pisa em mim de novo e você descobre o quanto minha carapaça é resistente, {trainer}. E o quanto minha garra é afiada."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Rocks falling? Hide under me. My shell can take it. You'll be fine, {trainer}.",
+        "pt_br": "{sound}. Pedra caindo? Se esconde debaixo de mim. Minha carapaça aguenta. Você vai ficar bem, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone thinks I'm a rock. They kick me. They sit on me. I'm a Pokémon. Respect the shell.",
+        "pt_br": "{sound}. Todo mundo acha que eu sou pedra. Me chutam. Sentam em mim. Sou um Pokémon. Respeita a carapaça."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I swapped places with a rock on the Villager's path! He tripped over the rock! Then he stepped over me! Hehe!",
+        "pt_br": "{sound}! Troquei de lugar com uma pedra no caminho do aldeão! Ele tropeçou na pedra! Depois passou por cima de mim! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little bug lost its shell. I found it an old empty one in the rocks. It fits perfectly.",
+        "pt_br": "{sound}. Um insetinho perdeu a carapaça. Achei uma velha e vazia nas pedras. Serviu perfeito."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Scuttle! Climb! Scuttle! Roll! I'm a rock that runs! Catch me!",
+        "pt_br": "{sound}! Corre! Escala! Corre! Rola! Sou uma pedra que corre! Me alcança!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound_long}. My ancestors are fossils now. One day I'll be one too. Maybe someone will find me and wonder who I was.",
+        "pt_br": "{sound_long}. Meus ancestrais são fósseis agora. Um dia eu vou ser também. Talvez alguém me ache e fique pensando quem eu era."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Sun on stone. Warm shell. I'll bask a little before hiding again.",
+        "pt_br": "{sound}~ Sol na pedra. Carapaça quentinha. Vou tomar um solzinho antes de me esconder de novo."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Washing my shell. Softening the ground. I'm hiding under a rock until it stops.",
+        "pt_br": "{sound}. Chuva. Lavando minha carapaça. Amolecendo o chão. Vou me esconder debaixo de uma pedra até parar."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Underground. Loose stones, dark corners. Perfect hiding spots everywhere. Home.",
+        "pt_br": "{sound}~ Debaixo da terra. Pedra solta, canto escuro. Esconderijo perfeito pra todo lado. Casa."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Rocky shores. Fossils in the cliffs. My ancestors are in there somewhere. Hello.",
+        "pt_br": "{sound}. Costa de pedra. Fóssil no penhasco. Meus ancestrais tão aí em algum lugar. Oi."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "biome": [
+          "badlands",
+          "beach",
+          "stony_shore"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Loose rocks! Let me hide under them! Can you find me, {trainer}? ...Over here!",
+        "pt_br": "{sound}! Pedra solta! Me deixa esconder debaixo delas! Consegue me achar, {trainer}? ...Aqui!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Somewhere in these stones, old shells like mine turned to fossils. Rest well, ancestors.",
+        "pt_br": "{sound}. Em algum lugar dessas pedras, carapaças antigas iguais à minha viraram fóssil. Descansem bem, ancestrais."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Shell hard! Claws sharp!",
+        "pt_br": "{sound}! Saí! Carapaça firme! Garra afiada!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} couldn't crack my shell! Ancient armor wins!",
+        "pt_br": "{sound}! {foe} não conseguiu rachar minha carapaça! Armadura antiga vence!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} washed my shell with water. Cracked it. I'll find a rock and mend.",
+        "pt_br": "{sound}... {foe} lavou minha carapaça com água. Rachou. Vou achar uma pedra e me recuperar."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... shell cracked, {trainer}. Let me hide under a dry rock and rest.",
+        "pt_br": "{sound}... carapaça rachada, {trainer}. Me deixa esconder debaixo de uma pedra seca e descansar."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is all rock. No bug at all. {mate} doesn't scuttle. I find that very sad.",
+        "pt_br": "{sound}. {mate} é só pedra. Nada de inseto. {mate} não corre de lado. Acho isso muito triste."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ],
+        "mate_type": "rock"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Ancient shell, quick legs, loyal heart. I'll hide anywhere. But never far from you, {trainer}.",
+        "pt_br": "{sound}. Carapaça antiga, perna rápida, coração leal. Me escondo em qualquer lugar. Mas nunca longe de você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

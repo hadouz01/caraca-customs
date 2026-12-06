@@ -1,0 +1,114 @@
+{
+  "lines": [
+    {
+      "id": "z_01",
+      "text": {
+        "en_us": "{sound}! {mate} is so tall! When I climb onto {mate}'s head, I can see the whole forest!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} é tão alt{m:o|a|o}! Quando eu subo na cabeça d{m:ele|ela|ele}, dá pra ver a floresta inteira!"
+      },
+      "when": {
+        "mate_moves": "walk",
+        "size": "small",
+        "mate_size": "tall"
+      }
+    },
+    {
+      "id": "z_02",
+      "text": {
+        "en_us": "{sound}. I have to watch where I step. {mate} is always somewhere around my feet.",
+        "pt_br": "{sound}. Tenho que olhar onde piso. {m:O|A|O} {mate} tá sempre em algum lugar perto dos meus pés."
+      },
+      "when": {
+        "moves": "walk",
+        "mate_moves": "walk",
+        "size": "tall",
+        "mate_size": "small"
+      }
+    },
+    {
+      "id": "z_03",
+      "text": {
+        "en_us": "{sound}~ {mate} said I can grow up strong like {mate}! I'll finish all my berries! (๑•̀ㅂ•́)و✧",
+        "pt_br": "{sound}~ {m:O|A|O} {mate} disse que eu posso crescer fort{s:e|e|e} igual a {m:ele|ela|ele}! Vou acabar com todas as minhas frutinhas! (๑•̀ㅂ•́)و✧"
+      },
+      "when": {
+        "age": "baby",
+        "mate_age": "adult"
+      }
+    },
+    {
+      "id": "z_04",
+      "text": {
+        "en_us": "{sound}. {mate} follows me everywhere. It's... fine. I guess I'm a role model now. Ugh.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} me segue pra todo lado. Tá... tudo bem. Acho que agora eu sou exemplo. Argh."
+      },
+      "when": {
+        "age": "teen",
+        "mate_age": "baby"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "z_05",
+      "text": {
+        "en_us": "{sound}. {mate} wants to do everything alone. I did too, at that age. I'll keep an eye on {mate} anyway.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} quer fazer tudo sozinh{m:o|a|o}. Eu também queria, nessa idade. Vou ficar de olho mesmo assim."
+      },
+      "when": {
+        "age": "adult",
+        "mate_age": "teen"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "z_06",
+      "text": {
+        "en_us": "{sound}. {mate} gave me advice today. I pretended not to listen. I listened.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} me deu um conselho hoje. Fingi que não ouvi. Eu ouvi."
+      },
+      "when": {
+        "age": "teen",
+        "mate_age": "elder"
+      }
+    },
+    {
+      "id": "z_07",
+      "text": {
+        "en_us": "{sound}! {mate} is SO strong! I want to train with {mate} every day!",
+        "pt_br": "{sound}! {m:O|A|O} {mate} é MUITO fort{m:e|e|e}! Quero treinar com {m:ele|ela|ele} todo dia!"
+      },
+      "when": {
+        "level": "low",
+        "mate_level": [
+          "high",
+          "top"
+        ]
+      }
+    },
+    {
+      "id": "z_08",
+      "text": {
+        "en_us": "{sound}. {mate} is still learning. I was like that once. I'll be patient.",
+        "pt_br": "{sound}. {m:O|A|O} {mate} ainda tá aprendendo. Eu já fui assim. Vou ter paciência."
+      },
+      "when": {
+        "level": [
+          "high",
+          "top"
+        ],
+        "mate_level": "low",
+        "age": [
+          "adult",
+          "elder"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

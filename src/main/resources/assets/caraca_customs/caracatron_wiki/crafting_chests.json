@@ -1,0 +1,41 @@
+{
+  "category": "crafting",
+  "group": "storage",
+  "tier": "novice",
+  "subject": [
+    "#c:chests/wooden",
+    "minecraft:chest",
+    "minecraft:trapped_chest"
+  ],
+  "order": 51,
+  "title": {
+    "en_us": "Crafting Chests",
+    "pt_br": "Criando Baús"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "8 planks of any wood around an empty middle make a **{item:minecraft:chest}**. A chest and a **{item:minecraft:tripwire_hook}** make a **{item:minecraft:trapped_chest}**. Mods with chests for each wood show theirs here too.",
+        "pt_br": "8 tábuas de qualquer madeira em volta do meio vazio fazem um **{item:minecraft:chest}**. Um baú e um **{item:minecraft:tripwire_hook}** fazem um **{item:minecraft:trapped_chest}**. Mods com baús para cada madeira mostram os deles aqui também."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "show_name": true
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Hover an item to see its name, click it to open it on the Items/Blocks page.",
+        "pt_br": "Passe o mouse sobre um item para ver o nome, clique para abri-lo na página Itens/Blocos."
+      }
+    }
+  ]
+}

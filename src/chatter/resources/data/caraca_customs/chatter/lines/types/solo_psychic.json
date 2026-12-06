@@ -1,0 +1,420 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. I sensed you were about to say that, {trainer}. Go ahead. Say it anyway.",
+        "pt_br": "{sound}. Senti que você ia dizer isso, {trainer}. Pode falar. Fala mesmo assim."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. Someone nearby is very happy. I can feel it like warm light. Is it you, {trainer}?",
+        "pt_br": "{sound}. Alguém aqui perto tá muito feliz. Sinto isso como uma luz quente. É você, {trainer}?"
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}. Dark types are a blank wall to me. I hate not knowing what someone is thinking.",
+        "pt_br": "{sound}. Os tipos Sombrio são uma parede em branco pra mim. Odeio não saber o que alguém tá pensando."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. I moved a pebble with my mind today. Small step. Big future.",
+        "pt_br": "{sound}. Movi uma pedrinha com a mente hoje. Passo pequeno. Futuro grande."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}. Thoughts are like birds. Let them land. Then let them fly away. That's how I stay calm.",
+        "pt_br": "{sound}. Pensamentos são como pássaros. Deixa pousarem. Depois deixa voarem. É assim que eu fico calm{s:o|a|e}."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Fighting and Poison types fall fast. Strong bodies, simple minds. I win before I move.",
+        "pt_br": "{sound}. Tipos Lutador e Venenoso caem rápido. Corpos fortes, mentes simples. Eu venço antes de me mexer."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}. Sometimes I hear tomorrow's sounds today. Thunder that hasn't happened. It's confusing.",
+        "pt_br": "{sound}. Às vezes eu ouço os sons de amanhã hoje. Trovão que ainda não aconteceu. É confuso."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}... too many thoughts in this area. Everyone is worried about something. My head hurts.",
+        "pt_br": "{sound}... pensamento demais nessa área. Todo mundo preocupado com alguma coisa. Minha cabeça dói."
+      },
+      "when": {
+        "type": "psychic"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}. I never read your mind without asking, {trainer}. Some doors should stay closed until they're opened.",
+        "pt_br": "{sound}. Eu nunca leio sua mente sem pedir, {trainer}. Algumas portas devem ficar fechadas até serem abertas."
+      },
+      "when": {
+        "type": "psychic"
+      }
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. Your mind is the only one I like to listen to, {trainer}. It's quiet in a kind way.",
+        "pt_br": "{sound}. Sua mente é a única que eu gosto de escutar, {trainer}. Ela é quieta de um jeito gentil."
+      },
+      "when": {
+        "type": "psychic",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}. I saw many futures last night. I liked the ones where we stay together. I'm steering us toward them.",
+        "pt_br": "{sound}. Vi muitos futuros ontem à noite. Gostei dos que a gente continua junto. Tô guiando a gente pra eles."
+      },
+      "when": {
+        "type": "psychic",
+        "friendship": "high"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. I can hear what you think of me, {trainer}. I'd rather not. Honestly.",
+        "pt_br": "{sound}. Eu consigo ouvir o que você pensa de mim, {trainer}. Preferia não ouvir. Sinceramente."
+      },
+      "when": {
+        "type": "psychic",
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}~ You had a bad dream last night. I went in and turned it into a field of flowers. You're welcome, {trainer}.",
+        "pt_br": "{sound}~ Você teve um pesadelo ontem. Eu entrei e transformei ele num campo de flores. De nada, {trainer}."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Everyone here is thinking at once. Loudly. About nothing. Make it stop, {trainer}.",
+        "pt_br": "{sound}. Todo mundo aqui tá pensando ao mesmo tempo. Alto. Sobre nada. Faz parar, {trainer}."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I made that Villager forget why he walked into the room. Three times. Hehe.",
+        "pt_br": "{sound}. Fiz aquele aldeão esquecer por que entrou no cômodo. Três vezes. Hehe."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. A wild Pokémon nearby is afraid. I sent it a calm thought. It stopped shaking.",
+        "pt_br": "{sound}. Um Pokémon selvagem aqui perto tá com medo. Mandei um pensamento calmo. Ele parou de tremer."
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! My head is full of ideas, all at once! Let's do all of them! At the same time!",
+        "pt_br": "{sound}! Minha cabeça tá cheia de ideias, todas de uma vez! Vamos fazer todas! Ao mesmo tempo!"
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. I can read every mind but my own. Funny, isn't it, {trainer}?",
+        "pt_br": "{sound}. Consigo ler toda mente menos a minha. Engraçado, né, {trainer}?"
+      },
+      "when": {
+        "type": "psychic",
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}! I made a berry float! Then it fell on my head! But it floated, {trainer}! (◕‿◕)",
+        "pt_br": "{sound}! Fiz uma fruta flutuar! Depois ela caiu na minha cabeça! Mas flutuou, {trainer}! (◕‿◕)"
+      },
+      "when": {
+        "type": "psychic",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. I've heard many thoughts in my life. The kindest ones are always the quietest.",
+        "pt_br": "{sound_long}. Já ouvi muitos pensamentos na vida. Os mais gentis são sempre os mais quietos."
+      },
+      "when": {
+        "type": "psychic",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. Storms make the air buzz in my head. Like a hundred voices talking at once. I'll manage.",
+        "pt_br": "{sound}. Tempestades fazem o ar zumbir na minha cabeça. Como cem vozes falando ao mesmo tempo. Eu dou conta."
+      },
+      "when": {
+        "type": "psychic",
+        "weather": "thunder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}. Everyone's dreaming now. The whole world is quieter and stranger. I like listening.",
+        "pt_br": "{sound}. Todo mundo tá sonhando agora. O mundo inteiro fica mais quieto e mais estranho. Gosto de escutar."
+      },
+      "when": {
+        "type": "psychic",
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. Full moon. My mind feels clear as glass tonight. Ask me anything, {trainer}.",
+        "pt_br": "{sound}. Lua cheia. Minha mente tá clara como vidro hoje. Me pergunta qualquer coisa, {trainer}."
+      },
+      "when": {
+        "type": "psychic",
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Villages are so loud in the mind. Trading, worrying, gossiping. Let's not stay long.",
+        "pt_br": "{sound}. Vilas são tão barulhentas na mente. Negociando, se preocupando, fofocando. Vamos não ficar muito."
+      },
+      "when": {
+        "type": "psychic",
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Old knowledge in those books. I can almost hear the words. They want to be read.",
+        "pt_br": "{sound}. Conhecimento antigo nesses livros. Quase consigo ouvir as palavras. Elas querem ser lidas."
+      },
+      "when": {
+        "type": "psychic",
+        "block": [
+          "enchanting_table",
+          "bookshelf"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. No thoughts out here. Just a hum, very old and very big. I don't think it notices us.",
+        "pt_br": "{sound}. Nenhum pensamento aqui. Só um zumbido, muito velho e muito grande. Acho que ele nem percebe a gente."
+      },
+      "when": {
+        "type": "psychic",
+        "dimension": "end"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. I already knew what you wanted. Let's go.",
+        "pt_br": "{sound}. Saí. Eu já sabia o que você queria. Vamos."
+      },
+      "when": {
+        "type": "psychic",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} never had a chance. I saw every move before it happened.",
+        "pt_br": "{sound}. {foe} nunca teve chance. Eu vi cada golpe antes de acontecer."
+      },
+      "when": {
+        "type": "psychic",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} surprised me. That doesn't happen often. I need to think about why. Quietly.",
+        "pt_br": "{sound}... {foe} me surpreendeu. Isso não acontece muito. Preciso pensar no porquê. Em silêncio."
+      },
+      "when": {
+        "type": "psychic",
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... my thoughts are all scattered, {trainer}. I can't hold them together. Help me rest.",
+        "pt_br": "{sound}... meus pensamentos tão todos espalhados, {trainer}. Não consigo juntar. Me ajuda a descansar."
+      },
+      "when": {
+        "type": "psychic",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

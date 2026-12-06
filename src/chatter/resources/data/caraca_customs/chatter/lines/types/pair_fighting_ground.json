@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Rooted to the earth! When I plant my feet, nothing moves me!",
+        "pt_br": "{sound}! Enraizad{s:o|a|e} na terra! Quando eu firmo os pés, nada me tira do lugar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric moves do nothing to me. Poison, Rock and Bug barely touch. I'm a solid wall of muscle.",
+        "pt_br": "{sound}. Golpes Elétrico não fazem nada comigo. Veneno, Pedra e Inseto mal encostam. Sou uma parede de músculo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Water, Grass, Ice, Flying, Psychic and Fairy. Lots of weaknesses. I train against them all.",
+        "pt_br": "{sound}. Água, Planta, Gelo, Voador, Psíquico e Fada. Muita fraqueza. Treino contra todas."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I punch the ground and the earth shakes. Small earthquakes. My training warmup.",
+        "pt_br": "{sound}. Soco o chão e a terra treme. Terremotinhos. Meu aquecimento."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Strength comes from the ground. Feet down, knees bent, power from below. Every fighter should know that.",
+        "pt_br": "{sound}. A força vem do chão. Pés firmes, joelhos dobrados, poder de baixo. Todo lutador devia saber disso."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I stomped next to the Villager's house and all his pots rattled off the shelf! Oops! Hehe!",
+        "pt_br": "{sound}~ Pisei forte do lado da casa do aldeão e todos os potes caíram da prateleira! Ops! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I carry boulders up the hill every morning. Then I roll them down and carry them up again. That's training.",
+        "pt_br": "{sound}. Carrego pedregulho morro acima toda manhã. Depois rolo pra baixo e carrego de novo. Isso é treino."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I dug a training pit! Want to fight in it, {trainer}? ...Not you. Someone else. But watch!",
+        "pt_br": "{sound}! Cavei uma arena de treino! Quer lutar nela, {trainer}? ...Você não. Outro. Mas assiste!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Dirt under my claws, sweat on my brow. Honest work makes honest strength.",
+        "pt_br": "{sound}. Terra nas garras, suor na testa. Trabalho sincero faz força sincera."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Electric types try to shock me. Nothing. Then I punch them. Something. Hehe.",
+        "pt_br": "{sound}. Tipos Elétrico tentam me dar choque. Nada. Aí eu soco eles. Alguma coisa. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My feet are planted next to yours, {trainer}. Nothing in this world will move me from your side.",
+        "pt_br": "{sound}. Meus pés tão firmes do lado dos seus, {trainer}. Nada nesse mundo vai me tirar do seu lado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Order me around again and I'll plant my feet and not move until tomorrow, {trainer}. Try and push me.",
+        "pt_br": "{sound}. Me dá ordem de novo e eu firmo os pés e não saio até amanhã, {trainer}. Tenta me empurrar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Long walk. Your legs are tired. Climb on my back. I've carried heavier boulders.",
+        "pt_br": "{sound}. Caminhada longa. Suas pernas tão cansadas. Sobe nas minhas costas. Já carreguei pedregulho mais pesado."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Mud everywhere. Can't get a good footing. Can't train properly. Bad day. Go away.",
+        "pt_br": "{sound}. Lama pra todo lado. Não consigo firmar o pé. Não dá pra treinar direito. Dia ruim. Vai embora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dug a tunnel under the Villager's fence and popped up in his garden! He fell over! Hehe!",
+        "pt_br": "{sound}! Cavei um túnel debaixo da cerca do aldeão e saí no jardim dele! Ele caiu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A landslide trapped some Pokémon. I dug them out one by one. Slow work. Good work.",
+        "pt_br": "{sound}. Um deslizamento prendeu uns Pokémon. Desenterrei um por um. Trabalho lento. Trabalho bom."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Stomp! Punch! Dig! Stomp! The ground is my training partner! It never gets tired!",
+        "pt_br": "{sound}! Pisa! Soca! Cava! Pisa! O chão é meu parceiro de treino! Ele nunca cansa!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Mountains don't train. They just stand there and nothing moves them. Maybe I'm training to become a mountain.",
+        "pt_br": "{sound}. Montanha não treina. Só fica lá e nada tira ela do lugar. Talvez eu esteja treinando pra virar montanha."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. Mud. Slippery footing. My worst training weather. And it hurts a little.",
+        "pt_br": "{sound}. Chuva. Lama. Chão escorregadio. Meu pior clima de treino. E dói um pouco."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Sun! Dry ground! Solid footing! Let's train till sunset, {trainer}!",
+        "pt_br": "{sound}! Sol! Chão seco! Pisada firme! Vamos treinar até o pôr do sol, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. Hot, dry, dusty. Good training weather. Sweat builds character. And muscle.",
+        "pt_br": "{sound}. Quente, seco, poeirento. Bom clima de treino. Suor forma caráter. E músculo."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "climate": "hot",
+        "weather": "clear"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Dry, hard ground! Wide open space! The perfect training ground!",
+        "pt_br": "{sound}! Chão seco e firme! Espaço aberto! O campo de treino perfeito!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "biome": [
+          "badlands",
+          "desert",
+          "savanna"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Underground. Solid walls. Good place to practice punches. Just don't bring the ceiling down.",
+        "pt_br": "{sound}. Debaixo da terra. Paredes firmes. Bom lugar pra treinar soco. Só não pode derrubar o teto."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Mud. Slippery. Useless for footing. I'll train somewhere else.",
+        "pt_br": "{sound}. Lama. Escorregadia. Inútil pra firmar o pé. Vou treinar em outro lugar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Feet planted! Fists ready!",
+        "pt_br": "{sound}! Saí! Pés firmes! Punhos prontos!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} hit the ground. Hard. I made sure of it.",
+        "pt_br": "{sound}! {foe} foi ao chão. Com força. Eu garanti."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} swept my footing with water. Clever. I'll train on muddy ground next.",
+        "pt_br": "{sound}... {foe} tirou minha base com água. Esperto. Vou treinar em chão encharcado agora."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... still standing. Feet still planted, {trainer}. Barely. Let me sit on solid ground.",
+        "pt_br": "{sound}... ainda de pé. Pés ainda firmes, {trainer}. Por pouco. Me deixa sentar em chão firme."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps splashing around my training spot. Turning it to mud. On purpose, I think.",
+        "pt_br": "{sound}. {mate} vive espirrando água no meu lugar de treino. Virando lama. De propósito, acho."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Rooted like a mountain, strong like the earth. Stand behind me, {trainer}. I won't move.",
+        "pt_br": "{sound}. Enraizad{s:o|a|e} feito montanha, forte como a terra. Fica atrás de mim, {trainer}. Não vou sair do lugar."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "ground"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. The deep sea is dark, cold and hungry. I'm what it looks like when it smiles.",
+        "pt_br": "{sound}. O mar profundo é escuro, frio e faminto. Eu sou o jeito que ele fica quando sorri."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice, Steel, Ghost and Dark barely touch me. Psychics can't even find me.",
+        "pt_br": "{sound}. Fogo, Água, Gelo, Aço, Fantasma e Sombrio mal me atingem. Os Psíquicos nem conseguem me achar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric, Fighting, Bug and Fairy. They don't fear the deep. They should.",
+        "pt_br": "{sound}. Planta, Elétrico, Lutador, Inseto e Fada. Não temem o fundo. Deviam."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Sharks don't hate. They're just hungry. I'm a little like that. Except sometimes I also hate.",
+        "pt_br": "{sound}. Tubarão não odeia. Só tem fome. Eu sou um pouco assim. Só que às vezes eu também odeio."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. A drop of blood in the water and I know where it is from a mile away. Don't cut yourself near the sea, {trainer}.",
+        "pt_br": "{sound}. Uma gota de sangue na água e eu sei onde tá a quilômetros. Não se corta perto do mar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I circled the fishing boat three times. The fisherman rowed home very fast. Hehe.",
+        "pt_br": "{sound}. Dei três voltas em volta do barco de pesca. O pescador remou pra casa bem rápido. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Pretty beaches, pretty shells, pretty sunsets. Underneath all of it, something's always hunting.",
+        "pt_br": "{sound}. Praias bonitas, conchas bonitas, pôr do sol bonito. Debaixo de tudo isso, sempre tem algo caçando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. The light doesn't reach the bottom of the sea. Down there, everyone is honest. Nobody can pretend.",
+        "pt_br": "{sound}. A luz não chega no fundo do mar. Lá embaixo, todo mundo é sincero. Ninguém consegue fingir."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Rows of teeth, cold eyes, endless patience. That's not a threat. That's a description.",
+        "pt_br": "{sound}. Fileiras de dentes, olhos frios, paciência sem fim. Isso não é ameaça. É descrição."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everything in the sea moves out of my way. That's respect. Or fear. Same thing, down there.",
+        "pt_br": "{sound}. Tudo no mar sai do meu caminho. Isso é respeito. Ou medo. Lá embaixo, é a mesma coisa."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Everything in the water runs from me. You swim right next to me, {trainer}. I don't understand it. I don't want it to stop.",
+        "pt_br": "{sound}. Tudo na água foge de mim. Você nada do meu lado, {trainer}. Não entendo. Não quero que pare."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Don't turn your back to me in deep water, {trainer}. I'm not saying anything. I'm just saying.",
+        "pt_br": "{sound}. Não vira as costas pra mim em água funda, {trainer}. Não tô dizendo nada. Só tô dizendo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You swam out too far yesterday. I was right under you the whole time. You never knew. That's the point.",
+        "pt_br": "{sound}. Você nadou longe demais ontem. Eu tava bem debaixo de você o tempo todo. Você nunca soube. É essa a ideia."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Show me one more cute fish and I'll show you what I do to cute fish.",
+        "pt_br": "{sound}. Me mostra mais um peixe fofo e eu te mostro o que eu faço com peixe fofo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I swam under the Villager's boat and bumped it. Just once. He hasn't fished since. Hehe.",
+        "pt_br": "{sound}. Nadei debaixo do barco do aldeão e dei uma batida. Só uma. Ele nunca mais pescou. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small fish got separated from its school. I could have eaten it. I swam beside it until it found the others. Don't tell anyone.",
+        "pt_br": "{sound}. Um peixinho se separou do cardume. Eu podia ter comido. Nadei do lado dele até achar os outros. Não conta pra ninguém."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Hunger in my teeth, speed in my fins! Let's hunt, {trainer}! Something big!",
+        "pt_br": "{sound}! Gosto de caça na boca, velocidade nas nadadeiras! Vamos caçar, {trainer}! Alguma coisa grande!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. The sea doesn't care who drowns. Neither does the dark. I'm both. And yet I care about you. Strange.",
+        "pt_br": "{sound}. O mar não liga pra quem se afoga. O escuro também não. Eu sou os dois. E mesmo assim me importo com você. Estranho."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain on the sea. The surface goes rough and grey. Nobody sees what's under it. Perfect.",
+        "pt_br": "{sound}. Chuva no mar. A superfície fica agitada e cinza. Ninguém vê o que tá embaixo. Perfeito."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Storm. Boats head home. The sea is empty. Mine.",
+        "pt_br": "{sound}. Tempestade. Os barcos voltam pra casa. O mar fica vazio. Meu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Night water. Black on black. Swim if you dare, {trainer}. I'll be right beside you. Or behind you.",
+        "pt_br": "{sound}~ Água noturna. Preto sobre preto. Nada se tiver coragem, {trainer}. Vou tá do seu lado. Ou atrás."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. The deep. Cold, quiet and dark. Everything here is hunting or hiding. I'm not hiding.",
+        "pt_br": "{sound}. O fundo. Frio, quieto e escuro. Tudo aqui tá caçando ou se escondendo. Eu não tô me escondendo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "deep_dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Things in the water that think they're the danger. Cute.",
+        "pt_br": "{sound}. Coisas na água que acham que são o perigo. Que fofo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "near": [
+          "drowned",
+          "guardian"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ In the water. My element. Everything moves differently around me now. Smart creatures.",
+        "pt_br": "{sound}~ Na água. Meu elemento. Tudo se mexe diferente em volta de mim agora. Criaturas espertas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "place": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Teeth bared. Let them feel the deep.",
+        "pt_br": "{sound}. Saí. Dentes à mostra. Deixa eles sentirem o fundo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} swam into the wrong water. They always do.",
+        "pt_br": "{sound}. {foe} nadou na água errada. Sempre nadam."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} got away. Not many do. Remember my teeth, {foe}. I'll remember you.",
+        "pt_br": "{sound}... {foe} escapou. Poucos escapam. Lembra dos meus dentes, {foe}. Eu vou lembrar de você."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... hurt. Bleeding a little. Get me away from the open water, {trainer}. Things will come.",
+        "pt_br": "{sound}... ferid{s:o|a|e}. Sangrando um pouco. Me tira da água aberta, {trainer}. Coisas vão vir."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} swims near me without fear. Either very brave or very foolish. I'm starting to like {mate}.",
+        "pt_br": "{sound}. {mate} nada perto de mim sem medo. Ou muita coragem ou pouco juízo. Tô começando a gostar de {mate}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ],
+        "mate_type": "water"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. If the sea ever swallows the world, I'll still be swimming. Next to you, if you can keep up, {trainer}.",
+        "pt_br": "{sound}. Se um dia o mar engolir o mundo, eu ainda vou tá nadando. Do seu lado, se você conseguir acompanhar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

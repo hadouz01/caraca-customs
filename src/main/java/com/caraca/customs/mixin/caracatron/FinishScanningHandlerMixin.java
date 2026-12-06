@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
  * scans faster, so it needs fewer ticks, otherwise anything above 2x would still wait the full 15.
  *
  * @author hadouz01
- * @since 1.22.0
+ * @since 1.7.4
  */
 @Mixin(value = FinishScanningHandler.class, remap = false)
 public abstract class FinishScanningHandlerMixin {

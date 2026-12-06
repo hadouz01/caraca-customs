@@ -1,0 +1,391 @@
+{
+  "lines": [
+    {
+      "id": "calm_1",
+      "text": {
+        "en_us": "... {sound}.",
+        "pt_br": "... {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "calm_2",
+      "text": {
+        "en_us": "{sound}! Victory and defeat are the same road. We just keep walking.",
+        "pt_br": "{sound}! Vitória e derrota são a mesma estrada. A gente só continua andando."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "focus_1",
+      "text": {
+        "en_us": "Focus, {trainer}. Distractions cost battles. {sound_long}~",
+        "pt_br": "Foco, {trainer}. Distração custa batalhas. {sound_long}~"
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "train_1",
+      "text": {
+        "en_us": "Discipline every day. That's all strength really is. {sound}.",
+        "pt_br": "{sound_twice}... Disciplina todo dia. Força é só isso."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "watch_1",
+      "text": {
+        "en_us": "I'm watching the area. No Creeper will reach you unseen, {trainer}. You can relax. {sound}.",
+        "pt_br": "Tô vigiando a área. Nenhum Creeper chega perto de você sem eu ver, {trainer}. Pode relaxar. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "pain_1",
+      "text": {
+        "en_us": "{sound_long}... A little pain is nothing. Don't worry about me, {trainer}.",
+        "pt_br": "{sound_long}... Um pouco de dor não é nada. {trainer}, não se preocupa comigo."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "I don't say much, {trainer}. But I'm glad it's you. {sound}.",
+        "pt_br": "Eu não falo muito, {trainer}. Mas fico feliz que seja você. {sound}."
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "duty_1",
+      "text": {
+        "en_us": "Give the order. I'll carry it out. {sound_long}~",
+        "pt_br": "Dê a ordem. Eu cumpro. {sound_long}~"
+      },
+      "when": {
+        "nature": "stoic",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... The wind changes. We adapt.",
+        "pt_br": "{sound_long}... O vento muda. A gente se adapta."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Breathe, {trainer}. Calm minds win battles. {sound_long}~",
+        "pt_br": "Respira, {trainer}. Mentes calmas vencem batalhas. {sound_long}~"
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "I don't need rest. But I'll rest if you do, {trainer}. {sound}.",
+        "pt_br": "{sound_long}... Não preciso descansar. Mas descanso se você descansar, {trainer}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "Words are cheap. Actions decide. {sound_long}~",
+        "pt_br": "Palavras são baratas. Ações decidem. {sound_long}~"
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Steady steps. Steady breath. Steady mind.",
+        "pt_br": "{sound}. Passos firmes. Respiração firme. Mente firme."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Pain passes. Discipline remains. {sound}.",
+        "pt_br": "A dor passa. A disciplina fica. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. I don't need praise. A job done well speaks for itself.",
+        "pt_br": "{sound}. Não preciso de elogio. Um trabalho bem feito fala por si."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "The storm doesn't ask permission. Neither will I. {sound}.",
+        "pt_br": "A tempestade não pede licença. Eu também não. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. Watch the opponent's feet, not its eyes, {trainer}. Feet don't lie.",
+        "pt_br": "{sound}. Observa os pés do oponente, não os olhos, {trainer}. Os pés não mentem."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I trained at dawn while you slept, {trainer}. That's not a complaint. {sound}.",
+        "pt_br": "Treinei ao amanhecer enquanto você dormia, {trainer}. Não é reclamação. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Complaints waste breath. Breath is for fighting.",
+        "pt_br": "{sound}. Reclamação gasta fôlego. Fôlego é pra lutar."
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "We do what must be done. Then we rest, {trainer}. {sound}.",
+        "pt_br": "Fazemos o que precisa ser feito. Depois descansamos, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_long}. A mountain does not hurry. Yet it reaches the clouds.",
+        "pt_br": "{sound_long}. A montanha não tem pressa. E mesmo assim alcança as nuvens."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Fear is noise. I listen past it. {sound}.",
+        "pt_br": "O medo é ruído. Eu escuto além dele. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I'll stand guard tonight. No need to thank me.",
+        "pt_br": "{sound}. Eu fico de guarda hoje à noite. Não precisa agradecer."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Victory is a moment. Character is forever. {sound}.",
+        "pt_br": "A vitória é um momento. O caráter é pra sempre. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. You hesitated in that last battle, {trainer}. Next time, don't.",
+        "pt_br": "{sound}. Você hesitou na última batalha, {trainer}. Da próxima vez, não hesite."
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I don't smile much. That doesn't mean I'm not content. {sound}.",
+        "pt_br": "Eu não sorrio muito. Isso não quer dizer que eu não esteja content{s:e|e|e}. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. {trainer}, keep your guard up. Rest your mind. Both at once.",
+        "pt_br": "{sound}. Mantém a guarda alta, {trainer}. Descansa a mente. Os dois ao mesmo tempo."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "A true warrior fights for something, not against something. {sound}.",
+        "pt_br": "Um verdadeiro guerreiro luta por algo, não contra algo. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. The young ones rush. I wait. We arrive at the same time.",
+        "pt_br": "{sound}. Os jovens correm. Eu espero. A gente chega ao mesmo tempo."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "My silence is not coldness. It's focus. {sound}.",
+        "pt_br": "Meu silêncio não é frieza. É foco. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound_twice}. Another day. Another chance to improve.",
+        "pt_br": "{sound_twice}. Mais um dia. Mais uma chance de melhorar."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I do not fear defeat. I fear not learning from it. {sound}.",
+        "pt_br": "Não temo a derrota. Temo não aprender com ela. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. The ground is uneven. {trainer}, mind your footing. Gravel slides.",
+        "pt_br": "{sound}. O chão tá irregular. {trainer}, cuidado onde pisa. Cascalho escorrega."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "Strength unused is strength wasted. Let's train, {trainer}. {sound}.",
+        "pt_br": "Força não usada é força desperdiçada. Vamos treinar, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}. I am where I need to be. That is enough.",
+        "pt_br": "{sound}. Estou onde preciso estar. Isso basta."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "Words are wind. Deeds are stone. {sound}.",
+        "pt_br": "Palavras são vento. Atos são pedra. {sound}."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound_long}. Rest well, {trainer}. Tomorrow demands your best.",
+        "pt_br": "{sound_long}. Descanse bem, {trainer}. Amanhã exige o seu melhor."
+      },
+      "when": {
+        "nature": "stoic"
+      }
+    }
+  ]
+}

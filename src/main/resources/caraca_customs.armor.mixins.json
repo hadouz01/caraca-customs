@@ -1,0 +1,25 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.armor",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AbstractFurnaceBlockEntityAccessor",
+		"AbstractFurnaceHeatMixin",
+		"AnvilMenuRepairMixin",
+		"BlockDropsMixin",
+		"EnderManGazeMixin",
+		"GlowBerryPickMixin",
+		"ItemStackWearMixin",
+		"MobGoalsAccessor",
+		"MobTargetMixin",
+		"PlayerMiningMixin",
+		"RangedDamageMixin",
+		"SensorTargetMixin",
+		"SmithingStoneCountMixin",
+		"SweetBerryPickMixin",
+		"WardenTargetMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

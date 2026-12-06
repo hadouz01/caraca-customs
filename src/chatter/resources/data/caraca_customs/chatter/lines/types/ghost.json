@@ -1,0 +1,246 @@
+{
+  "lines": [
+    {
+      "id": "boo_1",
+      "text": {
+        "en_us": "Boo! ...Did I scare you, {trainer}? No? I'll try again later. Hehehe. {sound}~",
+        "pt_br": "Bu! ...Te assustei, {trainer}? Não? Tento de novo depois. Hehehe. {sound}~"
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "The night is when I feel most alive. Ironic, isn't it, {trainer}? {sound}~",
+        "pt_br": "É de noite que eu me sinto mais viv{s:o|a|e}. Irônico, né, {trainer}? {sound}~"
+      },
+      "when": {
+        "type": "ghost",
+        "time": "night"
+      }
+    },
+    {
+      "id": "day_1",
+      "text": {
+        "en_us": "The sun is so bright... I miss the shadows. {sound}...",
+        "pt_br": "O sol tá tão forte... sinto falta das sombras. {sound}..."
+      },
+      "when": {
+        "type": "ghost",
+        "time": "day",
+        "weather": "clear",
+        "sky": "open"
+      }
+    },
+    {
+      "id": "wall_1",
+      "text": {
+        "en_us": "{sound_long}... I could walk through that wall if I wanted. I'm just being polite.",
+        "pt_br": "{sound_long}... Eu atravessaria essa parede se quisesse. Só tô sendo educad{s:o|a|e}."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "spooky_1",
+      "text": {
+        "en_us": "I sense lost souls nearby. Don't worry, they're friendly, {trainer}. Mostly. {sound_long}~",
+        "pt_br": "Sinto almas perdidas por perto. Relaxa, elas são amigáveis, {trainer}. Quase todas. {sound_long}~"
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... I talked to a lost spirit today. It says hi. Hehehe.",
+        "pt_br": "{sound_long}... Conversei com um espírito perdido hoje. Ele mandou um oi. Hehehe."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Don't worry if I disappear, {trainer}. I'm still here. Probably. {sound}~",
+        "pt_br": "Não se preocupa se eu sumir, {trainer}. Eu continuo aqui. Provavelmente. {sound}~"
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ Hehehe... I hid in your shadow all morning, {trainer}. You never noticed.",
+        "pt_br": "{sound}~ Hehehe... me escondi na sua sombra a manhã toda, {trainer}. Você nem percebeu."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound}. Dark types bite right through my tricks, and other ghosts know all of them. I keep an eye on both.",
+        "pt_br": "{sound}. Tipos Sombrio mordem direto através dos meus truques, e outros fantasmas conhecem todos eles. Fico de olho nos dois."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. Normal and fighting moves pass right through me. Try it! Wait, don't, {trainer}.",
+        "pt_br": "{sound}. Golpes normais e de luta passam direto por mim. Tenta! Espera, não tenta, {trainer}."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Psychic types are fun to haunt. {sound_twice}. They see me coming but panic anyway.",
+        "pt_br": "Tipo Psíquico é divertido de assombrar. {sound_twice}. Eles me veem chegando mas entram em pânico mesmo assim."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}... the candles in that old house whispered my name.",
+        "pt_br": "{sound_long}... as velas daquela casa velha sussurraram meu nome."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I'm not scary. I'm spooky. There's a difference. {sound}~",
+        "pt_br": "Eu não sou assustador{s:|a|}. Sou sinistr{s:o|a|e}. Tem diferença. {sound}~"
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. Graveyards are peaceful. Everyone there is very quiet.",
+        "pt_br": "{sound}. Cemitérios são tranquilos. Todo mundo lá é bem quieto."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I bit a Pokémon and it shivered for an hour. {sound}! Hehehe.",
+        "pt_br": "Mordi um Pokémon e ele tremeu por uma hora. {sound}! Hehehe."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}~ {move:shadowball}! Bounce, bounce. It's a toy, really.",
+        "pt_br": "{sound}~ {move:shadowball}! Quica, quica. É um brinquedo, na verdade."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Sometimes I forget I'm see-through. Then someone screams. {sound}.",
+        "pt_br": "Às vezes esqueço que sou transparente. Aí alguém grita. {sound}."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. The spirits here are friendly. They say you're nice, {trainer}.",
+        "pt_br": "{sound}. Os espíritos daqui são amigáveis. Eles disseram que você é legal, {trainer}."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Night is my morning. Morning is my night. {sound}. It works.",
+        "pt_br": "A noite é minha manhã. A manhã é minha noite. {sound}. Funciona."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound_twice}~ Boo! ...Still not scared? {trainer}, you're tough. I like that.",
+        "pt_br": "{sound_twice}~ Bu! ...Ainda sem medo? {trainer}, você é dur{t:ão|ona|ão}. Gosto disso."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "I float because walking is overrated. {sound}.",
+        "pt_br": "Eu flutuo porque andar é superestimado. {sound}."
+      },
+      "when": {
+        "type": "ghost"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. Even ghosts get lonely. Thanks for keeping me company.",
+        "pt_br": "{sound}. Até fantasma se sente sozinho. Obrigad{s:o|a|e} pela companhia."
+      },
+      "when": {
+        "type": "ghost"
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

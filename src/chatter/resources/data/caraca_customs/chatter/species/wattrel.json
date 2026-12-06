@@ -1,0 +1,13 @@
+{
+  "age": "child",
+  "temperaments": [
+    "shy",
+    "curious"
+  ],
+  "bodies": [
+    "bird"
+  ],
+  "groups": [
+    "common_bird"
+  ]
+}

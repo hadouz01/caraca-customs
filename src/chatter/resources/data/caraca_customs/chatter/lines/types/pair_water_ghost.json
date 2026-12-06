@@ -1,0 +1,511 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound_long}. Ships sink. Sailors don't come home. Some of them become... something like me.",
+        "pt_br": "{sound_long}. Navios afundam. Marinheiros não voltam. Alguns deles viram... algo parecido comigo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Normal and Fighting moves pass through me. Fire, Water, Ice, Steel, Bug and Poison barely touch. I'm a hard tide to stop.",
+        "pt_br": "{sound}. Golpes Normal e Lutador passam por mim. Fogo, Água, Gelo, Aço, Inseto e Veneno mal encostam. Sou uma maré difícil de parar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Grass, Electric, Ghost and Dark. Four ways to sink a sunken spirit. Rude.",
+        "pt_br": "{sound}. Planta, Elétrico, Fantasma e Sombrio. Quatro jeitos de afundar um espírito já afundado. Grosseria."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I drift where the drowned things rest. Old ships, old bones, old songs. I keep them company.",
+        "pt_br": "{sound}. Vago onde as coisas afogadas descansam. Navios velhos, ossos velhos, canções velhas. Faço companhia pra eles."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I tugged a fisherman's line from below. He pulled up nothing but seaweed and a chill. Hehe.",
+        "pt_br": "{sound}~ Puxei a linha de um pescador lá de baixo. Ele tirou só alga e um arrepio. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}... I remember a voice calling a name across the water. It wasn't mine. I still listen for it.",
+        "pt_br": "{sound}... lembro de uma voz chamando um nome pela água. Não era o meu. Ainda fico escutando."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. The sea floor is quiet. No wind, no birds, no sun. Just the slow pull of the tide. I like it there.",
+        "pt_br": "{sound}. O fundo do mar é quieto. Sem vento, sem pássaros, sem sol. Só o puxão lento da maré. Gosto de lá."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Swimmers feel a cold spot in the water and swim faster. That's me saying hello.",
+        "pt_br": "{sound}. Os nadadores sentem um ponto gelado na água e nadam mais rápido. Sou eu dando oi."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Fog over the sea is my favorite weather. Ships slow down. Lanterns go dim. I drift closer.",
+        "pt_br": "{sound}. Névoa sobre o mar é meu clima favorito. Os navios desaceleram. As lanternas enfraquecem. Eu chego mais perto."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound_long}. The ocean keeps everything it takes. Treasure, ships, souls. I'm one of the things it kept.",
+        "pt_br": "{sound_long}. O oceano guarda tudo que leva. Tesouros, navios, almas. Eu sou uma das coisas que ele guardou."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I've drifted alone for so long. Floating next to you, {trainer}, the water doesn't feel so cold.",
+        "pt_br": "{sound}. Vaguei sozinh{s:o|a|e} por tanto tempo. Boiando do seu lado, {trainer}, a água não parece tão fria."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You keep me at arm's length, {trainer}. Like a wreck you don't want to dive to. I understand.",
+        "pt_br": "{sound}. Você me mantém a distância, {trainer}. Como um naufrágio que você não quer mergulhar pra ver. Eu entendo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I followed your boat all night so nothing from below would come near. Nothing did. I made sure.",
+        "pt_br": "{sound}. Segui seu barco a noite toda pra nada lá de baixo chegar perto. Nada chegou. Eu garanti."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Living things, splashing in my water. So loud. So warm. Go away.",
+        "pt_br": "{sound}. Os vivos, chapinhando na minha água. Tão barulhentos. Tão quentes. Vão embora."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's well echo with a long sigh. He won't drink from it now! Hehe!",
+        "pt_br": "{sound}! Fiz o poço do aldeão ecoar um suspiro longo. Ele não bebe mais de lá! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Lost souls in the water don't know where to go. I guide them toward the light on the surface. Then I sink back down.",
+        "pt_br": "{sound}. Almas perdidas na água não sabem pra onde ir. Guio elas pra luz da superfície. Depois afundo de novo."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Through the waves! Under the boats! Up the rivers! I'm a haunted current! Wooo!",
+        "pt_br": "{sound}! Pelas ondas! Debaixo dos barcos! Rio acima! Sou uma correnteza assombrada! Uuuh!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Water flows forever. Ghosts linger forever. Does anything ever really end, {trainer}? I'm starting to doubt it.",
+        "pt_br": "{sound}. A água corre pra sempre. Fantasmas ficam pra sempre. Alguma coisa acaba de verdade, {trainer}? Tô começando a duvidar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Rain at night. Every drop sounds like a footstep on a deck. The sea's way of remembering.",
+        "pt_br": "{sound}~ Chuva à noite. Cada gota soa como passo num convés. É o jeito do mar de lembrar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "weather": "rain",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun on the water. I can't see through it. Can't hide in it. Let's go somewhere cloudy.",
+        "pt_br": "{sound}. Sol forte na água. Não consigo enxergar através. Nem me esconder. Vamos pra um lugar nublado."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night the sea is black and endless. That's when I feel most like myself.",
+        "pt_br": "{sound}. À noite o mar é preto e sem fim. É quando eu me sinto mais eu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Deep water. Dark water. Sunken things down there. I know some of them by name.",
+        "pt_br": "{sound}. Água funda. Água escura. Coisas afundadas lá embaixo. Conheço algumas pelo nome."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "biome": [
+          "ocean",
+          "deep_ocean",
+          "deep_dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Drowned. Poor things. They don't know they're gone. I do. That's the difference between us.",
+        "pt_br": "{sound}. Afogados. Coitados. Não sabem que já se foram. Eu sei. Essa é a diferença entre a gente."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "near": "drowned"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}~ Candles. Someone's waiting for a sailor. I hope they come home. I hope it's not like me.",
+        "pt_br": "{sound}~ Velas. Alguém tá esperando um marinheiro. Espero que ele volte. Espero que não seja como eu."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "block": [
+          "soul",
+          "candle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. The water around me just got colder. That's normal. For me.",
+        "pt_br": "{sound}. Saí. A água em volta de mim ficou mais fria. Isso é normal. Pra mim."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got dragged under. Figuratively. Mostly. Hehe.",
+        "pt_br": "{sound}~ {foe} afundou. No sentido figurado. Quase. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}. {foe} sank me. It's fine. I've been sunk before. I always float back.",
+        "pt_br": "{sound}. {foe} me afundou. Tudo bem. Já fui afundad{s:o|a|e} antes. Sempre volto a boiar."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... fading into the tide, {trainer}. Keep me near the surface. Don't let me sink all the way.",
+        "pt_br": "{sound}... sumindo na maré, {trainer}. Me mantém perto da superfície. Não me deixa afundar de vez."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} and I drift together in the fog. Two lost things. Less lost together.",
+        "pt_br": "{sound}. Eu e {mate} vagamos juntos na névoa. Duas coisas perdidas. Menos perdidas juntas."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ],
+        "mate_type": "ghost"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. The sea took me once. I'm not going back. Not while you're here, {trainer}.",
+        "pt_br": "{sound}. O mar me levou uma vez. Não vou voltar. Não enquanto você tiver aqui, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

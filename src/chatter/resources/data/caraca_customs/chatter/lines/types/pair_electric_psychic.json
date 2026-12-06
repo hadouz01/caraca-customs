@@ -1,0 +1,505 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. Thoughts are electricity. I just have more of both than most.",
+        "pt_br": "{sound}. Pensamento é eletricidade. Eu só tenho mais dos dois que a maioria."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric, Fighting, Psychic, Flying and Steel barely touch me. A charged mind is hard to hit.",
+        "pt_br": "{sound}. Elétrico, Lutador, Psíquico, Voador e Aço mal me atingem. Uma mente carregada é difícil de acertar."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Bug, Ghost and Dark. They dull my sparks or hide their thoughts. I hate not knowing things.",
+        "pt_br": "{sound}. Terrestre, Inseto, Fantasma e Sombrio. Abafam minhas faíscas ou escondem os pensamentos. Odeio não saber das coisas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. When I think hard, the air around me crackles. Right now it's crackling a lot. Big idea coming.",
+        "pt_br": "{sound}. Quando eu penso muito, o ar em volta estala. Agora tá estalando bastante. Ideia grande vindo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. I can feel the tiny currents in your head, {trainer}. You're thinking about food. Again.",
+        "pt_br": "{sound}. Consigo sentir as correntezinhas na sua cabeça, {trainer}. Você tá pensando em comida. De novo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I zapped a thought into the Villager's head. Now he can't stop humming my song. Hehe.",
+        "pt_br": "{sound}~ Mandei um pensamento com choque pra cabeça do aldeão. Agora ele não para de cantarolar minha música. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Brain waves and electric waves. They're more alike than people think. I ride both.",
+        "pt_br": "{sound}. Onda cerebral e onda elétrica. São mais parecidas do que as pessoas pensam. Eu ando nas duas."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! I had so many ideas at once that my fur stood up! Look! Static AND inspiration!",
+        "pt_br": "{sound}! Tive tanta ideia de uma vez que meu pelo arrepiou! Olha! Estática E inspiração!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. A quick mind and quick sparks. I'm usually three steps ahead. Sometimes four.",
+        "pt_br": "{sound}. Mente rápida e faísca rápida. Costumo tá três passos na frente. Às vezes quatro."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}... storms give me headaches. Too much electricity in the air, too many thoughts in my head.",
+        "pt_br": "{sound}... tempestade me dá dor de cabeça. Eletricidade demais no ar, pensamento demais na cabeça."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ Your thoughts give me a warm little spark, {trainer}. Like a lamp turning on in a dark room.",
+        "pt_br": "{sound}~ Seus pensamentos me dão uma faisquinha quentinha, {trainer}. Tipo uma lâmpada acendendo num quarto escuro."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. I can read your thoughts AND shock you. Think nicer thoughts, {trainer}. For your own good.",
+        "pt_br": "{sound}. Consigo ler seus pensamentos E te dar choque. Pensa coisas mais legais, {trainer}. Pro seu próprio bem."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ You couldn't sleep. I sent a soft hum into your head, like a quiet storm far away. Better?",
+        "pt_br": "{sound}~ Você não conseguia dormir. Mandei um zumbido suave pra sua cabeça, tipo uma tempestade calma bem longe. Melhor?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Everyone's thoughts are so slow. Hurry up, brains. I'm buzzing over here.",
+        "pt_br": "{sound}. O pensamento de todo mundo é tão lento. Anda logo, cérebros. Tô zumbindo aqui."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I made the Villager's lamp flicker every time he thought about emeralds! He's so confused! Hehe!",
+        "pt_br": "{sound}! Fiz a lamparina do aldeão piscar toda vez que ele pensava em esmeralda! Ele tá tão confuso! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A panicking Pokémon had thoughts going everywhere. I sent a calm pulse. Its mind settled. So did its heart.",
+        "pt_br": "{sound}. Um Pokémon em pânico tava com pensamento pra todo lado. Mandei um pulso calmo. A mente dele assentou. O coração também."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Ideas! Sparks! Ideas! Sparks! My brain is a thunderstorm! Let's build something, {trainer}!",
+        "pt_br": "{sound}! Ideias! Faíscas! Ideias! Faíscas! Meu cérebro é uma tempestade! Vamos construir alguma coisa, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If thoughts are just electricity, what happens to them when the spark goes out? I think about that too much.",
+        "pt_br": "{sound}. Se pensamento é só eletricidade, o que acontece com ele quando a faísca apaga? Penso nisso demais."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Too much electricity! Too many thoughts! My head is buzzing! Stay close, {trainer}!",
+        "pt_br": "{sound}! Eletricidade demais! Pensamento demais! Minha cabeça tá zumbindo! Fica perto, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}~ Clear day. Clear mind. Steady current. Perfect for thinking. Ask me anything, {trainer}.",
+        "pt_br": "{sound}~ Dia limpo. Mente limpa. Corrente firme. Perfeito pra pensar. Me pergunta qualquer coisa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night everyone's dreams send out little sparks. I can see them. Like fireflies in my mind.",
+        "pt_br": "{sound}. À noite os sonhos de todo mundo soltam faisquinhas. Consigo ver. Tipo vaga-lumes na minha mente."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Redstone circuits! It's like a brain made of rock! I want to understand every wire!",
+        "pt_br": "{sound}! Circuito de redstone! É tipo um cérebro feito de pedra! Quero entender cada fio!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "block": "redstone"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Books. Stored thoughts. If I touch them, I can almost feel the writer's sparks.",
+        "pt_br": "{sound}. Livros. Pensamentos guardados. Se eu encostar, quase sinto as faíscas de quem escreveu."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "block": [
+          "bookshelf",
+          "enchanting_table"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. So many minds, all buzzing at once. It's like standing in a storm. Let's pass quickly.",
+        "pt_br": "{sound}. Uma vila. Tanta mente, todas zumbindo ao mesmo tempo. É tipo ficar parado numa tempestade. Vamos passar rápido."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. I knew you'd call. Your thought sparked before your voice.",
+        "pt_br": "{sound}. Saí. Sabia que você ia chamar. Seu pensamento faiscou antes da sua voz."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe}'s thoughts were so slow I could see every move coming. Zap!",
+        "pt_br": "{sound}! Os pensamentos de {foe} eram tão lentos que vi cada golpe chegando. Zap!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe}'s mind was dark and my sparks hit nothing. I don't like not understanding.",
+        "pt_br": "{sound}... a mente de {foe} era escura e minhas faíscas não acertaram nada. Não gosto de não entender."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... low power, foggy mind, {trainer}. Somewhere quiet to recharge. Please.",
+        "pt_br": "{sound}... pouca energia, mente nublada, {trainer}. Um lugar quieto pra recarregar. Por favor."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate}'s mind gives me nothing. Not a spark. It's like touching a rubber wall. Fascinating.",
+        "pt_br": "{sound}. A mente de {mate} não me dá nada. Nem uma faísca. É tipo encostar numa parede de borracha. Fascinante."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ],
+        "mate_type": "dark"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Bright mind, bright sparks. I'll light the way for you, {trainer}. In every sense.",
+        "pt_br": "{sound}. Mente brilhante, faíscas brilhantes. Vou iluminar o caminho pra você, {trainer}. Em todos os sentidos."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Ice fists! Frozen kicks! I train in blizzards so normal fights feel easy!",
+        "pt_br": "{sound}! Punho de gelo! Chute congelado! Treino em nevasca pra luta normal parecer fácil!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Ice, Bug, Dark and Rock barely touch me. Dragons and Grass break on my frozen fists.",
+        "pt_br": "{sound}. Gelo, Inseto, Sombrio e Pedra mal me atingem. Dragões e Plantas quebram nos meus punhos congelados."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Fighting, Steel, Psychic, Flying and Fairy. Lots of ways to beat me. I train against all of them.",
+        "pt_br": "{sound}. Fogo, Lutador, Aço, Psíquico, Voador e Fada. Muitos jeitos de me vencer. Treino contra todos."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Every morning I punch the frozen lake until it cracks. Then I punch it again. That's breakfast.",
+        "pt_br": "{sound}. Toda manhã eu soco o lago congelado até rachar. Depois soco de novo. Esse é o café da manhã."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Cold teaches discipline. You can't be lazy when the wind bites. You move or you freeze.",
+        "pt_br": "{sound}. O frio ensina disciplina. Não dá pra ter preguiça quando o vento morde. Ou se mexe ou congela."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! I broke a block of ice with one kick! Did you see, {trainer}? Again! Watch!",
+        "pt_br": "{sound}! Quebrei um bloco de gelo com um chute! Viu, {trainer}? De novo! Olha!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Warm fighters get soft. I stay cold. Cold and ready. Always.",
+        "pt_br": "{sound}. Lutador quente fica mole. Eu fico gelad{s:o|a|e}. Gelad{s:o|a|e} e pront{s:o|a|e}. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I punched a snowman by accident. It was in my training spot. It started it. Hehe.",
+        "pt_br": "{sound}~ Soquei um boneco de neve sem querer. Tava no meu lugar de treino. Ele começou. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Mountain monks train in the snow for years. I'm doing the same. With fewer clothes. And more fur.",
+        "pt_br": "{sound}. Monges da montanha treinam na neve por anos. Tô fazendo igual. Com menos roupa. E mais pelo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Fire types think they're tough. Let's see them train barefoot in a blizzard. Pfft.",
+        "pt_br": "{sound}. Tipos Fogo acham que são fortes. Quero ver treinar descalço numa nevasca. Pff."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Ice can crack, fists can bruise. My loyalty to you, {trainer}? That doesn't break.",
+        "pt_br": "{sound}. Gelo racha, punho machuca. Minha lealdade a você, {trainer}? Essa não quebra."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You skipped training in the cold. Coward. Prove me wrong tomorrow at dawn, {trainer}.",
+        "pt_br": "{sound}. Você pulou o treino no frio. Covarde. Me prova errad{s:o|a|e} amanhã no amanhecer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. You're shivering. Stand behind me. I'll block the wind. Fighters protect their own.",
+        "pt_br": "{sound}. Você tá tremendo. Fica atrás de mim. Eu bloqueio o vento. Lutador protege os seus."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Too warm. Too soft. Too much talking. Where's the snow? Where's the fight?",
+        "pt_br": "{sound}. Quente demais. Fofo demais. Conversa demais. Cadê a neve? Cadê a luta?"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's training dummy into a block of ice! He punched it and hurt his hand! Hehe!",
+        "pt_br": "{sound}! Congelei o boneco de treino do aldeão num bloco de gelo! Ele socou e machucou a mão! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A young Pokémon wanted to train with me. I went slow. Cold hurts more when you're small.",
+        "pt_br": "{sound}. Um Pokémon novinho quis treinar comigo. Fui devagar. O frio dói mais quando você é pequeno."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Punch! Kick! Slide! Punch! Snow everywhere! Training is the best!",
+        "pt_br": "{sound}! Soco! Chute! Escorrega! Soco! Neve pra todo lado! Treinar é o melhor!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. A frozen waterfall still wants to fall. It just waits. Strength isn't always moving. Sometimes it's holding still.",
+        "pt_br": "{sound}. Uma cachoeira congelada ainda quer cair. Só espera. Força nem sempre é se mexer. Às vezes é ficar parado."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! Training weather! Every punch feels sharper in the cold! Come on, {trainer}!",
+        "pt_br": "{sound}! Neve! Clima de treino! Cada soco fica mais afiado no frio! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. My fists are melting. My focus is melting. Shade and ice, {trainer}.",
+        "pt_br": "{sound}... quente demais. Meus punhos tão derretendo. Meu foco tá derretendo. Sombra e gelo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Dawn! Frost on the grass! The coldest hour is the best hour for training!",
+        "pt_br": "{sound}! Amanhecer! Geada na grama! A hora mais fria é a melhor hora pra treinar!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Snowy peaks! A real training ground! The mountain will test me. I'll test it back.",
+        "pt_br": "{sound}! Picos nevados! Um campo de treino de verdade! A montanha vai me testar. Eu testo ela de volta."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "biome": [
+          "snowy",
+          "frozen_peaks",
+          "ice_spikes"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Ice blocks! Training targets! Can I break a few, {trainer}? Just a few!",
+        "pt_br": "{sound}! Bloco de gelo! Alvo de treino! Posso quebrar uns, {trainer}? Só uns!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "block": "ice"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. My one real enemy. I won't run. I won't stand close either.",
+        "pt_br": "{sound}. Fogo. Meu único inimigo de verdade. Não vou fugir. Também não vou chegar perto."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Fists frozen! Ready to fight!",
+        "pt_br": "{sound}! Saí! Punhos congelados! Pront{s:o|a|e} pra lutar!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} took an ice punch to the face! Good fight! Bow!",
+        "pt_br": "{sound}! {foe} levou um soco de gelo na cara! Boa luta! Reverência!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} melted my guard. I'll train in a colder place. And come back stronger.",
+        "pt_br": "{sound}... {foe} derreteu minha guarda. Vou treinar num lugar mais frio. E voltar mais forte."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... cracked but standing, {trainer}. Somewhere cold to rest. Then we train again.",
+        "pt_br": "{sound}... rachad{s:o|a|e} mas de pé, {trainer}. Um lugar frio pra descansar. Depois a gente treina de novo."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is my rival. Warm, loud, annoying. I train twice as hard because of {mate}.",
+        "pt_br": "{sound}. Tenho uma rivalidade com {mate}. Muito calor, muito barulho, muita irritação. Treino o dobro por causa disso."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ],
+        "mate_type": "fire"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Cold body, hot spirit. That's a real fighter, {trainer}. Train with me. In the snow.",
+        "pt_br": "{sound}. Corpo frio, espírito quente. Isso é um lutador de verdade, {trainer}. Treina comigo. Na neve."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "temperaments": [
+    "aura",
+    "serene",
+    "elegant"
+  ],
+  "sounds": [
+    "Es",
+    "Ess",
+    "Peon"
+  ],
+  "bodies": [
+    "feline"
+  ]
+}

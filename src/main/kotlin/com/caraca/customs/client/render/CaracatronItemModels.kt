@@ -21,7 +21,7 @@ import java.util.concurrent.CompletableFuture
  * (`models/item/caracatrons/screens/<color>.json`), falling back to the default color.
  *
  * @author hadouz01
- * @since 1.18.0
+ * @since 1.7.3
  */
 object CaracatronItemModels {
 
@@ -87,6 +87,17 @@ object CaracatronItemModels {
         val canOpen = entity != null && (entity.mainHandItem === stack || (entity.offhandItem === stack && !isCaracatron(entity.mainHandItem)))
         val id = if (canOpen) screenModel() else HANDHELD_OFF
         val model = models.getModel(ModelResourceLocation(id, EXTRA_MODEL_VARIANT))
+        return model.takeIf { it !== models.missingModel }
+    }
+
+    /**
+     * Gets the 3D model of a placed Caracatron: screen on, in the viewer's screen color.
+     *
+     * @param models Loaded models.
+     * @return The 3D model, or `null` if it failed to load.
+     */
+    fun placed(models: ModelManager): BakedModel? {
+        val model = models.getModel(ModelResourceLocation(screenModel(), EXTRA_MODEL_VARIANT))
         return model.takeIf { it !== models.missingModel }
     }
 

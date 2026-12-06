@@ -1,0 +1,243 @@
+{
+  "lines": [
+    {
+      "id": "shadow_1",
+      "text": {
+        "en_us": "{sound_long}... I prefer the shadows. People say more when they think no one's listening.",
+        "pt_br": "{sound_long}... Prefiro as sombras. As pessoas falam mais quando acham que ninguém tá ouvindo."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "night_1",
+      "text": {
+        "en_us": "Ahh, night. Finally, my time. {sound}~",
+        "pt_br": "Ahh, a noite. Finalmente, minha hora. {sound}~"
+      },
+      "when": {
+        "type": "dark",
+        "time": "night"
+      }
+    },
+    {
+      "id": "trick_1",
+      "text": {
+        "en_us": "{sound_long}... Fighting fair is overrated. Fighting smart is better.",
+        "pt_br": "{sound_long}... Lutar limpo é superestimado. Lutar com esperteza é melhor."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "watch_1",
+      "text": {
+        "en_us": "I don't trust anyone. Well. Almost anyone. {sound}.",
+        "pt_br": "{sound_twice}... Eu não confio em ninguém. Bom. Em quase ninguém."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I can tell when someone's lying. You're not, {trainer}. Good. {sound}.",
+        "pt_br": "{sound_long}... Eu sei quando alguém tá mentindo. Você não tá, {trainer}. Bom."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "Psychic types can't read my mind. That's my favorite part. Hehe. {sound_long}~",
+        "pt_br": "Tipo Psíquico não lê minha mente. Essa é minha parte favorita. Hehe. {sound_long}~"
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "sweet",
+        "playful"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. I see who's sneaky around here. Takes one to know one.",
+        "pt_br": "{sound}. Eu vejo quem é sorrateiro por aqui. Quem é reconhece."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Fighting, bug and fairy types give me a hard time. {sound}.",
+        "pt_br": "Tipo Lutador, Inseto e Fada me dão trabalho. {sound}."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ Psychic types can't read me. I'm a closed book. Hehe.",
+        "pt_br": "{sound}~ Tipo Psíquico não me lê. Sou um livro fechado. Hehe."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Ghost and psychic types tremble before me. {sound}.",
+        "pt_br": "Tipo Fantasma e Psíquico tremem diante de mim. {sound}."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. I don't play dirty. I play smart. People confuse the two.",
+        "pt_br": "{sound}. Eu não jogo sujo. Jogo esperto. As pessoas confundem."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "Shadows are cozy. Like a blanket made of nothing. {sound_long}~",
+        "pt_br": "Sombra é aconchegante. Parece um cobertor feito de nada. {sound_long}~"
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! {move:suckerpunch}! {trainer}, you didn't see it coming. That's the point.",
+        "pt_br": "{sound}! {move:suckerpunch}! {trainer}, você não viu chegando. Essa é a graça."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "I keep an eye on everyone. Old habit. {sound}.",
+        "pt_br": "Fico de olho em todo mundo. Velho hábito. {sound}."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Moonless nights are the best. Just me and the stars.",
+        "pt_br": "{sound}. Noite sem lua é a melhor. Só eu e as estrelas."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I may look shady, but my loyalty is solid. {sound}.",
+        "pt_br": "Posso parecer suspeito, mas minha lealdade é firme. {sound}."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound_twice}. That Pokémon is plotting something. I can smell it.",
+        "pt_br": "{sound_twice}. Aquele Pokémon tá tramando alguma coisa. Dá pra sentir o cheiro."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Being feared has its perks. Nobody steals my snacks. {sound}.",
+        "pt_br": "Ser temido tem suas vantagens. Ninguém rouba meus petiscos. {sound}."
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. Light reveals. Darkness protects. Both have their place.",
+        "pt_br": "{sound}. A luz revela. A escuridão protege. As duas têm seu lugar."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{move:foulplay} uses their own strength against them. Elegant, right, {trainer}? {sound}~",
+        "pt_br": "{move:foulplay} usa a força deles contra eles. Elegante, né, {trainer}? {sound}~"
+      },
+      "when": {
+        "type": "dark"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. You turn your back to me without a second thought, {trainer}. Nobody ever did that. I won't waste it.",
+        "pt_br": "{sound}. Você vira as costas pra mim sem pensar duas vezes, {trainer}. Ninguém nunca fez isso. Não vou desperdiçar."
+      },
+      "when": {
+        "type": "dark"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

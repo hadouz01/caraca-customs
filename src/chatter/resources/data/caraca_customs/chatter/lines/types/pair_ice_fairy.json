@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}~ Snowflakes and sparkles! I'm a winter fairy! Every flake I touch turns into a tiny star! ✧",
+        "pt_br": "{sound}~ Floco de neve e brilho! Sou uma fada do inverno! Cada floco que eu toco vira uma estrelinha! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Dragons can't touch me at all! Ice, Bug and Dark barely do.",
+        "pt_br": "{sound}. Dragões nem encostam em mim! Gelo, Inseto e Sombrio mal me atingem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Steel types. Four times the pain. Fire, Poison and Rock too. They're all so mean to snowflakes.",
+        "pt_br": "{sound}. Tipos Aço. Quatro vezes a dor. Fogo, Veneno e Pedra também. São todos tão malvados com floco de neve."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Winter magic is quiet. It falls softly and covers everything in white. That's the kind of magic I do.",
+        "pt_br": "{sound}. Magia de inverno é quieta. Cai devagar e cobre tudo de branco. É esse tipo de magia que eu faço."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I made the Villager's garden sparkle with frost overnight! He thinks it's a winter miracle! Hehe~",
+        "pt_br": "{sound}~ Fiz o jardim do aldeão brilhar de geada numa noite! Ele acha que é milagre de inverno! Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! First snow of the year! It's magic! It's always magic! Every single time!",
+        "pt_br": "{sound}! Primeira neve do ano! É mágico! Sempre é mágico! Todas as vezes!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Every snowflake is different. Every fairy is too. I think that's why we get along.",
+        "pt_br": "{sound}. Cada floco de neve é diferente. Cada fada também. Acho que é por isso que a gente se dá bem."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I built a little snow castle for you, {trainer}! With frost windows and a sparkle flag! Come see!",
+        "pt_br": "{sound}~ Fiz um castelinho de neve pra você, {trainer}! Com janela de geada e bandeira de brilho! Vem ver!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Pretty and cold. Like a frozen lake under the moon. Lovely to look at. Don't skate too fast.",
+        "pt_br": "{sound}. Bonit{s:o|a|e} e fri{s:o|a|e}. Feito um lago congelado sob a lua. Lindo de olhar. Não patina rápido demais."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Dragons fear the cold. They fear fairies too. I'm both. Dragons really, really don't like me.",
+        "pt_br": "{sound}. Dragões temem o frio. Temem fadas também. Eu sou os dois. Dragões realmente não gostam de mim."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ You're the warmest thing in my snowy world, {trainer}. And I don't even mind the warmth! ✧",
+        "pt_br": "{sound}~ Você é a coisa mais quentinha do meu mundo de neve, {trainer}. E eu nem ligo pro calor! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}... my snowflakes stopped sparkling. They do that when I'm sad. They haven't sparkled in a while.",
+        "pt_br": "{sound}... meus flocos de neve pararam de brilhar. Fazem isso quando eu fico triste. Faz um tempo que não brilham."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ Hot day? I'll make it snow just over you, {trainer}! A tiny personal winter! (◕‿◕✿)",
+        "pt_br": "{sound}~ Dia quente? Vou fazer nevar só em cima de você, {trainer}! Um invernozinho particular! (◕‿◕✿)"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop asking me to make snow in summer. Magic isn't free. And it's hot. I'm grumpy when it's hot.",
+        "pt_br": "{sound}. Para de pedir pra eu fazer neve no verão. Magia não é de graça. E tá quente. Fico rabugent{s:o|a|e} quando tá quente."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I froze the Villager's fountain into a sparkly statue! He thinks a fairy did it! ...A fairy DID do it! Hehe!",
+        "pt_br": "{sound}! Congelei a fonte do aldeão numa estátua brilhante! Ele acha que foi uma fada! ...FOI uma fada! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon was scared of the snow. I made the flakes dance for it. Now it loves winter.",
+        "pt_br": "{sound}. Um Pokémon pequenininho tinha medo da neve. Fiz os flocos dançarem pra ele. Agora ele ama o inverno."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Spin! Snow! Sparkle! Spin! A winter storm of glitter! Wheee!",
+        "pt_br": "{sound}! Gira! Neve! Brilho! Gira! Uma tempestade de inverno de purpurina! Uhuul!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Snow melts every spring. It doesn't seem to mind. It just comes back next winter. Maybe goodbyes aren't so bad.",
+        "pt_br": "{sound}. A neve derrete toda primavera. Não parece se importar. Só volta no inverno seguinte. Talvez despedida não seja tão ruim."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Snow! Snow! Snow! Let's make snow fairies, {trainer}! Lie down and flap! Like me!",
+        "pt_br": "{sound}! Neve! Neve! Neve! Vamos fazer fada de neve, {trainer}! Deita e bate os braços! Igual eu!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}... too hot. My snowflakes melt before they sparkle. That's the saddest thing.",
+        "pt_br": "{sound}... quente demais. Meus flocos derretem antes de brilhar. É a coisa mais triste."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Full moon on fresh snow. Everything glows silver. This is the most magical night, {trainer}.",
+        "pt_br": "{sound}~ Lua cheia na neve fresca. Tudo brilha prateado. Essa é a noite mais mágica, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "moon": "full",
+        "time": "night"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Ice spikes! Like a crystal palace! I'm the fairy princess of this place! ✧",
+        "pt_br": "{sound}! Espinho de gelo! Tipo um palácio de cristal! Sou a fada da realeza desse lugar! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "biome": [
+          "snowy",
+          "ice_spikes",
+          "frozen_peaks"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Snow! Let me sprinkle some sparkle on it! There! Now it's magic snow!",
+        "pt_br": "{sound}~ Neve! Me deixa salpicar um pouco de brilho! Pronto! Agora é neve mágica!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "block": "snow"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. It melts all my pretty frost. Please keep it far away, {trainer}.",
+        "pt_br": "{sound}. Fogo. Derrete toda a minha geada bonita. Por favor, mantém longe, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Hello! Snowflakes for everyone! ✧",
+        "pt_br": "{sound}~ Oi! Floco de neve pra todo mundo! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}~ {foe} got frozen into a pretty statue! Hehe~ Winter magic!",
+        "pt_br": "{sound}~ {foe} virou uma estátua bonita de gelo! Hehe~ Magia de inverno!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} melted all my snowflakes. That was so mean. I'll make more. Prettier ones.",
+        "pt_br": "{sound}... {foe} derreteu todos os meus flocos. Isso foi tão malvado. Vou fazer mais. Mais bonitos."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my sparkle is melting, {trainer}. Somewhere cold. And something sweet, please.",
+        "pt_br": "{sound}... meu brilho tá derretendo, {trainer}. Um lugar frio. E alguma coisa doce, por favor."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}~ {mate} gets nervous around me. Cold AND fairy! Don't worry, {mate}! I'll be nice! ...Mostly!",
+        "pt_br": "{sound}~ {mate} fica nervos{m:o|a|e} perto de mim. Fri{s:o|a|e} E fada! Calma, {mate}! Vou ser legal! ...Quase sempre!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ],
+        "mate_type": "dragon"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Every winter, I'll make the world sparkle for you, {trainer}. That's my promise! ✧",
+        "pt_br": "{sound}~ Todo inverno, vou fazer o mundo brilhar pra você, {trainer}. Essa é minha promessa! ✧"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

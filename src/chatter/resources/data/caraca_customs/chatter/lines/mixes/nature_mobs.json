@@ -1,0 +1,565 @@
+{
+  "lines": [
+    {
+      "id": "nm_aff_1",
+      "text": {
+        "en_us": "{sound}! {mob}! Stay behind me, {trainer}! I'll protect you, even if I'm shaking!",
+        "pt_br": "{sound}! {mob}! Fica atrás de mim, {trainer}! Eu te protejo, mesmo tremendo!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "affectionate"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_aff_2",
+      "text": {
+        "en_us": "{sound}! {mob} wants to hurt {trainer}? Not while I'm here!",
+        "pt_br": "{sound}! {mob} quer machucar {trainer}? Não enquanto eu tiver aqui!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "affectionate",
+        "mob_target": "us"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_need_1",
+      "text": {
+        "en_us": "{sound}! {mob}! Pick me up, pick me up! I mean, call me back! Something!",
+        "pt_br": "{sound}! {mob}! Me salva, me salva! Quer dizer, me chama de volta! Alguma coisa!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_need_2",
+      "text": {
+        "en_us": "{sound}... is {mob} still there? Don't go far, {trainer}. Please don't go far.",
+        "pt_br": "{sound}... {mob} ainda tá ali? Não vai longe, {trainer}. Por favor, não vai longe."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "nm_gen_1",
+      "text": {
+        "en_us": "{sound}. {mob}. Let's go around it, {trainer}. Not every fight needs to happen.",
+        "pt_br": "{sound}. {mob}. Vamos dar a volta, {trainer}. Nem toda briga precisa acontecer."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_gen_2",
+      "text": {
+        "en_us": "{sound}. I don't like fighting, but {mob} is coming for us. Okay. I'm ready.",
+        "pt_br": "{sound}. Não gosto de brigar, mas {mob} tá vindo pra cima. Tá bom. Tô pront{s:o|a|e}."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "gentle",
+        "mob_target": "us"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_ene_1",
+      "text": {
+        "en_us": "{sound}! {mob}! Finally, some action! Let me at it!",
+        "pt_br": "{sound}! {mob}! Finalmente, ação! Deixa comigo!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nm_ene_2",
+      "text": {
+        "en_us": "{sound}! {mob} hasn't seen us! Let's surprise it first! Go, go, go!",
+        "pt_br": "{sound}! {mob} não viu a gente! Vamos surpreender primeiro! Vai, vai, vai!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "energetic",
+        "mob_target": "none"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nm_tri_1",
+      "text": {
+        "en_us": "{sound}! {mob} looks so serious. Let's make it chase us in circles!",
+        "pt_br": "{sound}! {mob} com essa cara séria. Vamos fazer {mob} correr atrás da gente em círculo!"
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_tri_2",
+      "text": {
+        "en_us": "{sound}. Want to see how close I can get to the {mob} before it hisses? ...No? Fine.",
+        "pt_br": "{sound}. Quer ver o quão perto eu chego de {mob} antes do chiado? ...Não? Tá bom."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "trickster",
+        "mob_kind": "creeper"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nm_gru_1",
+      "text": {
+        "en_us": "{sound}. Ugh. {mob}. Ruining a perfectly fine walk. Let's get this over with.",
+        "pt_br": "{sound}. Argh. {mob}. Estragando um passeio perfeitamente bom. Vamos acabar logo com isso."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nm_gru_2",
+      "text": {
+        "en_us": "{sound}. {mob} picked the wrong Pokémon to annoy today. Very wrong.",
+        "pt_br": "{sound}. {mob} escolheu o Pokémon errado pra irritar hoje. Muito errado."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "grumpy",
+        "mob_target": "us"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nm_sto_1",
+      "text": {
+        "en_us": "{sound}. {mob}. I see it. Keep walking, but stay ready.",
+        "pt_br": "{sound}. {mob}. Tô vendo. Continua andando, mas fica atento."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_sto_2",
+      "text": {
+        "en_us": "{sound}. {mob} is coming. Breathe. Wait. Strike when it's close.",
+        "pt_br": "{sound}. {mob} tá vindo. Respira. Espera. Ataca quando chegar perto."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "stoic",
+        "mob_target": "us"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "nm_exi_1",
+      "text": {
+        "en_us": "{sound_long}. Does {mob} even know why it hunts? Maybe it just does. Like the rain falls.",
+        "pt_br": "{sound_long}. Será que {mob} sabe por que caça? Talvez só cace. Que nem a chuva cai."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_exi_2",
+      "text": {
+        "en_us": "{sound_long}. {mob} doesn't sleep, doesn't eat, doesn't rest. What a strange way to exist.",
+        "pt_br": "{sound_long}. {mob} não dorme, não come, não descansa. Que jeito estranho de existir."
+      },
+      "when": {
+        "mob_hostile": true,
+        "nature": "existential",
+        "mob_kind": [
+          "zombie",
+          "skeleton",
+          "husk",
+          "drowned",
+          "stray"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nma_aff",
+      "text": {
+        "en_us": "{sound}~ A {mob}! So peaceful. I want to sit next to it in the grass.",
+        "pt_br": "{sound}~ Olha só, {mob}! Que paz. Quero sentar do lado na grama."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nma_need",
+      "text": {
+        "en_us": "{sound}... don't pet the {mob} more than me, {trainer}. I'm watching.",
+        "pt_br": "{sound}... não faz mais carinho em {mob} do que em mim, {trainer}. Tô de olho."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nma_gen",
+      "text": {
+        "en_us": "{sound}. The {mob} is grazing. Let's walk quietly past so we don't bother it.",
+        "pt_br": "{sound}. {mob} tá pastando. Vamos passar quietinho pra não incomodar."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nma_ene",
+      "text": {
+        "en_us": "{sound}! A {mob}! Bet I can run faster than it! Watch me!",
+        "pt_br": "{sound}! Olha, {mob}! Aposto que corro mais rápido! Olha só!"
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nma_tri",
+      "text": {
+        "en_us": "{sound}! Let's hide in the grass and startle the {mob}! Just a tiny startle!",
+        "pt_br": "{sound}! Vamos se esconder na grama e dar um sustinho em {mob}! Só um sustinho!"
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "nma_gru",
+      "text": {
+        "en_us": "{sound}. A {mob}. Chewing, staring, chewing. That's its whole life. Must be nice.",
+        "pt_br": "{sound}. {mob}. Mastiga, encara, mastiga. É a vida inteira. Deve ser bom."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nma_sto",
+      "text": {
+        "en_us": "{sound}. A {mob}. Harmless. Continue.",
+        "pt_br": "{sound}. {mob}. Sem perigo. Continua."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nma_exi",
+      "text": {
+        "en_us": "{sound_long}. The {mob} doesn't worry about tomorrow. Maybe it knows something we don't.",
+        "pt_br": "{sound_long}. {mob} não se preocupa com amanhã. Talvez saiba alguma coisa que a gente não sabe."
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_kind": [
+          "cow",
+          "sheep",
+          "pig",
+          "chicken",
+          "horse",
+          "donkey",
+          "rabbit",
+          "goat",
+          "llama",
+          "camel",
+          "sniffer",
+          "turtle",
+          "armadillo"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nmp_aff",
+      "text": {
+        "en_us": "{sound}~ A {mob}! Can we be friends? I'll share my berries!",
+        "pt_br": "{sound}~ Olha, {mob}! A gente pode ser amigo? Divido minhas frutinhas!"
+      },
+      "when": {
+        "mob_kind": [
+          "cat",
+          "wolf",
+          "parrot",
+          "fox",
+          "ocelot",
+          "axolotl",
+          "frog",
+          "allay"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "nmp_need",
+      "text": {
+        "en_us": "{sound}... you're looking at the {mob} with that soft face, {trainer}. That's my face.",
+        "pt_br": "{sound}... você tá olhando pra {mob} com aquela cara boba, {trainer}. Essa cara é minha."
+      },
+      "when": {
+        "mob_kind": [
+          "cat",
+          "wolf",
+          "parrot",
+          "fox",
+          "ocelot",
+          "axolotl",
+          "frog",
+          "allay"
+        ],
+        "nature": "needy"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "nmp_gru",
+      "text": {
+        "en_us": "{sound}. A {mob}. Acts cute so everyone feeds it. I see through the act.",
+        "pt_br": "{sound}. {mob}. Faz pose de fofura pra todo mundo dar comida. Eu enxergo a farsa."
+      },
+      "when": {
+        "mob_kind": [
+          "cat",
+          "wolf",
+          "parrot",
+          "fox",
+          "ocelot",
+          "axolotl",
+          "frog",
+          "allay"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "nmp_tri",
+      "text": {
+        "en_us": "{sound}! The {mob} thinks it's the cutest thing here. Let's prove it wrong. Me! I'm the cutest!",
+        "pt_br": "{sound}! {mob} se acha a coisa mais fofa daqui. Vamos provar que não. Eu! Eu que sou a coisa mais fofa!"
+      },
+      "when": {
+        "mob_kind": [
+          "cat",
+          "wolf",
+          "parrot",
+          "fox",
+          "ocelot",
+          "axolotl",
+          "frog",
+          "allay"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ package com.caraca.customs.constants;
  * How the {@link ExpDivisionMethod#SHARED} division splits the active Pokémon's experience.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 public enum ExpShareMethod {
     /**

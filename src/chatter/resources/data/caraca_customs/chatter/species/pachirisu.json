@@ -1,0 +1,16 @@
+{
+  "age": "child",
+  "temperaments": [
+    "playful",
+    "cheerful",
+    "curious"
+  ],
+  "sounds": [
+    "Pachi",
+    "Pachii",
+    "Risu"
+  ],
+  "bodies": [
+    "rodent"
+  ]
+}

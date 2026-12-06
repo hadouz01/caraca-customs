@@ -21,7 +21,7 @@ import kotlin.math.min
  * opens the Caracatron instead, so the scanner is reset without going through `stopUsing`.
  *
  * @author hadouz01
- * @since 1.20.0
+ * @since 1.7.4
  */
 object CaracatronScanner : CaracatronItem.ScanHooks {
 

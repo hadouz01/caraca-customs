@@ -1,0 +1,507 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I look harmless. That's the first mistake everyone makes. Hehe.",
+        "pt_br": "{sound}. Eu pareço inofensiv{s:o|a|e}. Esse é o primeiro erro que todo mundo comete. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. A plain face, a toxic touch. I keep my distance so nobody has to learn that the hard way.",
+        "pt_br": "{sound}. Cara comum, toque tóxico. Mantenho distância pra ninguém aprender isso do jeito difícil."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Psychic types read me and Ground types bury me. Everyone else just keeps away.",
+        "pt_br": "{sound}. Os tipos Psíquico me leem e os Terrestre me enterram. O resto só fica longe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. My paws are sticky with venom. Don't shake them. Don't touch them. Just wave.",
+        "pt_br": "{sound}. Minhas patas são grudentas de veneno. Não aperta. Não encosta. Só acena."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I dance a little when I'm happy. Toxic droplets fly everywhere. Stand back and clap.",
+        "pt_br": "{sound}~ Eu danço um pouco quando tô feliz. Gotinhas tóxicas voam pra todo lado. Fica pra trás e aplaude."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Normal on the outside, poison underneath. Most Pokémon are a little like that. I'm just honest about it.",
+        "pt_br": "{sound}. Normal por fora, veneno por baixo. A maioria dos Pokémon é um pouco assim. Eu só sou sincer{s:o|a|e} sobre isso."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Which berries are safe? I know. Which aren't? I know better. Ask before you eat, {trainer}.",
+        "pt_br": "{sound}. Quais frutas são seguras? Eu sei. Quais não são? Sei melhor ainda. Pergunta antes de comer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}... I wanted to play with the little Pokémon. Their parents pulled them away. I understand. I still noticed.",
+        "pt_br": "{sound}... eu queria brincar com os Pokémon pequenos. Os pais tiraram eles de perto. Entendo. Mas reparei."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I'm not mean. I'm toxic. There's a difference. Mean is a choice.",
+        "pt_br": "{sound}. Eu não sou malvad{s:o|a|e}. Sou tóxic{s:o|a|e}. Tem diferença. Maldade é escolha."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Everyone stares at my bright colors. Good. That's what they're for. Look, don't touch.",
+        "pt_br": "{sound}. Todo mundo encara minhas cores fortes. Ótimo. É pra isso que elas servem. Olha, não toca."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. You wave at me every morning, {trainer}. From a safe distance. It's the nicest thing anyone does for me.",
+        "pt_br": "{sound}. Você acena pra mim toda manhã, {trainer}. De uma distância segura. É a coisa mais gentil que alguém faz por mim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You flinch every time I get close. Fine. I'll flinch too, {trainer}. Mutual.",
+        "pt_br": "{sound}. Você se encolhe toda vez que eu chego perto. Tá. Eu me encolho também, {trainer}. Recíproco."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I'd hold your hand if I could. Instead I'll walk right next to it. Close enough?",
+        "pt_br": "{sound}... eu seguraria sua mão se pudesse. Em vez disso, vou andar bem do lado dela. Perto o bastante?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Say \"gross\" one more time. I dare you. My venom heard you the first time.",
+        "pt_br": "{sound}. Fala \"nojento\" mais uma vez. Eu desafio. Meu veneno ouviu da primeira vez."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I left a tiny drop on the Villager's door handle. He's been itching for an hour. Hehe!",
+        "pt_br": "{sound}! Deixei uma gotinha na maçaneta do aldeão. Ele tá se coçando faz uma hora. Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I wash my paws in the stream before we eat. Not for me. For everyone who drinks after.",
+        "pt_br": "{sound}. Lavo as patas no riacho antes de comer. Não por mim. Por todo mundo que bebe depois."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm so happy I'm dripping! Not tears! Venom! Happy venom! Stand back!",
+        "pt_br": "{sound}! Tô tão feliz que tô pingando! Não é lágrima! É veneno! Veneno feliz! Fica pra trás!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. If I were only Normal, would people hug me? Would I still be me without the poison?",
+        "pt_br": "{sound}. Se eu fosse só Normal, as pessoas me abraçariam? Eu ainda seria eu sem o veneno?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Humid air, thick leaves, bright bugs. This place smells like a party. My kind of party.",
+        "pt_br": "{sound}~ Ar úmido, folhas grossas, insetos coloridos. Esse lugar tem cheiro de festa. O meu tipo de festa."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain washes my venom into the puddles. I don't like leaving it where I can't watch it.",
+        "pt_br": "{sound}. A chuva leva meu veneno pras poças. Não gosto de deixar ele onde não consigo vigiar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. At night my colors fade into the dark. Nobody keeps away. I like that part.",
+        "pt_br": "{sound}. À noite minhas cores somem no escuro. Ninguém se afasta. Gosto dessa parte."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Crops nearby. I'll walk on the road. Food and me shouldn't meet.",
+        "pt_br": "{sound}. Plantação aqui perto. Vou andar na estrada. Comida e eu não devemos nos encontrar."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. That Villager is staring at my colors. He's smart. Staring is fine. Touching isn't.",
+        "pt_br": "{sound}. Aquele aldeão tá encarando minhas cores. Ele é esperto. Encarar pode. Encostar não."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "near": "villager"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Pretty flowers. I'll stay on this side. They wilt when I get close.",
+        "pt_br": "{sound}. Flores bonitas. Vou ficar desse lado. Elas murcham quando eu chego perto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "block": "flowers"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Everyone take one step back, please. Thank you! Now we can be friends.",
+        "pt_br": "{sound}~ Saí! Todo mundo um passo pra trás, por favor. Obrigad{s:o|a|e}! Agora a gente pode ser amigo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} thought I was harmless. The venom disagrees. Hehe.",
+        "pt_br": "{sound}. {foe} achou que eu era inofensiv{s:o|a|e}. O veneno discorda. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} shook off my poison like it was nothing. Next time I won't be so polite.",
+        "pt_br": "{sound}... {foe} se livrou do meu veneno como se fosse nada. Da próxima vez não vou ser tão educad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... hurt. Use the Potion from there, {trainer}. Don't come close. I'm leaking.",
+        "pt_br": "{sound}... machucad{s:o|a|e}. Usa a Poção daí, {trainer}. Não chega perto. Tô vazando."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. I sit downwind from {mate}. Always. {mate} doesn't know why. Better that way.",
+        "pt_br": "{sound}. Eu sento a favor do vento longe de {mate}. Sempre. {mate} não sabe por quê. Melhor assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ],
+        "mate_type": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Bright colors, sharp warning, soft heart. Only two of those show.",
+        "pt_br": "{sound}. Cores fortes, aviso claro, coração mole. Só duas dessas coisas aparecem."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

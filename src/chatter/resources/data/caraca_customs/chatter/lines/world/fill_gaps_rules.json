@@ -1,0 +1,136 @@
+{
+  "lines": [
+    {
+      "id": "xr_ws_1",
+      "text": {
+        "en_us": "{sound}. Scoop water out and it fills right back up. This land never runs dry.",
+        "pt_br": "{sound}. Tira água e ela enche de novo na hora. Essa terra nunca seca."
+      },
+      "when": {
+        "rules": "water_sources"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xr_ls_1",
+      "text": {
+        "en_us": "{sound}. Endless lava. Good for someone, I guess.",
+        "pt_br": "{sound}. Lava sem fim. Boa pra alguém, acho."
+      },
+      "when": {
+        "rules": "lava_sources"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xr_fd_1",
+      "text": {
+        "en_us": "{sound}. Look how high that cliff is. Imagine falling. ...Let's not, {trainer}.",
+        "pt_br": "{sound}. Olha a altura daquele penhasco. Imagina cair. ...Melhor não, {trainer}."
+      },
+      "when": {
+        "rules": "fall_damage"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xr_wc_1",
+      "text": {
+        "en_us": "{sound}. Same sky, every day. I almost miss the rain. Almost.",
+        "pt_br": "{sound}. O mesmo céu, todo dia. Quase sinto falta da chuva. Quase."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": "clear"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xr_wc_2",
+      "text": {
+        "en_us": "{sound}~ The weather here never changes its mind. I kind of like that.",
+        "pt_br": "{sound}~ O tempo aqui nunca muda de ideia. Até que eu gosto."
+      },
+      "when": {
+        "not_rules": "weather_cycle",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xr_gs_1",
+      "text": {
+        "en_us": "{sound}. Another day of gathering, building and exploring. I like our life.",
+        "pt_br": "{sound}. Mais um dia juntando coisa, construindo e explorando. Gosto da nossa vida."
+      },
+      "when": {
+        "gamemode": "survival"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xr_de_1",
+      "text": {
+        "en_us": "{sound}. Even the monsters here seem tired. Lucky us.",
+        "pt_br": "{sound}. Até os monstros daqui parecem cansados. Sorte nossa."
+      },
+      "when": {
+        "difficulty": "easy"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xr_dh_1",
+      "text": {
+        "en_us": "{sound}. Tough land. We'll be tougher, {trainer}.",
+        "pt_br": "{sound}. Terra dura. {trainer}, a gente vai ser mais dur{s:o|a|o} ainda."
+      },
+      "when": {
+        "difficulty": "hard"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xr_dp_1",
+      "text": {
+        "en_us": "{sound}. Nights here are so quiet. I keep waiting for a groan, and it never comes.",
+        "pt_br": "{sound}. As noites aqui são tão quietas. Fico esperando um gemido, e ele nunca vem."
+      },
+      "when": {
+        "difficulty": "peaceful"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xr_tf_1",
+      "text": {
+        "en_us": "{sound}! Berries ripen so fast here! I love this land!",
+        "pt_br": "{sound}! As frutas amadurecem tão rápido aqui! Amo essa terra!"
+      },
+      "when": {
+        "ticks": "fast"
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

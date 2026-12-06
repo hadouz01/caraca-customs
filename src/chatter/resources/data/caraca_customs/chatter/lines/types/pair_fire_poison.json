@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. My smoke is toxic and my flame is hot. Breathe carefully around me, {trainer}. Or don't breathe.",
+        "pt_br": "{sound}. Minha fumaça é tóxica e minha chama é quente. Respira com cuidado perto de mim, {trainer}. Ou não respira."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Bug, Grass, Fairy and Steel. They wilt, rot or melt against me.",
+        "pt_br": "{sound}. Inseto, Planta, Fada e Aço. Murcham, apodrecem ou derretem contra mim."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground types. Four times the trouble. Dirt puts out fire AND soaks up poison. Unfair.",
+        "pt_br": "{sound}. Tipos Terrestre. Quatro vezes o problema. Terra apaga fogo E absorve veneno. Injusto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Where I walk, the grass turns black and the air smells sweet and wrong. Keep your distance.",
+        "pt_br": "{sound}. Por onde eu ando, a grama fica preta e o ar fica com um cheiro doce e errado. Mantém distância."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I breathe out purple smoke when I laugh. It's pretty. It's also very bad for you. Hehe.",
+        "pt_br": "{sound}~ Eu solto fumaça roxa quando rio. É bonita. Também faz muito mal pra você. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Fire burns fast. Poison works slow. I have both speeds. Choose wisely who you anger.",
+        "pt_br": "{sound}. O fogo queima rápido. O veneno age devagar. Eu tenho as duas velocidades. Escolhe bem quem você irrita."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}... I set a flower on fire and poisoned the ash. Twice dead. I didn't even mean to.",
+        "pt_br": "{sound}... pus fogo numa flor e envenenei as cinzas. Duas vezes morta. Eu nem quis."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Most Pokémon run from fire or from poison. Me? They run from both at once.",
+        "pt_br": "{sound}. A maioria dos Pokémon foge do fogo ou do veneno. De mim? Fogem dos dois ao mesmo tempo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Toxic fumes, warm scales. I'm a cozy campfire you should never sit next to.",
+        "pt_br": "{sound}. Fumaça tóxica, escamas quentes. Sou uma fogueira aconchegante da qual você nunca devia chegar perto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. People call me dangerous like it's an insult. It's a description. An accurate one.",
+        "pt_br": "{sound}. As pessoas me chamam de perigos{s:o|a|e} como se fosse ofensa. É uma descrição. Bem precisa."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. I always sit downwind from you, {trainer}. Every night. My smoke goes the other way. That's my way of caring.",
+        "pt_br": "{sound}. Eu sempre sento a favor do vento longe de você, {trainer}. Toda noite. Minha fumaça vai pro outro lado. Esse é meu jeito de cuidar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. You hold your breath every time I'm close. I noticed. I'll give you a reason to, {trainer}.",
+        "pt_br": "{sound}. Você prende a respiração toda vez que eu chego perto. Reparei. Vou te dar um motivo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}... I wish my warmth could reach you without the smoke. I'll stay over here. You can still feel the heat, right?",
+        "pt_br": "{sound}... queria que meu calor chegasse em você sem a fumaça. Vou ficar aqui. Você ainda sente o calor, né?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Burned AND poisoned. That's what happens to people who annoy me. Ask around.",
+        "pt_br": "{sound}. Queimad{s:o|a|e} E envenenad{s:o|a|e}. É isso que acontece com quem me irrita. Pergunta por aí."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I puffed smoke into the Villager's chimney. Now his house smells like a swamp on fire! Hehe!",
+        "pt_br": "{sound}! Soprei fumaça na chaminé do aldeão. Agora a casa dele tem cheiro de pântano em chamas! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. I burn my own poison off before I sleep near the camp. It takes an hour. It's worth it.",
+        "pt_br": "{sound}. Queimo meu próprio veneno antes de dormir perto do acampamento. Leva uma hora. Vale a pena."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! I'm so fired up my smoke is turning green! Is that bad? It's probably bad! Stand back!",
+        "pt_br": "{sound}! Tô tão animad{s:o|a|e} que minha fumaça tá ficando verde! Isso é ruim? Provavelmente é ruim! Fica pra trás!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything I touch either burns or rots. And still, here you are. Why, {trainer}?",
+        "pt_br": "{sound}. Tudo que eu toco queima ou apodrece. E mesmo assim, aqui tá você. Por quê, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}. Rain. My flame hisses, my poison runs into the puddles. Don't step in them, {trainer}. Seriously.",
+        "pt_br": "{sound}. Chuva. Minha chama chia, meu veneno escorre pras poças. Não pisa nelas, {trainer}. Sério."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Hot air carries my fumes far! Everyone's leaving! More space for us!",
+        "pt_br": "{sound}! O ar quente leva minha fumaça longe! Todo mundo tá indo embora! Mais espaço pra gente!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "climate": "hot"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. My flame glows purple at night. Pretty. Like a warning sign that's nice to look at.",
+        "pt_br": "{sound}. Minha chama brilha roxa à noite. Bonita. Como uma placa de aviso que é boa de olhar."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Swamp gas everywhere. Careful with my flame here. This whole place could go up.",
+        "pt_br": "{sound}. Gás de pântano em todo lugar. Cuidado com minha chama aqui. Esse lugar todo podia explodir."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Heat and sulfur! It smells like home here! Don't make that face, {trainer}!",
+        "pt_br": "{sound}~ Calor e enxofre! Tem cheiro de casa aqui! Não faz essa cara, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "dimension": "nether"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Crops. Fire AND poison near someone's food. I'll take the long way around.",
+        "pt_br": "{sound}. Plantação. Fogo E veneno perto da comida de alguém. Vou dar a volta longa."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}~ Out! Everyone, hold your breath! Hehe. I mean it, though.",
+        "pt_br": "{sound}~ Saí! Todo mundo, prende a respiração! Hehe. Mas é sério."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} got burned. Then poisoned. Then gave up. In that order.",
+        "pt_br": "{sound}. {foe} levou queimadura. Depois veneno. Depois desistiu. Nessa ordem."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} buried my flame and soaked up my venom. I'll come back hotter. And nastier.",
+        "pt_br": "{sound}... {foe} enterrou minha chama e absorveu meu veneno. Vou voltar mais quente. E mais tóxic{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... my flame is sputtering and my fumes are thin. Use the Potion from there, {trainer}. Don't come close.",
+        "pt_br": "{sound}... minha chama tá falhando e minha fumaça tá rala. Usa a Poção daí, {trainer}. Não chega perto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. I sit far from {mate}. Fire and poison next to {mate}? That's a bad idea twice over.",
+        "pt_br": "{sound}. Sento longe de {mate}. Fogo e veneno perto de {mate}? Péssima ideia em dobro."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ],
+        "mate_type": [
+          "grass",
+          "fairy",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Warm, toxic, honest. I never pretend to be safe. That's more than most can say.",
+        "pt_br": "{sound}. Quente, tóxic{s:o|a|e}, sincer{s:o|a|e}. Nunca finjo ser segur{s:o|a|e}. Isso é mais do que a maioria pode dizer."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "poison"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

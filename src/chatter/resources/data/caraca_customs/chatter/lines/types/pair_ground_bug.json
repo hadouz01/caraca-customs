@@ -1,0 +1,510 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. I dig tunnels under everything. Fields, forests, villages. Nobody knows how much of the ground is mine.",
+        "pt_br": "{sound}. Cavo túneis debaixo de tudo. Campo, floresta, vila. Ninguém sabe quanto do chão é meu."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Electric does nothing to me. Fighting, Ground and Poison barely touch me. Hard to dig out.",
+        "pt_br": "{sound}. Elétrico não faz nada comigo. Lutador, Terrestre e Veneno mal me atingem. Difícil de desenterrar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Water, Ice and Flying. Burned, flooded, frozen or snatched from above. A bug's life.",
+        "pt_br": "{sound}. Fogo, Água, Gelo e Voador. Queimad{s:o|a|e}, inundad{s:o|a|e}, congelad{s:o|a|e} ou levad{s:o|a|e} lá de cima. Vida de inseto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Ant lions dig a trap and wait at the bottom. I do the same. Sand pit. Patience. Snap.",
+        "pt_br": "{sound}. Formiga-leão cava uma armadilha e espera no fundo. Eu faço igual. Poço de areia. Paciência. Nhac."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. The ground is full of life. Roots, worms, beetles, me. A whole world you walk over without noticing.",
+        "pt_br": "{sound}. O chão tá cheio de vida. Raiz, minhoca, besouro, eu. Um mundo inteiro que você pisa sem perceber."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}~ I dug under the Villager's carrot patch. Every carrot sank a little! He's pulling them up deeper and deeper! Hehe!",
+        "pt_br": "{sound}~ Cavei debaixo da plantação de cenoura do aldeão. Cada cenoura afundou um pouco! Ele tá puxando cada vez mais fundo! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. I found a fossil while digging. An old bug, like me. Older than any tree around here. Hello, ancestor.",
+        "pt_br": "{sound}. Achei um fóssil cavando. Um inseto antigo, igual eu. Mais velho que qualquer árvore daqui. Oi, ancestral."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}! A new tunnel! Longer than the last one! It goes all the way to the river! ...Almost!",
+        "pt_br": "{sound}! Um túnel novo! Mais comprido que o último! Vai até o rio! ...Quase!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Tough shell, strong claws. Small, but I move mountains. One grain at a time.",
+        "pt_br": "{sound}. Carapaça resistente, garra forte. Pequen{s:o|a|e}, mas movo montanhas. Um grão de cada vez."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Birds overhead. I'm going underground until they leave. Tell me when, {trainer}.",
+        "pt_br": "{sound}. Pássaro lá em cima. Vou pra debaixo da terra até ir embora. Me avisa quando, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I dug a little tunnel right under your tent, {trainer}! So I can be close all night! Is that okay?",
+        "pt_br": "{sound}~ Cavei um tunelzinho bem debaixo da sua barraca, {trainer}! Pra ficar pertinho a noite toda! Tudo bem?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep it up and I'll dig a tunnel under your bed, {trainer}. A big one. You'll fall right in.",
+        "pt_br": "{sound}. Continua assim e eu cavo um túnel debaixo da sua cama, {trainer}. Um grande. Você vai cair direto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ It's raining! I dug us a dry little burrow! Come in, {trainer}! It's cozy!",
+        "pt_br": "{sound}~ Tá chovendo! Cavei uma tocazinha seca pra gente! Entra, {trainer}! É aconchegante!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Rain flooded my tunnels. All of them. Weeks of work. Don't talk to me today.",
+        "pt_br": "{sound}. A chuva inundou meus túneis. Todos. Semanas de trabalho. Não fala comigo hoje."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I dug a sand pit right in the Villager's path! He slid in up to his knees! Hehe! I helped him out. Eventually.",
+        "pt_br": "{sound}! Cavei um poço de areia bem no caminho do aldeão! Ele escorregou até os joelhos! Hehe! Ajudei ele a sair. Uma hora."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A little Pokémon was lost underground. I dug a tunnel straight to the surface for it. It saw the sky again.",
+        "pt_br": "{sound}. Um Pokémon pequeno tava perdido debaixo da terra. Cavei um túnel direto pra superfície. Ele viu o céu de novo."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Dig dig dig dig! Faster! Deeper! Wheee! I love the smell of fresh dirt!",
+        "pt_br": "{sound}! Cava cava cava cava! Mais rápido! Mais fundo! Uhuul! Amo o cheiro de terra fresca!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Everything ends up underground eventually. Leaves, bones, cities. I live where everything goes. It's not sad. It's just where things rest.",
+        "pt_br": "{sound}. Tudo vai parar debaixo da terra um dia. Folha, osso, cidade. Eu moro onde tudo vai. Não é triste. É só onde as coisas descansam."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Dry soil! Perfect for digging! Let's go, {trainer}!",
+        "pt_br": "{sound}! Terra seca! Perfeita pra cavar! Vamos, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}! Rain! My tunnels! They're flooding! Help me dig a drain, {trainer}!",
+        "pt_br": "{sound}! Chuva! Meus túneis! Tão inundando! Me ajuda a cavar um escoamento, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}~ Underground. Cool, quiet, safe. Nothing can snatch me from above here.",
+        "pt_br": "{sound}~ Debaixo da terra. Fresco, quieto, seguro. Nada me leva lá de cima aqui."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}! Sand everywhere! Perfect for sand traps! Let me set up a few!",
+        "pt_br": "{sound}! Areia pra todo lado! Perfeito pra armadilha de areia! Me deixa montar umas!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "biome": [
+          "desert",
+          "badlands",
+          "savanna"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Loose soil! Easy digging! Can I make a quick tunnel, {trainer}? A short one!",
+        "pt_br": "{sound}! Terra fofa! Fácil de cavar! Posso fazer um túnel rápido, {trainer}? Um curtinho!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Fire. Burns shells. Burns tunnels too, somehow. I'm going under. Wake me when it's out.",
+        "pt_br": "{sound}. Fogo. Queima carapaça. Queima túnel também, de algum jeito. Vou pra baixo. Me acorda quando apagar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "block": [
+          "campfire",
+          "fire",
+          "lava"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Claws ready! Where do I dig?",
+        "pt_br": "{sound}! Saí! Garras prontas! Onde eu cavo?"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} fell into my sand trap! Snap! Classic!",
+        "pt_br": "{sound}! {foe} caiu na minha armadilha de areia! Nhac! Clássico!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} flooded me out. My poor tunnels. I'll dig new ones. Deeper.",
+        "pt_br": "{sound}... {foe} me inundou. Meus pobres túneis. Vou cavar novos. Mais fundos."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... shell cracked, claws worn, {trainer}. Let me burrow in somewhere dry and rest.",
+        "pt_br": "{sound}... carapaça rachada, garras gastas, {trainer}. Me deixa me enterrar num lugar seco e descansar."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} is on our team. I know. I still dive underground every time {mate}'s shadow passes. Instinct.",
+        "pt_br": "{sound}. {mate} é do nosso time. Eu sei. Ainda me enfio debaixo da terra toda vez que a sombra de {mate} passa. Instinto."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ],
+        "mate_type": "flying"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}~ Small digger, big tunnels, loyal heart! I'll dig a path to anywhere you want to go, {trainer}!",
+        "pt_br": "{sound}~ Pequen{s:o|a|e} cavando, túnel grande, coração leal! Cavo um caminho pra onde você quiser ir, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "bug"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

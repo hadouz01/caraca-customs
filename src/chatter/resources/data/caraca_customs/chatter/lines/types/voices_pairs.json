@@ -1,0 +1,1559 @@
+{
+  "lines": [
+    {
+      "id": "dark_fairy_1",
+      "text": {
+        "en_us": "{sound}~ I'm sweet. Then I'm not. Then I'm sweet again. Keeping you guessing is half the fun, {trainer}.",
+        "pt_br": "{sound}~ Eu sou fof{s:o|a|e}. Depois não sou. Depois sou fof{s:o|a|e} de novo. Te deixar na dúvida é metade da graça, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dark_fairy_2",
+      "text": {
+        "en_us": "{sound}. My charm is a trick and my tricks are charming. Either way, I'm on your side.",
+        "pt_br": "{sound}. Meu charme é um truque e meus truques são charmosos. De um jeito ou de outro, eu tô do seu lado."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_psychic_1",
+      "text": {
+        "en_us": "{sound}. I hear the thoughts of the living and the whispers of the rest. Both say kind things about you, {trainer}.",
+        "pt_br": "{sound}. Eu ouço os pensamentos dos vivos e os sussurros do resto. Os dois falam coisas boas de você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_psychic_2",
+      "text": {
+        "en_us": "{sound}. I dreamed I was someone else, long ago. I'm not sure it was a dream.",
+        "pt_br": "{sound}. Sonhei que eu era outra pessoa, muito tempo atrás. Não tenho certeza se foi um sonho."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bug_fire_1",
+      "text": {
+        "en_us": "{sound}! A bug that burns! Birds won't touch me now! They'll have to find another snack!",
+        "pt_br": "{sound}! Um inseto que queima! Os pássaros não encostam mais em mim! Vão ter que achar outro lanche!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fire"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bug_fire_2",
+      "text": {
+        "en_us": "{sound}~ Other bugs fly toward the light. I am the light. Funny feeling.",
+        "pt_br": "{sound}~ Os outros insetos voam na direção da luz. Eu sou a luz. Sensação engraçada."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fire"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_fire_1",
+      "text": {
+        "en_us": "{sound}. My flame doesn't burn wood. It burns something else. Don't worry, {trainer}. Not yours.",
+        "pt_br": "{sound}. Minha chama não queima madeira. Ela queima outra coisa. Fica tranquil{t:o|a|e}, {trainer}. Não a sua."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fire"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_fire_2",
+      "text": {
+        "en_us": "{sound}~ A little flame floating in the dark. Travelers always follow it. Hehe. Not you, {trainer}. You're with me.",
+        "pt_br": "{sound}~ Uma chaminha flutuando no escuro. Os viajantes sempre seguem. Hehe. Você não, {trainer}. Você tá comigo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fire"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ghost_grass_1",
+      "text": {
+        "en_us": "{sound}. Old trees hold old spirits. I'm a bit of both. The forest listens when I hum.",
+        "pt_br": "{sound}. Árvores velhas guardam espíritos velhos. Eu sou um pouco dos dois. A floresta escuta quando eu cantarolo."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_ground_1",
+      "text": {
+        "en_us": "{sound}. Clay remembers who shaped it. I remember too. Maybe that's why I guard you, {trainer}.",
+        "pt_br": "{sound}. O barro lembra de quem o moldou. Eu também lembro. Talvez seja por isso que eu te protejo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_steel_1",
+      "text": {
+        "en_us": "{sound}. A blade with a soul. I choose who I cut and who I guard. I guard you, {trainer}.",
+        "pt_br": "{sound}. Uma lâmina com alma. Eu escolho quem eu corto e quem eu protejo. Eu protejo você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ghost_ice_1",
+      "text": {
+        "en_us": "{sound}~ Snow muffles every sound. In the silence, I'm almost visible. Almost.",
+        "pt_br": "{sound}~ A neve abafa todo som. No silêncio, eu fico quase visível. Quase."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "ice"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragons are old. Spirits are older. I'm both, {trainer}. Show some respect. ...Or a berry.",
+        "pt_br": "{sound}. Dragões são antigos. Espíritos são mais antigos. Eu sou os dois, {trainer}. Mais respeito. ...Ou uma fruta."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ghost_fighting_1",
+      "text": {
+        "en_us": "{sound}. My strikes pass through walls, but never through my foes. Nice trick, right, {trainer}?",
+        "pt_br": "{sound}. Meus golpes atravessam paredes, mas nunca atravessam meus inimigos. Truque bom, né, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ghost_water_1",
+      "text": {
+        "en_us": "{sound_long}. Sailors used to tell stories about me. They never told the part where I was lonely.",
+        "pt_br": "{sound_long}. Os marinheiros contavam histórias sobre mim. Nunca contavam a parte em que eu me sentia sozinh{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "water"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ghost_flying_1",
+      "text": {
+        "en_us": "{sound}~ I drift on the wind like a lost balloon. But you always know where to find me, {trainer}.",
+        "pt_br": "{sound}~ Eu flutuo no vento feito um balão perdido. Mas você sempre sabe onde me encontrar, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ghost_electric_1",
+      "text": {
+        "en_us": "{sound}! I hid inside that lamp! It blinked! Did you see it blink, {trainer}? Hehe!",
+        "pt_br": "{sound}! Me escondi dentro daquela lâmpada! Ela piscou! Viu ela piscar, {trainer}? Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "ghost",
+          "electric"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "bug_ghost_1",
+      "text": {
+        "en_us": "{sound}. Empty shell, full soul. Don't touch me, {trainer}. Trust me on that one.",
+        "pt_br": "{sound}. Casca vazia, alma cheia. Não encosta em mim, {trainer}. Confia em mim nessa."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "ghost"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_psychic_1",
+      "text": {
+        "en_us": "{sound}. I read their minds and they can't read mine. That's not fair. I like it that way.",
+        "pt_br": "{sound}. Eu leio a mente deles e eles não conseguem ler a minha. Não é justo. Eu gosto assim."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_ice_1",
+      "text": {
+        "en_us": "{sound}. Cold night, sharp claws, quiet steps. This is when I hunt best.",
+        "pt_br": "{sound}. Noite fria, garras afiadas, passos quietos. É nessa hora que eu caço melhor."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "ice"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_fire_1",
+      "text": {
+        "en_us": "{sound}. Fire in the dark. They see the flame, but not me. By then it's too late for them.",
+        "pt_br": "{sound}. Fogo no escuro. Eles veem a chama, mas não me veem. Quando veem, já é tarde demais."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fire"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "dark_water_1",
+      "text": {
+        "en_us": "{sound}. Deep water is where I'm from. Dark, cold, quiet. Everything up here is too bright and too loud.",
+        "pt_br": "{sound}. Eu venho das águas profundas. Escuras, frias, quietas. Tudo aqui em cima é claro demais e barulhento demais."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "water"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_rock_1",
+      "text": {
+        "en_us": "{sound}. Mountains shake when I walk. Let them. I'm not trying to be gentle.",
+        "pt_br": "{sound}. As montanhas tremem quando eu ando. Deixa tremer. Eu não tô tentando ser delicad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "rock"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "dark_steel_1",
+      "text": {
+        "en_us": "{sound}. Blades and shadows. I'm loyal to one thing at a time. Right now that's you, {trainer}.",
+        "pt_br": "{sound}. Lâminas e sombras. Eu sou leal a uma coisa de cada vez. Agora essa coisa é você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dark_flying_1",
+      "text": {
+        "en_us": "{sound}. A shiny thing fell out of a villager's pocket. In the dark. Right in front of me. Strange luck.",
+        "pt_br": "{sound}. Uma coisa brilhante caiu do bolso de um aldeão. No escuro. Bem na minha frente. Que sorte estranha."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "flying"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dark_grass_1",
+      "text": {
+        "en_us": "{sound}. A plant that hides in the shadows. Nobody suspects the bush, {trainer}. Hehe.",
+        "pt_br": "{sound}. Uma planta que se esconde nas sombras. Ninguém desconfia do arbusto, {trainer}. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "grass"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dark_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragons hoard treasure. Dark types hoard secrets. I hoard both. You're one of them, {trainer}.",
+        "pt_br": "{sound}. Dragões guardam tesouros. Tipos Sombrio guardam segredos. Eu guardo os dois. Você é um deles, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "dark_poison_1",
+      "text": {
+        "en_us": "{sound}. Poison and shadows. Most can't decide which to fear more. Hehe. I let them guess.",
+        "pt_br": "{sound}. Veneno e sombras. A maioria não consegue decidir do que ter mais medo. Hehe. Eu deixo eles adivinharem."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "poison"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "dark_fighting_1",
+      "text": {
+        "en_us": "{sound}. Rules are for fights you can afford to lose. I don't lose.",
+        "pt_br": "{sound}. Regras são pra lutas que dá pra perder. Eu não perco."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "dark_normal_1",
+      "text": {
+        "en_us": "{sound}. I look normal. That's the trick, {trainer}. Nobody watches the normal one.",
+        "pt_br": "{sound}. Eu pareço normal. Esse é o truque, {trainer}. Ninguém fica de olho no normal."
+      },
+      "when": {
+        "types_all": [
+          "dark",
+          "normal"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "poison_fairy_1",
+      "text": {
+        "en_us": "{sound}~ Pretty and poisonous. Admire me from right there, {trainer}. That's perfect. Hehe~",
+        "pt_br": "{sound}~ Bonit{s:o|a|e} e venenos{s:o|a|e}. Me admira daí mesmo, {trainer}. Perfeito. Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "poison_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragon pride and toxic water. Nothing that swims near me lasts.",
+        "pt_br": "{sound}. Orgulho de dragão e água tóxica. Nada que nade perto de mim dura muito."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "poison_water_1",
+      "text": {
+        "en_us": "{sound}. My spines drift with the current. Anything that bumps into them learns.",
+        "pt_br": "{sound}. Meus espinhos seguem a correnteza. Quem esbarra neles aprende."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_psychic_1",
+      "text": {
+        "en_us": "{sound}. I can tell which thoughts are toxic too. Yours aren't, {trainer}. That's rare.",
+        "pt_br": "{sound}. Eu sei quais pensamentos são tóxicos também. Os seus não são, {trainer}. Isso é raro."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "poison_fighting_1",
+      "text": {
+        "en_us": "{sound}! Venom in every hit! They feel the strike first, the poison later!",
+        "pt_br": "{sound}! Veneno em cada golpe! Eles sentem o golpe primeiro, o veneno depois!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "poison_flying_1",
+      "text": {
+        "en_us": "{sound}. I fly at night. Fewer eyes. Fewer screams when they see the fangs.",
+        "pt_br": "{sound}. Eu voo à noite. Menos olhos. Menos gritos quando eles veem as presas."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "flying"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_bug_1",
+      "text": {
+        "en_us": "{sound}. Bright colors mean \"don't eat me\". I wear mine proudly.",
+        "pt_br": "{sound}. Cores fortes querem dizer \"não me devore\". Eu uso as minhas com orgulho."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "poison_ground_1",
+      "text": {
+        "en_us": "{sound}! Horns, venom and solid earth. Nothing gets through all three!",
+        "pt_br": "{sound}! Chifres, veneno e terra firme! Nada passa pelos três!"
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "ground"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "poison_steel_1",
+      "text": {
+        "en_us": "{sound}. A steel shell full of venom. I'm a walking warning sign.",
+        "pt_br": "{sound}. Uma casca de aço cheia de veneno. Eu sou uma placa de aviso que anda."
+      },
+      "when": {
+        "types_all": [
+          "poison",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fire_water_1",
+      "text": {
+        "en_us": "{sound}. Fire and water in one body. Everyone says that's impossible. I'm right here.",
+        "pt_br": "{sound}. Fogo e água num corpo só. Todo mundo diz que é impossível. Tô bem aqui."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "water"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fire_steel_1",
+      "text": {
+        "en_us": "{sound}. A forge burns inside me. Give me time and I'll make anything strong.",
+        "pt_br": "{sound}. Tem uma forja queimando dentro de mim. Me dá tempo e eu deixo qualquer coisa forte."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fire_fighting_1",
+      "text": {
+        "en_us": "{sound}! Burning strikes! Every hit is a little sunrise!",
+        "pt_br": "{sound}! Golpes em chamas! Cada golpe é um pequeno nascer do sol!"
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fire_ground_1",
+      "text": {
+        "en_us": "{sound}. Magma moves slowly. But nothing stops it. That's how I fight.",
+        "pt_br": "{sound}. Magma anda devagar. Mas nada para ele. É assim que eu luto."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "ground"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fire_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragon fire is the oldest kind. It was burning before there were forests.",
+        "pt_br": "{sound}. Fogo de dragão é o mais antigo. Já queimava antes de existirem florestas."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fire_psychic_1",
+      "text": {
+        "en_us": "{sound}. I can see the future in flames, {trainer}. Tonight it shows a quiet camp. Good.",
+        "pt_br": "{sound}. Eu vejo o futuro nas chamas, {trainer}. Hoje elas mostram um acampamento tranquilo. Ótimo."
+      },
+      "when": {
+        "types_all": [
+          "fire",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_electric_1",
+      "text": {
+        "en_us": "{sound}! Rain AND lightning! I'm both of them at once! Best weather ever!",
+        "pt_br": "{sound}! Chuva E raio! Eu sou os dois ao mesmo tempo! Melhor clima de todos!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "electric"
+        ],
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "water_steel_1",
+      "text": {
+        "en_us": "{sound}. Steel in water rusts if it stands still. So I never stand still.",
+        "pt_br": "{sound}. Aço na água enferruja se ficar parado. Então eu nunca fico parad{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "steel"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "water_fairy_1",
+      "text": {
+        "en_us": "{sound}~ Bubbles that sparkle! Catch one, {trainer}! Make a wish when it pops!",
+        "pt_br": "{sound}~ Bolhas que brilham! Tenta alcançar uma, {trainer}! Faz um pedido quando ela estourar!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "water_dragon_1",
+      "text": {
+        "en_us": "{sound}. The sea is older than any kingdom. So is my bloodline. We get along.",
+        "pt_br": "{sound}. O mar é mais velho que qualquer reino. Minha linhagem também. A gente se entende."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_ice_1",
+      "text": {
+        "en_us": "{sound}. Water in the morning, ice by night. I can be whatever the cold asks.",
+        "pt_br": "{sound}. Água de manhã, gelo à noite. Eu posso ser o que o frio pedir."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "ice"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_psychic_1",
+      "text": {
+        "en_us": "{sound}... still water, still mind. Sit by the lake with me, {trainer}. Don't think. Just look.",
+        "pt_br": "{sound}... água parada, mente parada. Senta na beira do lago comigo, {trainer}. Não pensa. Só olha."
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_flying_1",
+      "text": {
+        "en_us": "{sound}! Sky above, sea below, and me in between! Best of both!",
+        "pt_br": "{sound}! Céu em cima, mar embaixo, e eu no meio! O melhor dos dois!"
+      },
+      "when": {
+        "types_all": [
+          "water",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "grass_fairy_1",
+      "text": {
+        "en_us": "{sound}~ Every flower I pass blooms a little brighter. Shall I pass by all of them, {trainer}?",
+        "pt_br": "{sound}~ Toda flor por onde eu passo desabrocha um pouco mais. Passo por todas elas, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "grass_fighting_1",
+      "text": {
+        "en_us": "{sound}! Roots for balance, leaves for speed, and a strong body for everything else!",
+        "pt_br": "{sound}! Raízes pro equilíbrio, folhas pra velocidade e um corpo forte pro resto!"
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "grass_steel_1",
+      "text": {
+        "en_us": "{sound}. Iron thorns grow slowly. Then they never stop.",
+        "pt_br": "{sound}. Espinhos de ferro crescem devagar. Depois nunca param."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_dragon_1",
+      "text": {
+        "en_us": "{sound}. A dragon that grows like an old tree. Slow, wide, unbreakable.",
+        "pt_br": "{sound}. Um dragão que cresce feito árvore velha. Devagar, largo, inquebrável."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "grass_ice_1",
+      "text": {
+        "en_us": "{sound}~ Snow on my branches. Other plants sleep through winter. I'm at my best in it.",
+        "pt_br": "{sound}~ Neve nos meus galhos. As outras plantas dormem no inverno. Eu fico no meu melhor nele."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "ice"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_psychic_1",
+      "text": {
+        "en_us": "{sound}. Trees think very slow thoughts. I listen to them. They like you, {trainer}.",
+        "pt_br": "{sound}. As árvores pensam pensamentos bem lentos. Eu escuto elas. Elas gostam de você, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "grass",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "electric_fairy_1",
+      "text": {
+        "en_us": "{sound}~ My sparks come out sparkly! Tiny shocks, but cute ones! Want one, {trainer}?",
+        "pt_br": "{sound}~ Minhas faíscas saem brilhantes! Choquinhos, mas fofos! Quer um, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "electric_flying_1",
+      "text": {
+        "en_us": "{sound}! I want to fly into that storm and come out twice as bright!",
+        "pt_br": "{sound}! Quero voar pra dentro daquela tempestade e sair com o dobro do brilho!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "flying"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "electric_dragon_1",
+      "text": {
+        "en_us": "{sound}. Thunder rolls before I roar. The sky announces me.",
+        "pt_br": "{sound}. O trovão ecoa antes do meu rugido. O céu me anuncia."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ice_psychic_1",
+      "text": {
+        "en_us": "{sound}. Cold thoughts are clear thoughts. I can see right through you, {trainer}. You're fine. Relax.",
+        "pt_br": "{sound}. Pensamentos frios são pensamentos claros. Eu enxergo através de você, {trainer}. Tá tudo bem. Relaxa."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_steel_1",
+      "text": {
+        "en_us": "{sound}. Frost on steel. Cold all the way through. Nothing gets in.",
+        "pt_br": "{sound}. Geada sobre aço. Frio de ponta a ponta. Nada entra."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "steel"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragons hate the cold. I am the cold. Think about that, {trainer}.",
+        "pt_br": "{sound}. Dragões odeiam o frio. Eu sou o frio. Pensa nisso, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "dragon"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "ice_bug_1",
+      "text": {
+        "en_us": "{sound}~ Tiny frost flakes on my body. I'm as small as a snowflake and twice as pretty!",
+        "pt_br": "{sound}~ Floquinhos de geada no meu corpo. Sou pequen{s:o|a|e} feito um floco de neve e duas vezes mais bonit{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "bug"
+        ],
+        "weather": "snow"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ice_ground_1",
+      "text": {
+        "en_us": "{sound}. Frozen ground, thick fur, slow steps. Winter is my season.",
+        "pt_br": "{sound}. Chão congelado, pelo grosso, passos lentos. O inverno é a minha estação."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "ground"
+        ],
+        "climate": "cold"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ice_rock_1",
+      "text": {
+        "en_us": "{sound}. I'm a glacier that walks. Patient and very, very cold.",
+        "pt_br": "{sound}. Eu sou uma geleira que anda. Paciente e muito, muito fri{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "ice",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fighting_psychic_1",
+      "text": {
+        "en_us": "{sound}. Mind and body as one. I know where I'll strike before my body does.",
+        "pt_br": "{sound}. Mente e corpo como um só. Eu sei onde vou golpear antes do meu corpo saber."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fighting_steel_1",
+      "text": {
+        "en_us": "{sound}. Steady stance, steel will. I protect what's behind me. You're behind me, {trainer}.",
+        "pt_br": "{sound}. Postura firme, vontade de aço. Eu protejo o que tá atrás de mim. Você tá atrás de mim, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "steel"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fighting_fairy_1",
+      "text": {
+        "en_us": "{sound}! Cute AND strong! The cuteness is a trap. The strike is real.",
+        "pt_br": "{sound}! Fofura E força! A fofura é uma armadilha. O golpe é de verdade."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fighting_bug_1",
+      "text": {
+        "en_us": "{sound}! Horn up! A bug with a big push! Nothing moves me back!",
+        "pt_br": "{sound}! Chifre pra cima! Um inseto que empurra forte! Nada me faz recuar!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "bug"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fighting_flying_1",
+      "text": {
+        "en_us": "{sound}! I dive from the sky and strike on the way down! Nobody sees it coming!",
+        "pt_br": "{sound}! Eu mergulho do céu e golpeio na descida! Ninguém vê chegando!"
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fighting_dragon_1",
+      "text": {
+        "en_us": "{sound}. My scales clash like a drum before battle. Hear that? I'm ready.",
+        "pt_br": "{sound}. Minhas escamas batem feito tambor antes da batalha. Ouviu? Tô pront{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "fighting",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "psychic_steel_1",
+      "text": {
+        "en_us": "{sound}. Metal and mind. I calculate every step. You can rely on me, {trainer}.",
+        "pt_br": "{sound}. Metal e mente. Eu calculo cada passo. Pode contar comigo, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "steel"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "psychic_flying_1",
+      "text": {
+        "en_us": "{sound}. From high above, I can feel every mind on the road. All quiet. Keep going.",
+        "pt_br": "{sound}. Lá de cima, eu sinto todas as mentes na estrada. Tudo quieto. Pode seguir."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "psychic_dragon_1",
+      "text": {
+        "en_us": "{sound}. Ancient minds sleep in my blood. Sometimes they dream through me.",
+        "pt_br": "{sound}. Mentes antigas dormem no meu sangue. Às vezes elas sonham através de mim."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "psychic_normal_1",
+      "text": {
+        "en_us": "{sound}. I think about everything twice. Once normally, once strangely. The strange way is usually right.",
+        "pt_br": "{sound}. Eu penso em tudo duas vezes. Uma do jeito normal, outra do jeito estranho. O estranho costuma estar certo."
+      },
+      "when": {
+        "types_all": [
+          "psychic",
+          "normal"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "steel_fairy_1",
+      "text": {
+        "en_us": "{sound}~ Pretty on the outside, really heavy on the inside! Want to see what I can lift, {trainer}?",
+        "pt_br": "{sound}~ Bonit{s:o|a|e} por fora, pesad{s:o|a|e} de verdade por dentro! Quer ver o que eu consigo levantar, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "steel_dragon_1",
+      "text": {
+        "en_us": "{sound}. Dragon scales over steel plates. Few things in this world can scratch me.",
+        "pt_br": "{sound}. Escamas de dragão sobre placas de aço. Poucas coisas neste mundo conseguem me arranhar."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "steel_rock_1",
+      "text": {
+        "en_us": "{sound}. Stone and iron. If you ever need a wall, {trainer}, I'm the wall.",
+        "pt_br": "{sound}. Pedra e ferro. Se um dia você precisar de uma muralha, {trainer}, eu sou a muralha."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "rock"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "steel_ground_1",
+      "text": {
+        "en_us": "{sound}. Down here I can feel every ore vein. Iron, gold, copper. Want me to dig, {trainer}?",
+        "pt_br": "{sound}. Aqui embaixo eu sinto cada veio de minério. Ferro, ouro, cobre. Quer que eu cave, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "ground"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "steel_flying_1",
+      "text": {
+        "en_us": "{sound}. Steel feathers cut the wind. And anything else, if needed.",
+        "pt_br": "{sound}. Penas de aço cortam o vento. E qualquer outra coisa, se precisar."
+      },
+      "when": {
+        "types_all": [
+          "steel",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rock_flying_1",
+      "text": {
+        "en_us": "{sound}. Ancient wings. The sky remembers my kind from long ago.",
+        "pt_br": "{sound}. Asas antigas. O céu lembra da minha espécie de muito tempo atrás."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "rock_water_1",
+      "text": {
+        "en_us": "{sound}. The sea shaped me for a very long time. I don't rush. The sea never did.",
+        "pt_br": "{sound}. O mar me moldou por muito, muito tempo. Eu não tenho pressa. O mar nunca teve."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rock_bug_1",
+      "text": {
+        "en_us": "{sound}. My shell is older than mountains. Bugs like me were here before almost everyone. Remember that.",
+        "pt_br": "{sound}. Minha carapaça é mais velha que as montanhas. Insetos como eu estavam aqui antes de quase todo mundo. Lembra disso."
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "bug"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rock_fairy_1",
+      "text": {
+        "en_us": "{sound}~ I'm a gem! A real one! Shiny, tough and lucky. Keep me close, {trainer}!",
+        "pt_br": "{sound}~ Eu sou uma joia! Uma de verdade! Brilhante, resistente e da sorte. Me mantém por perto, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "rock",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "ground_flying_1",
+      "text": {
+        "en_us": "{sound}! I dig AND I fly. Nothing can hide from me, up or down!",
+        "pt_br": "{sound}! Eu cavo E voo. Nada se esconde de mim, nem em cima nem embaixo!"
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "ground_dragon_1",
+      "text": {
+        "en_us": "{sound}. Sand in the wind and a dragon inside it. They never see me until I'm there.",
+        "pt_br": "{sound}. Areia no vento e um dragão dentro dela. Eles nunca me veem até eu estar lá."
+      },
+      "when": {
+        "types_all": [
+          "ground",
+          "dragon"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "normal_fairy_1",
+      "text": {
+        "en_us": "{sound}~ I'm simple, and a little magic. That's the best kind of friend, {trainer}!",
+        "pt_br": "{sound}~ Eu sou simples, e um pouquinho mágic{s:o|a|e}. Esse é o melhor tipo de amigo, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "normal_fighting_1",
+      "text": {
+        "en_us": "{sound}. No tricks. Just strength. Simple and honest.",
+        "pt_br": "{sound}. Sem truques. Só força. Simples e honest{s:o|a|e}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "dragon_fairy_1",
+      "text": {
+        "en_us": "{sound}~ A dragon that fairies can't hurt. Everyone's confused. I love it.",
+        "pt_br": "{sound}~ Um dragão que as fadas não conseguem machucar. Todo mundo fica confuso. Eu adoro."
+      },
+      "when": {
+        "types_all": [
+          "dragon",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "bug_electric_1",
+      "text": {
+        "en_us": "{sound}! I buzz AND I zap! Bzzt-bzzz! I'm a tiny thunderstorm, {trainer}!",
+        "pt_br": "{sound}! Eu zumbo E dou choque! Bzzt-bzzz! Eu sou uma tempestadezinha, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "electric"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bug_psychic_1",
+      "text": {
+        "en_us": "{sound}. Small body, big mind. I can hear my whole swarm thinking from far away.",
+        "pt_br": "{sound}. Corpo pequeno, mente grande. Consigo ouvir meu enxame inteiro pensando de longe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "bug_water_1",
+      "text": {
+        "en_us": "{sound}~ I skate across the pond and never sink. Light steps, light heart.",
+        "pt_br": "{sound}~ Eu deslizo pelo lago e nunca afundo. Passos leves, coração leve."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "water"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bug_fairy_1",
+      "text": {
+        "en_us": "{sound}~ Pollen and sparkles everywhere I go! Flowers love me. Do you, {trainer}? Hehe~",
+        "pt_br": "{sound}~ Pólen e brilho por onde eu passo! As flores me amam. E você, {trainer}? Hehe~"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "fairy"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "bug_grass_1",
+      "text": {
+        "en_us": "{sound}. Mushrooms on my back, roots in my thoughts. I'm part forest now.",
+        "pt_br": "{sound}. Cogumelos nas costas, raízes nos pensamentos. Agora eu sou parte da floresta."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "grass"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

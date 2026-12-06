@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}. A bug in the shadows. Fast, sharp, silent. You won't see me until I'm already gone.",
+        "pt_br": "{sound}. Um inseto nas sombras. Rápid{s:o|a|e}, afiad{s:o|a|e}, silencios{s:o|a|e}. Você não me vê até eu já ter ido."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Grass, Ground, Ghost and Dark barely touch me. Psychics can't touch me at all.",
+        "pt_br": "{sound}. Planta, Terrestre, Fantasma e Sombrio mal me atingem. Os Psíquicos nem encostam."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Fire, Flying, Rock and Fairy. Burned, snatched, crushed or sparkled away. Fairy hurts the most. Four times.",
+        "pt_br": "{sound}. Fogo, Voador, Pedra e Fada. Queimad{s:o|a|e}, levad{s:o|a|e}, esmagad{s:o|a|e} ou apagad{s:o|a|e} no brilho. Fada dói mais. Quatro vezes."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. I spin webs in dark corners. Sticky, invisible, patient. Things walk in. They don't walk out.",
+        "pt_br": "{sound}. Faço teia em canto escuro. Grudenta, invisível, paciente. As coisas entram. Não saem."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Pests, people call us. Vermin. They're right. We survive everything. They're the ones who should worry.",
+        "pt_br": "{sound}. Praga, as pessoas chamam a gente. Peste. Tão certas. A gente sobrevive a tudo. Elas é que deviam se preocupar."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. I spun a web across the Villager's doorway at night. He walked right into it at dawn. Hehe. He's still picking it off.",
+        "pt_br": "{sound}. Fiz uma teia na porta do aldeão à noite. Ele passou direto nela no amanhecer. Hehe. Ainda tá tirando."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}. Pretty butterflies get admired. Dark bugs get stepped on. I've stopped caring. Mostly.",
+        "pt_br": "{sound}. Borboleta bonita é admirada. Inseto sombrio é pisado. Parei de ligar. Quase."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Eight eyes in the dark. All of them watching you, {trainer}. Making sure nothing else does.",
+        "pt_br": "{sound}. Oito olhos no escuro. Todos olhando você, {trainer}. Garantindo que mais nada olhe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Black shell, sharp fangs, silent steps. The thing under the bed is usually me. Hello.",
+        "pt_br": "{sound}. Carapaça preta, presa afiada, passo silencioso. A coisa debaixo da cama geralmente sou eu. Oi."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Psychics try to read me and find only hunger. Then they find my fangs. Hehe.",
+        "pt_br": "{sound}. Os Psíquicos tentam me ler e só acham fome. Depois acham minhas presas. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. Nobody wants a dark bug around. You do, {trainer}. Every day. I don't understand you. I'm glad anyway.",
+        "pt_br": "{sound}. Ninguém quer um inseto sombrio por perto. Você quer, {trainer}. Todo dia. Não te entendo. Fico feliz mesmo assim."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Keep this up, {trainer}, and you'll find webs in your boots every morning. Every. Single. Morning.",
+        "pt_br": "{sound}. Continua assim, {trainer}, e você vai achar teia na bota toda manhã. Toda. Santa. Manhã."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. I spun webs around your tent last night. Anything that crawled close got stuck. You slept fine.",
+        "pt_br": "{sound}. Fiz teia em volta da sua barraca ontem à noite. O que chegou rastejando ficou preso. Você dormiu bem."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Someone broke my web. Again. Three hours of work. Gone. Don't talk to me.",
+        "pt_br": "{sound}. Alguém quebrou minha teia. De novo. Três horas de trabalho. Foi. Não fala comigo."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}. I hid in the Villager's boot. When he put it on... Hehe. He hasn't worn boots since.",
+        "pt_br": "{sound}. Me escondi na bota do aldeão. Quando ele calçou... Hehe. Ele não usa bota desde então."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A small Pokémon got tangled in an old web. Not mine. I cut it free. Then I left before it saw me.",
+        "pt_br": "{sound}. Um Pokémon pequeno se enroscou numa teia velha. Não era minha. Soltei. Depois fui embora antes de ele me ver."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Skitter! Strike! Skitter! Web! Night hunt, {trainer}! Let's go!",
+        "pt_br": "{sound}! Corre! Ataca! Corre! Teia! Caça noturna, {trainer}! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Bugs were here before everything. We'll be here after everything. Kings fall. Cities crumble. We crawl on.",
+        "pt_br": "{sound}. Inseto tava aqui antes de tudo. Vai tá aqui depois de tudo. Reis caem. Cidades desmoronam. A gente continua rastejando."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}~ Night. Webs shining with dew. Eyes glowing. My hours.",
+        "pt_br": "{sound}~ Noite. Teia brilhando de orvalho. Olhos acesos. Minhas horas."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Bright sun. Everyone sees me. Birds see me. I'm going under a rock. Wake me at dusk.",
+        "pt_br": "{sound}. Sol forte. Todo mundo me vê. Os pássaros me veem. Vou pra debaixo de uma pedra. Me acorda no anoitecer."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "weather": "clear",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}. No moon. Pitch black. My webs are invisible. My eyes are not. Hehe.",
+        "pt_br": "{sound}. Sem lua. Breu. Minhas teias tão invisíveis. Meus olhos não. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "moon": "new",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Dark woods. Damp air. Perfect for webs. I'll set up a few. Don't walk into them, {trainer}.",
+        "pt_br": "{sound}. Mata escura. Ar úmido. Perfeito pra teia. Vou montar umas. Não entra nelas, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "biome": [
+          "dark_forest",
+          "swamp",
+          "spooky"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}~ Underground. Dark corners everywhere. So many places for webs. Home.",
+        "pt_br": "{sound}~ Debaixo da terra. Canto escuro pra todo lado. Tanto lugar pra teia. Casa."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. A village. Barns. Cellars. Dark corners. They won't notice a few webs. Hehe.",
+        "pt_br": "{sound}. Uma vila. Celeiro. Porão. Canto escuro. Não vão notar umas teias. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "near": "village"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}. Out. Fangs ready. Eyes open.",
+        "pt_br": "{sound}. Saí. Presas prontas. Olhos abertos."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}. {foe} walked into my web. They always do.",
+        "pt_br": "{sound}. {foe} entrou na minha teia. Sempre entram."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} sparkled at me. A fairy. Four times the pain. I hate fairies.",
+        "pt_br": "{sound}... {foe} brilhou pra mim. Uma fada. Quatro vezes a dor. Odeio fada."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... legs hurt, {trainer}. Don't fuss. A dark corner and quiet. I'll mend.",
+        "pt_br": "{sound}... as pernas doem, {trainer}. Não faz alvoroço. Um canto escuro e silêncio. Eu me recupero."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. {mate} keeps trying to make me sparkle. I'm a dark bug. I don't sparkle. ...Stop smiling, {mate}.",
+        "pt_br": "{sound}. {mate} vive tentando me fazer brilhar. Sou um inseto sombrio. Não brilho. ...Para de sorrir, {mate}."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ],
+        "mate_type": "fairy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. A dark bug in a dark corner, watching over you, {trainer}. Nobody else will. I will. Always.",
+        "pt_br": "{sound}. Um inseto sombrio num canto escuro, te vigiando, {trainer}. Ninguém mais vai fazer isso. Eu vou. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "bug",
+          "dark"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

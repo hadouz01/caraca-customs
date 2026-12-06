@@ -1,0 +1,95 @@
+{
+  "category": "explanation",
+  "group": "dimensions",
+  "tier": "novice",
+  "subject": [
+    "minecraft:ender_eye",
+    "minecraft:end_portal_frame"
+  ],
+  "order": 2,
+  "title": {
+    "en_us": "Going to the End",
+    "pt_br": "Como Ir para o End"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "The End is reached through a portal hidden in a **stronghold**, deep underground. **Eyes of Ender** find it and open it.",
+        "pt_br": "O End é alcançado por um portal escondido numa **fortaleza**, bem no subsolo. Os **Olhos do Ender** encontram e abrem ele."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:blaze_rod"
+      ],
+      "title": {
+        "en_us": "1. Blaze rods",
+        "pt_br": "1. Varas de Blaze"
+      },
+      "text": {
+        "en_us": "Dropped by Blazes in Nether fortresses. Each rod makes 2 blaze powder.",
+        "pt_br": "Caem dos Blazes nas fortalezas do Nether. Cada vara faz 2 pós de blaze."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:ender_pearl"
+      ],
+      "title": {
+        "en_us": "2. Ender pearls",
+        "pt_br": "2. Pérolas de Ender"
+      },
+      "text": {
+        "en_us": "Dropped by Endermen, the tall black mobs. Don't look at their eyes unless you're ready to fight. Cleric villagers and Piglin bartering can give them too.",
+        "pt_br": "Caem dos Endermen, os mobs pretos e altos. Não olhe nos olhos deles a não ser que esteja pronto para lutar. Aldeões clérigos e as trocas com Piglins também podem dar."
+      }
+    },
+    {
+      "type": "entry",
+      "items": [
+        "minecraft:ender_eye"
+      ],
+      "title": {
+        "en_us": "3. Eyes of Ender",
+        "pt_br": "3. Olhos do Ender"
+      },
+      "text": {
+        "en_us": "1 blaze powder + 1 ender pearl. Make around 15: the portal needs up to 12 and thrown eyes sometimes break.",
+        "pt_br": "1 pó de blaze + 1 pérola de ender. Faça uns 15: o portal precisa de até 12 e olhos jogados às vezes quebram."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "recipe",
+      "results": [
+        "minecraft:blaze_powder",
+        "minecraft:ender_eye"
+      ]
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "Finding the portal",
+        "pt_br": "Achando o portal"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "• Right click with an eye to throw it: it flies towards the stronghold. Follow it and throw again until it goes down.\n• Dig down there and look for the room with the portal frame.\n• Put an eye on every empty frame block and the portal opens.\n• Jumping in takes you to the Ender Dragon. The way back only opens after beating it, or by dying.",
+        "pt_br": "• Clique com o botão direito com um olho para jogar: ele voa na direção da fortaleza. Siga e jogue de novo até ele descer.\n• Cave ali e procure a sala com a moldura do portal.\n• Coloque um olho em cada bloco vazio da moldura e o portal abre.\n• Pular nele leva até o Dragão do Ender. A volta só abre depois de vencê-lo, ou morrendo."
+      }
+    }
+  ]
+}

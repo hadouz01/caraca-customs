@@ -1,0 +1,508 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Good morning! Good morning! Good morning! I'll keep saying it until you answer, {trainer}!",
+        "pt_br": "{sound}! Bom dia! Bom dia! Bom dia! Vou continuar falando até você responder, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Plain feathers, sharp eyes. I see the worm before the worm sees me.",
+        "pt_br": "{sound}. Penas simples, olhos afiados. Eu vejo a minhoca antes da minhoca me ver."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. I'm a common bird. Every route has one of me. That means I know every route, {trainer}.",
+        "pt_br": "{sound}. Sou um pássaro comum. Toda rota tem um de mim. Isso quer dizer que eu conheço toda rota, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Electric, Ice and Rock types. Three ways to fall out of the sky. I avoid all three.",
+        "pt_br": "{sound}. Tipos Elétrico, Gelo e Pedra. Três jeitos de cair do céu. Eu evito os três."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}~ I stole a seed from that Villager's farm. Just one! He has plenty! Tweet!",
+        "pt_br": "{sound}~ Roubei uma semente da fazenda daquele aldeão. Só uma! Ele tem várias! Piu!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}. Ghost moves pass through me and the ground can't reach me. A plain bird with good luck.",
+        "pt_br": "{sound}. Golpes Fantasma passam por mim e o chão não me alcança. Um pássaro comum com sorte."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! Something shiny over there! I need to check! Birds have to check shiny things!",
+        "pt_br": "{sound}! Uma coisa brilhante ali! Preciso conferir! Pássaro tem que conferir coisa brilhante!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}. Fastest messenger on the route. Give me a letter, I'll deliver it. ...If I could carry letters. Which I can't.",
+        "pt_br": "{sound}. Mensageiro mais rápido da rota. Me dá uma carta, eu entrego. ...Se eu conseguisse carregar cartas. Que eu não consigo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. I sing at dawn so the world knows it's time to wake up. Nobody asked. It's my job anyway.",
+        "pt_br": "{sound}. Eu canto no amanhecer pro mundo saber que é hora de acordar. Ninguém pediu. É meu trabalho mesmo assim."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}! A bug! Over there! No, gone! Another one! Gone! This is the best game!",
+        "pt_br": "{sound}! Um inseto! Ali! Não, sumiu! Outro! Sumiu! Esse é o melhor jogo!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}~ I perched on your shoulder all afternoon, {trainer}. Best perch in the world. I'm keeping it.",
+        "pt_br": "{sound}~ Fiquei empoleirad{s:o|a|e} no seu ombro a tarde toda, {trainer}. Melhor poleiro do mundo. Vou ficar com ele."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Common bird, common treatment. I get it. Doesn't mean I like it, {trainer}.",
+        "pt_br": "{sound}. Pássaro comum, tratamento comum. Eu entendo. Não quer dizer que eu goste, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}~ I fluffed up my feathers so you'd have somewhere warm to put your cold hands. Go ahead, {trainer}!",
+        "pt_br": "{sound}~ Arrepiei as penas pra você ter onde esquentar as mãos frias. Pode pôr, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Stop whistling at me. I'm not a pet bird. I'm a Pokémon bird. Big difference.",
+        "pt_br": "{sound}. Para de assobiar pra mim. Não sou passarinho de estimação. Sou um pássaro Pokémon. Grande diferença."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I copied the Villager's \"hrrm\" so well his friend answered me! Hehe!",
+        "pt_br": "{sound}! Imitei o \"hmm\" do aldeão tão bem que o amigo dele me respondeu! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. A chick fell out of the nest back there. I lifted it back up. Took three tries. Worth it.",
+        "pt_br": "{sound}. Um filhote caiu do ninho lá atrás. Coloquei de volta. Levou três tentativas. Valeu a pena."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Flap flap flap! Faster! Higher! Race me to that tree, {trainer}! You lose!",
+        "pt_br": "{sound}! Bate, bate, bate! Mais rápido! Mais alto! Aposta corrida até aquela árvore, {trainer}! Você perdeu!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Millions of birds like me. Same feathers, same song. And still, you picked me. Why me, {trainer}?",
+        "pt_br": "{sound}. Milhões de pássaros como eu. Mesmas penas, mesmo canto. E mesmo assim você me escolheu. Por que eu, {trainer}?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Dawn! Sing with me! Tweet tweeeet! ...You're not singing, {trainer}!",
+        "pt_br": "{sound}! Amanhecer! Canta comigo! Piu piiiu! ...Você não tá cantando, {trainer}!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Soaked feathers. Can't fly well. Hate it. Let's sit under a tree.",
+        "pt_br": "{sound}. Penas encharcadas. Não consigo voar direito. Odeio. Vamos sentar debaixo de uma árvore."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Blue sky! Warm wind! I'm going up! Just for a minute! Maybe two!",
+        "pt_br": "{sound}! Céu azul! Vento quente! Vou subir! Só um minutinho! Talvez dois!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. Birds sleep at night. I'll tuck my head under my wing. Wake me if anything happens, {trainer}.",
+        "pt_br": "{sound}. Pássaro dorme à noite. Vou enfiar a cabeça debaixo da asa. Me acorda se acontecer alguma coisa, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}! Open fields! Seeds everywhere! Bugs everywhere! This is a buffet!",
+        "pt_br": "{sound}! Campo aberto! Semente pra todo lado! Inseto pra todo lado! Isso é um bufê!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "biome": [
+          "plains",
+          "meadow"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. No sky down here. My wings feel useless. Let's get back to the surface soon.",
+        "pt_br": "{sound}. Sem céu aqui embaixo. Minhas asas se sentem inúteis. Vamos voltar pra superfície logo."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "place": "underground"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Sky! Wind! Hello, world! Tweet!",
+        "pt_br": "{sound}! Saí! Céu! Vento! Olá, mundo! Piu!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} lost to a common bird! Write that down! Somebody write that down!",
+        "pt_br": "{sound}! {foe} perdeu pra um pássaro comum! Anota isso! Alguém anota isso!"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} knocked me out of the air. My feathers are all ruffled. Give me a minute.",
+        "pt_br": "{sound}... {foe} me derrubou do ar. Minhas penas tão todas bagunçadas. Me dá um minuto."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... can't fly, {trainer}. Can barely hop. Carry me a little?",
+        "pt_br": "{sound}... não consigo voar, {trainer}. Mal consigo pular. Me carrega um pouco?"
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}. Another bird! Hello! ...It didn't answer. Rude. Or it doesn't speak Pokémon.",
+        "pt_br": "{sound}. Outro pássaro! Oi! ...Não respondeu. Mal-educado. Ou não fala Pokémon."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ],
+        "near": [
+          "chicken",
+          "parrot"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Simple bird, simple song, big sky. That's enough for me.",
+        "pt_br": "{sound}. Pássaro simples, canto simples, céu grande. Isso me basta."
+      },
+      "when": {
+        "types_all": [
+          "normal",
+          "flying"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

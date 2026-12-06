@@ -1,0 +1,504 @@
+{
+  "lines": [
+    {
+      "id": "p01",
+      "text": {
+        "en_us": "{sound}! Thunder punches! Lightning kicks! My fists hit like a storm!",
+        "pt_br": "{sound}! Soco do trovão! Chute do relâmpago! Meus punhos batem feito tempestade!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p02",
+      "text": {
+        "en_us": "{sound}. Steel, Flying, Rock, Bug, Dark and Electric. My sparks and fists handle them all.",
+        "pt_br": "{sound}. Aço, Voador, Pedra, Inseto, Sombrio e Elétrico. Minhas faíscas e punhos dão conta de todos."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p03",
+      "text": {
+        "en_us": "{sound}. Ground, Psychic and Fairy. One eats my sparks, the others don't care how hard I hit.",
+        "pt_br": "{sound}. Terrestre, Psíquico e Fada. Um come minhas faíscas, os outros não ligam pro quanto eu bato."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p04",
+      "text": {
+        "en_us": "{sound}. Every punch charges me a little. The more I fight, the more I spark. It's a good loop.",
+        "pt_br": "{sound}. Cada soco me carrega um pouco. Quanto mais eu luto, mais eu faísco. É um ciclo bom."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p05",
+      "text": {
+        "en_us": "{sound}. Speed and power. Lightning is fast. Fists are strong. I train to be both at once.",
+        "pt_br": "{sound}. Velocidade e força. O raio é rápido. O punho é forte. Treino pra ser os dois ao mesmo tempo."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p06",
+      "text": {
+        "en_us": "{sound}! A hundred lightning-fast jabs! Count them, {trainer}! ...You can't! Too fast! Hehe!",
+        "pt_br": "{sound}! Cem socos na velocidade do raio! Conta, {trainer}! ...Não dá! Rápido demais! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p07",
+      "text": {
+        "en_us": "{sound}! My muscles twitch with electricity before a fight! That's how I know I'm ready!",
+        "pt_br": "{sound}! Meus músculos tremem de eletricidade antes de uma luta! É assim que eu sei que tô pront{s:o|a|e}!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p08",
+      "text": {
+        "en_us": "{sound}~ I punched a tree and it got singed. Oops. My fists are very charged today.",
+        "pt_br": "{sound}~ Soquei uma árvore e ela ficou chamuscada. Ops. Meus punhos tão muito carregados hoje."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p09",
+      "text": {
+        "en_us": "{sound}. Respect your opponent, then shock them. In that order. Always.",
+        "pt_br": "{sound}. Respeita o oponente, depois dá choque. Nessa ordem. Sempre."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": "p10",
+      "text": {
+        "en_us": "{sound}. Ground types think they're safe from me. Then they meet my fists. Hehe.",
+        "pt_br": "{sound}. Os tipos Terrestre acham que tão seguros de mim. Aí conhecem meus punhos. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p11",
+      "text": {
+        "en_us": "{sound}. My sparks are yours, my fists are yours. Everything I've got is in your corner, {trainer}.",
+        "pt_br": "{sound}. Minhas faíscas são suas, meus punhos são seus. Tudo que eu tenho tá do seu lado, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "friendship": "high"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p12",
+      "text": {
+        "en_us": "{sound}. Skip training again and I'll shock you awake tomorrow at dawn, {trainer}.",
+        "pt_br": "{sound}. Pula o treino de novo e eu te acordo com choque amanhã no amanhecer, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p13",
+      "text": {
+        "en_us": "{sound}. Cold? Sit by me. I'll run a little current to stay warm. Fighters take care of their team.",
+        "pt_br": "{sound}. Frio? Senta do meu lado. Vou passar uma correntezinha pra esquentar. Lutador cuida do time."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "affectionate"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p14",
+      "text": {
+        "en_us": "{sound}. Charged and angry. Bad combination. Very bad for you, {trainer}, if you keep talking.",
+        "pt_br": "{sound}. Carregad{s:o|a|e} e irritad{s:o|a|e}. Combinação ruim. Muito ruim pra você, {trainer}, se continuar falando."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "p15",
+      "text": {
+        "en_us": "{sound}! I shook hands with the Villager! Well, paws. His hair is still standing up! Hehe!",
+        "pt_br": "{sound}! Cumprimentei o aldeão! Bom, com a pata. O cabelo dele ainda tá em pé! Hehe!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "p16",
+      "text": {
+        "en_us": "{sound}. Strength and lightning are dangerous. I hold back around the weak. Discipline isn't just for fighting.",
+        "pt_br": "{sound}. Força e raio são perigosos. Me seguro perto dos fracos. Disciplina não é só pra luta."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p17",
+      "text": {
+        "en_us": "{sound}! Punch! Zap! Kick! Zap! Run! Zap! I'm a thunderstorm with muscles!",
+        "pt_br": "{sound}! Soco! Zap! Chute! Zap! Corre! Zap! Sou uma tempestade com músculos!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "p18",
+      "text": {
+        "en_us": "{sound}. Lightning strikes once and it's gone. A fighter trains for years for one perfect strike. Maybe we're the same.",
+        "pt_br": "{sound}. O raio cai uma vez e some. Um lutador treina anos por um golpe perfeito. Talvez a gente seja igual."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "nature": "existential"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p19",
+      "text": {
+        "en_us": "{sound}! Storm! Lightning! Let me train in it! Every strike from the sky makes me stronger!",
+        "pt_br": "{sound}! Tempestade! Raio! Me deixa treinar nela! Cada raio do céu me deixa mais forte!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "weather": "thunder"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p20",
+      "text": {
+        "en_us": "{sound}. Rain. Sparks everywhere when I punch. Stay back, {trainer}. Training in the rain is dangerous. And fun.",
+        "pt_br": "{sound}. Chuva. Faísca pra todo lado quando eu soco. Fica pra trás, {trainer}. Treinar na chuva é perigoso. E divertido."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "weather": "rain"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p21",
+      "text": {
+        "en_us": "{sound}! Dawn training! The air is crisp and my sparks are sharp! Let's go!",
+        "pt_br": "{sound}! Treino do amanhecer! O ar tá fresco e minhas faíscas tão afiadas! Vamos!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "time": "dawn"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p22",
+      "text": {
+        "en_us": "{sound}. That iron giant conducts electricity. Very well. A fair fight? I don't think so. Hehe.",
+        "pt_br": "{sound}. Aquele gigante de ferro conduz eletricidade. Muito bem. Luta justa? Acho que não. Hehe."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "near": "iron_golem"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p23",
+      "text": {
+        "en_us": "{sound}. Charging station! Let me touch it before training. Full power for every punch!",
+        "pt_br": "{sound}. Posto de recarga! Me deixa encostar antes do treino. Força total em cada soco!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "block": [
+          "lightning_rod",
+          "redstone"
+        ]
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "p24",
+      "text": {
+        "en_us": "{sound}. Night watch. My fists glow a little in the dark. Nothing will come close. Sleep, {trainer}.",
+        "pt_br": "{sound}. Vigia noturna. Meus punhos brilham um pouco no escuro. Nada vai chegar perto. Dorme, {trainer}."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "p25",
+      "text": {
+        "en_us": "{sound}! Out! Fists charged! Who's first?",
+        "pt_br": "{sound}! Saí! Punhos carregados! Quem é o primeiro?"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "event": "sent_out"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p26",
+      "text": {
+        "en_us": "{sound}! {foe} took a thunder punch! Good fight! Bow! Zap!",
+        "pt_br": "{sound}! {foe} levou um soco do trovão! Boa luta! Reverência! Zap!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "p27",
+      "text": {
+        "en_us": "{sound}... {foe} grounded me and dodged my fists. Tomorrow I train faster.",
+        "pt_br": "{sound}... {foe} me aterrou e desviou dos meus punhos. Amanhã eu treino mais rápido."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "event": "just_lost"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p28",
+      "text": {
+        "en_us": "{sound}... battery low, muscles sore. Still standing, {trainer}. Barely.",
+        "pt_br": "{sound}... bateria baixa, músculos doloridos. Ainda de pé, {trainer}. Por pouco."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p29",
+      "text": {
+        "en_us": "{sound}! {mate}! Sparring! Fair warning, I'm fully charged today!",
+        "pt_br": "{sound}! {mate}! Treino! Aviso justo, tô com carga total hoje!"
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ],
+        "mate_type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "p30",
+      "text": {
+        "en_us": "{sound}. Fast as lightning, strong as a fist. Train with me, {trainer}. Every day.",
+        "pt_br": "{sound}. Rápid{s:o|a|e} como o raio, forte como um punho. Treina comigo, {trainer}. Todo dia."
+      },
+      "when": {
+        "types_all": [
+          "electric",
+          "fighting"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

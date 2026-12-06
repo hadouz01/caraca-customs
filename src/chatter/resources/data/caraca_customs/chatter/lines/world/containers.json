@@ -1,0 +1,204 @@
+{
+  "lines": [
+    {
+      "id": "cn_chest_1",
+      "text": {
+        "en_us": "{sound}. Chests always smell like old wood and secrets.",
+        "pt_br": "{sound}. Baú sempre tem cheiro de madeira velha e segredo."
+      },
+      "when": {
+        "block": "chest"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cn_chest_2",
+      "text": {
+        "en_us": "{sound}. A chest. A good place for a hoard. Let's fill it, {trainer}.",
+        "pt_br": "{sound}. Um baú. Lugar bom pra um tesouro. Vamos encher, {trainer}."
+      },
+      "when": {
+        "block": "chest",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "cn_chest_3",
+      "text": {
+        "en_us": "{sound}! Can I hide inside the chest, {trainer}? I fit! I think!",
+        "pt_br": "{sound}! Posso me esconder dentro do baú, {trainer}? Eu caibo! Acho!"
+      },
+      "when": {
+        "block": "chest",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "cn_barrel_1",
+      "text": {
+        "en_us": "{sound}. Barrels keep things dry. Fish, apples, whatever.",
+        "pt_br": "{sound}. Barril deixa as coisas secas. Peixe, maçã, qualquer coisa."
+      },
+      "when": {
+        "block": "barrel"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cn_barrel_2",
+      "text": {
+        "en_us": "{sound}. Is there something to eat in that barrel, {trainer}? Asking for me.",
+        "pt_br": "{sound}. Tem alguma coisa pra comer nesse barril, {trainer}? Perguntando por mim."
+      },
+      "when": {
+        "block": "barrel"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cn_barrel_3",
+      "text": {
+        "en_us": "{sound}! A barrel! Is it full of water, {trainer}? Can I jump in?",
+        "pt_br": "{sound}! Um barril! Tá cheio de água, {trainer}? Posso pular dentro?"
+      },
+      "when": {
+        "block": "barrel",
+        "type": "water"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "cn_shulker_1",
+      "text": {
+        "en_us": "{sound}. That box is made from those creatures of the End. It holds so much!",
+        "pt_br": "{sound}. Essa caixa é feita daquelas criaturas do End. Ela guarda tanta coisa!"
+      },
+      "when": {
+        "block": "shulker_box"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "cn_shulker_2",
+      "text": {
+        "en_us": "{sound}... is it going to open and shoot at me, {trainer}? ...No? It's just a box now? Okay.",
+        "pt_br": "{sound}... ela vai abrir e atirar em mim, {trainer}? ...Não? Agora é só uma caixa? Tá."
+      },
+      "when": {
+        "block": "shulker_box"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "cn_shulker_3",
+      "text": {
+        "en_us": "{sound}! A box you can carry with everything inside, {trainer}! Humans are so clever!",
+        "pt_br": "{sound}! Uma caixa que dá pra carregar com tudo dentro, {trainer}! Os humanos são tão espertos!"
+      },
+      "when": {
+        "block": "shulker_box"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "cn_shulker_4",
+      "text": {
+        "en_us": "{sound}. The space inside that box feels bigger than the box. Strange.",
+        "pt_br": "{sound}. O espaço dentro dessa caixa parece maior que a caixa. Estranho."
+      },
+      "when": {
+        "block": "shulker_box",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cn_healer_1",
+      "text": {
+        "en_us": "{sound}~ The healing machine. Whenever we're tired, it's here for us, {trainer}.",
+        "pt_br": "{sound}~ A máquina de cura. Sempre que a gente cansa, ela tá aqui, {trainer}."
+      },
+      "when": {
+        "block": "healer"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "cn_healer_2",
+      "text": {
+        "en_us": "{sound}... can we use the machine, {trainer}? Please? I really need it.",
+        "pt_br": "{sound}... a gente pode usar a máquina, {trainer}? Por favor? Eu preciso mesmo."
+      },
+      "when": {
+        "block": "healer",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted",
+          "fainting"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "cn_healer_3",
+      "text": {
+        "en_us": "{sound}. The machine is right there, but I'm fine. Save it for the others.",
+        "pt_br": "{sound}. A máquina tá bem ali, mas eu tô bem. Guarda pros outros."
+      },
+      "when": {
+        "block": "healer",
+        "health": "full"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "cn_healer_4",
+      "text": {
+        "en_us": "{sound}! The pretty machine with the lights! It tickles when it heals!",
+        "pt_br": "{sound}! A máquina bonita com luzinha! Faz cócegas quando cura!"
+      },
+      "when": {
+        "block": "healer",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    }
+  ]
+}

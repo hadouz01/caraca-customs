@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Backpacks",
+    "pt_br": "Mochilas"
+  },
+  "subject": ["sophisticatedbackpacks:backpack", "sophisticatedbackpacks:iron_backpack", "sophisticatedbackpacks:diamond_backpack"],
+  "order": 85
+}

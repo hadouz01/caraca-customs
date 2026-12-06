@@ -1,0 +1,9 @@
+{
+  "kind": "drawer",
+  "title": {
+    "en_us": "Hunger and Health",
+    "pt_br": "Fome e Vida"
+  },
+  "subject": ["minecraft:bread", "minecraft:cooked_beef", "minecraft:golden_apple"],
+  "order": 2
+}

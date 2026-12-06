@@ -1,0 +1,15 @@
+{
+  "temperaments": [
+    "nocturnal",
+    "trickster",
+    "mischievous"
+  ],
+  "sounds": [
+    "Mur",
+    "Murr",
+    "Krow"
+  ],
+  "bodies": [
+    "bird"
+  ]
+}

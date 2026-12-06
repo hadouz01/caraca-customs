@@ -1,7 +1,6 @@
 package com.caraca.customs.client.gui.caracatron
 
 import com.caraca.CaracaCustoms
-import com.cobblemon.mod.common.client.CobblemonResources
 import com.mojang.blaze3d.platform.NativeImage
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.Font
@@ -23,13 +22,12 @@ import net.minecraft.util.FormattedCharSequence
  * the scroll text box) and the blue accents follow the palette.
  *
  * @author hadouz01
- * @since 1.29.0
+ * @since 1.7.5
  */
 object CaracatronPokedexSkin {
 
     private const val POKEDEX_PREFIX = "textures/gui/pokedex/"
     private const val POKEDEX_TEXT = 0x606B6E
-    private const val UNIFORM_SHADOW_OFFSET = 0.5f
     private const val RGB = 0xFFFFFF
     private const val ALPHA = 0xFF000000.toInt()
 
@@ -197,14 +195,15 @@ object CaracatronPokedexSkin {
     private fun pokedexTexture(name: String): ResourceLocation = ResourceLocation.fromNamespaceAndPath("cobblemon", "$POKEDEX_PREFIX$name.png")
 
     /**
-     * Distance Minecraft draws a text's shadow from it: half a unit for Cobblemon's large font, one for the others.
+     * Distance Minecraft draws a text's shadow from it ([CaracatronTextColors.shadowOffset]), from the font of its first
+     * letter.
      */
     private fun shadowOffset(text: FormattedCharSequence): Float {
-        var offset = 1.0f
+        var font: ResourceLocation? = null
         text.accept { _, style, _ ->
-            if (style.font == CobblemonResources.DEFAULT_LARGE) offset = UNIFORM_SHADOW_OFFSET
+            font = style.font
             false
         }
-        return offset
+        return CaracatronTextColors.shadowOffset(font)
     }
 }

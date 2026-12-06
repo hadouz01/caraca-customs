@@ -18,7 +18,7 @@ import java.util.UUID
  * @property species Map of species identifiers to the UUIDs of every player who caught them.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.6.0
  */
 class SharedPokedexData(
     val species: MutableMap<ResourceLocation, MutableSet<UUID>> = mutableMapOf()

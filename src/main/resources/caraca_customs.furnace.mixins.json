@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.caraca.customs.mixin.furnace",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AbstractFurnaceCookTimeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

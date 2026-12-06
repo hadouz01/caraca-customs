@@ -1,0 +1,206 @@
+{
+  "lines": [
+    {
+      "id": "dratini_1",
+      "text": {
+        "en_us": "I shed my skin last night! {trainer}, look how shiny I am now. {sound}~",
+        "pt_br": "Troquei de pele essa noite! {trainer}, olha como eu tô brilhante agora. {sound_twice}!"
+      },
+      "when": {
+        "species": "dratini"
+      }
+    },
+    {
+      "id": "dragonite_1",
+      "text": {
+        "en_us": "I can fly around the world in a day. Want to come with me, {trainer}? {sound}~",
+        "pt_br": "{sound}, eu dou a volta no mundo em um dia. Quer vir comigo, {trainer}?"
+      },
+      "when": {
+        "species": "dragonite"
+      }
+    },
+    {
+      "id": "dragonite_2",
+      "text": {
+        "en_us": "{sound}, if you ever get lost at sea, I'll find you, {trainer}. That's a promise.",
+        "pt_br": "{sound}, se um dia você se perder no mar, eu te encontro, {trainer}. É uma promessa."
+      },
+      "when": {
+        "species": "dragonite"
+      }
+    },
+    {
+      "id": "larvitar_1",
+      "text": {
+        "en_us": "I eat dirt to grow. Crunchy dirt is the best dirt. {sound}!",
+        "pt_br": "Eu como terra pra crescer. Terra crocante é a melhor. {sound_long}~"
+      },
+      "when": {
+        "species": "larvitar"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "tyranitar_1",
+      "text": {
+        "en_us": "Mountains crumble when I get angry. Don't make me angry. {sound}.",
+        "pt_br": "{sound}! Montanhas desmoronam quando eu fico brav{s:o|a|e}. Não me deixa brav{s:o|a|e}."
+      },
+      "when": {
+        "species": "tyranitar"
+      }
+    },
+    {
+      "id": "tyranitar_2",
+      "text": {
+        "en_us": "{sound}! You're the only one who isn't afraid of me, {trainer}. I like that.",
+        "pt_br": "{sound}! Você é a única pessoa que não tem medo de mim, {trainer}. Gosto disso."
+      },
+      "when": {
+        "species": "tyranitar",
+        "friendship": "high"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "bagon_1",
+      "text": {
+        "en_us": "One day I'll fly. I just have to keep jumping off things! {sound}!",
+        "pt_br": "Um dia eu vou voar. Só preciso continuar pulando das coisas! {sound}!"
+      },
+      "when": {
+        "species": "bagon"
+      }
+    },
+    {
+      "id": "salamence_1",
+      "text": {
+        "en_us": "{sound_twice}... I finally have wings. Do you know how long I dreamed of this, {trainer}?",
+        "pt_br": "{sound_twice}... Finalmente tenho asas. Você sabe quanto tempo eu sonhei com isso, {trainer}?"
+      },
+      "when": {
+        "species": "salamence"
+      }
+    },
+    {
+      "id": "metagross_1",
+      "text": {
+        "en_us": "My four brains have calculated 1,042 ways to win the next battle. {sound_long}~",
+        "pt_br": "Meus quatro cérebros calcularam 1.042 jeitos de vencer a próxima batalha. {sound_long}~"
+      },
+      "when": {
+        "species": "metagross"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "beldum_1",
+      "text": {
+        "en_us": "... {sound}. (it floats closer to you)",
+        "pt_br": "... {sound}. (ele flutua mais perto de você)"
+      },
+      "when": {
+        "species": "beldum"
+      }
+    },
+    {
+      "id": "gible_1",
+      "text": {
+        "en_us": "I bit a rock earlier. The rock lost. {sound_twice}!",
+        "pt_br": "Mordi uma pedra mais cedo. A pedra perdeu. {sound_twice}!"
+      },
+      "when": {
+        "species": "gible"
+      }
+    },
+    {
+      "id": "garchomp_1",
+      "text": {
+        "en_us": "I fly like a jet. Nothing escapes me. {sound}.",
+        "pt_br": "{sound}! Eu voo feito um jato. Nada me escapa."
+      },
+      "when": {
+        "species": "garchomp"
+      }
+    },
+    {
+      "id": "garchomp_2",
+      "text": {
+        "en_us": "{sound}! Hold on tight, {trainer}. I'll get us anywhere in seconds.",
+        "pt_br": "{sound}! Segura firme, {trainer}. Te levo pra qualquer lugar em segundos."
+      },
+      "when": {
+        "species": "garchomp",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "goomy_1",
+      "text": {
+        "en_us": "I'm a little slimy. Sorry. Hug anyway, {trainer}? {sound}~",
+        "pt_br": "Eu sou meio gosmento. Desculpa. Abraço mesmo assim, {trainer}? {sound}~"
+      },
+      "when": {
+        "species": "goomy"
+      },
+      "tone": [
+        "sad",
+        "sweet"
+      ]
+    },
+    {
+      "id": "goodra_1",
+      "text": {
+        "en_us": "Hug time! A gooey Goodra hug! Sorry about the slime on your coat, {trainer}! {sound_twice}~",
+        "pt_br": "Hora do abraço! Um abraço de Goodra! Desculpa pela gosma no seu casaco, {trainer}! {sound_twice}~"
+      },
+      "when": {
+        "species": "goodra"
+      },
+      "tone": [
+        "sad",
+        "sweet"
+      ]
+    },
+    {
+      "id": "dreepy_1",
+      "text": {
+        "en_us": "I want to ride in a Dragapult someday! Wheee! {sound}~",
+        "pt_br": "Um dia eu quero andar dentro de um Dragapult! Uhuuu! {sound}~"
+      },
+      "when": {
+        "species": "dreepy"
+      }
+    },
+    {
+      "id": "dragapult_1",
+      "text": {
+        "en_us": "My little Dreepy friends love flying with me. They say I'm fast. I am. {sound}~",
+        "pt_br": "Meus amiguinhos Dreepy amam voar comigo. Eles dizem que sou rápid{s:o|a|e}. E sou. {sound}~"
+      },
+      "when": {
+        "species": "dragapult"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "hydreigon_1",
+      "text": {
+        "en_us": "My side heads have opinions too. They're usually hungry. {sound_twice}!",
+        "pt_br": "Minhas cabeças laterais também têm opinião. Normalmente estão com fome. {sound_twice}!"
+      },
+      "when": {
+        "species": "hydreigon"
+      }
+    }
+  ]
+}

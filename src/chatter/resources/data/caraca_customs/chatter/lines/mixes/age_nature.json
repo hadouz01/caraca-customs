@@ -1,0 +1,402 @@
+{
+  "lines": [
+    {
+      "id": "baby_grumpy_1",
+      "text": {
+        "en_us": "Hmph! I'm not cute! I'm SCARY! {sound}!",
+        "pt_br": "Hunf! Eu não sou fof{s:o|a|e}! Eu sou ASSUSTADOR{s:|A|}! {sound}!"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "baby_stoic_1",
+      "text": {
+        "en_us": "... {sound}. (it nods very seriously, like a tiny adult)",
+        "pt_br": "... {sound}. (balança a cabeça bem sério, feito um adultinho)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "baby_trickster_1",
+      "text": {
+        "en_us": "I hid behind the tree and you didn't find me, {trainer}! I'm the best hider! Hehe! {sound_long}~",
+        "pt_br": "{trainer}, eu me escondi atrás da árvore e você não me achou! Eu sou {s:o|a|e} melhor em esconder! Hehe! {sound_long}~"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful",
+        "proud"
+      ]
+    },
+    {
+      "id": "baby_existential_1",
+      "text": {
+        "en_us": "Where do clouds go when they're done, {trainer}? Do they go to sleep? {sound}...",
+        "pt_br": "Pra onde as nuvens vão quando acabam, {trainer}? Elas vão dormir? {sound}..."
+      },
+      "when": {
+        "age": "baby",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "child_gentle_1",
+      "text": {
+        "en_us": "{sound_twice}... I gave half my berry to a little Pokémon. It looked hungry. Is that okay, {trainer}?",
+        "pt_br": "{sound_twice}... Dei metade da minha fruta pra um Pokémon pequenininho. Ele parecia com fome. Tudo bem, {trainer}?"
+      },
+      "when": {
+        "age": "child",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "child_energetic_1",
+      "text": {
+        "en_us": "I'm gonna be the fastest, strongest, coolest Pokémon EVER! Starting now! {sound}!",
+        "pt_br": "Eu vou ser o Pokémon mais rápido, mais forte e mais legal de TODOS! A partir de agora! {sound}!"
+      },
+      "when": {
+        "age": "child",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "teen_needy_1",
+      "text": {
+        "en_us": "I'm not clingy. I just... happen to always be next to you, {trainer}. {sound}.",
+        "pt_br": "{sound}, eu não sou grudent{s:o|a|e}. Eu só... sempre fico do seu lado, por acaso, {trainer}."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "teen_affectionate_1",
+      "text": {
+        "en_us": "Don't make it weird, but... I like spending time with you, {trainer}. {sound}.",
+        "pt_br": "Não faz ficar estranho, mas... eu gosto de passar tempo com você, {trainer}. {sound_twice}!"
+      },
+      "when": {
+        "age": "teen",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "adult_needy_1",
+      "text": {
+        "en_us": "I know I'm strong now. {trainer}, but I still want you to notice me sometimes. {sound_twice}!",
+        "pt_br": "Eu sei que sou fort{s:e|e|e} agora. {trainer}, mas ainda quero que você repare em mim às vezes. {sound_twice}!"
+      },
+      "when": {
+        "age": "adult",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "adult_trickster_1",
+      "text": {
+        "en_us": "{sound_long}... I've been playing tricks for years. Age only made me better at it. Hehe.",
+        "pt_br": "{sound_long}... Faço travessuras há anos. A idade só me deixou melhor nisso. Hehe."
+      },
+      "when": {
+        "age": "adult",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "elder_energetic_1",
+      "text": {
+        "en_us": "Old? Me? I could still outrun half the team! Let me prove it! {sound}!",
+        "pt_br": "Velh{s:o|a|e}? Eu? Ainda corro mais que metade do time! Deixa eu provar! {sound}!"
+      },
+      "when": {
+        "age": "elder",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "elder_needy_1",
+      "text": {
+        "en_us": "{sound_twice}... At my age, company matters more than battles. Stay a while, {trainer}.",
+        "pt_br": "{sound_twice}... Na minha idade, companhia importa mais que batalha. Fica um pouco, {trainer}."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "elder_trickster_1",
+      "text": {
+        "en_us": "I've had centuries to perfect my pranks. You stand no chance, young one, {trainer}. Hehe. {sound_long}~",
+        "pt_br": "Tive séculos pra aperfeiçoar minhas travessuras. Você não tem chance, jovem, {trainer}. Hehe. {sound_long}~"
+      },
+      "when": {
+        "age": "elder",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}~ I gave the little bug a leaf to sleep on. It said thank you, {trainer}! (◡‿◡✿)",
+        "pt_br": "{sound}~ Dei uma folhinha pro bichinho dormir, {trainer}. Ele agradeceu! (◡‿◡✿)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "{sound_twice}! I ran so much I forgot where I was going! Hehe! (≧∇≦)",
+        "pt_br": "{sound_twice}! Corri tanto que esqueci pra onde tava indo! Hehe! (≧∇≦)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "energetic"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}... can you hold me forever, {trainer}? Or until lunch? (｡•́︿•̀｡)",
+        "pt_br": "{sound}... você me segura pra sempre, {trainer}? Ou até o almoço? (｡•́︿•̀｡)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "needy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "{sound}~ I drew a heart in the dirt! It's for you, {trainer}! ♡ (*ˊᗜˋ*)",
+        "pt_br": "{sound}~ Desenhei um coração na terra! É pra você, {trainer}! ♡ (*ˊᗜˋ*)"
+      },
+      "when": {
+        "age": "baby",
+        "nature": "affectionate"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. I don't want to. You can't make me, {trainer}. ...Okay, I'll do it.",
+        "pt_br": "{sound}. Não quero. Você não pode me obrigar, {trainer}. ...Tá, eu faço."
+      },
+      "when": {
+        "age": "child",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "{sound}. I'm training to be strong and quiet. Like the big ones.",
+        "pt_br": "{sound}. Tô treinando pra ser fort{s:e|e|e} e quiet{s:o|a|e}. Igual os grandes."
+      },
+      "when": {
+        "age": "child",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}... if I'm a kid now and a grown-up later, which one is the real me, {trainer}?",
+        "pt_br": "{sound}... se agora eu sou criança e depois adulto, qual dos dois sou eu de verdade, {trainer}?"
+      },
+      "when": {
+        "age": "child",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "{sound}~ I put a pinecone in the Snorlax's mouth. It ate it. Hehehe!",
+        "pt_br": "{sound}~ Coloquei uma pinha na boca do Snorlax. Ele comeu. Hehehe!"
+      },
+      "when": {
+        "age": "child",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Everything is annoying and nobody understands me. Except maybe you, {trainer}.",
+        "pt_br": "{sound}. Tudo é irritante e ninguém me entende. Talvez só você, {trainer}."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "{sound}! I'm full of ideas and none of them are good! Let's do them all, {trainer}!",
+        "pt_br": "{sound}! Tô cheio de ideia e nenhuma é boa! Vamos fazer todas, {trainer}!"
+      },
+      "when": {
+        "age": "teen",
+        "nature": "energetic"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. I'm not soft. I just think kindness is cooler than people think.",
+        "pt_br": "{sound}. Não sou mole. Só acho que gentileza é mais legal do que as pessoas pensam."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "{sound}... who am I going to be, {trainer}? Who do I want to be? Big questions.",
+        "pt_br": "{sound}... quem eu vou ser, {trainer}? Quem eu quero ser? Perguntas grandes."
+      },
+      "when": {
+        "age": "teen",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ I'm grown up, but I'll never be too grown up for hugs.",
+        "pt_br": "{sound}~ Já sou adult{s:o|a|e}, mas nunca vou ser grande demais pra abraço."
+      },
+      "when": {
+        "not_type": [
+          "dark",
+          "poison"
+        ],
+        "age": "adult",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "{sound}. I've seen enough to know most things are overrated. Not you, though, {trainer}.",
+        "pt_br": "{sound}. Já vi o bastante pra saber que quase tudo é superestimado. Você não, {trainer}."
+      },
+      "when": {
+        "age": "adult",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. The older I get, the less I know. Strange how that works.",
+        "pt_br": "{sound}. Quanto mais velh{s:o|a|e} eu fico, menos eu sei. Estranho como funciona."
+      },
+      "when": {
+        "age": "adult",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "{sound_long}. Kindness, young one, is the only strength that grows with age.",
+        "pt_br": "{sound_long}. A gentileza, jovem, é a única força que cresce com a idade."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. Back in my day, Pokémon walked uphill both ways. In the snow.",
+        "pt_br": "{sound}. No meu tempo, os Pokémon subiam morro nos dois sentidos. Na neve."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "{sound}. I have weathered every storm by bending, never breaking.",
+        "pt_br": "{sound}. Atravessei toda tempestade me curvando, jamais quebrando."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "stoic"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound_long}... after all these years, the question remains. Perhaps the question is the answer.",
+        "pt_br": "{sound_long}... depois de todos estes anos, a pergunta permanece. Talvez a pergunta seja a resposta."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "existential"
+      }
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "{sound_long}~ Come here, little {trainer}. Let me look at you. You've grown so much.",
+        "pt_br": "{sound_long}~ Venha cá, pequen{t:o|a|e} {trainer}. Deixe-me olhar pra você. Você cresceu tanto."
+      },
+      "when": {
+        "age": "elder",
+        "nature": "affectionate"
+      }
+    }
+  ]
+}

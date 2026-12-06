@@ -4,7 +4,7 @@ package com.caraca.customs.constants;
  * How Exp. Share All hands the active Pokémon's experience to the rest of the party.
  *
  * @author hadouz01
- * @since 1.11.0
+ * @since 1.5.0
  */
 public enum ExpDivisionMethod {
     /**

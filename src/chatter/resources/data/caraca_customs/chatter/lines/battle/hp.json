@@ -1,0 +1,104 @@
+{
+  "lines": [
+    {
+      "id": "hp_won_1",
+      "text": {
+        "en_us": "That {foe} just wouldn't go down! I thought it would last forever. {sound}...",
+        "pt_br": "Aquele {foe} não caía de jeito nenhum! Achei que ia durar pra sempre. {sound}..."
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_hp"
+      }
+    },
+    {
+      "id": "hp_won_2",
+      "text": {
+        "en_us": "{foe} lasted forever. Endurance is a fine thing. Patience is finer. {sound_long}~",
+        "pt_br": "{foe} durou uma eternidade. Resistência é uma boa coisa. Paciência é melhor. {sound_long}~"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_hp",
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "hp_won_3",
+      "text": {
+        "en_us": "{foe} just wouldn't quit! That was the longest fight EVER! Let's do another! {sound_twice}!",
+        "pt_br": "{foe} não desistia! Essa foi a luta mais longa de TODAS! Vamos fazer outra! {sound_twice}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "more_hp",
+        "nature": "energetic"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hp_rem_1",
+      "text": {
+        "en_us": "I'm still tired from that {foe}. It had so much energy left in it... {sound_long}~",
+        "pt_br": "Ainda tô cansad{s:o|a|e} por causa daquele {foe}. Ele tinha tanta energia... {sound_long}~"
+      },
+      "when": {
+        "event": "remember_won",
+        "foe": "more_hp"
+      }
+    },
+    {
+      "id": "hp_lost_1",
+      "text": {
+        "en_us": "I hit that {foe} again and again and it kept standing. Next time I'll last longer. {sound}~",
+        "pt_br": "Eu acertei aquele {foe} de novo e de novo e ele continuava de pé. Da próxima vez eu aguento mais. {sound}~"
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_hp"
+      }
+    },
+    {
+      "id": "hp_lost_2",
+      "text": {
+        "en_us": "That {foe} wore me out... can we fight it again after a nap? {sound}.",
+        "pt_br": "Aquele {foe} me cansou... a gente pode lutar de novo depois de uma soneca? {sound}."
+      },
+      "when": {
+        "event": "lost_uncaught",
+        "foe": "more_hp",
+        "temperament": "sleepy"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "hpweak_won_1",
+      "text": {
+        "en_us": "That {foe} went down so fast! Did I do that? {sound}!",
+        "pt_br": "Aquele {foe} caiu tão rápido! Fui eu que fiz isso? {sound}!"
+      },
+      "when": {
+        "event": "just_won",
+        "foe": "less_hp"
+      }
+    },
+    {
+      "id": "hpweak_lost_1",
+      "text": {
+        "en_us": "{foe} got lucky. It was nearly out and I still fell first... so close. {sound}...",
+        "pt_br": "{foe} teve sorte. Ele tava quase sem energia e eu caí primeiro... foi por pouco. {sound}..."
+      },
+      "when": {
+        "event": "just_lost",
+        "foe": "less_hp"
+      }
+    }
+  ]
+}

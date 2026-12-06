@@ -1,0 +1,255 @@
+{
+  "lines": [
+    {
+      "id": "spark_1",
+      "text": {
+        "en_us": "{sound}! Oops, did I zap you, {trainer}? My cheeks are a little charged today.",
+        "pt_br": "{sound}! Ops, te dei choque, {trainer}? Minhas bochechas tão um pouco carregadas hoje."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "storm_1",
+      "text": {
+        "en_us": "A thunderstorm! I feel SO powered up! {sound_twice}!!",
+        "pt_br": "Uma tempestade! Eu me sinto TÃO carregad{s:o|a|e}! {sound_twice}!!"
+      },
+      "when": {
+        "type": "electric",
+        "weather": "thunder"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "hungry_1",
+      "text": {
+        "en_us": "I'm hungry for... electricity. Or an apple. An apple works too. {sound_twice}!",
+        "pt_br": "Tô com fome de... eletricidade. Ou de uma maçã. Uma maçã também serve. {sound_twice}!"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "fast_1",
+      "text": {
+        "en_us": "I could run as fast as lightning if you let me, {trainer}! {sound}!",
+        "pt_br": "{trainer}, eu corro rápido feito um raio se você deixar! {sound}!"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "static_1",
+      "text": {
+        "en_us": "Don't touch my fur right now, it's full of static, {trainer}. {sound}.",
+        "pt_br": "Não encosta no meu pelo agora, tá cheio de estática, {trainer}. {sound}."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "rain_1",
+      "text": {
+        "en_us": "{sound}! Rain and electricity... maybe I should stay away from puddles.",
+        "pt_br": "{sound}! Chuva e eletricidade... talvez eu deva ficar longe das poças."
+      },
+      "when": {
+        "type": "electric",
+        "weather": "rain"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "I can feel every bit of redstone around here. Tingly! {sound}!",
+        "pt_br": "Sinto cada pedacinho de redstone por aqui. Formigando! {sound}!"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "I'm fully charged today. Don't touch anything metal near me, {trainer}. {sound_long}~",
+        "pt_br": "Tô com a carga cheia hoje. Não encosta em nada de metal perto de mim, {trainer}. {sound_long}~"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}! Bzzt! Sorry. Static. It happens when I'm excited.",
+        "pt_br": "{sound}! Bzzt! Desculpa. Estática. Acontece quando eu fico animad{s:o|a|e}."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "Ground types just absorb my thunder. So unfair. {sound}.",
+        "pt_br": "Tipo Terra simplesmente absorve meu trovão. Que injusto. {sound}."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}~ I could charge your stuff if you had anything to charge, {trainer}.",
+        "pt_br": "{sound}~ Eu carregava suas coisas se você tivesse algo pra carregar, {trainer}."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Water types are my favorite opponents. Zap! {sound_twice}!",
+        "pt_br": "Tipo Água é meu oponente favorito. Zap! {sound_twice}!"
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound}. My fur stands up before a storm. It's standing up now.",
+        "pt_br": "{sound}. Meu pelo arrepia antes de uma tempestade. Tá arrepiando agora."
+      },
+      "when": {
+        "type": "electric",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      }
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "I can feel the redstone humming underground. Like music! {sound}~",
+        "pt_br": "Sinto a redstone zumbindo debaixo da terra. Parece música! {sound}~"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}! {move:thunderbolt}! ...Practice makes perfect.",
+        "pt_br": "{sound}! {move:thunderbolt}! ...A prática leva à perfeição."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Flying types think they're safe up there. They're not. {sound}. Hehe.",
+        "pt_br": "Tipo Voador acha que tá seguro lá em cima. Não tá. {sound}. Hehe."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound_twice}. My cheeks are tingly. Pet them. Carefully.",
+        "pt_br": "{sound_twice}. Minhas bochechas tão formigando. Faz carinho. Com cuidado."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "Lightning never strikes the same place twice. I do. {sound}!",
+        "pt_br": "Raio nunca cai duas vezes no mesmo lugar. Eu caio. {sound}!"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}. If you need light at night, I can glow a little, {trainer}.",
+        "pt_br": "{sound}. Se precisar de luz à noite, eu brilho um pouquinho, {trainer}."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Metal things stick to me sometimes. It's embarrassing. {sound}...",
+        "pt_br": "Coisas de metal grudam em mim às vezes. É vergonhoso. {sound}..."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}~ I'm full of sparks today. Good sparks. Happy sparks.",
+        "pt_br": "{sound}~ Tô cheio de faíscas hoje. Faíscas boas. Faíscas felizes."
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "A good thunderstorm is like a big meal for me. {sound}! Yum!",
+        "pt_br": "Uma boa tempestade é como um banquete pra mim. {sound}! Delícia!"
+      },
+      "when": {
+        "type": "electric"
+      }
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound}. My spark is brightest when we battle together, {trainer}.",
+        "pt_br": "{sound}. Minha faísca brilha mais quando a gente batalha junto, {trainer}."
+      },
+      "when": {
+        "type": "electric"
+      },
+      "tone": [
+        "brave"
+      ]
+    }
+  ]
+}

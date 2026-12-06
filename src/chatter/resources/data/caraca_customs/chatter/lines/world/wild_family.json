@@ -1,0 +1,277 @@
+{
+  "lines": [
+    {
+      "id": "same_1",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! It's the same as me! It's like looking in a lake, but the lake walks around!",
+        "pt_br": "{sound}! Um {wild} selvagem! É igualzinho a mim! É como olhar num lago, só que o lago anda!"
+      },
+      "when": {
+        "wild_line": "same_species",
+        "wild_moves": "walk"
+      }
+    },
+    {
+      "id": "same_2",
+      "text": {
+        "en_us": "{sound_twice}! Another me! Hi, other me! Wanna play? {trainer}, we can be twins! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound_twice}! Outro eu! Oi, outro eu! Quer brincar? {trainer}, a gente pode ser gêmeos! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "wild_line": "same_species",
+        "not_type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "same_3",
+      "text": {
+        "en_us": "{sound}. Another {wild}. One of me was enough. Now there are two. The world wasn't ready.",
+        "pt_br": "{sound}. Outro {wild}. Um de mim já era suficiente. Agora são dois. O mundo não tava preparado."
+      },
+      "when": {
+        "wild_line": "same_species",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "same_4",
+      "text": {
+        "en_us": "{sound}. A wild {wild}. Same species, sure, but look at my shine, look at my posture. Clearly the better one.",
+        "pt_br": "{sound}. Um {wild} selvagem. Mesma espécie, tá, mas olha meu brilho, olha minha postura. Claramente o melhor."
+      },
+      "when": {
+        "wild_line": "same_species",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "same_5",
+      "text": {
+        "en_us": "{sound}~ That {wild} is like me, but it doesn't have you, {trainer}. I'm the lucky one.",
+        "pt_br": "{sound}~ Aquele {wild} é que nem eu, mas ele não tem você, {trainer}. Eu que sou sortud{s:o|a|o}."
+      },
+      "when": {
+        "wild_line": "same_species",
+        "friendship": "high"
+      }
+    },
+    {
+      "id": "same_6",
+      "text": {
+        "en_us": "{sound_long}. A young one of my own kind. Seeing it, I remember the paths I walked at its age.",
+        "pt_br": "{sound_long}. Um jovem da minha própria espécie. Vendo ele, lembro dos caminhos que andei na idade dele."
+      },
+      "when": {
+        "wild_line": "same_species",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "same_7",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! If I stand next to it, do you think you'd know which one is me, {trainer}? Let's test it!",
+        "pt_br": "{sound}! Um {wild} selvagem! Se eu ficar do lado dele, você acha que sabe qual sou eu, {trainer}? Vamos testar!"
+      },
+      "when": {
+        "wild_line": "same_species",
+        "nature": "trickster"
+      }
+    },
+    {
+      "id": "evo_1",
+      "text": {
+        "en_us": "{sound}! That {wild}... that's what I'll become one day! Look at it! Look how strong it looks!",
+        "pt_br": "{sound}! Aquele {wild}... é isso que eu vou virar um dia! Olha só! Olha como ele parece forte!"
+      },
+      "when": {
+        "wild_line": "my_evolution"
+      }
+    },
+    {
+      "id": "evo_2",
+      "text": {
+        "en_us": "{sound_twice}! That's a {wild}! I'm going to be that when I grow up! Then I'll be big and carry you everywhere, {trainer}! Maybe!",
+        "pt_br": "{sound_twice}! Aquele é um {wild}! Vou ser assim quando crescer! Aí eu vou ser grandão e te levar pra todo lado, {trainer}! Talvez!"
+      },
+      "when": {
+        "wild_line": "my_evolution",
+        "age": [
+          "baby",
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "evo_3",
+      "text": {
+        "en_us": "{sound}... seeing a {wild} makes me wonder. Will I still be me after I evolve? Will I still like the same berries?",
+        "pt_br": "{sound}... ver um {wild} me faz pensar. Ainda vou ser eu depois de evoluir? Vou gostar das mesmas frutas?"
+      },
+      "when": {
+        "wild_line": "my_evolution",
+        "nature": "existential"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "evo_4",
+      "text": {
+        "en_us": "{sound}... when I'm a {wild} like that, you'll still want me around, right, {trainer}? Even if I'm big and serious?",
+        "pt_br": "{sound}... quando eu for um {wild} assim, você ainda vai me querer por perto, né, {trainer}? Mesmo eu sendo grande e sério?"
+      },
+      "when": {
+        "wild_line": "my_evolution",
+        "nature": "needy"
+      }
+    },
+    {
+      "id": "evo_5",
+      "text": {
+        "en_us": "{sound}! A wild {wild}! I want to battle it! If I beat my own evolution, imagine how strong I'll be when I evolve!",
+        "pt_br": "{sound}! Um {wild} selvagem! Quero batalhar com ele! Se eu vencer minha própria evolução, imagina a força que vou ter quando evoluir!"
+      },
+      "when": {
+        "wild_line": "my_evolution",
+        "temperament": [
+          "battle_eager",
+          "fierce"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "evo_6",
+      "text": {
+        "en_us": "{sound}... that {wild} looked at me. Did it know I'm going to be like it? It looked kind. I hope I'll look kind too.",
+        "pt_br": "{sound}... aquele {wild} olhou pra mim. Será que ele sabe que eu vou ser igual a ele? Ele parecia gentil. Espero que eu pareça gentil também."
+      },
+      "when": {
+        "wild_line": "my_evolution",
+        "temperament": "shy"
+      }
+    },
+    {
+      "id": "pre_1",
+      "text": {
+        "en_us": "{sound}~ Look, a little {wild}! I used to be just like that! So small, so clumsy!",
+        "pt_br": "{sound}~ Olha, um {wild} pequenininho! Eu era igualzinho! Tão pequeno, tão desajeitado!"
+      },
+      "when": {
+        "wild_line": "my_pre_evolution"
+      }
+    },
+    {
+      "id": "pre_2",
+      "text": {
+        "en_us": "{sound}~ Aww, a {wild}. I remember being that small and scared of everything. I want to give it a berry.",
+        "pt_br": "{sound}~ Own, um {wild}. Lembro de ser pequenininh{s:o|a|o} assim e ter medo de tudo. Quero dar uma fruta pra ele."
+      },
+      "when": {
+        "wild_line": "my_pre_evolution",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "pre_3",
+      "text": {
+        "en_us": "{sound}. A {wild}. Was I really that small and squeaky? Don't answer that.",
+        "pt_br": "{sound}. Um {wild}. Eu era mesmo tão pequeno e esganiçado assim? Não responde."
+      },
+      "when": {
+        "wild_line": "my_pre_evolution",
+        "nature": "grumpy"
+      }
+    },
+    {
+      "id": "pre_4",
+      "text": {
+        "en_us": "{sound_long}. A {wild}. Long ago, I was one. Grow well, little one. The road is long but worth it.",
+        "pt_br": "{sound_long}. Um {wild}. Há muito tempo, eu fui um. Cresça bem, pequeno. O caminho é longo, mas vale a pena."
+      },
+      "when": {
+        "wild_line": "my_pre_evolution",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "pre_5",
+      "text": {
+        "en_us": "{sound}. A young {wild} out here alone. It's family, in a way. I'll make sure nothing bothers it while we pass.",
+        "pt_br": "{sound}. Um {wild} jovem aqui sozinho. É família, de certa forma. Vou garantir que nada incomode ele enquanto a gente passa."
+      },
+      "when": {
+        "wild_line": "my_pre_evolution",
+        "temperament": "protective"
+      },
+      "tone": [
+        "grumpy",
+        "sad"
+      ]
+    },
+    {
+      "id": "pre_6",
+      "text": {
+        "en_us": "{sound}. A {wild}. Look how far I've come, {trainer}. From that, to this. Magnificent, isn't it?",
+        "pt_br": "{sound}. Um {wild}. Olha o quanto eu evoluí, {trainer}. Daquilo pra isso. Magnífico, né?"
+      },
+      "when": {
+        "wild_line": "my_pre_evolution",
+        "temperament": "proud"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "cousin_1",
+      "text": {
+        "en_us": "{sound}! A {wild}! We're from the same family, sort of. Cousins! Hi, cousin!",
+        "pt_br": "{sound}! Um {wild}! A gente é da mesma família, mais ou menos. Primos! Oi, primo!"
+      },
+      "when": {
+        "wild_line": "same_line",
+        "wild_not_line": [
+          "same_species",
+          "my_evolution",
+          "my_pre_evolution"
+        ]
+      }
+    },
+    {
+      "id": "cousin_2",
+      "text": {
+        "en_us": "{sound_long}. A {wild}. Our line split long ago, but I still see the family in its eyes.",
+        "pt_br": "{sound_long}. Um {wild}. Nossa linhagem se separou há muito tempo, mas ainda vejo a família nos olhos dele."
+      },
+      "when": {
+        "wild_line": "same_line",
+        "wild_not_line": [
+          "same_species",
+          "my_evolution",
+          "my_pre_evolution"
+        ],
+        "age": "elder"
+      }
+    }
+  ]
+}

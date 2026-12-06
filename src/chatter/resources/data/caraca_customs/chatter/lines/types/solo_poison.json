@@ -1,0 +1,425 @@
+{
+  "lines": [
+    {
+      "id": "s01",
+      "text": {
+        "en_us": "{sound}. Don't touch that plant, {trainer}. Or me. Especially me. I say it because I care.",
+        "pt_br": "{sound}. Não encosta nessa planta, {trainer}. Nem em mim. Principalmente em mim. Falo porque me importo."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s02",
+      "text": {
+        "en_us": "{sound}. People wrinkle their noses when I walk by. Their loss. Their very smelly loss.",
+        "pt_br": "{sound}. As pessoas torcem o nariz quando eu passo. Azar delas. Um azar bem fedido."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s03",
+      "text": {
+        "en_us": "{sound}~ Purple, green and dangerous. The best colors, {trainer}. Don't argue.",
+        "pt_br": "{sound}~ Roxo, verde e perigoso. As melhores cores, {trainer}. Não discute."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s04",
+      "text": {
+        "en_us": "{sound}. I know every toxic mushroom in this forest. Ask me before you eat anything. Seriously.",
+        "pt_br": "{sound}. Eu conheço todo cogumelo venenoso dessa floresta. Me pergunta antes de comer qualquer coisa. Sério."
+      },
+      "when": {
+        "type": "poison"
+      }
+    },
+    {
+      "id": "s05",
+      "text": {
+        "en_us": "{sound}... the flower I sniffed this morning wilted. I didn't mean to. I never mean to.",
+        "pt_br": "{sound}... a flor que eu cheirei de manhã murchou. Eu não quis. Eu nunca quero."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s06",
+      "text": {
+        "en_us": "{sound}. Poison is patience. One drop, then wait. It always works in the end.",
+        "pt_br": "{sound}. Veneno é paciência. Uma gota, depois espera. Sempre funciona no fim."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s07",
+      "text": {
+        "en_us": "{sound}! Fairy types sparkle and shine, then they meet me. Hehe. Sparkles don't help against toxins.",
+        "pt_br": "{sound}! Os tipos Fada brilham todos, aí me conhecem. Hehe. Brilho não ajuda contra toxina."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s08",
+      "text": {
+        "en_us": "{sound}. Steel types are immune to me. I hate that. Rude, shiny, immune.",
+        "pt_br": "{sound}. Os tipos Aço são imunes a mim. Odeio isso. Grossos, brilhantes, imunes."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s09",
+      "text": {
+        "en_us": "{sound}... the other Pokémon keep a step away from me. I'm used to it. I'm not used to it.",
+        "pt_br": "{sound}... os outros Pokémon ficam a um passo de distância de mim. Já me acostumei. Não me acostumei."
+      },
+      "when": {
+        "type": "poison"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s10",
+      "text": {
+        "en_us": "{sound}. You never flinch when I come close, {trainer}. Do you know how rare that is? I hold my poison in for you. Always.",
+        "pt_br": "{sound}. Você nunca se encolhe quando eu chego perto, {trainer}. Sabe como isso é raro? Eu seguro meu veneno por você. Sempre."
+      },
+      "when": {
+        "type": "poison",
+        "friendship": "high"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s11",
+      "text": {
+        "en_us": "{sound}... I wish I could rest my head on you like the others do. Maybe one day, when I learn to hide it all.",
+        "pt_br": "{sound}... queria poder encostar a cabeça em você como os outros fazem. Talvez um dia, quando eu aprender a esconder tudo."
+      },
+      "when": {
+        "type": "poison",
+        "friendship": "high"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s12",
+      "text": {
+        "en_us": "{sound}. Everyone keeps their distance from poison. Even my own trainer. Fine. I didn't want company.",
+        "pt_br": "{sound}. Todo mundo mantém distância do veneno. Até meu próprio treinador. Tudo bem. Eu nem queria companhia."
+      },
+      "when": {
+        "type": "poison",
+        "friendship": "low"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s13",
+      "text": {
+        "en_us": "{sound}... I'd hug you if I could, {trainer}. I really would. So I'll just sit one step away and look at you. Is that okay?",
+        "pt_br": "{sound}... eu te abraçaria se pudesse, {trainer}. Sério mesmo. Então vou só sentar a um passo e ficar olhando pra você. Tudo bem?"
+      },
+      "when": {
+        "type": "poison",
+        "nature": "affectionate"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s14",
+      "text": {
+        "en_us": "{sound}. Yes, I'm toxic. Say it one more time and find out how toxic.",
+        "pt_br": "{sound}. Sim, eu sou tóxic{s:o|a|e}. Fala mais uma vez e descobre o quanto."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s15",
+      "text": {
+        "en_us": "{sound}. I breathed on the Villager's flowers. They turned purple. He thinks it's a new kind. Hehe.",
+        "pt_br": "{sound}. Respirei nas flores do aldeão. Ficaram roxas. Ele acha que é uma espécie nova. Hehe."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s16",
+      "text": {
+        "en_us": "{sound}. I walk on the bare dirt, not the grass. The grass doesn't know I'm dangerous. I'd rather it never finds out.",
+        "pt_br": "{sound}. Eu ando na terra, não na grama. A grama não sabe que eu sou perigos{s:o|a|e}. Prefiro que nunca descubra."
+      },
+      "when": {
+        "type": "poison",
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s17",
+      "text": {
+        "en_us": "{sound}! I'm so happy I'm bubbling! Literally! Stand back, {trainer}, it splashes!",
+        "pt_br": "{sound}! Tô tão feliz que tô borbulhando! De verdade! Fica pra trás, {trainer}, espirra!"
+      },
+      "when": {
+        "type": "poison",
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s18",
+      "text": {
+        "en_us": "{sound}. Medicine and poison are the same thing in different amounts. So which one am I, {trainer}?",
+        "pt_br": "{sound}. Remédio e veneno são a mesma coisa em quantidades diferentes. Então qual dos dois eu sou, {trainer}?"
+      },
+      "when": {
+        "type": "poison",
+        "nature": "existential"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s19",
+      "text": {
+        "en_us": "{sound}... the other little ones won't play with me. They say I'm sticky and I sting. Am I sticky, {trainer}?",
+        "pt_br": "{sound}... os outros pequenos não querem brincar comigo. Dizem que eu sou grudent{s:o|a|e} e que eu ardo. Eu sou grudent{s:o|a|e}, {trainer}?"
+      },
+      "when": {
+        "type": "poison",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s20",
+      "text": {
+        "en_us": "{sound_long}. Many feared me. Few learned that a little of my venom heals. Knowledge is a strange medicine.",
+        "pt_br": "{sound_long}. Muitos tiveram medo de mim. Poucos aprenderam que um pouco do meu veneno cura. Conhecimento é um remédio estranho."
+      },
+      "when": {
+        "type": "poison",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s21",
+      "text": {
+        "en_us": "{sound}. The rain washes my poison into the grass. I hate that. It goes where I didn't send it.",
+        "pt_br": "{sound}. A chuva leva meu veneno pra grama. Odeio isso. Ele vai pra onde eu não mandei."
+      },
+      "when": {
+        "type": "poison",
+        "weather": "rain"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s22",
+      "text": {
+        "en_us": "{sound}~ Murky water, rotting leaves, thick air. It smells like home. Don't make that face, {trainer}.",
+        "pt_br": "{sound}~ Água turva, folhas apodrecendo, ar pesado. Tem cheiro de casa. Não faz essa cara, {trainer}."
+      },
+      "when": {
+        "type": "poison",
+        "biome": [
+          "swamp",
+          "mangrove_swamp"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "s23",
+      "text": {
+        "en_us": "{sound}. At night nobody sees my colors. Nobody steps away. I like the night for that.",
+        "pt_br": "{sound}. À noite ninguém vê minhas cores. Ninguém se afasta. Eu gosto da noite por isso."
+      },
+      "when": {
+        "type": "poison",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s24",
+      "text": {
+        "en_us": "{sound}. Fields nearby. I'll stay on the road. Poison and someone's dinner shouldn't meet.",
+        "pt_br": "{sound}. Plantação aqui perto. Vou ficar na estrada. Veneno e o jantar de alguém não devem se encontrar."
+      },
+      "when": {
+        "type": "poison",
+        "farm": "crops"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "s25",
+      "text": {
+        "en_us": "{sound}. Bubbling bottles. Cute. I make my own potions. No stand needed.",
+        "pt_br": "{sound}. Garrafinhas borbulhando. Que fofo. Eu faço minhas próprias poções. Sem suporte nenhum."
+      },
+      "when": {
+        "type": "poison",
+        "block": [
+          "brewing_stand",
+          "cauldron"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "s26",
+      "text": {
+        "en_us": "{sound}. That witch brews poison in bottles. Amateur. Mine comes naturally.",
+        "pt_br": "{sound}. Aquela bruxa prepara veneno em garrafas. Amadora. O meu vem de nascença."
+      },
+      "when": {
+        "type": "poison",
+        "near": "witch"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s27",
+      "text": {
+        "en_us": "{sound}. Out. I'll keep my distance from the flowers. They wilt when I get too close.",
+        "pt_br": "{sound}. Saí. Vou manter distância das flores. Elas murcham quando eu chego perto demais."
+      },
+      "when": {
+        "type": "poison",
+        "event": "sent_out"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "s28",
+      "text": {
+        "en_us": "{sound}. {foe} thought the fight ended with the last hit. The poison is still working. Hehe.",
+        "pt_br": "{sound}. {foe} achou que a luta acabou no último golpe. O veneno ainda tá agindo. Hehe."
+      },
+      "when": {
+        "type": "poison",
+        "event": "just_won"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "s29",
+      "text": {
+        "en_us": "{sound}... {foe} didn't even flinch at my venom. Fine. I'll brew something stronger.",
+        "pt_br": "{sound}... {foe} nem se abalou com meu veneno. Tá bom. Vou preparar algo mais forte."
+      },
+      "when": {
+        "type": "poison",
+        "event": "just_lost"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "s30",
+      "text": {
+        "en_us": "{sound}... I'm weak. My poison is leaking out. Don't come close to help me, {trainer}. Throw the Potion from there.",
+        "pt_br": "{sound}... tô frac{s:o|a|e}. Meu veneno tá vazando. Não chega perto pra me ajudar, {trainer}. Joga a Poção daí."
+      },
+      "when": {
+        "type": "poison",
+        "health": [
+          "low",
+          "very_low",
+          "exhausted"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    }
+  ]
+}

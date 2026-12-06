@@ -1,0 +1,82 @@
+{
+  "lines": [
+    {
+      "id": "ev_lc_1",
+      "text": {
+        "en_us": "{sound}. {foe} beat me, and now {foe} is on our team. Strange feeling.",
+        "pt_br": "{sound}. {foe} me venceu, e agora tá no nosso time. Sensação estranha."
+      },
+      "when": {
+        "event": "lost_caught"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ev_lc_2",
+      "text": {
+        "en_us": "{sound}. {foe} is with us now. Good. I want a rematch someday, as teammates.",
+        "pt_br": "{sound}. {foe} tá com a gente agora. Bom. Quero uma revanche um dia, como colegas."
+      },
+      "when": {
+        "event": "lost_caught"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ev_lu_1",
+      "text": {
+        "en_us": "{sound}. {foe} got away after beating me. I won't forget that.",
+        "pt_br": "{sound}. {foe} fugiu depois de me vencer. Não vou esquecer isso."
+      },
+      "when": {
+        "event": "lost_uncaught"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ev_lu_2",
+      "text": {
+        "en_us": "{sound}. Next time I see {foe}, it'll be different. I'll be stronger.",
+        "pt_br": "{sound}. Da próxima vez que eu ver {foe}, vai ser diferente. Vou estar mais forte."
+      },
+      "when": {
+        "event": "lost_uncaught"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "ev_ne_1",
+      "text": {
+        "en_us": "{sound}! Something is changing inside me. I can feel it. Soon!",
+        "pt_br": "{sound}! Alguma coisa tá mudando dentro de mim. Dá pra sentir. Logo!"
+      },
+      "when": {
+        "event": "near_evolution"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "ev_ne_2",
+      "text": {
+        "en_us": "{sound}... I keep thinking about {next}. Is that who I'll be, {trainer}?",
+        "pt_br": "{sound}... não paro de pensar em {next}. É isso que eu vou ser, {trainer}?"
+      },
+      "when": {
+        "event": "near_evolution"
+      },
+      "tone": [
+        "curious"
+      ]
+    }
+  ]
+}

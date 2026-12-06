@@ -19,7 +19,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
  * color select on top ({@link CaracatronPages}). A Pokédex opened from the item is left alone.
  *
  * @author hadouz01
- * @since 1.25.0
+ * @since 1.7.4
  */
 @Mixin(PokedexGUI.class)
 public abstract class PokedexGUIMixin {

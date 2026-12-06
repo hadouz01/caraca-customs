@@ -1,0 +1,67 @@
+{
+  "category": "explanation",
+  "group": "storage",
+  "tier": "novice",
+  "subject": [
+    "minecraft:chest",
+    "minecraft:barrel"
+  ],
+  "order": 50,
+  "title": {
+    "en_us": "Chest x Barrel",
+    "pt_br": "Baú x Barril"
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": {
+        "en_us": "Both hold **27 stacks** and work with hoppers. What changes is how and where they can be used.",
+        "pt_br": "Os dois guardam **27 pilhas** e funcionam com funis. O que muda é como e onde dá para usar cada um."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "{item:minecraft:chest}",
+        "pt_br": "{item:minecraft:chest}"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**+** Two chests side by side join into a double chest with 54 stacks.\n**+** Its trapped version sends a redstone signal when opened.\n**−** It doesn't open with a solid block (or a sitting cat) on top.\n**−** It always faces sideways.",
+        "pt_br": "**+** Dois baús lado a lado viram um baú duplo com 54 pilhas.\n**+** A versão com armadilha manda um sinal de redstone quando aberta.\n**−** Não abre com um bloco sólido (ou um gato sentado) em cima.\n**−** Sempre fica virado para os lados."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "title",
+      "text": {
+        "en_us": "{item:minecraft:barrel}",
+        "pt_br": "{item:minecraft:barrel}"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "**+** It opens even with blocks on top, so it fits under floors, stairs and walls.\n**+** It can face any direction, up and down included.\n**+** It's the workstation of fisherman villagers.\n**−** Barrels never join: each one is always 27 stacks.",
+        "pt_br": "**+** Abre mesmo com blocos em cima, então cabe embaixo de pisos, escadas e paredes.\n**+** Pode ficar virado para qualquer lado, para cima e para baixo também.\n**+** É a estação de trabalho dos aldeões pescadores.\n**−** Barris nunca se juntam: cada um tem sempre 27 pilhas."
+      }
+    },
+    {
+      "type": "space"
+    },
+    {
+      "type": "text",
+      "text": {
+        "en_us": "In short: chests for big rooms of storage, barrels for tight spaces and hidden storage.",
+        "pt_br": "Resumindo: baús para salas grandes de armazenamento, barris para espaços apertados e esconderijos."
+      }
+    }
+  ]
+}

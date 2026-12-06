@@ -1,0 +1,14 @@
+{
+  "temperaments": [
+    "battle_eager",
+    "aura",
+    "proud",
+    "protective",
+    "loyal"
+  ],
+  "sounds": [
+    "Gal",
+    "Gall",
+    "Lade"
+  ]
+}

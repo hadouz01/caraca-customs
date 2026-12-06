@@ -1,0 +1,17 @@
+{
+  "temperaments": [
+    "nocturnal",
+    "proud",
+    "grumpy",
+    "mischievous",
+    "fierce"
+  ],
+  "sounds": [
+    "Honch",
+    "Honchh",
+    "Krow"
+  ],
+  "bodies": [
+    "bird"
+  ]
+}

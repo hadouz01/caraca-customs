@@ -1,0 +1,246 @@
+{
+  "lines": [
+    {
+      "id": "k_any_1",
+      "text": {
+        "en_us": "{sound}! We got {target}! Nice one, {trainer}!",
+        "pt_br": "{sound}! A gente pegou {target}! Mandou bem, {trainer}!"
+      },
+      "when": {
+        "event": "kill"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "k_any_2",
+      "text": {
+        "en_us": "{sound}. It's over. Good fighting, {trainer}.",
+        "pt_br": "{sound}. Acabou. Boa luta, {trainer}."
+      },
+      "when": {
+        "event": "kill"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_any_3",
+      "text": {
+        "en_us": "{sound}. Another one down. We make a good team, {trainer}.",
+        "pt_br": "{sound}. Mais um no chão. A gente forma um bom time, {trainer}."
+      },
+      "when": {
+        "event": "kill"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "k_any_4",
+      "text": {
+        "en_us": "{sound}... it's gone. I'm glad you're safe, though, {trainer}.",
+        "pt_br": "{sound}... foi. {trainer}, mas fico feliz que você tá bem."
+      },
+      "when": {
+        "event": "kill",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "k_any_5",
+      "text": {
+        "en_us": "{sound_twice}! We won, {trainer}! We won! High five! (ﾉ◕ヮ◕)ﾉ",
+        "pt_br": "{sound_twice}! Ganhamos, {trainer}! Ganhamos! Toca aqui! (ﾉ◕ヮ◕)ﾉ"
+      },
+      "when": {
+        "event": "kill",
+        "not_type": "dark",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "k_undead_1",
+      "text": {
+        "en_us": "{sound}. Back to dust. Rest now.",
+        "pt_br": "{sound}. De volta ao pó. Descansa agora."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "undead"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_undead_2",
+      "text": {
+        "en_us": "{sound}. Finally. The smell is going away too.",
+        "pt_br": "{sound}. Finalmente. O fedor tá indo embora também."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "undead"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "k_creeper_1",
+      "text": {
+        "en_us": "{sound}. Gone before it exploded. Perfect.",
+        "pt_br": "{sound}. Foi antes de explodir. Perfeito."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "creeper"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_creeper_2",
+      "text": {
+        "en_us": "{sound}! No boom! Good job, {trainer}!",
+        "pt_br": "{sound}! Sem bum! Bom trabalho, {trainer}!"
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "creeper"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "k_arth_1",
+      "text": {
+        "en_us": "{sound}. No more creepy legs. Good.",
+        "pt_br": "{sound}. Sem mais perninha assustadora. Bom."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "arthropod"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_ill_1",
+      "text": {
+        "en_us": "{sound}. One less raider bothering the villages.",
+        "pt_br": "{sound}. Um saqueador a menos incomodando as vilas."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "illager"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "k_animal_1",
+      "text": {
+        "en_us": "{sound}. Thank you, creature. We'll use everything well, {trainer}.",
+        "pt_br": "{sound}. Obrigad{s:o|a|o}, criatura. A gente vai usar tudo direitinho, {trainer}."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "animal"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_npc_1",
+      "text": {
+        "en_us": "{sound}... I hope that was the right thing to do.",
+        "pt_br": "{sound}... espero que tenha sido a coisa certa."
+      },
+      "when": {
+        "event": "kill",
+        "foe_group": "npc"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "k_elite_1",
+      "text": {
+        "en_us": "{sound}! That was a tough one! And we beat it!",
+        "pt_br": "{sound}! Esse era dos difíceis! E a gente venceu!"
+      },
+      "when": {
+        "event": "kill",
+        "foe_rank": "elite"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "k_boss_1",
+      "text": {
+        "en_us": "{sound_long}! WE DID IT! We beat {target}! I can't believe it!",
+        "pt_br": "{sound_long}! CONSEGUIMOS! A gente venceu {target}! Não acredito!"
+      },
+      "when": {
+        "event": "kill",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "k_boss_2",
+      "text": {
+        "en_us": "{sound}. It's finally over. Everything we went through led to this.",
+        "pt_br": "{sound}. Finalmente acabou. Tudo que a gente passou levou a isso."
+      },
+      "when": {
+        "event": "kill",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "k_boss_3",
+      "text": {
+        "en_us": "{sound}~ I'll remember this day forever, {trainer}. Together, we beat a legend.",
+        "pt_br": "{sound}~ Vou lembrar desse dia pra sempre, {trainer}. Juntos, vencemos uma lenda."
+      },
+      "when": {
+        "event": "kill",
+        "foe_rank": "boss"
+      },
+      "tone": [
+        "sweet"
+      ]
+    }
+  ]
+}

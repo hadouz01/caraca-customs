@@ -1,0 +1,367 @@
+{
+  "lines": [
+    {
+      "id": "vo_01",
+      "text": {
+        "en_us": "{sound}! That's one of our villagers! Hello, neighbor!",
+        "pt_br": "{sound}! Aquele é um dos nossos aldeões! Oi, vizinho!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true
+      }
+    },
+    {
+      "id": "vo_02",
+      "text": {
+        "en_us": "{sound}! {mob} from our village! I know that walk anywhere.",
+        "pt_br": "{sound}! {mob} da nossa vila! Conheço esse jeito de andar de longe."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_named": true
+      }
+    },
+    {
+      "id": "vo_03",
+      "text": {
+        "en_us": "{sound}~ {mob} always says hmm when I pass by. I think that means hello. Hmm to you too, {mob}!",
+        "pt_br": "{sound}~ {mob} sempre faz hmm quando eu passo. Acho que é oi. Hmm pra você também, {mob}!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_named": true,
+        "nature": [
+          "affectionate",
+          "gentle"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "vo_04",
+      "text": {
+        "en_us": "{sound}. {mob} again. Every day the same hmm, the same stare. Fine. Hmm.",
+        "pt_br": "{sound}. {mob} de novo. Todo dia o mesmo hmm, a mesma encarada. Tá bom. Hmm."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_named": true,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "vo_05",
+      "text": {
+        "en_us": "{sound}! A little villager from our village! They run so fast! Race you!",
+        "pt_br": "{sound}! Um aldeãozinho da nossa vila! Eles correm tão rápido! Aposta corrida!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_baby": true
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "vo_06",
+      "text": {
+        "en_us": "{sound_twice}! A small villager! We're the same size! Let's play tag! ٩(◕‿◕)۶",
+        "pt_br": "{sound_twice}! Um aldeão pequeno! A gente é do mesmo tamanho! Vamos brincar de pega-pega! ٩(◕‿◕)۶"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "not_type": "dark",
+        "mob_baby": true,
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "vo_07",
+      "text": {
+        "en_us": "{sound_long}. The young ones of our village grow so fast. Last season that one was half that size.",
+        "pt_br": "{sound_long}. Os pequenos da nossa vila crescem tão rápido. Na estação passada aquele tinha metade do tamanho."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_baby": true,
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "vo_08",
+      "text": {
+        "en_us": "{sound}! Watch me sneak up behind our villager. Three, two, one... boo! Hehe, it jumped!",
+        "pt_br": "{sound}! Olha eu chegando de fininho atrás do nosso aldeão. Três, dois, um... bu! Hehe, pulou!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "vo_09",
+      "text": {
+        "en_us": "{sound}... Our villagers are nice. But you're still my favorite, {trainer}. Just so you know.",
+        "pt_br": "{sound}... Nossos aldeões são legais. Mas você ainda é meu favorito, {trainer}. Só pra você saber."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "nature": "needy"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "vo_10",
+      "text": {
+        "en_us": "{sound}. One of ours. Healthy, fed, busy. The village is doing well.",
+        "pt_br": "{sound}. Um dos nossos. Saudável, alimentado, ocupado. A vila tá indo bem."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "nature": "stoic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "vo_11",
+      "text": {
+        "en_us": "{sound}! Our villager is looking right at me! Hi! Hi! Want to see a trick?",
+        "pt_br": "{sound}! Nosso aldeão tá olhando bem pra mim! Oi! Oi! Quer ver um truque?"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_gaze": true,
+        "nature": "energetic"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "vo_12",
+      "text": {
+        "en_us": "{sound}... our villager keeps staring. Did I do something? I'll hide behind you, {trainer}.",
+        "pt_br": "{sound}... nosso aldeão não para de encarar. Eu fiz alguma coisa? Vou me esconder atrás de você, {trainer}."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "mob_gaze": true,
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "vo_13",
+      "text": {
+        "en_us": "{sound}! One of our villagers is still out at night! Get inside, quick! The zombies come out now!",
+        "pt_br": "{sound}! Um dos nossos aldeões ainda tá fora de noite! Entra, rápido! Os zumbis saem agora!"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "time": "night"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "vo_14",
+      "text": {
+        "en_us": "{sound}. Our villagers got used to me floating around. Only the little ones still scream. Hehe.",
+        "pt_br": "{sound}. Nossos aldeões se acostumaram comigo flutuando por aí. Só os pequenos ainda gritam. Hehe."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": true,
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "vx_01",
+      "text": {
+        "en_us": "{sound}! A villager we don't know! This must be someone else's village.",
+        "pt_br": "{sound}! Um aldeão que a gente não conhece! Essa deve ser a vila de outra pessoa."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": false
+      }
+    },
+    {
+      "id": "vx_02",
+      "text": {
+        "en_us": "{sound}~ A villager from another village. Hello! We're just passing through, we'll be nice.",
+        "pt_br": "{sound}~ Um aldeão de outra vila. Oi! A gente só tá de passagem, vamos nos comportar."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": false,
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "vx_03",
+      "text": {
+        "en_us": "{sound}. Strangers. Don't stare at me, villager. I'm not one of yours.",
+        "pt_br": "{sound}. Desconhecido. Não fica me encarando, aldeão. Eu não sou dos seus."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": false,
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "vx_04",
+      "text": {
+        "en_us": "{sound}! Villagers from other places wear different clothes. This one dresses for the weather here.",
+        "pt_br": "{sound}! Aldeões de outros lugares usam roupas diferentes. Esse se veste pro clima daqui."
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": false,
+        "temperament": "curious"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "vx_05",
+      "text": {
+        "en_us": "{sound}... I don't know that villager. Does it know you, {trainer}? (・_・;)",
+        "pt_br": "{sound}... eu não conheço aquele aldeão. Ele conhece você, {trainer}? (・_・;)"
+      },
+      "when": {
+        "mob_kind": "villager",
+        "mob_ours": false,
+        "age": [
+          "baby",
+          "child"
+        ],
+        "temperament": "shy"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "vz_01",
+      "text": {
+        "en_us": "{sound}... that zombie was a villager once. You can still see its work clothes.",
+        "pt_br": "{sound}... aquele zumbi já foi aldeão. Ainda dá pra ver a roupa de trabalho dele."
+      },
+      "when": {
+        "mob_kind": "zombie_villager"
+      }
+    },
+    {
+      "id": "vz_02",
+      "text": {
+        "en_us": "{sound}... a zombie in a farmer's hat. It used to tend the fields. That's sad.",
+        "pt_br": "{sound}... um zumbi com chapéu de fazendeiro. Ele cuidava dos campos. Que triste."
+      },
+      "when": {
+        "mob_kind": "zombie_villager",
+        "mob_profession": "farmer"
+      }
+    },
+    {
+      "id": "vz_03",
+      "text": {
+        "en_us": "{sound}... I heard a golden apple and a potion can bring them back. Can we try, {trainer}?",
+        "pt_br": "{sound}... ouvi dizer que uma maçã dourada e uma poção trazem eles de volta. A gente pode tentar, {trainer}?"
+      },
+      "when": {
+        "mob_kind": "zombie_villager",
+        "nature": [
+          "gentle",
+          "affectionate"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "vz_04",
+      "text": {
+        "en_us": "{sound}... I can feel the villager it was, deep inside. It's still in there, somewhere.",
+        "pt_br": "{sound}... consigo sentir o aldeão que ele era, lá no fundo. Ainda tá ali, em algum lugar."
+      },
+      "when": {
+        "mob_kind": "zombie_villager",
+        "type": [
+          "fairy",
+          "psychic"
+        ]
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "vz_05",
+      "text": {
+        "en_us": "{sound}. Villager or not, it's coming at us. Talk later, fight now.",
+        "pt_br": "{sound}. Aldeão ou não, tá vindo pra cima da gente. Conversa depois, briga agora."
+      },
+      "when": {
+        "mob_kind": "zombie_villager",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    }
+  ]
+}

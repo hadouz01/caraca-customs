@@ -1,0 +1,443 @@
+{
+  "lines": [
+    {
+      "id": "kind_1",
+      "text": {
+        "en_us": "Please be careful on the rocks, {trainer}. I'd hate for you to get hurt. {sound_twice}!",
+        "pt_br": "Cuidado com as pedras, {trainer}, por favor. Eu não queria que você se machucasse. {sound_twice}!"
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "kind_2",
+      "text": {
+        "en_us": "That wild Pokémon looked hungry. I hope it finds some food soon. {sound}.",
+        "pt_br": "Aquele Pokémon selvagem parecia com fome. Espero que ele ache comida logo. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "thanks_1",
+      "text": {
+        "en_us": "Thank you for looking after all of us. It means a lot. {sound}.",
+        "pt_br": "{sound}! Obrigad{s:o|a|e} por cuidar de todos nós. Significa muito."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "calm_1",
+      "text": {
+        "en_us": "{trainer}, the breeze is lovely today, isn't it? Even the Butterfree are flying slowly. {sound}~",
+        "pt_br": "{trainer}, a brisa tá tão boa hoje, né? Até os Butterfree tão voando devagar. {sound}~"
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "team_1",
+      "text": {
+        "en_us": "If anyone on the team is feeling down, I'll keep them company. {sound_long}~",
+        "pt_br": "Se alguém do time estiver pra baixo, eu faço companhia. {sound_long}~"
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "respect_1",
+      "text": {
+        "en_us": "{sound_twice}... Our opponents fought well too. They deserve respect.",
+        "pt_br": "{sound_twice}... Nossos oponentes também lutaram bem. Eles merecem respeito."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "nature_1",
+      "text": {
+        "en_us": "Let's not step on the flowers, okay, {trainer}? They worked hard to bloom. {sound}.",
+        "pt_br": "{trainer}, não vamos pisar nas flores, tá? Elas se esforçaram pra florescer. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "love_1",
+      "text": {
+        "en_us": "I feel safe with you, {trainer}. Thank you for being so kind to me. {sound}.",
+        "pt_br": "Eu me sinto segur{s:o|a|e} com você, {trainer}. Obrigad{s:o|a|e} por ser tão gentil comigo. {sound}."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "high"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "polite_1",
+      "text": {
+        "en_us": "{sound_twice}... I'll do my best for you, {trainer}. Please tell me if I can help.",
+        "pt_br": "{sound_twice}... Vou dar o meu melhor por você, {trainer}. Por favor, me diga se eu puder ajudar."
+      },
+      "when": {
+        "nature": "gentle",
+        "friendship": "low"
+      }
+    },
+    {
+      "id": "more_1",
+      "text": {
+        "en_us": "{sound_long}... Let's rest a bit, everyone looks tired. You too, {trainer}.",
+        "pt_br": "{sound_long}... Vamos descansar um pouco, todo mundo parece cansado. Você também, {trainer}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "more_2",
+      "text": {
+        "en_us": "That little Pokémon was lost. I showed it the way home. {sound}.",
+        "pt_br": "Aquele Pokémon pequenininho tava perdido. Mostrei o caminho de casa pra ele. {sound_long}~"
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "more_3",
+      "text": {
+        "en_us": "{sound_long}... Kindness is never wasted, even on a grumpy Pokémon.",
+        "pt_br": "{sound_long}... Gentileza nunca é desperdiçada, nem com um Pokémon rabugento."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "more_4",
+      "text": {
+        "en_us": "Thank you for the food today, {trainer}. It was delicious. {sound}~",
+        "pt_br": "Obrigad{s:o|a|e} pela comida de hoje, {trainer}. Tava uma delícia. {sound}~"
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_01",
+      "text": {
+        "en_us": "{sound}. Let's walk around the flowers instead of through them, {trainer}.",
+        "pt_br": "{sound}. {trainer}, vamos dar a volta nas flores em vez de passar por cima."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_02",
+      "text": {
+        "en_us": "That young Pokémon fell. I helped it up. It said thank you, {trainer}. {sound}~",
+        "pt_br": "Aquele Pokémon pequenino caiu, {trainer}. Ajudei a levantar. Ele agradeceu. {sound}~"
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_03",
+      "text": {
+        "en_us": "{sound}. You've been working so hard, {trainer}. Please take a break when you need it.",
+        "pt_br": "{sound}. Você tem se esforçado tanto, {trainer}. Por favor, descansa quando precisar."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_04",
+      "text": {
+        "en_us": "Every living thing deserves kindness. Even Weedle. {sound}. Especially Weedle.",
+        "pt_br": "Todo ser vivo merece gentileza. Até Weedle. {sound}. Principalmente Weedle."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_05",
+      "text": {
+        "en_us": "{sound_long}. The forest feels calm today. I hope we didn't disturb anyone.",
+        "pt_br": "{sound_long}. A floresta parece calma hoje. Espero que a gente não tenha incomodado ninguém."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_06",
+      "text": {
+        "en_us": "If the team argues, I'll help them make up. {sound}. Nobody should stay sad.",
+        "pt_br": "Se o time brigar, eu ajudo eles a fazer as pazes. {sound}. Ninguém deve ficar triste."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "c_07",
+      "text": {
+        "en_us": "{sound}. I'll go slowly so the little ones can keep up.",
+        "pt_br": "{sound}. Vou devagar pros pequenos conseguirem acompanhar."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_08",
+      "text": {
+        "en_us": "Thank you for healing me after that battle, {trainer}. You're very kind. {sound}~",
+        "pt_br": "Obrigad{s:o|a|e} por me curar depois daquela batalha. Você é muito gentil, {trainer}. {sound}~"
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "brave",
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_09",
+      "text": {
+        "en_us": "{sound}. Please don't apologize for small things. I'm never upset with you, {trainer}.",
+        "pt_br": "{sound}. Por favor, não pede desculpa por coisas pequenas. Eu nunca fico chatead{s:o|a|e} com você, {trainer}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_10",
+      "text": {
+        "en_us": "I gave my snack to a hungry Pidgey. I hope that's alright. {sound}.",
+        "pt_br": "Dei meu lanche pra um Pidgey com fome. Espero que tudo bem. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_11",
+      "text": {
+        "en_us": "{sound}~ A quiet walk with you is my favorite kind of day, {trainer}.",
+        "pt_br": "{sound}~ Uma caminhada tranquila com você é meu tipo favorito de dia, {trainer}."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet",
+        "calm"
+      ]
+    },
+    {
+      "id": "c_12",
+      "text": {
+        "en_us": "Let's be careful near the water, {trainer}. Not everyone can swim. {sound}.",
+        "pt_br": "Vamos tomar cuidado perto da água, {trainer}. Nem todo mundo sabe nadar. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_13",
+      "text": {
+        "en_us": "{sound}. I try to win battles without hurting anyone too much.",
+        "pt_br": "{sound}. Eu tento vencer as batalhas sem machucar ninguém demais."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_14",
+      "text": {
+        "en_us": "The wild Pokémon here seem nervous. Let's give them space, {trainer}. {sound}.",
+        "pt_br": "Os Pokémon selvagens daqui parecem nervosos. Vamos dar espaço pra eles, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "c_15",
+      "text": {
+        "en_us": "{sound_twice}. I hummed a lullaby for the baby Pokémon. It fell asleep.",
+        "pt_br": "{sound_twice}. Cantarolei uma canção de ninar pro bebê Pokémon. Ele dormiu."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_16",
+      "text": {
+        "en_us": "You don't have to be strong all the time, {trainer}. I'm here. {sound}.",
+        "pt_br": "Você não precisa ser fort{t:e|e|e} o tempo todo, {trainer}. Eu tô aqui. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_17",
+      "text": {
+        "en_us": "{sound}. I always say thank you to the berry trees, {trainer}. They give so much.",
+        "pt_br": "{sound}. Eu sempre agradeço às árvores de fruta, {trainer}. Elas dão tanto."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_18",
+      "text": {
+        "en_us": "Please don't be harsh with yourself after a loss, {trainer}. We all tried our best. {sound}.",
+        "pt_br": "Por favor, não seja dur{t:o|a|e} com você depois de uma derrota, {trainer}. Todos demos o nosso melhor. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_19",
+      "text": {
+        "en_us": "{sound}~ I like it when everyone rests together. It feels like family.",
+        "pt_br": "{sound}~ Gosto quando todo mundo descansa junto. Parece família."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_20",
+      "text": {
+        "en_us": "I'll speak softly so I don't wake the sleeping Pokémon. {sound}...",
+        "pt_br": "Vou falar baixinho pra não acordar os Pokémon que tão dormindo. {sound}..."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_21",
+      "text": {
+        "en_us": "{sound}. Even our opponents have trainers who love them. I keep that in mind.",
+        "pt_br": "{sound}. Até nossos oponentes têm treinadores que os amam. Eu lembro disso."
+      },
+      "when": {
+        "nature": "gentle"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "c_22",
+      "text": {
+        "en_us": "A little patience makes everything easier. {sound}. Shall we wait for the rain to stop, {trainer}?",
+        "pt_br": "Um pouco de paciência deixa tudo mais fácil. {sound}. {trainer}, vamos esperar a chuva passar?"
+      },
+      "when": {
+        "nature": "gentle",
+        "weather": [
+          "rain",
+          "thunder"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "c_23",
+      "text": {
+        "en_us": "{sound}~ Your heart is kind, {trainer}. I can tell.",
+        "pt_br": "{sound}~ Seu coração é gentil, {trainer}. Dá pra ver."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_24",
+      "text": {
+        "en_us": "I hope every Pokémon in the world has someone like you, {trainer}. {sound}.",
+        "pt_br": "Espero que todo Pokémon do mundo tenha alguém como você, {trainer}. {sound}."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    },
+    {
+      "id": "c_25",
+      "text": {
+        "en_us": "{sound_long}. Good night, everyone. Sleep well. Tomorrow will be kind.",
+        "pt_br": "{sound_long}. Boa noite, pessoal. Durmam bem. Amanhã vai ser gentil."
+      },
+      "when": {
+        "nature": "gentle"
+      }
+    }
+  ]
+}

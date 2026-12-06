@@ -1,0 +1,341 @@
+{
+  "lines": [
+    {
+      "id": "fire_1",
+      "text": {
+        "en_us": "{sound}... a whole river right next to us. I'll walk on the side away from it. You walk on the water side, okay, {trainer}?",
+        "pt_br": "{sound}... um rio inteiro do lado da gente. Vou andar do lado longe dele. Você anda do lado da água, tá, {trainer}?"
+      },
+      "when": {
+        "biome": "river",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fire_2",
+      "text": {
+        "en_us": "{sound}! So much water! If I fall in, my tail goes out! Hold me tight near the bank, {trainer}! (°ロ°)",
+        "pt_br": "{sound}! Quanta água! Se eu cair, minha chama apaga! Me segura forte perto da margem, {trainer}! (°ロ°)"
+      },
+      "when": {
+        "biome": "river",
+        "type": "fire",
+        "not_type": "water",
+        "age": [
+          "baby",
+          "child"
+        ],
+        "not_nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "fire_3",
+      "text": {
+        "en_us": "{sound}. A river. I'm not afraid of it. I just respect it. From a distance. A good distance.",
+        "pt_br": "{sound}. Um rio. Não tenho medo dele. Só respeito. De longe. Bem de longe."
+      },
+      "when": {
+        "biome": "river",
+        "type": "fire",
+        "not_type": "water",
+        "nature": [
+          "brave",
+          "bold"
+        ]
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fire_4",
+      "text": {
+        "en_us": "{sound_long}. Rivers and I made peace long ago. I don't touch them, they don't touch me.",
+        "pt_br": "{sound_long}. Eu e os rios fizemos as pazes faz tempo. Eu não encosto neles, eles não encostam em mim."
+      },
+      "when": {
+        "biome": "river",
+        "type": "fire",
+        "not_type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "water_1",
+      "text": {
+        "en_us": "{sound_twice}! A river! Can I jump in, {trainer}? Just for a minute? I'll race the current!",
+        "pt_br": "{sound_twice}! Um rio! Posso pular, {trainer}? Só um minutinho? Vou apostar corrida com a correnteza!"
+      },
+      "when": {
+        "biome": "river",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "water_2",
+      "text": {
+        "en_us": "{sound_long}. Rivers always know where they're going. I've followed many to the sea.",
+        "pt_br": "{sound_long}. Os rios sempre sabem pra onde vão. Já segui muitos até o mar."
+      },
+      "when": {
+        "biome": "river",
+        "type": "water",
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "grass_1",
+      "text": {
+        "en_us": "{sound}~ The soil by the river is so soft and wet. My roots would love to stay here.",
+        "pt_br": "{sound}~ A terra na beira do rio é tão macia e úmida. Minhas raízes iam adorar ficar aqui."
+      },
+      "when": {
+        "biome": "river",
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "rock_1",
+      "text": {
+        "en_us": "{sound}. The river smooths every stone it touches. I'd rather stay sharp. Let's cross by the bridge, {trainer}.",
+        "pt_br": "{sound}. O rio alisa toda pedra que toca. Prefiro continuar afiad{s:o|a|o}. Vamos atravessar pela ponte, {trainer}."
+      },
+      "when": {
+        "biome": "river",
+        "type": [
+          "rock",
+          "ground"
+        ],
+        "not_type": [
+          "water",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "bug_1",
+      "text": {
+        "en_us": "{sound}! Little bugs skating on the water! {trainer}, how do they do that? I'd sink right away.",
+        "pt_br": "{sound}! Uns bichinhos patinando na água! {trainer}, como eles fazem isso? Eu afundava na hora."
+      },
+      "when": {
+        "biome": "river",
+        "type": "bug"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "any_1",
+      "text": {
+        "en_us": "{sound}~ Listen to the river. It never stops talking. Kind of like me.",
+        "pt_br": "{sound}~ Escuta o rio. Ele nunca para de falar. Meio que nem eu."
+      },
+      "when": {
+        "biome": "river",
+        "not_dislikes": "wet"
+      }
+    },
+    {
+      "id": "any_2",
+      "text": {
+        "en_us": "{sound}! I threw a pebble in the river! It went plop! Can I throw another one, {trainer}?",
+        "pt_br": "{sound}! Joguei uma pedrinha no rio! Fez ploft! Posso jogar outra, {trainer}?"
+      },
+      "when": {
+        "biome": "river",
+        "not_dislikes": "wet",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "any_3",
+      "text": {
+        "en_us": "{sound}! Rivers have fish. And fish are... friends. Friends I'm looking at. Hungrily.",
+        "pt_br": "{sound}! Rio tem peixe. E peixe é... amigo. Amigo que eu tô olhando. Com fome."
+      },
+      "when": {
+        "biome": "river",
+        "not_dislikes": "wet",
+        "temperament": "hungry"
+      }
+    },
+    {
+      "id": "any_4",
+      "text": {
+        "en_us": "{sound}. River. Wet rocks, slippery mud, and Drowned waiting at the bottom. Let's not linger, {trainer}.",
+        "pt_br": "{sound}. Rio. Pedra molhada, lama escorregadia e Afogado esperando no fundo. Não vamos ficar muito, {trainer}."
+      },
+      "when": {
+        "biome": "river",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "beach_1",
+      "text": {
+        "en_us": "{sound}. Sand is nice. The ocean next to it is not. I'll stay up here by the dunes.",
+        "pt_br": "{sound}. Areia é bom. O mar do lado não é. Vou ficar aqui em cima, perto das dunas."
+      },
+      "when": {
+        "biome": "beach",
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "beach_2",
+      "text": {
+        "en_us": "{sound_twice}! Waves! Real waves! I'm going to ride one! {trainer}, watch me!",
+        "pt_br": "{sound_twice}! Ondas! Ondas de verdade! Vou pegar uma! {trainer}, olha eu!"
+      },
+      "when": {
+        "biome": "beach",
+        "type": "water"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "beach_3",
+      "text": {
+        "en_us": "{sound}! The sand is warm! I'm digging a hole to the other side of the world!",
+        "pt_br": "{sound}! A areia tá quentinha! Vou cavar até o outro lado do mundo!"
+      },
+      "when": {
+        "biome": "beach",
+        "not_dislikes": "wet",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "beach_4",
+      "text": {
+        "en_us": "{sound}! A turtle on the beach! It's so slow. Is it going home? Can we follow it, {trainer}?",
+        "pt_br": "{sound}! Uma tartaruga na praia! Ela é tão lenta. Tá indo pra casa? A gente pode seguir, {trainer}?"
+      },
+      "when": {
+        "biome": "beach",
+        "near": "turtle"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "plains_1",
+      "text": {
+        "en_us": "{sound}! Open grass as far as I can see! Let's run, {trainer}! First one to that tree wins!",
+        "pt_br": "{sound}! Grama aberta até onde dá pra ver! {trainer}, vamos correr! Quem chegar primeiro naquela árvore ganha!"
+      },
+      "when": {
+        "biome": [
+          "plains",
+          "sunflower_plains",
+          "meadow"
+        ],
+        "moves": "walk"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "plains_2",
+      "text": {
+        "en_us": "{sound}~ All this grass, swaying in the wind. It's like a field of cousins.",
+        "pt_br": "{sound}~ Esse monte de grama balançando no vento. Parece um campo de primos."
+      },
+      "when": {
+        "biome": [
+          "plains",
+          "sunflower_plains",
+          "meadow"
+        ],
+        "type": "grass"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "plains_3",
+      "text": {
+        "en_us": "{sound}... so much dry grass. I'm keeping my flame small. One spark and this whole field is gone.",
+        "pt_br": "{sound}... quanta grama seca. Vou deixar minha chama pequena. Uma faísca e esse campo inteiro some."
+      },
+      "when": {
+        "biome": [
+          "plains",
+          "sunflower_plains",
+          "meadow"
+        ],
+        "type": "fire",
+        "not_type": "water"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "plains_4",
+      "text": {
+        "en_us": "{sound_long}. Open plains. Nowhere to hide, nothing to hide from. A good place to rest old legs.",
+        "pt_br": "{sound_long}. Campo aberto. Nenhum lugar pra se esconder, nada de que se esconder. Bom lugar pra descansar perna velha."
+      },
+      "when": {
+        "biome": [
+          "plains",
+          "sunflower_plains",
+          "meadow"
+        ],
+        "age": "elder"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

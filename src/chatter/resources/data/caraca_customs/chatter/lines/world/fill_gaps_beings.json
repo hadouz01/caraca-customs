@@ -1,0 +1,165 @@
+{
+  "lines": [
+    {
+      "id": "xm_named_1",
+      "text": {
+        "en_us": "{sound}. Someone named that monster {mob}. Monsters with names don't go away easily.",
+        "pt_br": "{sound}. Alguém deu o nome de {mob} pra aquele monstro. Monstro com nome não vai embora fácil."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_named": true,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "xm_named_2",
+      "text": {
+        "en_us": "{sound}! So you're {mob}. I'm not afraid of you.",
+        "pt_br": "{sound}! Então você é {mob}. Não tenho medo de você."
+      },
+      "when": {
+        "mob_hostile": true,
+        "mob_named": true,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "xm_named_3",
+      "text": {
+        "en_us": "{sound}! {mob}! Over here! Hi!",
+        "pt_br": "{sound}! {mob}! Aqui! Oi!"
+      },
+      "when": {
+        "mob_hostile": false,
+        "mob_named": true,
+        "mob_seen": "now"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "xm_npc_1",
+      "text": {
+        "en_us": "{sound}. {mob} is looking our way. Say hello?",
+        "pt_br": "{sound}. {mob} tá olhando pra cá. Fala oi?"
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xm_npc_2",
+      "text": {
+        "en_us": "{sound}. {mob} seems busy. Let's not bother them.",
+        "pt_br": "{sound}. {mob} parece ter muito o que fazer. Vamos não incomodar."
+      },
+      "when": {
+        "mob_kind": "npc",
+        "mob_seen": "now"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xm_village_1",
+      "text": {
+        "en_us": "{sound}~ Chimney smoke, farm smells, Villagers chatting. A village feels safe.",
+        "pt_br": "{sound}~ Fumaça de chaminé, cheiro de fazenda, Aldeão conversando. Vila passa segurança."
+      },
+      "when": {
+        "near": "village"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xm_village_2",
+      "text": {
+        "en_us": "{sound}. Which house is the librarian's, {trainer}? I like the one with the books.",
+        "pt_br": "{sound}. Qual casa é a do bibliotecário, {trainer}? Gosto da que tem livro."
+      },
+      "when": {
+        "near": "village"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xm_spooky_1",
+      "text": {
+        "en_us": "{sound}. Twisted trees and thick shadows. This place has stories, I bet.",
+        "pt_br": "{sound}. Árvore retorcida e sombra densa. Esse lugar tem história, aposto."
+      },
+      "when": {
+        "biome": "spooky",
+        "not_likes": "spooky",
+        "not_dislikes": "spooky"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xm_spooky_2",
+      "text": {
+        "en_us": "{sound}. Gloomy, but not scary. Just quiet. Let's walk through, {trainer}.",
+        "pt_br": "{sound}. Sombrio, mas não assustador. Só quieto. Vamos atravessar, {trainer}."
+      },
+      "when": {
+        "biome": "spooky",
+        "not_likes": "spooky",
+        "not_dislikes": "spooky"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "xm_water_1",
+      "text": {
+        "en_us": "{sound}. Little fish keep nibbling at me. They're curious too.",
+        "pt_br": "{sound}. Os peixinhos não param de me beliscar. Eles também são curiosos."
+      },
+      "when": {
+        "place": "water",
+        "not_dislikes": "water"
+      },
+      "tone": [
+        "curious"
+      ]
+    },
+    {
+      "id": "xm_mountain_1",
+      "text": {
+        "en_us": "{sound}~ The air is thin and clean up here. I can see forever.",
+        "pt_br": "{sound}~ O ar é fino e limpo aqui em cima. Dá pra ver até o infinito."
+      },
+      "when": {
+        "biome": [
+          "hill",
+          "mountain",
+          "stony_peaks",
+          "windswept_hills"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}

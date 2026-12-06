@@ -1,0 +1,661 @@
+{
+  "lines": [
+    {
+      "id": "el_01",
+      "text": {
+        "en_us": "{sound}! Out at last! The air is dry today. My cheeks crackle with every step!",
+        "pt_br": "{sound}! Enfim fora! O ar tá seco hoje. Minhas bochechas estalam a cada passo!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "el_02",
+      "text": {
+        "en_us": "{sound_twice}! Sparks, sparks! I saved up so much energy in the ball! Who wants a little zap, {trainer}?",
+        "pt_br": "{sound_twice}! Faísca, faísca! Guardei tanta energia na pokébola! Quem quer um choquinho, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "weather": "clear"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "el_03",
+      "text": {
+        "en_us": "{sound}... rain. Water and sparks don't mix well. I'll keep my cheeks to myself.",
+        "pt_br": "{sound}... chuva. Água e faísca não combinam muito. Vou segurar minhas bochechas."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "el_04",
+      "text": {
+        "en_us": "{sound}~ It's dark out. I'll glow a little, so you can see where you step, {trainer}.",
+        "pt_br": "{sound}~ Tá escuro. {trainer}, vou brilhar um pouquinho, pra você ver onde pisa."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "el_05",
+      "text": {
+        "en_us": "{sound}! I'm out! I'm out! My tail is all buzzy! Let's go somewhere, {trainer}! Anywhere!",
+        "pt_br": "{sound}! Saí! Saí! Minha cauda tá toda zumbindo! Vamos pra algum lugar, {trainer}! Qualquer lugar!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "el_06",
+      "text": {
+        "en_us": "{sound}! Being in the ball makes me hungry. Is there a berry, {trainer}? Something? Anything?",
+        "pt_br": "{sound}! Ficar na pokébola me dá fome. Tem frutinhas, {trainer}? Alguma coisa? Qualquer coisa?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "electric",
+        "temperament": "hungry"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fi_01",
+      "text": {
+        "en_us": "{sound}! Bright and dry! My flame is roaring! Perfect day!",
+        "pt_br": "{sound}! Claro e seco! Minha chama tá rugindo! Dia perfeito!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fire",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fi_02",
+      "text": {
+        "en_us": "{sound}~ Night. I'll be your torch, {trainer}. Stay in my light.",
+        "pt_br": "{sound}~ Noite. Eu sou sua tocha, {trainer}. Fica na minha luz."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fire",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fi_03",
+      "text": {
+        "en_us": "{sound}. Out of the ball. Let's hope there's no water around for once, {trainer}.",
+        "pt_br": "{sound}. Fora da pokébola. Tomara que dessa vez não tenha água por perto, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fire",
+        "nature": "grumpy"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "wa_01",
+      "text": {
+        "en_us": "{sound}. Dry air today. I'll need a dip somewhere soon. {trainer}, keep an eye out for a pond.",
+        "pt_br": "{sound}. Ar seco hoje. Vou precisar de um mergulho logo. {trainer}, fica de olho numa lagoa."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "water",
+        "weather": "clear",
+        "time": "day"
+      }
+    },
+    {
+      "id": "wa_02",
+      "text": {
+        "en_us": "{sound}~ The night air is cool and a little damp. Nice on my skin.",
+        "pt_br": "{sound}~ O ar da noite tá fresco e meio úmido. Bom pra minha pele."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "water",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "wa_03",
+      "text": {
+        "en_us": "{sound}! I'm out! Bubble! Bubble! Pop! Hehe!",
+        "pt_br": "{sound}! Saí! Bolha! Bolha! Plop! Hehe!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "water",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gr_01",
+      "text": {
+        "en_us": "{sound}... no sun right now. My leaves are folding up to rest. Let's walk slowly, {trainer}.",
+        "pt_br": "{sound}... sem sol agora. Minhas folhas tão se fechando pra descansar. {trainer}, vamos andar devagar."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "grass",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gr_02",
+      "text": {
+        "en_us": "{sound}~ Rain! My roots are already thanking you, {trainer}!",
+        "pt_br": "{sound}~ Chuva! Minhas raízes já tão te agradecendo, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "grass",
+        "weather": "rain"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "gr_03",
+      "text": {
+        "en_us": "{sound}~ So many green friends around. I feel stronger already.",
+        "pt_br": "{sound}~ Tanta amiga verde por aqui. Já me sinto mais forte."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "grass",
+        "biome": [
+          "forest",
+          "jungle"
+        ]
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ic_01",
+      "text": {
+        "en_us": "{sound}... sunny. Of course. I'll stay in the shade, please.",
+        "pt_br": "{sound}... sol. Claro. Vou ficar na sombra, por favor."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ice",
+        "weather": "clear",
+        "time": "day",
+        "not_likes": "cold"
+      },
+      "tone": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ic_02",
+      "text": {
+        "en_us": "{sound}~ The night is cooler. Much better. I can breathe.",
+        "pt_br": "{sound}~ A noite é mais fresquinha. Bem melhor. Consigo respirar."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ice",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "fg_01",
+      "text": {
+        "en_us": "{sound}! Out of the ball and ready to train! Push-ups? Punching a tree? You pick, {trainer}!",
+        "pt_br": "{sound}! Fora da pokébola e pront{s:o|a|o} pra treinar! Flexão? Socar uma árvore? Você escolhe, {trainer}!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fighting"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "fg_02",
+      "text": {
+        "en_us": "{sound}. Dawn. The best time to train. My muscles are awake before I am.",
+        "pt_br": "{sound}. Amanhecer. Melhor hora pra treinar. Meus músculos acordam antes de mim."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fighting",
+        "time": "dawn"
+      },
+      "tone": [
+        "brave"
+      ]
+    },
+    {
+      "id": "po_01",
+      "text": {
+        "en_us": "{sound}. Out. I'll keep my distance from the flowers. They wilt when I get too close.",
+        "pt_br": "{sound}. Fora. Vou ficar longe das flores. Elas murcham quando eu chego muito perto."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "poison"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "po_02",
+      "text": {
+        "en_us": "{sound}! Free! Now, who wants a little whiff of my perfume, {trainer}? No one? Rude.",
+        "pt_br": "{sound}! Livre! Agora, quem quer sentir meu perfume, {trainer}? Ninguém? Que grosseria."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "poison",
+        "nature": "trickster"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gd_01",
+      "text": {
+        "en_us": "{sound}. Dry ground under my feet. That's how I like it.",
+        "pt_br": "{sound}. Chão seco embaixo de mim. Do jeito que eu gosto."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ground",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "gd_02",
+      "text": {
+        "en_us": "{sound}! Out! I want to dig a burrow right here. A little one. Just to check the soil.",
+        "pt_br": "{sound}! Saí! Quero cavar uma toca bem aqui. Pequenininha. Só pra conferir a terra."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ground"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "fl_01",
+      "text": {
+        "en_us": "{sound}! Open sky! Look at all that room up there! Can I take a lap, {trainer}?",
+        "pt_br": "{sound}! Céu aberto! Olha quanto espaço lá em cima! Posso dar uma volta, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "flying",
+        "weather": "clear",
+        "sky": "open"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "fl_02",
+      "text": {
+        "en_us": "{sound}. Rain. Wet feathers. I'll walk today. Grudgingly.",
+        "pt_br": "{sound}. Chuva. Pena molhada. Hoje eu vou a pé. De má vontade."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "flying",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "ps_01",
+      "text": {
+        "en_us": "{sound}. Out of the ball. I can feel your thoughts are a little busy today, {trainer}. Want to talk?",
+        "pt_br": "{sound}. Fora da pokébola. Dá pra sentir que seus pensamentos tão agitados hoje, {trainer}. Quer conversar?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "psychic"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ps_02",
+      "text": {
+        "en_us": "{sound}~ At night everyone's thoughts get quieter. It's peaceful for someone like me.",
+        "pt_br": "{sound}~ De noite os pensamentos de todo mundo ficam mais quietos. É tranquilo pra alguém como eu."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "psychic",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "bu_01",
+      "text": {
+        "en_us": "{sound}! Warm day! The flowers are open! I'm going to visit every single one!",
+        "pt_br": "{sound}! Dia quentinho! As flores tão abertas! Vou visitar cada uma delas!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "bug",
+        "weather": "clear",
+        "time": "day"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "bu_02",
+      "text": {
+        "en_us": "{sound}! Raindrops are huge when you're small, {trainer}! Hide me under a leaf!",
+        "pt_br": "{sound}! Gota de chuva é enorme quando você é pequeno, {trainer}! Me esconde debaixo de uma folha!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "bug",
+        "weather": "rain"
+      },
+      "tone": [
+        "scared"
+      ]
+    },
+    {
+      "id": "ro_01",
+      "text": {
+        "en_us": "{sound}. Solid ground, clear sky. A good day to be a rock.",
+        "pt_br": "{sound}. Chão firme, céu limpo. Um bom dia pra ser pedra."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "rock",
+        "weather": "clear"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "ro_02",
+      "text": {
+        "en_us": "{sound}! Out! I'm going to roll down that little hill! {trainer}, watch! Rolling!",
+        "pt_br": "{sound}! Saí! Vou rolar morro abaixo! {trainer}, olha! Rolando!"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "rock",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gh_01",
+      "text": {
+        "en_us": "{sound_twice}~ Did you miss me, {trainer}? I was in the ball, but part of me was floating around you. Hehe.",
+        "pt_br": "{sound_twice}~ Sentiu minha falta? Eu tava na pokébola, mas uma parte de mim ficou flutuando do seu lado, {trainer}. Hehe."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ghost"
+      },
+      "tone": [
+        "playful"
+      ]
+    },
+    {
+      "id": "gh_02",
+      "text": {
+        "en_us": "{sound}~ Dusk. The light is fading. My favorite part is coming.",
+        "pt_br": "{sound}~ Entardecer. A luz tá sumindo. Minha parte favorita tá chegando."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "ghost",
+        "time": "dusk"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "dr_01",
+      "text": {
+        "en_us": "{sound}. Out of the ball. {trainer}, let everyone around see that a dragon walks with you.",
+        "pt_br": "{sound}. Fora da pokébola. {trainer}, que todo mundo veja que um dragão anda com você."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "dragon"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "dr_02",
+      "text": {
+        "en_us": "{sound}! I'm a dragon and I'm out! Rawr! ...Did that sound scary, {trainer}? Be honest.",
+        "pt_br": "{sound}! Eu sou um dragão e saí! Rawr! ...Pareceu assustador, {trainer}? Fala a verdade."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "dragon",
+        "age": [
+          "baby",
+          "child"
+        ]
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "da_01",
+      "text": {
+        "en_us": "{sound}. Too bright out here. I'll walk in your shadow, if you don't mind, {trainer}.",
+        "pt_br": "{sound}. Claro demais aqui fora. Vou andar na sua sombra, se não se importar, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "dark",
+        "time": "day",
+        "sky": "open"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "da_02",
+      "text": {
+        "en_us": "{sound}. Night. My eyes work best now. I'll keep watch.",
+        "pt_br": "{sound}. Noite. Meus olhos funcionam melhor agora. Eu vigio."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "dark",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "st_01",
+      "text": {
+        "en_us": "{sound}. Rain on metal. I'll squeak all day. Don't laugh, {trainer}.",
+        "pt_br": "{sound}. Chuva no metal. Vou ficar rangendo o dia todo. Não ri, {trainer}."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "steel",
+        "weather": "rain"
+      },
+      "tone": [
+        "grumpy"
+      ]
+    },
+    {
+      "id": "st_02",
+      "text": {
+        "en_us": "{sound}. Out. Polished and ready. Nothing out here can dent me.",
+        "pt_br": "{sound}. Fora. Polid{s:o|a|o} e pront{s:o|a|o}. Nada aqui fora me amassa."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "steel"
+      },
+      "tone": [
+        "proud"
+      ]
+    },
+    {
+      "id": "fa_01",
+      "text": {
+        "en_us": "{sound}~ Out in the open! The breeze smells sweet. I'll sprinkle a little sparkle as we walk, {trainer}.",
+        "pt_br": "{sound}~ Ao ar livre! A brisa tem cheiro doce. {trainer}, vou soltar um brilhinho enquanto a gente anda."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fairy",
+        "weather": "clear"
+      },
+      "tone": [
+        "sweet"
+      ]
+    },
+    {
+      "id": "fa_02",
+      "text": {
+        "en_us": "{sound}~ The moon is out. Fairies like me feel stronger under it.",
+        "pt_br": "{sound}~ A lua saiu. Fadas como eu ficam mais fortes debaixo dela."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "fairy",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    },
+    {
+      "id": "nm_01",
+      "text": {
+        "en_us": "{sound}! Out! I'm ready for anything! Where to, {trainer}?",
+        "pt_br": "{sound}! Saí! Tô pront{s:o|a|o} pra qualquer coisa! Pra onde, {trainer}?"
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "normal"
+      },
+      "tone": [
+        "excited"
+      ]
+    },
+    {
+      "id": "nm_02",
+      "text": {
+        "en_us": "{sound}. Night already? I'll stick close to you, {trainer}.",
+        "pt_br": "{sound}. Já é noite? {trainer}, vou ficar pertinho de você."
+      },
+      "when": {
+        "event": "sent_out",
+        "type": "normal",
+        "time": "night"
+      },
+      "tone": [
+        "calm"
+      ]
+    }
+  ]
+}
